@@ -26,16 +26,19 @@ def sector_intensity(use_industry: pd.DataFrame, sector_staff: pd.DataFrame, sec
     return (e.reindex(sectors) / u.reindex(sectors)).fillna(0.0)
 
 
-def investment_demand(par: dict, scen: str, years: np.ndarray, rng) -> dict[str, np.ndarray]:
+def investment_demand(par: dict, scen: str, years: np.ndarray, rng, growth: float | None = None,
+                      u: tuple | None = None) -> dict[str, np.ndarray]:
     """$M per year of incremental AI investment by type (construction, equipment, software), domestic only."""
     a, x = par["anchors"], par["assumptions"]
     base = x["incremental_base_year_rate"]["value"]
     r26 = a["data_center_construction_2026_oct_rate"]["value"]
-    growth = {"slow": -0.15, "base": 0.0, "fast": 0.20}[scen]
+    growth = {"slow": -0.15, "base": 0.0, "fast": 0.20}[scen] if growth is None else growth
     cons = np.array([0.0 if y < 2026 else (r26 - base) if y <= 2026 else max(r26 * (1 + growth) ** (y - 2026) - base, 0)
                      for y in years]) * 1e3          # $M
-    eq = cons * rng.uniform(*x["equipment_per_construction_dollar"]["range"]) * rng.uniform(*x["domestic_share_equipment"]["range"])
-    sw = cons * rng.uniform(*x["software_services_per_construction_dollar"]["range"])
+    q = u if u is not None else rng.random(3)
+    lerp = lambda r, v: r[0] + v * (r[1] - r[0])  # noqa: E731
+    eq = cons * lerp(x["equipment_per_construction_dollar"]["range"], q[0]) * lerp(x["domestic_share_equipment"]["range"], q[1])
+    sw = cons * lerp(x["software_services_per_construction_dollar"]["range"], q[2])
     return {"construction": cons, "equipment": eq, "software": sw}
 
 

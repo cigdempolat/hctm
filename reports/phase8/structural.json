@@ -1,0 +1,142 @@
+{
+  "mechanisms": [
+    {
+      "mechanism": "v3 demand-only (default)",
+      "jobs_change_m": -6.267,
+      "unemployment_rate": 8.322,
+      "q1_income_pct": 2.657,
+      "real_gdp_pct": 2.226,
+      "jobs_p10_m": -10.08,
+      "jobs_p90_m": -3.482,
+      "max_err": 0.0
+    },
+    {
+      "mechanism": "reinstatement rho 0.3-0.8 (H)",
+      "jobs_change_m": 0.681,
+      "unemployment_rate": 3.752,
+      "q1_income_pct": 3.318,
+      "real_gdp_pct": 3.171,
+      "jobs_p10_m": -2.096,
+      "jobs_p90_m": 3.614,
+      "max_err": 0.0
+    },
+    {
+      "mechanism": "slower diffusion (x1.47, from 8.9)",
+      "jobs_change_m": -5.807,
+      "unemployment_rate": 8.02,
+      "q1_income_pct": 2.515,
+      "real_gdp_pct": 2.192,
+      "jobs_p10_m": -8.918,
+      "jobs_p90_m": -3.217,
+      "max_err": 0.0
+    },
+    {
+      "mechanism": "low pass-through (0.5)",
+      "jobs_change_m": -7.421,
+      "unemployment_rate": 9.081,
+      "q1_income_pct": 1.674,
+      "real_gdp_pct": 1.482,
+      "jobs_p10_m": -11.086,
+      "jobs_p90_m": -3.85,
+      "max_err": 0.0
+    },
+    {
+      "mechanism": "full pass-through (1.0)",
+      "jobs_change_m": -5.191,
+      "unemployment_rate": 7.614,
+      "q1_income_pct": 3.56,
+      "real_gdp_pct": 2.915,
+      "jobs_p10_m": -8.365,
+      "jobs_p90_m": -2.361,
+      "max_err": 0.0
+    },
+    {
+      "mechanism": "inelastic demand (0.3)",
+      "jobs_change_m": -6.609,
+      "unemployment_rate": 8.547,
+      "q1_income_pct": 2.677,
+      "real_gdp_pct": 2.15,
+      "jobs_p10_m": -10.186,
+      "jobs_p90_m": -3.635,
+      "max_err": 0.0
+    },
+    {
+      "mechanism": "elastic demand (1.5)",
+      "jobs_change_m": -5.942,
+      "unemployment_rate": 8.108,
+      "q1_income_pct": 2.631,
+      "real_gdp_pct": 2.301,
+      "jobs_p10_m": -9.437,
+      "jobs_p90_m": -3.137,
+      "max_err": 0.0
+    }
+  ],
+  "sampling": [
+    {
+      "sampling": "independent",
+      "jobs_mean_m": -6.728,
+      "jobs_p10_m": -11.558,
+      "jobs_p90_m": -3.25,
+      "unemployment_mean": 8.625
+    },
+    {
+      "sampling": "Gaussian copula",
+      "jobs_mean_m": -7.424,
+      "jobs_p10_m": -12.128,
+      "jobs_p90_m": -3.852,
+      "unemployment_mean": 9.083
+    }
+  ],
+  "sobol_total": {
+    "jobs_change_m": {
+      "reinstatement": 0.466,
+      "u_ww": 0.177,
+      "inv_growth": 0.111,
+      "pass_through": 0.042,
+      "robot_shift": 0.023,
+      "robot_reach": 0.015,
+      "s_ai": 0.005,
+      "elasticity": 0.005,
+      "adopt_q": 0.003,
+      "robot_D": 0.001,
+      "d_scale": 0.001,
+      "accel": 0.0,
+      "wage_eta": 0.0,
+      "ls_scale": 0.0
+    },
+    "unemployment_rate": {
+      "reinstatement": 0.466,
+      "u_ww": 0.177,
+      "inv_growth": 0.111,
+      "pass_through": 0.042,
+      "robot_shift": 0.023,
+      "robot_reach": 0.015,
+      "s_ai": 0.005,
+      "elasticity": 0.005,
+      "adopt_q": 0.003,
+      "robot_D": 0.001,
+      "d_scale": 0.001,
+      "accel": 0.0,
+      "wage_eta": 0.0,
+      "ls_scale": 0.0
+    },
+    "q1_income_pct": {
+      "u_ww": 0.717,
+      "pass_through": 0.202,
+      "inv_growth": 0.058,
+      "reinstatement": 0.039,
+      "s_ai": 0.033,
+      "adopt_q": 0.023,
+      "wage_eta": 0.016,
+      "robot_shift": 0.008,
+      "robot_reach": 0.005,
+      "d_scale": 0.004,
+      "accel": 0.001,
+      "robot_D": 0.0,
+      "elasticity": 0.0,
+      "ls_scale": 0.0
+    }
+  },
+  "sobol_runs": 768,
+  "max_identity_error": 5.024441609598184e-10
+}

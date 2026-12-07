@@ -87,8 +87,10 @@ def prices(c: MCalib, S_sec: np.ndarray, dw_sec: np.ndarray, pass_through: np.nd
 
 def run(c: MCalib, S_occ: np.ndarray, pass_through: np.ndarray, eps: np.ndarray, dw_occ: np.ndarray | None = None,
         ai_inv: np.ndarray | None = None, policy: str = "status_quo", G_real: np.ndarray | None = None,
-        k_mpc: float | None = None, check: bool = True) -> dict:
-    """S_occ: (n, T, no) share of hours saved; ai_inv: (n, T, ns) real $M; eps: (n,) CES elasticity."""
+        k_mpc: float | None = None, check: bool = True, reinstatement: np.ndarray | None = None) -> dict:
+    """S_occ: (n, T, no) share of hours saved; ai_inv: (n, T, ns) real $M; eps: (n,) CES elasticity.
+    reinstatement (n,): alternative mechanism (8.10, hypothesis H): a share rho of saved hours turns into new tasks
+    inside the same occupations, so labor needs fall by S (1 - rho) while prices still fall by S. Default 0."""
     n, T, no = S_occ.shape
     ns = len(c.x0)
     dw_occ = np.zeros_like(S_occ) if dw_occ is None else dw_occ
@@ -133,7 +135,8 @@ def run(c: MCalib, S_occ: np.ndarray, pass_through: np.ndarray, eps: np.ndarray,
         share_h = FA / claims[:, None]
         sw = p ** (1 - eps[:, None]) * c.c0[None, :]
         s_c = sw / sw.sum(axis=1, keepdims=True)
-        lab = staff_x[None, :, :] * decay * (1 - S)[:, :, None]                       # (n, no, ns) jobs per $M
+        rho = np.zeros(n) if reinstatement is None else reinstatement
+        lab = staff_x[None, :, :] * decay * (1 - S * (1 - rho[:, None]))[:, :, None]  # (n, no, ns) jobs per $M
 
         pg = p @ g_unit                                                                  # government price index
 

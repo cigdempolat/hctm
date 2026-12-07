@@ -406,13 +406,93 @@ def part_economy(paths: Paths, quick: bool = False) -> dict:
     return {"table": tab, **res}
 
 
+def _msfc_outcomes(cal, e: dict, kw: dict, base=None) -> dict:
+    from hctm.economy import msfc
+    T, no = len(YEARS), cal.staff.shape[0]
+    n = len(e["pass_through"])
+    t30 = int(np.where(YEARS == 2030)[0][0])
+    base = base or msfc.run(cal, np.zeros((n, T, no)), e["pass_through"], e["eps"], **kw)
+    r = msfc.run(cal, e["S_occ"], e["pass_through"], e["eps"], dw_occ=e["dw_occ"], ai_inv=e["ai_inv"],
+                 reinstatement=e.get("reinstatement"), **kw)
+    return {"jobs_change_m": (r["jobs"][:, t30] - base["jobs"][:, t30]) / 1e6,
+            "unemployment_rate": r["unemployed"][:, t30] / r["LF"][t30] * 100,
+            "q1_income_pct": (r["YDreal_q"][:, t30, 0] / base["YDreal_q"][:, t30, 0] - 1) * 100,
+            "real_gdp_pct": (r["Yreal"][:, t30] / base["Yreal"][:, t30] - 1) * 100,
+            "max_err": float(max(np.abs(r["resid_flow"]).max(), np.abs(r["resid_stock"]).max()) / np.abs(r["Y"]).max())}
+
+
+def part_structural(paths: Paths, quick: bool = False) -> dict:
+    """8.10: alternative mechanisms, correlated vs independent sampling, Sobol including structural switches."""
+    from hctm.economy import mcalib, msfc
+    from hctm.sensitivity import sobol
+    from hctm.sensitivity import structural as ST
+    import hctm.phase8 as P8
+    out = _out(paths)
+    inp = load_inputs(paths)
+    cal = mcalib.build(paths, inp)
+    T, no = len(YEARS), len(inp["base"])
+    b0 = msfc.run(cal, np.zeros((1, T, no)), np.zeros(1), np.ones(1))
+    kw = dict(G_real=b0["G_real_solved"], k_mpc=b0["k_mpc"])
+    ti, ai = task_inputs(paths, inp), activity_inputs(paths, inp)
+    names = list(ST.BOUNDS)
+    rng = np.random.default_rng(101)
+    n = 16 if quick else 60
+    # A. alternative mechanisms on the same independent draws
+    U0 = rng.random((n, len(names)))
+    mech = {"v3 demand-only (default)": {"reinstatement": 0.0, "d_scale": 1.0},
+            "reinstatement rho 0.3-0.8 (H)": {"reinstatement": None, "d_scale": 1.0},
+            "slower diffusion (x1.47, from 8.9)": {"reinstatement": 0.0, "d_scale": 1.47},
+            "low pass-through (0.5)": {"reinstatement": 0.0, "d_scale": 1.0, "pass_through": 0.5},
+            "full pass-through (1.0)": {"reinstatement": 0.0, "d_scale": 1.0, "pass_through": 1.0},
+            "inelastic demand (0.3)": {"reinstatement": 0.0, "d_scale": 1.0, "elasticity": 0.3},
+            "elastic demand (1.5)": {"reinstatement": 0.0, "d_scale": 1.0, "elasticity": 1.5}}
+    rows = []
+    for label, over in mech.items():
+        X = ST.to_values(U0, names)
+        for k, v in over.items():
+            j = names.index(k)
+            X[:, j] = rng.uniform(0.3, 0.8, n) if v is None else v
+        o = _msfc_outcomes(cal, ST.chain_inputs(X, names, inp, ti, ai, P8, seed=7), kw)
+        rows.append({"mechanism": label, **{k: float(np.mean(v)) for k, v in o.items() if k != "max_err"},
+                     "jobs_p10_m": float(np.quantile(o["jobs_change_m"], 0.1)),
+                     "jobs_p90_m": float(np.quantile(o["jobs_change_m"], 0.9)), "max_err": o["max_err"]})
+    mech_t = pd.DataFrame(rows)
+    mech_t.to_csv(out / "structural_mechanisms.csv", index=False)
+    # B. correlated vs independent sampling
+    comp = []
+    for label, U in (("independent", rng.random((n, len(names)))), ("Gaussian copula", ST.copula_uniforms(n, names, ST.CORR, rng))):
+        X = ST.to_values(U, names)
+        X[:, names.index("reinstatement")] = 0.0
+        X[:, names.index("d_scale")] = 1.0
+        o = _msfc_outcomes(cal, ST.chain_inputs(X, names, inp, ti, ai, P8, seed=8), kw)
+        comp.append({"sampling": label, "jobs_mean_m": float(np.mean(o["jobs_change_m"])),
+                     "jobs_p10_m": float(np.quantile(o["jobs_change_m"], 0.1)), "jobs_p90_m": float(np.quantile(o["jobs_change_m"], 0.9)),
+                     "unemployment_mean": float(np.mean(o["unemployment_rate"]))})
+    comp_t = pd.DataFrame(comp)
+    comp_t.to_csv(out / "structural_sampling.csv", index=False)
+    # C. Sobol over all inputs including structural switches
+    N = 16 if quick else 48
+    sm = sobol.sample(ST.BOUNDS, N, seed=3)
+    Xs = sobol.stacked(sm)
+    o = _msfc_outcomes(cal, ST.chain_inputs(Xs, names, inp, ti, ai, P8, seed=9), kw)
+    sob = {}
+    for k in ("jobs_change_m", "unemployment_rate", "q1_income_pct"):
+        ind = sobol.indices(sm, o[k], n_boot=200)
+        ind.to_csv(out / f"structural_sobol_{k}.csv")
+        sob[k] = ind["ST"].round(3).to_dict()
+    res = {"mechanisms": mech_t.round(3).to_dict("records"), "sampling": comp_t.round(3).to_dict("records"),
+           "sobol_total": sob, "sobol_runs": int(len(Xs)), "max_identity_error": float(max(mech_t["max_err"].max(), o["max_err"]))}
+    (out / "structural.json").write_text(json.dumps(res, indent=2, default=float), encoding="utf-8")
+    return res
+
+
 def cal_sectors():
     from hctm.labor_v2.phase3 import SECTORS
     return SECTORS
 
 
 PARTS = {"counterfactuals": part_counterfactuals, "causal": part_causal, "activity": part_activity, "tasks": part_tasks,
-         "economy": part_economy, "selection_bias": part_selection_bias, "calibration": part_calibration}
+         "economy": part_economy, "structural": part_structural, "selection_bias": part_selection_bias, "calibration": part_calibration}
 
 
 def run(paths: Paths, part: str = "all", quick: bool = False) -> dict:

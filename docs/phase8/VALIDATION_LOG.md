@@ -143,3 +143,18 @@ Each entry: date, step, what was run, result, decision. Negative results stay in
   citizen fund worst by 2030 (−8.2M), as its payouts start small.
 - Decision: promoted for correctness (sector accounting, no unmotivated reinstatement). The larger job loss is a
   consequence of removing ρ, not a new empirical finding; 8.10 tests reinstatement as an alternative mechanism.
+
+## 2026-12-07 — 8.10 structural uncertainty
+- `sensitivity/structural.py`; multi-sector model gains an optional reinstatement mechanism (hypothesis).
+- Alternative mechanisms, base, 2030, 60 draws (jobs vs no-AI): demand-only (v3 default) −6.3M; with
+  within-occupation reinstatement ρ 0.3–0.8 +0.7M (80%: −2.1 to +3.6); slower diffusion (×1.47 from 8.9,
+  anchored at the last survey) −5.8M; pass-through 0.5 −7.4M vs 1.0 −5.2M; demand elasticity 0.3 −6.6M vs 1.5 −5.9M.
+- Correlated sampling (Gaussian copula: capability ~ AI investment 0.5, ~ adoption 0.3, ~ time saved 0.3;
+  pass-through ~ elasticity −0.2) shifts the mean from −6.7M to −7.4M; the 80% band is about as wide.
+- Sobol over 14 inputs incl. structural switches (768 runs): total-effect share of variance in 2030 jobs —
+  reinstatement 0.47 (95% CI 0.32–0.73), capability timing 0.18, AI investment growth 0.11, pass-through 0.04;
+  adoption speed, demand elasticity, wage response near zero. For the lowest-paid fifth's income: capability
+  timing 0.72, pass-through 0.20.
+- Finding: whether AI creates new tasks inside existing jobs is the single largest uncertainty about 2030
+  employment, larger than how fast AI improves. It is not identified by current data (8.8 found no robust
+  employment effect yet). Kept as an explicit alternative, not a default.
