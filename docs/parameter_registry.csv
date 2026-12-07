@@ -57,3 +57,17 @@ data_center_electricity,4.4% (2023); 11.8% (9.5-15.3) 2030,%,O/L,LBNL 2024 repor
 home_time_savings,see civilization_parameters.yaml,share,X,assumed,civilization,assumption
 tractor_share_farms,1920-1954 census points,% of farms,O,Census of Agriculture 1954 Table 2,validation/phase7.py,verified
 us_robot_density,2015-2017; 2023; 2025,robots per 10k workers,O,IFR via The Robot Report and A3,validation/phase7.py,verified
+weekly_hours_per_job,34.2,hours/week,O,BLS CES AWHAETP Dec 2025,units.py,verified
+jobs_per_worker,1.054,-,O,BLS CPS multiple jobholders 5.4% (2025),units.py,verified (lower bound)
+bls_track_record,CAGR error +1.26 to -0.2 pp,pp,O,BLS projection evaluations 2002-22,phase8 counterfactuals,verified
+r2_named_ai_replacement,major-group growth,-,X,assumption,labor_v3/counterfactuals.py,assumption
+data_center_construction,105.2 (Oct 2026 SAAR),$B/yr,O,Census C30 via Bloomberg Government,labor_v3/activity.py,verified
+ai_investment_multipliers,equipment 1.5-3.5; domestic 0.25-0.5; software 0.5-1.5,ratio,X,assumed,labor_v3/activity.py,assumption
+new_ai_products_share,0-1% of GDP by 2030,%,H,speculative hypothesis,labor_v3/activity.py,hypothesis
+job_zone_task_minutes,10/20/45/90/180,minutes,X,assumed,labor_v3/task_capability.py,assumption
+reliability_ratio_r80,0.19,ratio,E,Phase 2 METR fits (median h80/h50),labor_v3/task_capability.py,estimated
+p_required_mapping,logistic(0.5 + (CoE-1)),-,X,assumed,labor_v3/task_capability.py,assumption
+regulation_proxy_delay,2-5,years,X,SOC-prefix and safety proxy,labor_v3/task_capability.py,assumption
+reinstatement_rho_alt,0-0.8,share,H,structural alternative,economy/msfc.py,hypothesis
+copula_correlations,see sensitivity/structural.py,-,X,assumed,sensitivity/structural.py,assumption
+transfers_indexed,CPI,-,O,SSA COLA formula (CPI-W),economy/msfc.py,verified

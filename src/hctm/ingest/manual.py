@@ -26,6 +26,12 @@ SOURCES = {
     "bea_total_requirements": "https://www.bea.gov/industry/input-output-accounts-data",
     "onet_task_statements": "https://www.onetcenter.org/database.html",
     "onet_task_ratings": "https://www.onetcenter.org/database.html",
+    "onet_db": "https://www.onetcenter.org/database.html",
+    "bea_use": "https://www.bea.gov/industry/input-output-accounts-data",
+    "bea_make": "https://www.bea.gov/industry/input-output-accounts-data",
+    "bls_ai_exposure": "https://www.bls.gov/emp/publications/ai-exposure-categories.htm",
+    "bds_sector": "https://www.census.gov/data/datasets/time-series/econ/bds/bds-datasets.html",
+    "bfs_county_annual": "https://www.census.gov/econ/bfs/data.html",
 }
 
 # O*NET Frequency of Task categories (FT 1-7) -> approximate occurrences per year (assumption, class X)
@@ -53,6 +59,10 @@ def identify(p: Path) -> dict:
         if m:
             return {"kind": "oews_industry", "years": [int(m[0])],
                     "description": f"BLS OEWS national industry-specific estimates (sector, 3/4/5-6-digit NAICS, ownership), May {m[0]}"}
+        if any(n.endswith("job_zones.csv") for n in names) and any(n.endswith("work_context.csv") for n in names):
+            v = re.findall(r"db_(\d+)_(\d+)", joined)
+            return {"kind": "onet_db", "years": [], "version": f"{v[0][0]}.{v[0][1]}" if v else "",
+                    "description": "O*NET database (CSV): job zones, work context, emerging tasks, occupation data"}
         if any(n.startswith("proj20") for n in names) or "SectorPlan" in joined:
             yrs = [int(x) for x in re.findall(r"proj(\d{4})", joined)]
             return {"kind": "ep_industry", "years": yrs,
@@ -68,6 +78,12 @@ def identify(p: Path) -> dict:
             yrs = sorted({int(y) for c in t for y in re.findall(r"(20\d\d)", str(c))})
             return {"kind": "ep_occupation", "years": yrs,
                     "description": "BLS Employment Projections: occupational projections and worker characteristics (Tables 1.1-1.12)"}
+        if any("SI exposure categories" in str(x) or "AI exposure categories" in str(x) for x in first):
+            return {"kind": "bls_ai_exposure", "years": [2025, 2035],
+                    "description": "BLS relative AI ('SI') exposure categories with 2025-35 employment projections"}
+        if any("County Level Business Applications" in str(x) for x in first):
+            return {"kind": "bfs_county_annual", "years": [],
+                    "description": "Census Business Formation Statistics: annual business applications by county"}
         if any("The Use of Commodities by Industries" in str(x) for x in first):
             yrs = [int(y) for x in first for y in re.findall(r"(20\d\d)", str(x))]
             return {"kind": "bea_use", "years": yrs[:1],
@@ -84,6 +100,9 @@ def identify(p: Path) -> dict:
             yrs = [int(y) for y in re.findall(r"(20\d\d)", head)]
             return {"kind": "bea_use", "years": yrs[:1],
                     "description": "BEA Use of Commodities by Industries, before redefinitions, producers' prices, summary"}
+        if head.startswith("year,sector,firms") and "job_creation_births" in head:
+            return {"kind": "bds_sector", "years": [],
+                    "description": "Census Business Dynamics Statistics by sector: firms, entry, job creation by births"}
         if "Total Requirements" in head:
             yrs = [int(y) for y in re.findall(r"(20\d\d)", head)]
             return {"kind": "bea_total_requirements", "years": yrs[:1],
@@ -244,6 +263,43 @@ def bea_make_table(p: Path) -> pd.DataFrame:
                         columns=[codes[j] for j in js])
 
 
+def onet_db_tables(p: Path) -> dict[str, pd.DataFrame]:
+    """Job zones; selected work-context elements (occupation means, CX scale); emerging tasks; occupation data."""
+    z = zipfile.ZipFile(p)
+    pick = lambda end: next(n for n in z.namelist() if n.endswith(end))  # noqa: E731
+    jz = pd.read_csv(z.open(pick("job_zones.csv")))[["O*NET-SOC Code", "Title", "Job Zone"]]
+    wc = pd.read_csv(z.open(pick("work_context.csv")))
+    keep = {"Consequence of Error": "consequence_of_error", "Freedom to Make Decisions": "freedom_decisions",
+            "Impact of Decisions on Co-workers or Company Results": "impact_of_decisions",
+            "Importance of Being Exact or Accurate": "exactness", "Physical Proximity": "physical_proximity",
+            "Deal With External Customers or the Public in General": "deal_with_public",
+            "Face-to-Face Discussions with Individuals and Within Teams": "face_to_face",
+            "Spend Time Using Your Hands to Handle, Control, or Feel Objects, Tools, or Controls": "use_hands",
+            "Spend Time Walking or Running": "walking", "Outdoors, Exposed to All Weather Conditions": "outdoors",
+            "Degree of Automation": "degree_of_automation", "Health and Safety of Other Workers": "safety_of_others"}
+    w = wc[(wc["Scale ID"] == "CX") & wc["Element Name"].isin(keep)]
+    w = w.pivot_table(index="O*NET-SOC Code", columns="Element Name", values="Data Value").rename(columns=keep).reset_index()
+    em = pd.read_csv(z.open(pick("emerging_tasks.csv")))
+    od = pd.read_csv(z.open(pick("occupation_data.csv")))
+    return {"onet_job_zones": jz, "onet_work_context": w, "onet_emerging_tasks": em, "onet_occupation_data": od}
+
+
+def bls_ai_exposure_table(p: Path) -> pd.DataFrame:
+    x = pd.read_excel(p, sheet_name=0, header=1)
+    cat = [c for c in x.columns if "exposure" in str(c).lower()][0]
+    out = x.rename(columns={"2025 National Employment Matrix code": "soc", "2025 National Employment Matrix title": "occupation",
+                            cat: "bls_ai_exposure"})
+    return out[out["soc"].astype(str).str.match(r"^\d\d-\d{4}$")][["soc", "occupation", "bls_ai_exposure"]]
+
+
+def bfs_national_annual(p: Path) -> pd.DataFrame:
+    x = pd.read_excel(p, header=2, dtype=str)
+    cols = [c for c in x.columns if str(c).startswith("BA")]
+    v = x[cols].apply(lambda s: pd.to_numeric(s.str.replace(",", "", regex=False), errors="coerce"))
+    return pd.DataFrame({"year": [int(c[2:]) for c in cols], "business_applications": v.sum().to_numpy(),
+                         "counties_reporting": v.notna().sum().to_numpy()})
+
+
 def process(root: Path) -> dict:
     manual = root / "data" / "raw" / "manual"
     out = root / "data" / "raw" / "processed"
@@ -282,6 +338,19 @@ def process(root: Path) -> dict:
         p, info = found["bea_total_requirements"][0]
         bea_total_requirements(p).to_csv(out / f"bea_total_requirements_{info['years'][0]}.csv")
         written.append(f"bea_total_requirements_{info['years'][0]}.csv")
+    if "onet_db" in found:
+        for name, t in onet_db_tables(found["onet_db"][0][0]).items():
+            t.to_csv(out / f"{name}.csv", index=False)
+            written.append(f"{name}.csv")
+    if "bls_ai_exposure" in found:
+        bls_ai_exposure_table(found["bls_ai_exposure"][0][0]).to_csv(out / "bls_ai_exposure_2025.csv", index=False)
+        written.append("bls_ai_exposure_2025.csv")
+    if "bds_sector" in found:
+        pd.read_csv(found["bds_sector"][0][0]).to_csv(out / "bds_sector.csv", index=False)
+        written.append("bds_sector.csv")
+    if "bfs_county_annual" in found:
+        bfs_national_annual(found["bfs_county_annual"][0][0]).to_csv(out / "bfs_national_annual.csv", index=False)
+        written.append("bfs_national_annual.csv")
     if "bea_use" in found:
         p, info = found["bea_use"][0]
         ind, fin = bea_use_tables(p)

@@ -1,0 +1,22 @@
+{
+  "best_by_horizon": {
+    "5": {
+      "model": "linear_5y",
+      "method": "conformal",
+      "coverage_80": 0.8382352941176471,
+      "interval_score": 29.657160343738845,
+      "CRPS": 4.044121554632427
+    },
+    "10": {
+      "model": "linear_5y",
+      "method": "scaled_conf",
+      "coverage_80": 0.8727272727272727,
+      "interval_score": 38.39193875170475,
+      "CRPS": 5.784806926244025
+    }
+  },
+  "conformal_beats_raw_interval_score": 9,
+  "pairs": 10,
+  "family_beats_pooled": 4,
+  "empty_calibration_sets": 0
+}

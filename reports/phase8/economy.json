@@ -1,0 +1,9 @@
+{
+  "baseline_reproduces_bea_2025": {
+    "G_2025_musd": 5355140.999999956,
+    "bea_government_musd": 5355141.0,
+    "unemployment_2025": 0.04200000000000074
+  },
+  "max_identity_error": 5.420565501945019e-10,
+  "n_draws": 40
+}

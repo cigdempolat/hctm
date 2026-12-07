@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "reached": 21,
+    "left_truncated": 7,
+    "censored": 4,
+    "stalled_below_50": 1
+  },
+  "naive_median_years": 14.833333333333258,
+  "km_median_years": 16.333333333333258,
+  "weibull": {
+    "k": 1.4997632323474421,
+    "lam": 24.491113142707338,
+    "median": 19.181184058255248,
+    "converged": true
+  },
+  "trend": {
+    "censoring_aware_median_2027": 7.455939407049854,
+    "survivors_only_median_2027": 5.057741706874218,
+    "aft_b_per_decade": -0.11912126105679532,
+    "naive_b_per_decade": -0.1389892131881325,
+    "aft_converged": true
+  },
+  "cif_stalled_final": 0.044625000000000005
+}

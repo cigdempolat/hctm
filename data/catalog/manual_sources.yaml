@@ -6,7 +6,7 @@ files:
   file: Table (1).csv
   sha256: 64e71fe0602aa482c6b963c9d86b47f1b802efd5a90ebc769020d775424999c8
   bytes: 27615
-  source_page: null
+  source_page: https://www.bea.gov/industry/input-output-accounts-data
 - kind: bea_total_requirements
   years:
   - 2025
@@ -24,7 +24,42 @@ files:
   file: Table.xlsx
   sha256: 54765e1b970eb6dbf71ccc9ec6bf9f6ee6b33658f254dd0487379221387b37df
   bytes: 43834
-  source_page: null
+  source_page: https://www.bea.gov/industry/input-output-accounts-data
+- kind: bls_ai_exposure
+  years:
+  - 2025
+  - 2035
+  description: BLS relative AI ('SI') exposure categories with 2025-35 employment
+    projections
+  file: ai-exposure-categories.xlsx
+  sha256: 1d5daf9a5faa3792f6e06343d9c1058b1994acfa9bd3a68b003651be7a75a19b
+  bytes: 98053
+  source_page: https://www.bls.gov/emp/publications/ai-exposure-categories.htm
+- kind: bds_sector
+  years: []
+  description: 'Census Business Dynamics Statistics by sector: firms, entry, job creation
+    by births'
+  file: bds2023_sec.csv
+  sha256: 758a263b166167e9557d4fc4ba8cd60229c5e05d341214b7494982c4764cf224
+  bytes: 146764
+  source_page: https://www.census.gov/data/datasets/time-series/econ/bds/bds-datasets.html
+- kind: bfs_county_annual
+  years: []
+  description: 'Census Business Formation Statistics: annual business applications
+    by county'
+  file: bfs_county_apps_annual.xlsx
+  sha256: 327cd7fb8877da4e8d6e82bbe5737c2c78138ff03bd8cd0e68d7707ec3451f5e
+  bytes: 525938
+  source_page: https://www.census.gov/econ/bfs/data.html
+- kind: onet_db
+  years: []
+  version: '31.0'
+  description: 'O*NET database (CSV): job zones, work context, emerging tasks, occupation
+    data'
+  file: db_31_0_csv.zip
+  sha256: 55033fc68b4c13ec23e7f74dc6378660f6e854e75d55d6e333ae0a761d3987cd
+  bytes: 16237378
+  source_page: https://www.onetcenter.org/database.html
 - kind: ep_industry
   years:
   - 2035

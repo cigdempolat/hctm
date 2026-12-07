@@ -25,6 +25,10 @@ def main(argv: list[str] | None = None) -> int:
     p3.add_argument("--quick", action="store_true")
     p4 = sub.add_parser("phase4", help="v2 stock-flow consistent economy (needs phase3 inputs)")
     p4.add_argument("--quick", action="store_true")
+    p8 = sub.add_parser("phase8", help="Phase 8 scientific corrections")
+    p8.add_argument("--part", default="all")
+    p8.add_argument("--quick", action="store_true")
+    sub.add_parser("provenance", help="regenerate docs/DATA_PROVENANCE.md and docs/ASSUMPTION_REGISTRY.md")
     p7 = sub.add_parser("phase7", help="historical validation, invariants, promotion decisions")
     p7.add_argument("--quick", action="store_true")
     p6 = sub.add_parser("phase6", help="civilization modules and a simulated day in 2030")
@@ -52,6 +56,19 @@ def main(argv: list[str] | None = None) -> int:
         e = res["early_evidence"]
         print(f"early evidence slope {e['slope'] * 100:+.1f} (95% CI {e['slope_ci95'][0] * 100:+.1f} to {e['slope_ci95'][1] * 100:+.1f})")
         print("report: reports/phase3/report.md")
+        return 0
+
+    if args.cmd == "phase8":
+        from hctm.phase8 import run as run8
+        res = run8(paths, part=args.part, quick=args.quick)
+        for k, v in res.items():
+            print(k, {a: b for a, b in v.items() if not hasattr(b, "to_string")})
+        return 0
+
+    if args.cmd == "provenance":
+        from hctm.provenance import write as write_prov
+        for f in write_prov(paths.root):
+            print(f"wrote {f.relative_to(paths.root)}")
         return 0
 
     if args.cmd == "phase7":
