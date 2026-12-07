@@ -98,3 +98,21 @@ Each entry: date, step, what was run, result, decision. Negative results stay in
   economic mechanism. In v3, new work follows investment and demand, so slow AI means less new work too.
 - Caveat: partial equilibrium. Income recycling (lower prices and profits spent across the economy) is not here;
   it is added in the multi-sector stock-flow model (8.3). Not promoted until 8.3 is done.
+
+## 2026-12-07 — data received; 8.5 / 8.6 task-capability framework
+- New downloads identified by content: O*NET 31.0 database (job zones, work context, emerging tasks, occupation
+  data), BLS AI exposure categories for 2025–35 (BLS labels them "SI (also known as AI)"), Census BDS by sector,
+  Census BFS county annual applications (summed to national: 5.67M applications in 2025).
+- `labor_v3/task_capability.py`; versioned table `data/catalog/task_capability/v2026.12.csv.gz` (18,838 tasks)
+  with CHANGELOG; `apply_evidence` refuses updates without a source and date.
+- Stages separated: exposure (Eloundou), feasibility = P(reliable horizon ≥ required task horizon) with required
+  horizon by job zone and required reliability by O*NET consequence of error, reliability ratio from Phase 2
+  (median h80/h50 = 0.19), supervision (20% review), regulatory delay (2–5 years) for a regulated-occupation proxy
+  (30% of task time), adoption, productivity. Cost/integration gate not identifiable (two cost points) → unvalidated.
+- Results (2030, AI hours saved, employment-weighted): v3 base 4.9% (80%: 2.7–8.8) vs v2 5.5% (3.5–9.3);
+  slow 4.6 vs 5.2; fast 5.4 vs 6.2. Task gating mostly lowers low-exposure, high-stakes and regulated work.
+- External check against BLS exposure categories: both versions rank occupations consistently with BLS
+  (Spearman 0.87 v2, 0.87 v3; both monotone across Low→Very high). No measurable gain in agreement.
+- Decision: v3 task framework promoted for documented explanatory value (which tasks are blocked by
+  reliability, complexity or regulation; traceable updates), not for accuracy. Job-zone task lengths, the
+  reliability mapping and the regulation proxy are assumptions to be replaced by evidence when available.

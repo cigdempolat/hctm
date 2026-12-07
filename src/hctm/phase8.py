@@ -232,7 +232,92 @@ def part_activity(paths: Paths, quick: bool = False) -> dict:
     return {"table": tab, **res}
 
 
-PARTS = {"counterfactuals": part_counterfactuals, "causal": part_causal, "activity": part_activity, "selection_bias": part_selection_bias, "calibration": part_calibration}
+def adoption_curve(params: dict, years: np.ndarray) -> np.ndarray:
+    """Recompute a Phase 3 draw's AI adoption curve from its stored parameters (same formula as model.simulate_draw)."""
+    r = np.log(81) / params["D"]
+    logit = np.where(years > 2027, r * (2027 - params["t50"]) + params["accel"] * r * (years - 2027),
+                     r * (years - params["t50"]))
+    return 1 / (1 + np.exp(-logit))
+
+
+def task_inputs(paths: Paths, inp: dict) -> dict:
+    from hctm.labor_v3 import task_capability as TC
+    proc = paths.raw / "processed"
+    t = TC.build_table(inp["tasks"], pd.read_csv(proc / "onet_job_zones.csv"), pd.read_csv(proc / "onet_work_context.csv"),
+                       pd.read_csv(proc / "bls_ai_exposure_2025.csv"), "v2026.12")
+    fc = pd.read_csv(paths.root / "reports" / "phase2" / "capability_forecast.csv")
+    r80 = float(pd.read_csv(paths.root / "reports" / "phase2" / "capability_reliability_supervision.csv")["h80_over_h50"].median())
+    return {"table": t, "fc": fc, "r80": r80}
+
+
+def v3_saving_for_draw(d: dict, inp: dict, ti: dict, rng) -> np.ndarray:
+    """(T, n_occ) AI hours-saved share under the task-capability framework for one Phase 3 draw (robot part kept)."""
+    from hctm.labor_v3 import task_capability as TC
+    cy, cp = inp["ww"]
+    ww = d["params"]["ww_year"]
+    u = 1 - (float(np.interp(ww, cy, cp)) if np.isfinite(ww) else cp[-1] + (1 - cp[-1]) * rng.random())
+    lh = TC.capability_path(ti["fc"], YEARS, u)
+    feas = TC.feasibility(ti["table"], lh, ti["r80"])
+    adopt = adoption_curve(d["params"], YEARS)
+    S = TC.occupation_saving(ti["table"], feas, adopt, d["params"]["s_ai"], YEARS, rng.uniform(2, 5), inp["base"].index)
+    return S.to_numpy()
+
+
+def part_tasks(paths: Paths, quick: bool = False) -> dict:
+    """8.5/8.6: task-specific feasibility vs v2's universal milestone; external check against BLS exposure categories."""
+    from scipy.stats import spearmanr
+    from hctm.labor_v3 import task_capability as TC
+    out = _out(paths)
+    inp = load_inputs(paths)
+    ti = task_inputs(paths, inp)
+    TC.save_version(ti["table"], paths.catalog / "task_capability", "v2026.12",
+                    "initial: Eloundou labels, O*NET 31.0 job zones and work context, BLS AI exposure categories")
+    rng = np.random.default_rng(81)
+    n = 30 if quick else 100
+    yi = int(np.where(YEARS == 2030)[0][0])
+    emp = inp["base"]["employment"].to_numpy()
+    rows, S3, S2 = [], [], []
+    for scen in M.SCENARIOS:
+        draws = run_mc(inp, n=n, scenarios=(scen,), seed=82)[scen]
+        for d in draws:
+            s3 = v3_saving_for_draw(d, inp, ti, rng)[yi]
+            s2 = d["years"][2030]["S_ai"]
+            rows.append({"scenario": scen, "ai_saved_v2_pct": np.average(s2, weights=emp) * 100,
+                         "ai_saved_v3_pct": np.average(s3, weights=emp) * 100})
+            if scen == "base":
+                S3.append(s3)
+                S2.append(s2)
+    g = pd.DataFrame(rows).groupby("scenario")
+    tab = pd.concat({"mean": g.mean(), "p10": g.quantile(0.1), "p90": g.quantile(0.9)}, axis=1)
+    tab.columns = [f"{b}_{a}" for a, b in tab.columns]
+    tab.to_csv(out / "tasks_aggregate_2030.csv")
+    occ = inp["base"][["occupation", "employment"]].copy()
+    occ["ai_saved_v2_pct"] = np.median(S2, axis=0) * 100
+    occ["ai_saved_v3_pct"] = np.median(S3, axis=0) * 100
+    bls = pd.read_csv(paths.raw / "processed" / "bls_ai_exposure_2025.csv").set_index("soc")["bls_ai_exposure"]
+    occ["bls_ai_exposure"] = bls.reindex(occ.index)
+    occ.to_csv(out / "tasks_occupations_2030.csv")
+    order = {"Low": 0, "Moderate": 1, "High": 2, "Very high": 3}
+    o = occ.dropna(subset=["bls_ai_exposure"])
+    rank = o["bls_ai_exposure"].map(order)
+    by_cat = o.groupby("bls_ai_exposure").apply(lambda g: pd.Series({
+        "v2": np.average(g["ai_saved_v2_pct"], weights=g["employment"]),
+        "v3": np.average(g["ai_saved_v3_pct"], weights=g["employment"]), "n": len(g)}), include_groups=False)
+    by_cat = by_cat.loc[[c for c in order if c in by_cat.index]]
+    by_cat.to_csv(out / "tasks_by_bls_category.csv")
+    t = ti["table"]
+    w = t["weight"] / t.groupby("soc")["weight"].transform("sum")
+    res = {"spearman_v2_bls": float(spearmanr(o["ai_saved_v2_pct"], rank).correlation),
+           "spearman_v3_bls": float(spearmanr(o["ai_saved_v3_pct"], rank).correlation),
+           "monotone_v3": bool(np.all(np.diff(by_cat["v3"].to_numpy()) > 0)),
+           "monotone_v2": bool(np.all(np.diff(by_cat["v2"].to_numpy()) > 0)),
+           "regulated_task_share": float(np.average(t["regulated"], weights=w)), "r80": ti["r80"],
+           "aggregate": tab.round(3).to_dict()}
+    (out / "tasks.json").write_text(json.dumps(res, indent=2, default=float), encoding="utf-8")
+    return res
+
+
+PARTS = {"counterfactuals": part_counterfactuals, "causal": part_causal, "activity": part_activity, "tasks": part_tasks, "selection_bias": part_selection_bias, "calibration": part_calibration}
 
 
 def run(paths: Paths, part: str = "all", quick: bool = False) -> dict:
