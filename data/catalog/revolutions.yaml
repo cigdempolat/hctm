@@ -1,0 +1,124 @@
+# Catalog of major technological revolutions.
+# Years are approximate, widely cited ranges. "start" = first practical use,
+# "diffusion_end" = when the technology became normal infrastructure in leading economies.
+# Exact adoption-threshold years (e.g. 50% of US households) are computed from data in Step 2,
+# not typed here.
+
+revolutions:
+  - id: agricultural
+    name: Agricultural revolution
+    start: -10000
+    diffusion_end: -3000
+    resource_made_abundant: Food production
+    labor_type: physical
+    key_technologies: [domesticated crops, animal husbandry, irrigation, plough]
+    societal_shifts: [permanent settlements, population growth, social hierarchy, property]
+    data_quality: qualitative
+
+  - id: printing
+    name: Printing revolution
+    start: 1450
+    diffusion_end: 1600
+    resource_made_abundant: Knowledge
+    labor_type: cognitive
+    key_technologies: [movable type press, paper mills]
+    societal_shifts: [rising literacy, Reformation, scientific revolution, scribes displaced]
+    data_quality: sparse
+
+  - id: industrial_1
+    name: First industrial revolution
+    start: 1760
+    diffusion_end: 1840
+    resource_made_abundant: Mechanical labor
+    labor_type: physical
+    key_technologies: [steam engine, spinning jenny, power loom, iron smelting with coke]
+    societal_shifts: [urbanization, factory system, hand-weaver displacement, Luddite unrest]
+    data_quality: moderate
+
+  - id: industrial_2
+    name: Second industrial revolution
+    start: 1870
+    diffusion_end: 1914
+    resource_made_abundant: Energy and mass production
+    labor_type: physical
+    key_technologies: [electricity, steel, chemicals, internal combustion engine, telegraph]
+    societal_shifts: [mass production, rise of corporations, shorter working weeks, public schooling]
+    data_quality: good
+
+  - id: automobile
+    name: Automobile revolution
+    start: 1900
+    diffusion_end: 1950
+    resource_made_abundant: Personal transportation
+    labor_type: physical
+    key_technologies: [assembly line, automobile, paved roads]
+    societal_shifts: [suburbs, decline of horse economy, new service industries]
+    data_quality: good
+
+  - id: green
+    name: Green revolution
+    start: 1940
+    diffusion_end: 1970
+    resource_made_abundant: Agricultural productivity
+    labor_type: physical
+    key_technologies: [high-yield seeds, synthetic fertilizer, pesticides, mechanized irrigation]
+    societal_shifts: [famine reduction, farm labor exodus to cities]
+    data_quality: good
+
+  - id: computer
+    name: Computer revolution
+    start: 1970
+    diffusion_end: 2000
+    resource_made_abundant: Computation
+    labor_type: cognitive
+    key_technologies: [microprocessor, personal computer, spreadsheets, databases]
+    societal_shifts: [clerical job decline, rise of knowledge work, Solow productivity paradox]
+    data_quality: good
+
+  - id: internet
+    name: Internet revolution
+    start: 1995
+    diffusion_end: 2010
+    resource_made_abundant: Information and distribution
+    labor_type: cognitive
+    key_technologies: [world wide web, search, e-commerce, broadband]
+    societal_shifts: [platform economy, retail disruption, global outsourcing]
+    data_quality: good
+
+  - id: smartphone
+    name: Smartphone revolution
+    start: 2007
+    diffusion_end: 2020
+    resource_made_abundant: Connectivity and digital services
+    labor_type: cognitive
+    key_technologies: [smartphone, app stores, mobile internet, cloud]
+    societal_shifts: [gig economy, social media, always-on work]
+    data_quality: good
+
+  - id: ai
+    name: AI revolution
+    start: 2022
+    diffusion_end: null
+    resource_made_abundant: Cognitive labor
+    labor_type: cognitive
+    key_technologies: [large language models, AI agents, AI accelerators]
+    societal_shifts: [entry-level white-collar pressure, one-person companies, AI tutoring]
+    data_quality: emerging
+
+  - id: robotics
+    name: Intelligent robotics revolution
+    start: 2025
+    diffusion_end: null
+    resource_made_abundant: Autonomous physical labor
+    labor_type: physical
+    key_technologies: [humanoid robots, autonomous vehicles, embodied AI]
+    societal_shifts: [to be observed]
+    data_quality: emerging
+
+# The five recurring stages used to tag each revolution over time (Step 2).
+stages:
+  - {id: 1, name: Invention, description: "Expensive technology, limited access, experimentation."}
+  - {id: 2, name: Acceleration, description: "Rapid improvements, investment, falling costs, new competitors."}
+  - {id: 3, name: Disruption, description: "Existing business models weaken, skills lose value, employment shifts."}
+  - {id: 4, name: Social restructuring, description: "Education, regulation, institutions and economic systems adapt."}
+  - {id: 5, name: Normalization, description: "Technology becomes infrastructure; new industries and lifestyles emerge."}

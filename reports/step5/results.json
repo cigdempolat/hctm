@@ -1,0 +1,21 @@
+{
+  "runs": 30,
+  "households": 10000,
+  "status_quo_base_2030": {
+    "scenario": "base",
+    "policy": "status_quo",
+    "year": 2030,
+    "gini_before": 0.49008340405499606,
+    "gini_after": 0.5019594394993991,
+    "share_worse_off": 0.07949999999999999,
+    "mean_real_income_change": -0.0038194828832319727,
+    "unemployment_rate": 0.02685,
+    "labor_share": 0.5133147175949323,
+    "mean_hours": 1.0,
+    "q1_median_change": -0.005944679236380812,
+    "q2_median_change": -0.002624833701175888,
+    "q3_median_change": 0.005899909777726697,
+    "q4_median_change": 0.010145976713445248,
+    "q5_median_change": 0.014188937819741676
+  }
+}

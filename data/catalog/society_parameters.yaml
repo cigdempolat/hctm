@@ -1,0 +1,51 @@
+# Calibration targets and assumptions for the household and business simulation (Step 5).
+# "source" = published figure; "assumption" = our choice, varied in the Monte Carlo where noted.
+
+labor_share_of_income:
+  value: 0.53
+  source: https://www.bls.gov/opub/ted/2026/labor-share-at-its-lowest-level-52-8-percent-in-second-quarter-2026.htm
+
+wealth_shares:            # share of US household net worth by wealth percentile group
+  bottom_50: 0.025
+  p50_p90: 0.305
+  p90_p99: 0.345
+  top_1: 0.325
+  source: https://fred.stlouisfed.org/graph/?id=WFRBST01134
+  note: "top 1% (Q2 2026) and bottom 50% from the Fed's Distributional Financial Accounts; middle groups approximate"
+wealth_wage_correlation: 0.5   # assumption (rank correlation between wages and wealth)
+
+displaced_worker_earnings_loss: [0.15, 0.25]
+displaced_worker_source: https://research.upjohn.org/up_workingpapers/11
+reemployment_rate_per_year: {slow: [0.6, 0.75], base: [0.5, 0.65], fast: [0.35, 0.55]}   # assumption
+unemployment_insurance_replacement: 0.4                                                   # assumption, first year only
+
+# Consumer basket (CPI-U relative importance, approx.). Shelter is approximate; food and energy
+# follow from BLS relative importance (all items less food and energy 79.97, energy 6.33).
+basket_average: {shelter: 35.0, food: 13.7, energy: 6.3, medical: 8.4, goods: 19.2, services: 17.4}
+basket_source: https://www.bls.gov/news.release/cpi.t06.htm
+# Lower-income households spend more on necessities (assumption, shifts applied to the average basket)
+basket_shift_q1: {shelter: 5.0, food: 2.5, energy: 1.5, goods: -2.0, services: -7.0}
+basket_shift_q5: {shelter: -3.0, food: -2.5, energy: -2.0, goods: 1.0, services: 6.5}
+
+# Which occupations' AI/robot savings flow into which prices (SOC major groups)
+price_channels:
+  medical: ["29", "31"]
+  services: ["11", "13", "15", "19", "21", "23", "25", "27", "39", "41", "43"]
+  goods: ["47", "49", "51", "53"]
+  food: ["35", "45"]
+# Scarce goods: price rises with real aggregate income growth times this factor (assumption)
+scarcity:
+  shelter: [0.6, 1.2]
+  energy_extra_inflation_per_year: {slow: [0.0, 0.01], base: [0.005, 0.015], fast: [0.01, 0.03]}  # AI data-center demand
+
+robots:
+  physical_groups: ["35", "37", "45", "47", "49", "51", "53"]
+  max_saving_share: [0.2, 0.4]     # share of non-AI-exposed hours robots could take over (assumption)
+  diffusion_years: [8, 15]
+
+policies:
+  status_quo: "Unemployment insurance only."
+  ubi: "50% tax on AI-driven profit gains, paid out equally to every household."
+  shorter_week: "Half of AI time savings become shorter hours at the same pay instead of layoffs."
+  citizen_fund: "50% of AI-driven profit gains go into a fund owned equally by every household (pays 5% a year)."
+  retraining: "10% tax on AI profit gains funds retraining: faster re-employment, smaller pay cut."

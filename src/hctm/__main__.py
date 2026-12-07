@@ -1,0 +1,131 @@
+"""Command line: python -m hctm {fetch,build,summary}"""
+from __future__ import annotations
+
+import argparse
+import sys
+
+import duckdb
+
+from hctm.catalog import load_sources
+from hctm.config import get_paths
+from hctm.ingest.fetch import fetch_all
+from hctm.warehouse import build
+
+
+def main(argv: list[str] | None = None) -> int:
+    p = argparse.ArgumentParser(prog="hctm")
+    sub = p.add_subparsers(dest="cmd", required=True)
+    f = sub.add_parser("fetch", help="download registered data sources")
+    f.add_argument("--force", action="store_true")
+    sub.add_parser("build", help="build the DuckDB warehouse")
+    sub.add_parser("summary", help="print what is in the warehouse")
+    sub.add_parser("backtest", help="historical backtests")
+    sub.add_parser("run-all", help="fetch, build and run every step and the backtests")
+    a = sub.add_parser("analyze", help="run an analysis step")
+    a.add_argument("step", choices=["adoption", "clocks", "jobs", "society"],
+                   help="adoption = Step 2; clocks = Step 3; jobs = Step 4; society = Step 5 (households x policies)")
+    a.add_argument("--runs", type=int, default=30, help="Monte Carlo runs (society)")
+    args = p.parse_args(argv)
+    paths = get_paths()
+
+    if args.cmd == "backtest":
+        from hctm.backtest import run as runb
+        res = runb(paths)
+        p = res["partial_curve"]
+        print(f"adoption timing: {p['median_abs_error_years']:.1f} yrs median error, 80% range hit {p['coverage_80']:.0%} "
+              f"(naive line {p['naive_median_abs_error_years']:.1f} yrs)")
+        s = res["speed_trend"]
+        print(f"speed trend out of sample: {s['median_abs_pct_error']:.0f}% error, 90% range hit {s['coverage_90']:.0%}")
+        if "metr" in res:
+            print(f"AI trend: later models within 1 doubling {res['metr']['within_1_doubling']:.0%}")
+        print("report: reports/backtest/report.md")
+        return 0
+
+    if args.cmd == "run-all":
+        steps = [["fetch"], ["build"], ["analyze", "adoption"], ["analyze", "clocks"], ["analyze", "jobs"],
+                 ["analyze", "society"], ["backtest"]]
+        for s in steps:
+            print(f"\n=== hctm {' '.join(s)} ===")
+            rc = main(s)
+            if rc not in (0, None) and s != ["fetch"]:
+                return rc
+        print("\nDone. Dashboard: streamlit run app/streamlit_app.py")
+        return 0
+
+    if args.cmd == "analyze" and args.step == "society":
+        from hctm.society.step5 import run as run5
+        res = run5(paths, runs=args.runs)
+        b = res["status_quo_base_2030"]
+        print(f"base scenario, status quo, 2030: lowest 20% {b['q1_median_change'] * 100:+.1f}%, "
+              f"top 20% {b['q5_median_change'] * 100:+.1f}%, AI-unemployed {b['unemployment_rate'] * 100:.1f}%")
+        print("report: reports/step5/report.md")
+        return 0
+
+    if args.cmd == "analyze" and args.step == "jobs":
+        from hctm.labor.step4 import run as run4
+        res = run4(paths)
+        print(f"{res['occupations']} occupations, {res['employment_covered_m']:.0f}M workers; "
+              f"{res['employment_weighted_exposed_share']:.0%} of tasks exposed (employment-weighted)")
+        for s, v in res["aggregate_2030"].items():
+            print(f"{s:5} hours saved {v['saving_2030'] * 100:5.1f}%  displaced {v['displaced_2030'] / 1e6:5.1f}M  "
+                  f"new work {v['new_work_2030'] / 1e6:4.1f}M  net {v['net_2030'] / 1e6:+5.1f}M")
+        print("report: reports/step4/report.md")
+        return 0
+
+    if args.cmd == "analyze" and args.step == "clocks":
+        from hctm.forecast.step3 import run as run3
+        res = run3(paths)
+        t = res["metr_trend_since_2024"]
+        print(f"AI task horizon doubles every {t['doubling_months']:.1f} months "
+              f"(90% CI {t['doubling_months_ci90'][0]:.1f}-{t['doubling_months_ci90'][1]:.1f})")
+        for k, v in res["dec2030"].items():
+            if isinstance(v, dict):
+                print(k, {a: f"{b:.0%}" for a, b in v.items()})
+                continue
+            print(f"{k:35} p10 {v[0]:>12,.1f}  median {v[1]:>12,.1f}  p90 {v[2]:>12,.1f}")
+        g = res["clock_gap_years_p10_p50_p90"]
+        print(f"capability-to-use gap: median {g[1]:.1f} yrs (80% {g[0]:.1f}-{g[2]:.1f})")
+        print("report: reports/step3/report.md")
+        return 0
+
+    if args.cmd == "analyze":
+        from hctm.analysis.step2 import run
+        res = run(paths)
+        t = res["speed_trend"]
+        print(f"technologies {res['n_technologies']}, fitted {res['n_fitted']}, reliable {res['n_reliable']}")
+        print(f"diffusion time change per decade: {t['pct_change_per_decade']:+.1f}% "
+              f"(90% CI {t['pct_change_per_decade_ci90'][0]:+.1f}% to {t['pct_change_per_decade_ci90'][1]:+.1f}%)")
+        print(f"projected 10->90% diffusion for takeoff {int(t['predict_t10'])}: "
+              f"{t['predicted_diffusion_years']:.1f} yrs (90% range {t['predicted_diffusion_years_pi90'][0]:.1f}-"
+              f"{t['predicted_diffusion_years_pi90'][1]:.1f})")
+        print("GPT 50% years:", {k: round(v) for k, v in res["gpt_50pct_years"].items()})
+        print("report: reports/step2/report.md")
+        return 0
+
+    if args.cmd == "fetch":
+        results = fetch_all(load_sources(paths.catalog), paths, force=args.force)
+        for r in results:
+            extra = r.get("error") or r.get("note") or ""
+            print(f"{r['status']:15} {r['id']:30} {extra}")
+        return 1 if any(r["status"] == "error" for r in results) else 0
+
+    if args.cmd == "build":
+        for table, n in build(paths).items():
+            print(f"{table:25} {n:>10,}")
+        return 0
+
+    if args.cmd == "summary":
+        con = duckdb.connect(str(paths.db_file), read_only=True)
+        print(con.execute("SELECT id, start, diffusion_end, resource_made_abundant FROM revolutions ORDER BY start").df().to_string(index=False))
+        print()
+        print(con.execute("""
+            SELECT source_id, COUNT(DISTINCT entity) entities, MIN(year) first_year, MAX(year) last_year,
+                   COUNT(DISTINCT variable) variables, COUNT(*) observations
+            FROM observations GROUP BY 1 ORDER BY 1""").df().to_string(index=False))
+        con.close()
+        return 0
+    return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())

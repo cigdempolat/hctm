@@ -1,0 +1,60 @@
+# Maps each technology in the US adoption dataset (tech_adoption_us) to a group,
+# a revolution from revolutions.yaml, and a scope.
+# scope: household = share of US households/people using it
+#        feature   = share of new products (cars, plants) with the feature
+#        firm      = share of firms/institutions/infrastructure
+#        exclude   = not comparable (different geography or definition)
+
+technologies:
+  Electric power:            {group: electrification, revolution: industrial_2, scope: household}
+  Running water:             {group: electrification, revolution: industrial_2, scope: household}
+  Flush toilet:              {group: electrification, revolution: industrial_2, scope: household}
+  Central heating:           {group: electrification, revolution: industrial_2, scope: household}
+  Stove:                     {group: appliances, revolution: industrial_2, scope: household}
+  Electric Range:            {group: appliances, revolution: industrial_2, scope: household}
+  Refrigerator:              {group: appliances, revolution: industrial_2, scope: household}
+  Household refrigerator:    {group: appliances, revolution: industrial_2, scope: household}
+  Vacuum:                    {group: appliances, revolution: industrial_2, scope: household}
+  Washing machine:           {group: appliances, revolution: industrial_2, scope: household}
+  Washer:                    {group: appliances, revolution: industrial_2, scope: household}
+  Iron:                      {group: appliances, revolution: industrial_2, scope: household}
+  Water Heater:              {group: appliances, revolution: industrial_2, scope: household}
+  Dishwasher:                {group: appliances, revolution: industrial_2, scope: household}
+  Dryer:                     {group: appliances, revolution: industrial_2, scope: household}
+  Freezer:                   {group: appliances, revolution: industrial_2, scope: household}
+  Home air conditioning:     {group: appliances, revolution: industrial_2, scope: household}
+  Microwave:                 {group: appliances, revolution: computer, scope: household}
+  Landline:                  {group: media, revolution: industrial_2, scope: household}
+  Radio:                     {group: media, revolution: industrial_2, scope: household}
+  Television:                {group: media, revolution: industrial_2, scope: household}
+  Colour TV:                 {group: media, revolution: computer, scope: household}
+  Cable TV:                  {group: media, revolution: computer, scope: household}
+  Videocassette recorder:    {group: media, revolution: computer, scope: household}
+  Automobile:                {group: transport, revolution: automobile, scope: household}
+  Automatic transmission:    {group: transport, revolution: automobile, scope: feature}
+  Power steering:            {group: transport, revolution: automobile, scope: feature}
+  Disk brakes:               {group: transport, revolution: automobile, scope: feature}
+  Radial tires:              {group: transport, revolution: automobile, scope: feature}
+  Electronic ignition:       {group: transport, revolution: automobile, scope: feature}
+  Microcomputer:             {group: computing, revolution: computer, scope: household}
+  Computer:                  {group: computing, revolution: computer, scope: household}
+  Internet:                  {group: internet, revolution: internet, scope: household}
+  Podcasting:                {group: internet, revolution: internet, scope: household}
+  Ebook reader:              {group: internet, revolution: internet, scope: household}
+  Social media usage:        {group: internet, revolution: smartphone, scope: household}
+  Cellular phone:            {group: mobile, revolution: smartphone, scope: household}
+  Smartphone usage:          {group: mobile, revolution: smartphone, scope: household}
+  Tablet:                    {group: mobile, revolution: smartphone, scope: household}
+  Households with only mobile phones (no landlines): {group: mobile, revolution: smartphone, scope: household}
+  Amazon Prime users:        {group: platform, revolution: smartphone, scope: household}
+  RTGS adoption:             {group: finance, revolution: computer, scope: firm}
+  Shipping container port infrastructure: {group: logistics, revolution: computer, scope: firm}
+  Nox pollution controls (boilers): {group: environment, revolution: null, scope: firm}
+  Electricity access:        {group: electrification, revolution: industrial_2, scope: exclude}
+
+# General-purpose technologies used for the productivity J-curve test,
+# with the data series whose 50% crossing marks "mass adoption".
+general_purpose_technologies:
+  - {name: Electricity, series: Electric power}
+  - {name: Personal computer, series: Microcomputer}
+  - {name: Internet, series: Internet}

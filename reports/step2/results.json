@@ -1,0 +1,26 @@
+{
+  "speed_trend": {
+    "n": 24,
+    "slope_log_per_year": -0.014493553316905812,
+    "pct_change_per_decade": -13.492193984578481,
+    "pct_change_per_decade_ci90": [
+      -16.493128278753577,
+      -9.974614259385739
+    ],
+    "predict_t10": 2023.0,
+    "predicted_diffusion_years": 9.788797164271509,
+    "predicted_diffusion_years_pi90": [
+      5.110955201811206,
+      18.26750320069106
+    ],
+    "r2": 0.6260764118383279
+  },
+  "gpt_50pct_years": {
+    "Electricity": 1924.3333333333333,
+    "Personal computer": 1999.8333333333333,
+    "Internet": 2001.3333333333333
+  },
+  "n_technologies": 44,
+  "n_fitted": 37,
+  "n_reliable": 24
+}

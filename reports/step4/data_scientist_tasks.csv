@@ -1,0 +1,55 @@
+task,task_type,exposure,auto_degree
+"Analyze, manipulate, or process large sets of data using statistical software.",,E2,0.75
+"Apply feature selection algorithms to models predicting outcomes of interest, such as sales, attrition, and healthcare use.",,E1,0.75
+Apply sampling techniques to determine groups to be surveyed or use complete enumeration methods.,,E1,0.75
+Clean and manipulate raw data using statistical software.,,E1,0.75
+"Compare models using statistical performance metrics, such as loss functions or proportion of explained variance.",,E1,0.75
+"Create graphs, charts, or other visualizations to convey the results of data analysis using specialized software.",,E2,0.75
+Deliver oral or written presentations of the results of mathematical modeling and data analysis to management or other end users.,,E2,0.5
+"Design surveys, opinion polls, or other instruments to collect data.",,E1,0.5
+Identify business problems or management objectives that can be addressed through data analysis.,,E2,0.25
+Identify relationships and trends or any factors that could affect the results of research.,,E2,0.75
+"Identify solutions to business problems, such as budgeting, staffing, and marketing decisions, using the results of data analysis.",,E2,0.5
+"Propose solutions in engineering, the sciences, and other fields using mathematical theories and techniques.",,E1,0.5
+"Read scientific articles, conference papers, or other sources of research to identify emerging analytic trends and technologies.",,E2,0.75
+Recommend data-driven solutions to key stakeholders.,,E2,0.5
+"Test, validate, and reformulate models to ensure accurate prediction of outcomes of interest.",,E1,0.5
+Write new functions or applications in programming languages to conduct analyses.,,E1,0.75
+"Generate standard or custom reports summarizing business, financial, or economic data for review by executives, managers, clients, and other stakeholders.",Core,E2,0.75
+Synthesize current business intelligence or trend data to support recommendations for action.,Core,E2,0.75
+"Maintain library of model documents, templates, or other reusable knowledge assets.",Core,E1,0.75
+"Create business intelligence tools or systems, including design of related databases, spreadsheets, or outputs.",Core,E1,0.75
+Manage timely flow of business intelligence information to users.,Core,E2,0.75
+"Collect business intelligence data from available industry reports, public information, field reports, or purchased sources.",Core,E2,0.75
+"Analyze competitive market strategies through analysis of related product, market, or share trends.",Core,E2,0.5
+"Maintain or update business intelligence tools, databases, dashboards, systems, or methods.",Core,E1,0.75
+"Identify or monitor current and potential customers, using business intelligence tools.",Core,E2,0.75
+"Disseminate information regarding tools, reports, or metadata enhancements.",Core,E2,0.75
+"Provide technical support for existing reports, dashboards, or other tools.",Core,E1,0.75
+Identify and analyze industry or geographic trends with business strategy implications.,Core,E2,0.5
+"Communicate with customers, competitors, suppliers, professional organizations, or others to stay abreast of industry or business trends.",Core,E2,0.25
+Create or review technical design documentation to ensure the accurate development of reporting solutions.,Core,E1,0.75
+Analyze technology trends to identify markets for future product development or to improve sales of existing products.,Core,E2,0.5
+Conduct or coordinate tests to ensure that intelligence is consistent with defined needs.,Core,E1,0.75
+"Document specifications for business intelligence or information technology reports, dashboards, or other outputs.",Supplemental,E1,0.75
+"Design and validate clinical databases, including designing or testing logic checks.",Core,E1,0.75
+"Process clinical data, including receipt, entry, verification, or filing of information.",Core,E2,0.75
+"Generate data queries, based on validation checks or errors and omissions identified during data entry, to resolve identified problems.",Core,E2,0.75
+"Develop project-specific data management plans that address areas such as coding, reporting, or transfer of data, database locks, and work flow processes.",Core,E2,0.5
+Monitor work productivity or quality to ensure compliance with standard operating procedures.,Core,E2,0.75
+Prepare appropriate formatting to data sets as requested.,Core,E1,0.75
+"Design forms for receiving, processing, or tracking data.",Core,E1,0.75
+"Prepare data analysis listings and activity, performance, or progress reports.",Core,E2,0.75
+"Confer with end users to define or implement clinical system requirements such as data release formats, delivery schedules, and testing protocols.",Core,E2,0.5
+"Perform quality control audits to ensure accuracy, completeness, or proper usage of clinical systems and data.",Core,E2,0.75
+Analyze clinical data using appropriate statistical tools.,Core,E2,0.75
+"Evaluate processes and technologies, and suggest revisions to increase productivity and efficiency.",Core,E2,0.5
+Develop technical specifications for data management programming and communicate needs to information technology staff.,Core,E1,0.5
+"Write work instruction manuals, data capture guidelines, or standard operating procedures.",Core,E1,0.75
+"Track the flow of work forms, including in-house data flow or electronic forms transfer.",Core,E2,0.75
+Supervise the work of data management project staff.,Core,E2,0.25
+"Contribute to the compilation, organization, and production of protocols, clinical study reports, regulatory submissions, or other controlled documentation.",Core,E2,0.75
+Read technical literature and participate in continuing education or professional associations to maintain awareness of current database technology and best practices.,Core,E2,0.75
+Train staff on technical procedures or software program usage.,Core,E2,0.5
+Develop or select specific software programs for various research scenarios.,Supplemental,E1,0.5
+"Provide support and information to functional areas such as marketing, clinical monitoring, and medical affairs.",Supplemental,E2,0.5

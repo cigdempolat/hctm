@@ -1,0 +1,133 @@
+# Data source registry.
+# kind: "url"      -> downloaded automatically by `python -m hctm fetch` into data/raw/<id>.<format>
+#       "manual"   -> download by hand into data/raw/<id>.csv (site not reachable from the build machine)
+#       "snapshot" -> small extract committed to the repo under `path` (with citation)
+# format: csv (default), tsv, jsonl, yaml
+# All OWID-hosted files use the OWID long format: Entity, Year, <variables...>
+
+owid_raw: &owid https://raw.githubusercontent.com/owid/owid-datasets/master/datasets
+
+sources:
+  - id: maddison_2020
+    title: Maddison Project Database 2020 (GDP per capita, population)
+    kind: url
+    path: "Maddison Project Database 2020 (Bolt and van Zanden (2020))/Maddison Project Database 2020 (Bolt and van Zanden (2020)).csv"
+    base: *owid
+    dimension: economy
+    license: CC-BY 4.0
+
+  - id: productivity_bcl_2016
+    title: Long-term productivity, 1890 onward (Bergeaud, Cette and Lecat 2016)
+    kind: url
+    path: "Long term productivity - Bergeaud, Cette, and Lecat (2016)/Long term productivity - Bergeaud, Cette, and Lecat (2016).csv"
+    base: *owid
+    dimension: economy
+    license: CC-BY 4.0
+
+  - id: productivity_uk_boe
+    title: UK labor productivity per hour (Bank of England, Hill, Thomas and Dimsdale 2016)
+    kind: url
+    path: "Labor productivity per hour (Hill, Thomas, Dimsdale (2016), Bank of England)/Labor productivity per hour (Hill, Thomas, Dimsdale (2016), Bank of England).csv"
+    base: *owid
+    dimension: economy
+    license: CC-BY 4.0
+
+  - id: hours_huberman_minns
+    title: Days and hours of work, 1870–2000 (Huberman and Minns 2007)
+    kind: url
+    path: "Days and hours of work in Old and New Worlds - Huberman and Minns (2007)/Days and hours of work in Old and New Worlds - Huberman and Minns (2007).csv"
+    base: *owid
+    dimension: daily_life
+    license: CC-BY 4.0
+
+  - id: literacy_global_1800
+    title: Global literacy since 1800 (OWID, OECD, UNESCO)
+    kind: url
+    path: "Global literacy since 1800 (OWID based on OECD & UNESCO (2019))/Global literacy since 1800 (OWID based on OECD & UNESCO (2019)).csv"
+    base: *owid
+    dimension: education
+    license: CC-BY 4.0
+
+  - id: literacy_buringh_vanzanden
+    title: Historical literacy in Europe, 1450 onward (Buringh and van Zanden 2009)
+    kind: url
+    path: "Estimated historical literacy rates - Buringh and Van Zanden (2009)/Estimated historical literacy rates - Buringh and Van Zanden (2009).csv"
+    base: *owid
+    dimension: education
+    license: CC-BY 4.0
+
+  - id: internet_users_iws_2019
+    title: Population covered by the internet (Internet World Stats 2019)
+    kind: url
+    path: "Population covered by the internet - Internet World Stats (2019)/Population covered by the internet - Internet World Stats (2019).csv"
+    base: *owid
+    dimension: technology
+    license: CC-BY 4.0
+
+  - id: wages_craftsmen_clark
+    title: Relative wages of craftsmen to labourers, 1200–2000 (Clark 2005)
+    kind: url
+    path: "Relative wages of craftsmen to labourers, 1200-2000 - Clark (2005)/Relative wages of craftsmen to labourers, 1200-2000 - Clark (2005).csv"
+    base: *owid
+    dimension: employment
+    license: CC-BY 4.0
+
+  - id: cotton_productivity_ellison
+    title: Labor productivity in cotton spinning and weaving (Ellison 1886)
+    kind: url
+    path: "Labor productivity in cotton spinning and weaving (Ellison (1886))/Labor productivity in cotton spinning and weaving (Ellison (1886)).csv"
+    base: *owid
+    dimension: economy
+    license: CC-BY 4.0
+
+  # ---- Manual downloads (needed from Step 2) ----
+  - id: tech_adoption_us
+    title: Technology adoption by US households (Comin and Hobijn and others, via OWID)
+    kind: manual
+    url: https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states.csv
+    dimension: technology
+    license: CC-BY 4.0
+    note: Committed to the repo (CC-BY 4.0). To refresh, open the URL in a browser and save it as data/raw/tech_adoption_us.csv
+
+  # ---- Step 3: AI capability and adoption ----
+  - id: metr_runs_th11
+    title: METR Time Horizon 1.1 run-level results (task, model, success, human minutes)
+    kind: url
+    format: jsonl
+    url: https://raw.githubusercontent.com/METR/eval-analysis-public/main/reports/time-horizon-1-1/data/raw/runs.jsonl
+    dimension: technology
+    license: see https://github.com/METR/eval-analysis-public
+
+  - id: metr_release_dates
+    title: METR model release dates
+    kind: url
+    format: yaml
+    url: https://raw.githubusercontent.com/METR/eval-analysis-public/main/data/external/release_dates.yaml
+    dimension: technology
+    license: see https://github.com/METR/eval-analysis-public
+
+  - id: fred_genai_adoption
+    title: Gen AI adoption and work hours assisted, US adults 18-64 (Bick, Blandin and Deming via FRED)
+    kind: snapshot
+    path: data/snapshots/fred_genai_adoption.csv
+    url: https://fred.stlouisfed.org/series/RPSGENAIUSAGESHAREALL
+    retrieved: 2026-12-06
+    dimension: technology
+    license: citation required (Bick, Blandin and Deming, Management Science 2026)
+
+  # ---- Step 4: occupations and tasks ----
+  - id: eloundou_task_labels
+    title: AI exposure and automation labels for 19,265 O*NET tasks (Eloundou, Manning, Mishkin and Rock 2023)
+    kind: url
+    format: tsv
+    url: https://raw.githubusercontent.com/openai/GPTs-are-GPTs/main/data/full_labelset.tsv
+    dimension: employment
+    license: MIT (openai/GPTs-are-GPTs); O*NET content CC-BY 4.0
+
+  - id: bls_oews_may2021
+    title: BLS Occupational Employment and Wage Statistics, national, May 2021
+    kind: url
+    format: csv
+    url: https://raw.githubusercontent.com/openai/GPTs-are-GPTs/main/data/national_May2021_dl.csv
+    dimension: employment
+    license: US government work (public domain), mirrored in openai/GPTs-are-GPTs

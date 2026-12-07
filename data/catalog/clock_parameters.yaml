@@ -1,0 +1,51 @@
+# Published estimates used to set ranges in the four-clock Monte Carlo (Step 3).
+# Each entry cites its source. Ranges are deliberately wide; they are priors, not facts.
+
+intelligence:
+  # Our own fit of METR TH1.1 runs is computed from data; this is the external check.
+  metr_published:
+    doubling_months: 3.61
+    ci95: [2.08, 4.94]
+    suite: TH1.1 + TH2 combined
+    source: https://metr.org/blog/2026-11-20-q4-2026-capability-update/
+  # Starting level: the most capable model METR evaluated on the combined suite (early evaluation).
+  anchor:
+    model: Claude Mythos (early evaluation)
+    horizon_hours_50pct: 17
+    year: 2026.89
+    source: https://cryptobriefing.com/metr-ai-time-horizon-report-judgment-tasks/
+  milestones_hours: {work_day: 8, work_week: 40, work_month: 167, work_year: 2000}
+  # How the doubling time might change per year under each scenario (multiplier per year).
+  doubling_time_drift_per_year:
+    slow: [1.5, 3.0]     # progress stalls: doubling time grows 50-200% a year (near-plateau)
+    base: [0.95, 1.15]   # roughly steady
+    fast: [0.6, 0.9]     # acceleration: doubling time shrinks 10-40% a year
+
+economic:
+  # Cost to reach a fixed level of AI performance.
+  cost_decline_per_year_median: 13      # 13x cheaper per year since 2023
+  cost_decline_per_year_range: [4.7, 75] # slower for older capability levels, faster at debut
+  rate_halving_years: 2                 # Epoch: the decline rate roughly halves within two years of debut
+  source: https://epoch.ai/publications/the-plunging-price-of-thought
+  milestones_cost_drop: [100, 1000]
+
+physical:
+  ifr_installations:           # industrial robots installed worldwide per year (units)
+    2015: 254000
+    2025: 603307
+  ifr_forecast: {2026: 655000, 2029: 806000}
+  ifr_stock_2025: 5080000
+  source_ifr: https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally/27154
+  robot_service_life_years: [12, 16]
+  humanoid:
+    inflection_year: {low: 2029, mode: 2032, high: 2036}
+    shipments_2035: 700000
+    source: https://www.automation.com/article/humanoid-robot-revenue-reach-15bn-2035
+  milestones: {industrial_stock_units: 7500000, humanoid_annual_units: 100000}
+
+societal:
+  # Breadth: share of US adults 18-64 using generative AI. Depth: share of work hours assisted.
+  snapshot: data/snapshots/fred_genai_adoption.csv
+  source: https://fred.stlouisfed.org/series/RPSGENAIUSAGESHAREALL
+  citation: "Bick, Blandin and Deming, The Rapid Adoption of Generative AI, Management Science (2026), via FRED"
+  milestones: {work_hours_assisted_pct: 25}

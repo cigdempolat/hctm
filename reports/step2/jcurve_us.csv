@@ -1,0 +1,19 @@
+gpt,year_50,metric,window,from,to,years_covered,avg_growth_pct
+Electricity,1924.3,Labor productivity,10 yrs before,1914,1923,10,5.225417642904427
+Electricity,1924.3,Labor productivity,first 10 yrs after,1924,1933,10,1.4248405528409958
+Electricity,1924.3,Labor productivity,10–20 yrs after,1934,1943,10,4.172786532999507
+Personal computer,1999.8,Labor productivity,10 yrs before,1990,1999,10,1.7062068131716135
+Personal computer,1999.8,Labor productivity,first 10 yrs after,2000,2009,10,2.122263292616129
+Personal computer,1999.8,Labor productivity,10–20 yrs after,2010,2019,7,0.6711002857593152
+Internet,2001.3,Labor productivity,10 yrs before,1991,2000,10,1.8965339552057703
+Internet,2001.3,Labor productivity,first 10 yrs after,2001,2010,10,1.839654597978204
+Internet,2001.3,Labor productivity,10–20 yrs after,2011,2020,5,0.5380327608055246
+Electricity,1924.3,TFP,10 yrs before,1914,1923,10,4.226772711189781
+Electricity,1924.3,TFP,first 10 yrs after,1924,1933,10,0.2027093024392677
+Electricity,1924.3,TFP,10–20 yrs after,1934,1943,10,5.3788103211757115
+Personal computer,1999.8,TFP,10 yrs before,1990,1999,10,1.38116400864166
+Personal computer,1999.8,TFP,first 10 yrs after,2000,2009,10,1.1401463480228902
+Personal computer,1999.8,TFP,10–20 yrs after,2010,2019,7,0.6831124907213239
+Internet,2001.3,TFP,10 yrs before,1991,2000,10,1.5667465270082603
+Internet,2001.3,TFP,first 10 yrs after,2001,2010,10,1.0624979984271077
+Internet,2001.3,TFP,10–20 yrs after,2011,2020,5,0.5523033406594635
