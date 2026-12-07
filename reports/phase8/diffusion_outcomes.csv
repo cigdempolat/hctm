@@ -1,0 +1,34 @@
+technology,family,first_year,last_year,first_share,peak_share,last_share,status,t0,time
+Amazon Prime users,platform,2014.0,2018.0,11.13,36.58,36.58,censored,2014.0,4.0
+Automobile,transport,1915.0,2005.0,10.0,92.0,91.0,reached,1915.0,10.200000000000045
+Cable TV,media,1968.0,1997.0,7.6,65.36,65.07,reached,1970.2666666666667,14.5988795518208
+Cellular phone,mobile,1994.0,2019.0,10.0,96.0,96.0,reached,1994.0,7.14285714285711
+Central heating,electrification,1900.0,1970.0,0.0,78.0,78.0,reached,1924.3902439024391,25.609756097560876
+Colour TV,media,1966.0,2005.0,10.0,97.0,96.0,reached,1966.0,7.222222222222172
+Dishwasher,appliances,1922.0,2011.0,1.1,69.4,69.3,reached,1963.357142857143,29.26972281449889
+Dryer,appliances,1950.0,2011.0,1.0,89.1,83.4,reached,1959.0,27.401337792642153
+Ebook reader,internet,2009.0,2018.0,2.0,27.5,27.5,censored,2011.0,7.0
+Electric Range,appliances,1933.0,1986.0,5.0,57.0,57.0,reached,1942.4444444444443,37.55555555555566
+Electric power,electrification,1908.0,2005.0,10.0,99.0,99.0,reached,1908.0,16.333333333333258
+Flush toilet,electrification,1860.0,1989.0,1.0,100.0,100.0,reached,1885.0,45.645161290322676
+Freezer,appliances,1950.0,2011.0,6.0,42.0,35.8,stalled_below_50,1952.5,29.5
+Home air conditioning,appliances,1957.0,2011.0,10.0,89.0,88.7,reached,1957.0,17.0
+Household refrigerator,appliances,1931.0,2017.0,10.0,99.3,98.0,reached,1931.0,11.0
+Households with only mobile phones (no landlines),mobile,2013.0,2018.0,40.0,54.9,54.9,left_truncated,,
+Internet,internet,1993.0,2016.0,10.0,88.0,88.0,reached,1993.0,8.333333333333258
+Iron,appliances,1933.0,1970.0,96.0,100.0,100.0,left_truncated,,
+Landline,media,1903.0,2018.0,10.0,95.0,41.7,reached,1903.0,43.0
+Microcomputer,computing,1984.0,2016.0,8.2,78.0,78.0,reached,1985.0,14.833333333333258
+Microwave,appliances,1975.0,2017.0,3.0,97.1,92.0,reached,1980.4615384615386,4.384615384615245
+Podcasting,internet,2006.0,2015.0,11.0,33.0,33.0,censored,2006.0,9.0
+Radio,media,1925.0,2005.0,10.0,99.0,99.0,reached,1925.0,5.714285714285779
+Running water,electrification,1890.0,1989.0,24.0,100.0,100.0,left_truncated,,
+Smartphone usage,mobile,2011.0,2019.0,35.0,81.0,81.0,left_truncated,,
+Social media usage,internet,2005.0,2019.0,5.0,80.0,79.0,reached,2005.8333333333333,5.1666666666667425
+Stove,appliances,1900.0,2011.0,10.0,99.0,98.6,reached,1900.0,37.0
+Tablet,mobile,2010.0,2017.0,3.0,64.0,64.0,reached,2011.0,4.8333333333332575
+Television,media,1992.0,2018.0,96.6,98.9,93.97,left_truncated,,
+Vacuum,appliances,1922.0,1978.0,31.5,99.9,99.9,left_truncated,,
+Videocassette recorder,media,1992.0,2011.0,73.8,92.2,90.9,left_truncated,,
+Washing machine,appliances,1930.0,2008.0,10.0,81.0,79.0,reached,1930.0,35.0
+Water Heater,appliances,1933.0,1986.0,1.0,35.0,35.0,censored,1949.3636363636363,36.63636363636374

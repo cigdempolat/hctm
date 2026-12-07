@@ -43,3 +43,15 @@ Each entry: date, step, what was run, result, decision. Negative results stay in
   CAGR from +1.26 to −0.2 pp, 2002–22 evaluations), 2030 total jobs move by several million (see
   aggregate_reference_band.csv). BLS has overprojected total growth in four of five evaluated decades.
 - Negative result kept: R2 (removing named BLS AI adjustments) changes the AI effect by < 0.01M.
+
+## 2026-12-07 — 8.9 historical selection bias
+- `analysis/selection_bias.py`: 33 household series classified: 21 reached 50%, 4 right-censored (Amazon Prime,
+  e-book readers, podcasting, water heaters), 1 stalled below 50% (freezers, peak 42%), 7 left-truncated
+  (first observation > 15%, cannot be timed).
+- Time from 10% to 50% of households: survivors-only median 14.8 years; Kaplan–Meier 16.3; censored Weibull 19.2.
+- Speed trend: for a technology starting in 2027, survivors-only regression gives 5.1 years, the censoring-aware
+  Weibull AFT 7.5 years (+47%). Ignoring censoring makes recent technologies look faster.
+- Limitation (not fixable with this data): technologies that never reached 10% are absent from the dataset, so
+  real failure rates are higher than the 4.5% stalled incidence measured here.
+- Decision: the v2 gen-AI diffusion prior (ceiling-relative D) is not directly comparable (this analysis uses
+  absolute shares). It stays; the censoring-aware absolute-share prior is added as a structural alternative in 8.10.

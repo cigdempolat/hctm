@@ -65,7 +65,38 @@ def part_counterfactuals(paths: Paths, quick: bool = False) -> dict:
     return {"table": tab, **res}
 
 
-PARTS = {"counterfactuals": part_counterfactuals}
+def part_selection_bias(paths: Paths, quick: bool = False) -> dict:
+    """8.9: censoring and competing outcomes in historical diffusion times (10% -> 50% of households)."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    import yaml
+    from hctm.analysis import selection_bias as SB
+    out = _out(paths)
+    a = pd.read_csv(paths.raw / "tech_adoption_us.csv")
+    vc = [c for c in a.columns if c not in ("Entity", "Code", "Year")][0]
+    tm = yaml.safe_load((paths.catalog / "technology_map.yaml").read_text(encoding="utf-8"))["technologies"]
+    r = SB.analyse(a, vc, tm)
+    r["classified"].to_csv(out / "diffusion_outcomes.csv", index=False)
+    r["km"].to_csv(out / "km_reach50.csv", index=False)
+    r["cif"].to_csv(out / "cif_reach50.csv", index=False)
+    res = {"counts": r["counts"], "naive_median_years": r["naive_median_years"], "km_median_years": r["km_median_years"],
+           "weibull": r["weibull"], "trend": r["trend"], "cif_stalled_final": float(r["cif"]["cif_stalled"].iloc[-1])}
+    (out / "selection_bias.json").write_text(json.dumps(res, indent=2, default=float), encoding="utf-8")
+    fig, ax = plt.subplots(figsize=(7, 4))
+    ax.step(r["km"]["t"], r["km"]["F"], where="post", label="Kaplan-Meier (competing = censored)")
+    ax.step(r["cif"]["t"], r["cif"]["cif_reached"], where="post", label="cumulative incidence, reached 50%")
+    ax.step(r["cif"]["t"], r["cif"]["cif_stalled"], where="post", label="cumulative incidence, stalled below 50%")
+    ax.set_xlabel("years from 10% to 50% of households")
+    ax.set_ylabel("share of technologies")
+    ax.legend(fontsize=8)
+    fig.tight_layout()
+    fig.savefig(out / "selection_bias.png", dpi=150)
+    plt.close(fig)
+    return res
+
+
+PARTS = {"counterfactuals": part_counterfactuals, "selection_bias": part_selection_bias}
 
 
 def run(paths: Paths, part: str = "all", quick: bool = False) -> dict:
