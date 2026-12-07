@@ -1,0 +1,109 @@
+files:
+- kind: bea_total_requirements
+  years:
+  - 2025
+  description: BEA Total Requirements (Leontief inverse), industry-by-industry, summary
+    level, producers' prices
+  file: Table.csv
+  sha256: 9e81e511d56289ecb0765eb05c8512e0134b72a42065f5c2f91dd40162f1d7f1
+  bytes: 56676
+  source_page: https://www.bea.gov/industry/input-output-accounts-data
+- kind: ep_industry
+  years:
+  - 2035
+  description: 'BLS Employment Projections: industry output and employment, history
+    and projection'
+  file: industry.zip
+  sha256: f4d24557bb3ad3fc287fbdb4112354979021eeb1a4c4ac7a175284f9e2b63a78
+  bytes: 594956
+  source_page: https://www.bls.gov/emp/data/industry-out-and-emp.htm
+- kind: ep_occupation
+  years:
+  - 2025
+  - 2035
+  description: 'BLS Employment Projections: occupational projections and worker characteristics
+    (Tables 1.1-1.12)'
+  file: occupation.xlsx
+  sha256: 3c3dfeb1eb0b151884a3937cf288d869edb4e85ee06c0845958e54d6af9f8f5f
+  bytes: 413911
+  source_page: https://www.bls.gov/emp/data/occupational-data.htm
+- kind: oews_national
+  years:
+  - 2019
+  description: BLS OEWS national cross-industry estimates, May 2019
+  file: oesm19nat.zip
+  sha256: 850891ca753bc0c252756175c72483a126fdf64bc66643bd199c844e3f7de9ff
+  bytes: 243832
+  source_page: https://www.bls.gov/oes/tables.htm
+- kind: oews_national
+  years:
+  - 2020
+  description: BLS OEWS national cross-industry estimates, May 2020
+  file: oesm20nat.zip
+  sha256: cabe67638fdf72bef9681da9323c95f4b75cc16f8e37cc68fa0189f3bf8b0884
+  bytes: 256439
+  source_page: https://www.bls.gov/oes/tables.htm
+- kind: oews_industry
+  years:
+  - 2021
+  description: BLS OEWS national industry-specific estimates (sector, 3/4/5-6-digit
+    NAICS, ownership), May 2021
+  file: oesm21in4.zip
+  sha256: 61d1eb0a77e8be523786d5bb2b1e32b41ea8c3cecf4f1ca990ab4080e7e2c04e
+  bytes: 31451833
+  source_page: https://www.bls.gov/oes/tables.htm
+- kind: oews_industry
+  years:
+  - 2022
+  description: BLS OEWS national industry-specific estimates (sector, 3/4/5-6-digit
+    NAICS, ownership), May 2022
+  file: oesm22in4.zip
+  sha256: 1388356a909e878922a1a8b22005f86ecd91d83ac3a7fb53d9a0d14da80a880a
+  bytes: 31356007
+  source_page: https://www.bls.gov/oes/tables.htm
+- kind: oews_industry
+  years:
+  - 2023
+  description: BLS OEWS national industry-specific estimates (sector, 3/4/5-6-digit
+    NAICS, ownership), May 2023
+  file: oesm23in4.zip
+  sha256: 2da9b5426eba1a3a58aa9eab26accbd3b81c3b48b1a6084dd1a0b73c60a49c06
+  bytes: 31801148
+  source_page: https://www.bls.gov/oes/tables.htm
+- kind: oews_industry
+  years:
+  - 2025
+  description: BLS OEWS national industry-specific estimates (sector, 3/4/5-6-digit
+    NAICS, ownership), May 2025
+  file: oesm25in4.zip
+  sha256: 3ef0e42fab1b42a7dac8a3a9b3e7024f5d7a07eff308bff5fc91808061ec08e1
+  bytes: 31514940
+  source_page: https://www.bls.gov/oes/tables.htm
+- kind: onet_task_ratings
+  years: []
+  description: 'O*NET Task Ratings: frequency (FT, 7 categories), importance (IM),
+    relevance (RT)'
+  file: task_ratings.csv
+  sha256: 52ee4ad320f1ca3c3865795aefc7393d422a9bfbfea3a5b5d9eaf2928c10eafe
+  bytes: 39006755
+  source_page: https://www.onetcenter.org/database.html
+- kind: onet_task_statements
+  years: []
+  description: O*NET Task Statements (core/supplemental)
+  file: task_statements.csv
+  sha256: 4568e14d8db6f05551ad37e056e909b13ebae4a26bcb5ff915bb5f281d582c57
+  bytes: 3461375
+  source_page: https://www.onetcenter.org/database.html
+oews_years:
+- 2019
+- 2020
+- 2021
+- 2022
+- 2023
+- 2025
+oews_missing_years:
+- 2024
+notes:
+- OEWS 2021-2025 national totals are rebuilt from the industry packages (private +
+  all government); medians for those years are approximations (median_is_approx).
+- BEA file is Total Requirements only; Use and Make tables are not present.

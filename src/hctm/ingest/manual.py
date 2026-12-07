@@ -1,0 +1,217 @@
+"""Identify, verify and standardize manually downloaded files in data/raw/manual/.
+
+Files are identified by CONTENT (zip member names, CSV headers, workbook sheet titles), not by file name,
+so renamed downloads are still recognized. `python -m hctm manual` writes:
+  data/catalog/manual_sources.yaml      what each file is, SHA-256, years, source page
+  data/raw/processed/*.csv              standardized tables used by Phase 3+
+"""
+from __future__ import annotations
+
+import csv
+import hashlib
+import io
+import re
+import zipfile
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+import yaml
+
+SOURCES = {
+    "oews_national": "https://www.bls.gov/oes/tables.htm",
+    "oews_industry": "https://www.bls.gov/oes/tables.htm",
+    "ep_occupation": "https://www.bls.gov/emp/data/occupational-data.htm",
+    "ep_industry": "https://www.bls.gov/emp/data/industry-out-and-emp.htm",
+    "bea_total_requirements": "https://www.bea.gov/industry/input-output-accounts-data",
+    "onet_task_statements": "https://www.onetcenter.org/database.html",
+    "onet_task_ratings": "https://www.onetcenter.org/database.html",
+}
+
+# O*NET Frequency of Task categories (FT 1-7) -> approximate occurrences per year (assumption, class X)
+FT_PER_YEAR = {1: 1, 2: 3, 3: 24, 4: 104, 5: 250, 6: 750, 7: 2000}
+
+
+def sha256(p: Path) -> str:
+    h = hashlib.sha256()
+    with open(p, "rb") as f:
+        for b in iter(lambda: f.read(1 << 20), b""):
+            h.update(b)
+    return h.hexdigest()
+
+
+def identify(p: Path) -> dict:
+    """Return {'kind', 'description', 'years'} or kind='unknown'."""
+    if zipfile.is_zipfile(p) and p.suffix.lower() != ".xlsx":
+        names = zipfile.ZipFile(p).namelist()
+        joined = " ".join(names)
+        m = re.findall(r"national_M(\d{4})_dl", joined)
+        if m and not any("nat3d" in n for n in names):
+            return {"kind": "oews_national", "years": [int(m[0])],
+                    "description": f"BLS OEWS national cross-industry estimates, May {m[0]}"}
+        m = re.findall(r"nat3d_M(\d{4})_dl", joined)
+        if m:
+            return {"kind": "oews_industry", "years": [int(m[0])],
+                    "description": f"BLS OEWS national industry-specific estimates (sector, 3/4/5-6-digit NAICS, ownership), May {m[0]}"}
+        if any(n.startswith("proj20") for n in names) or "SectorPlan" in joined:
+            yrs = [int(x) for x in re.findall(r"proj(\d{4})", joined)]
+            return {"kind": "ep_industry", "years": yrs,
+                    "description": "BLS Employment Projections: industry output and employment, history and projection"}
+        return {"kind": "unknown", "years": [], "description": f"zip: {names[:5]}"}
+    if p.suffix.lower() == ".xlsx":
+        import openpyxl
+        wb = openpyxl.load_workbook(p, read_only=True)
+        titles = wb.sheetnames
+        first = [r[0] for r in wb.worksheets[0].iter_rows(max_row=10, values_only=True)]
+        if "Table 1.2" in titles and any("Occupational projections" in str(x) for x in first):
+            t = [r for r in wb["Table 1.2"].iter_rows(min_row=2, max_row=2, values_only=True)][0]
+            yrs = sorted({int(y) for c in t for y in re.findall(r"(20\d\d)", str(c))})
+            return {"kind": "ep_occupation", "years": yrs,
+                    "description": "BLS Employment Projections: occupational projections and worker characteristics (Tables 1.1-1.12)"}
+        return {"kind": "unknown", "years": [], "description": f"workbook sheets {titles[:5]}"}
+    if p.suffix.lower() == ".csv":
+        with open(p, encoding="utf-8-sig", errors="replace") as f:
+            head = "".join(f.readline() for _ in range(3))
+        if "Total Requirements" in head:
+            yrs = [int(y) for y in re.findall(r"(20\d\d)", head)]
+            return {"kind": "bea_total_requirements", "years": yrs[:1],
+                    "description": "BEA Total Requirements (Leontief inverse), industry-by-industry, summary level, producers' prices"}
+        if head.startswith("O*NET-SOC Code") and "Scale ID" in head:
+            return {"kind": "onet_task_ratings", "years": [],
+                    "description": "O*NET Task Ratings: frequency (FT, 7 categories), importance (IM), relevance (RT)"}
+        if head.startswith("O*NET-SOC Code") and "Task Type" in head:
+            return {"kind": "onet_task_statements", "years": [], "description": "O*NET Task Statements (core/supplemental)"}
+    return {"kind": "unknown", "years": [], "description": ""}
+
+
+def _clean_num(s):
+    return pd.to_numeric(s.astype(str).str.replace(",", "", regex=False).replace({"*": None, "**": None, "#": None}),
+                         errors="coerce")
+
+
+def oews_national_table(p: Path, year: int, kind: str) -> pd.DataFrame:
+    """Detailed occupations, national, all industries and ownerships.
+    For industry-specific packages, national totals = private (OWN_CODE 5) + all government (OWN_CODE 123).
+    Employment adds exactly; mean wage is employment-weighted; median is approximated by the employment-weighted
+    average of the two ownership medians (flagged median_is_approx)."""
+    z = zipfile.ZipFile(p)
+    if kind == "oews_national":
+        name = [n for n in z.namelist() if re.search(r"national_M\d{4}_dl\.xlsx$", n)][0]
+        d = pd.read_excel(io.BytesIO(z.read(name)))
+        d.columns = [c.upper() for c in d.columns]
+        d = d[d["O_GROUP"].astype(str).str.lower().eq("detailed")]
+        out = pd.DataFrame({"soc": d["OCC_CODE"], "occupation": d["OCC_TITLE"], "employment": _clean_num(d["TOT_EMP"]),
+                            "mean_wage": _clean_num(d["A_MEAN"]), "median_wage": _clean_num(d["A_MEDIAN"])})
+        out["median_is_approx"] = False
+    else:
+        name = [n for n in z.namelist() if re.search(r"national_owner_M\d{4}_dl\.xlsx$", n)][0]
+        d = pd.read_excel(io.BytesIO(z.read(name)))
+        d.columns = [c.upper() for c in d.columns]
+        d = d[d["O_GROUP"].astype(str).str.lower().eq("detailed") & d["OWN_CODE"].astype(str).isin(["5", "123"])].copy()
+        for c in ("TOT_EMP", "A_MEAN", "A_MEDIAN"):
+            d[c] = _clean_num(d[c])
+        g = d.groupby(["OCC_CODE", "OCC_TITLE"])
+        emp = g["TOT_EMP"].sum(min_count=1)
+
+        def wavg(col):
+            return g.apply(lambda x: np.average(x[col], weights=x["TOT_EMP"]) if x[col].notna().all() and x["TOT_EMP"].sum() > 0
+                           else x[col].dropna().iloc[0] if x[col].notna().any() else np.nan, include_groups=False)
+        out = pd.DataFrame({"employment": emp, "mean_wage": wavg("A_MEAN"), "median_wage": wavg("A_MEDIAN")}).reset_index()
+        out = out.rename(columns={"OCC_CODE": "soc", "OCC_TITLE": "occupation"})
+        out["median_is_approx"] = True
+    out["year"] = year
+    return out.reset_index(drop=True)
+
+
+def onet_task_weights(statements: Path, ratings: Path) -> pd.DataFrame:
+    """Per task: expected occurrences per year (from FT category shares), importance (1-5), relevance (%)."""
+    st = pd.read_csv(statements)
+    r = pd.read_csv(ratings, usecols=["O*NET-SOC Code", "Task ID", "Scale ID", "Category", "Data Value", "Recommend Suppress"])
+    ft = r[r["Scale ID"] == "FT"].copy()
+    ft["per_year"] = ft["Category"].astype(float).map(lambda c: FT_PER_YEAR.get(int(c), np.nan)) * ft["Data Value"] / 100
+    freq = ft.groupby(["O*NET-SOC Code", "Task ID"])["per_year"].sum().rename("freq_per_year")
+    im = r[r["Scale ID"] == "IM"].set_index(["O*NET-SOC Code", "Task ID"])["Data Value"].rename("importance")
+    rt = r[r["Scale ID"] == "RT"].set_index(["O*NET-SOC Code", "Task ID"])["Data Value"].rename("relevance_pct")
+    sup = r[r["Scale ID"] == "IM"].set_index(["O*NET-SOC Code", "Task ID"])["Recommend Suppress"].eq("Y").rename("suppress")
+    out = st.rename(columns={"O*NET-SOC Code": "onet_soc", "Task ID": "task_id", "Task Type": "task_type"})
+    out = out.merge(pd.concat([freq, im, rt, sup], axis=1).reset_index().rename(
+        columns={"O*NET-SOC Code": "onet_soc", "Task ID": "task_id"}), on=["onet_soc", "task_id"], how="left")
+    return out[["onet_soc", "Title", "task_id", "Task", "task_type", "freq_per_year", "importance", "relevance_pct", "suppress", "Date"]]
+
+
+def ep_occupation_table(p: Path) -> pd.DataFrame:
+    d = pd.read_excel(p, sheet_name="Table 1.2", header=1)
+    d.columns = [str(c).strip() for c in d.columns]
+    code = [c for c in d.columns if "code" in c.lower()][0]
+    title = d.columns[0]
+    typ = [c for c in d.columns if "type" in c.lower()][0]
+    emp = [c for c in d.columns if c.lower().startswith("employment, 20")]
+    wage = [c for c in d.columns if "median annual wage" in c.lower()][0]
+    openings = [c for c in d.columns if "openings" in c.lower()][0]
+    out = pd.DataFrame({"soc": d[code], "occupation": d[title].astype(str).str.strip(), "type": d[typ],
+                        "emp_base_k": pd.to_numeric(d[emp[0]], errors="coerce"),
+                        "emp_proj_k": pd.to_numeric(d[emp[1]], errors="coerce"),
+                        "openings_k_per_year": pd.to_numeric(d[openings], errors="coerce"),
+                        "median_wage": pd.to_numeric(d[wage], errors="coerce")})
+    out["base_year"], out["proj_year"] = [int(re.findall(r"20\d\d", c)[0]) for c in emp[:2]]
+    return out
+
+
+def bea_total_requirements(p: Path) -> pd.DataFrame:
+    rows = list(csv.reader(open(p, encoding="utf-8-sig", errors="replace")))
+    hdr_i = next(i for i, r in enumerate(rows) if len(r) > 3 and r[1] == "Industries/Industries")
+    codes = rows[hdr_i][2:]
+    data = [r for r in rows[hdr_i + 2:] if len(r) > 3 and r[0] and r[0] in codes]
+    m = pd.DataFrame([[float(x) for x in r[2:2 + len(codes)]] for r in data], index=[r[0] for r in data], columns=codes)
+    return m
+
+
+def process(root: Path) -> dict:
+    manual = root / "data" / "raw" / "manual"
+    out = root / "data" / "raw" / "processed"
+    out.mkdir(parents=True, exist_ok=True)
+    reg, found = [], {}
+    for p in sorted(manual.iterdir()):
+        if p.is_dir() or p.name.startswith("."):
+            continue
+        info = identify(p)
+        info.update({"file": p.name, "sha256": sha256(p), "bytes": p.stat().st_size,
+                     "source_page": SOURCES.get(info["kind"])})
+        reg.append(info)
+        found.setdefault(info["kind"], []).append((p, info))
+    written = []
+    for kind in ("oews_national", "oews_industry"):
+        for p, info in found.get(kind, []):
+            y = info["years"][0]
+            t = oews_national_table(p, y, kind)
+            f = out / f"oews_national_{y}.csv"
+            t.to_csv(f, index=False)
+            written.append(f.name)
+    if "onet_task_statements" in found and "onet_task_ratings" in found:
+        t = onet_task_weights(found["onet_task_statements"][0][0], found["onet_task_ratings"][0][0])
+        t.to_csv(out / "onet_task_weights.csv", index=False)
+        written.append("onet_task_weights.csv")
+    if "ep_occupation" in found:
+        t = ep_occupation_table(found["ep_occupation"][0][0])
+        t.to_csv(out / "ep_occupation.csv", index=False)
+        written.append("ep_occupation.csv")
+    if "bea_total_requirements" in found:
+        p, info = found["bea_total_requirements"][0]
+        bea_total_requirements(p).to_csv(out / f"bea_total_requirements_{info['years'][0]}.csv")
+        written.append(f"bea_total_requirements_{info['years'][0]}.csv")
+    if "ep_industry" in found:
+        p = found["ep_industry"][0][0]
+        z = zipfile.ZipFile(p)
+        for n in z.namelist():
+            if n.endswith((".csv", ".xlsx")):
+                (out / f"ep_industry_{Path(n).name}").write_bytes(z.read(n))
+                written.append(f"ep_industry_{Path(n).name}")
+    years = sorted({y for r in reg if r["kind"].startswith("oews") for y in r["years"]})
+    gaps = [y for y in range(min(years), max(years) + 1) if y not in years] if years else []
+    (root / "data" / "catalog" / "manual_sources.yaml").write_text(yaml.safe_dump(
+        {"files": reg, "oews_years": years, "oews_missing_years": gaps,
+         "notes": ["OEWS 2021-2025 national totals are rebuilt from the industry packages (private + all government); "
+                   "medians for those years are approximations (median_is_approx).",
+                   "BEA file is Total Requirements only; Use and Make tables are not present."]},
+        sort_keys=False, allow_unicode=True), encoding="utf-8")
+    return {"registry": reg, "written": written, "oews_missing_years": gaps}

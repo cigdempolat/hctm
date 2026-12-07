@@ -20,6 +20,7 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("build", help="build the DuckDB warehouse")
     sub.add_parser("summary", help="print what is in the warehouse")
     sub.add_parser("backtest", help="historical backtests")
+    sub.add_parser("manual", help="identify and standardize files in data/raw/manual/")
     p2 = sub.add_parser("phase2", help="v2 forecasting corrections: growth ensemble, hierarchical adoption, validation")
     p2.add_argument("--quick", action="store_true", help="fewer samples and origins (for testing)")
     sub.add_parser("run-all", help="fetch, build and run every step and the backtests")
@@ -29,6 +30,16 @@ def main(argv: list[str] | None = None) -> int:
     a.add_argument("--runs", type=int, default=30, help="Monte Carlo runs (society)")
     args = p.parse_args(argv)
     paths = get_paths()
+
+    if args.cmd == "manual":
+        from hctm.ingest.manual import process
+        res = process(paths.root)
+        for r in res["registry"]:
+            print(f"{r['file']:24} -> {r['kind']:24} {r['description']}")
+        print("written:", ", ".join(res["written"]))
+        if res["oews_missing_years"]:
+            print("OEWS years missing:", res["oews_missing_years"])
+        return 0
 
     if args.cmd == "phase2":
         from hctm.phase2 import run as runp2

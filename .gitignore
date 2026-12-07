@@ -15,3 +15,5 @@ data/warehouse/
 reports_step5.log
 *.tgz
 .idea/
+data/raw/manual/
+data/raw/processed/
