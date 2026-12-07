@@ -1,0 +1,14 @@
+# Phase 9 evidence sources for emerging work. status: used | pending_download | unavailable (interface only)
+sources:
+  onet_emerging_tasks: {status: used, version: "31.0", source: https://www.onetcenter.org/database.html}
+  onet_task_statements_dates: {status: used, version: "31.0"}
+  onet_hot_technologies: {status: used, version: "31.0"}
+  bls_employment_projections: {status: used, years: "2025-35"}
+  soc_crosswalks_2000_2010_2018: {status: pending_download, source: https://www.bls.gov/soc/}
+  oews_national_2012_2018: {status: pending_download, source: https://www.bls.gov/oes/tables.htm}
+  onet_releases_20_1_and_25_0: {status: pending_download, source: https://www.onetcenter.org/db_releases.html}
+  job_postings: {status: unavailable, note: "licensed (e.g. Lightcast, Indeed); no public bulk source here"}
+  patents: {status: unavailable, note: "USPTO bulk data not reachable from the build environment"}
+  research_papers: {status: unavailable, note: "arXiv/OpenAlex not reachable from the build environment"}
+  regulations: {status: unavailable, note: "Federal Register API not reachable from the build environment"}
+  business_activity_text: {status: unavailable}

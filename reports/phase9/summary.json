@@ -1,0 +1,20 @@
+{
+  "n_statements": 18838,
+  "n_emerging": 338,
+  "duplicates": 11,
+  "new_work_threshold": 0.29480495643092886,
+  "n_new_work": 73,
+  "new_vs_existing_work": {
+    "new_work": 73,
+    "existing_work_new_place": 208,
+    "revisions": 46
+  },
+  "ai_terms_in_statements": {
+    "artificial intelligence": 4,
+    "machine learning": 2,
+    "generative": 2,
+    "chatbot": 0
+  },
+  "n_candidates": 20,
+  "vintage": "2026-12-07"
+}

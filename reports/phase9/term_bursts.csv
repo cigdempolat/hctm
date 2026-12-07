@@ -1,0 +1,4602 @@
+term,recent_docs,older_docs,burst,tech_term
+drones,31,0,2.99880607315564,True
+funeral,28,0,2.9003660003423875,False
+wildlife,23,0,2.711124000703859,False
+gis,23,0,2.711124000703859,False
+tissue,22,0,2.6685643862850634,False
+historical,22,0,2.6685643862850634,False
+systems gis,21,0,2.62411262371423,False
+drone,21,0,2.62411262371423,True
+drone technology,19,0,2.528802443909905,True
+economic,19,0,2.528802443909905,False
+crime,18,0,2.477509149522354,False
+family members,17,0,2.4234419282520783,False
+environments,17,0,2.4234419282520783,False
+plaster,17,0,2.4234419282520783,False
+jewelry,16,0,2.36628351441213,False
+observation,16,0,2.36628351441213,False
+witnesses,16,0,2.36628351441213,False
+food preparation,16,0,2.36628351441213,False
+interventions,15,0,2.3056588925956953,False
+artifacts,15,0,2.3056588925956953,False
+income,15,0,2.3056588925956953,False
+interviews,30,1,2.2739101942811146,False
+real estate,14,0,2.2411203714581243,False
+offer,14,0,2.2411203714581243,False
+beverages,13,0,2.1721274999711726,False
+prosthetic,13,0,2.1721274999711726,False
+carpet,13,0,2.1721274999711726,False
+photovoltaic,13,0,2.1721274999711726,False
+use drone,13,0,2.1721274999711726,True
+telecommunications,12,0,2.09801952781745,False
+pain,12,0,2.09801952781745,False
+populations,12,0,2.09801952781745,False
+marking,12,0,2.09801952781745,False
+vital,12,0,2.09801952781745,False
+photovoltaic pv,12,0,2.09801952781745,False
+pv,12,0,2.09801952781745,False
+safety equipment,11,0,2.0179768201439137,False
+physical education,11,0,2.0179768201439137,False
+students special,11,0,2.0179768201439137,False
+surgery,11,0,2.0179768201439137,False
+recordings,11,0,2.0179768201439137,False
+obtained,11,0,2.0179768201439137,False
+occupational,11,0,2.0179768201439137,False
+operate drones,11,0,2.0179768201439137,True
+diagnose treat,11,0,2.0179768201439137,False
+bioinformatics,11,0,2.0179768201439137,False
+news,22,1,1.975417205725118,False
+capacity,10,0,1.9309654431542844,False
+funeral home,10,0,1.9309654431542844,False
+collect analyze,10,0,1.9309654431542844,False
+facial,10,0,1.9309654431542844,False
+art therapy,10,0,1.9309654431542844,False
+goods services,10,0,1.9309654431542844,False
+dispatchers,10,0,1.9309654431542844,False
+hard,10,0,1.9309654431542844,False
+cultures,10,0,1.9309654431542844,False
+preservation,10,0,1.9309654431542844,False
+behavior modification,10,0,1.9309654431542844,False
+medication,10,0,1.9309654431542844,False
+menu,10,0,1.9309654431542844,False
+impairments,10,0,1.9309654431542844,False
+aerospace,10,0,1.9309654431542844,False
+adhere,10,0,1.9309654431542844,False
+rays,9,0,1.8356552633499597,False
+patient information,9,0,1.8356552633499597,False
+trains,19,1,1.8356552633499597,False
+compatibility,9,0,1.8356552633499597,False
+pilots,9,0,1.8356552633499597,False
+underwater,9,0,1.8356552633499597,False
+preferences,9,0,1.8356552633499597,False
+ieps,9,0,1.8356552633499597,False
+habitats,9,0,1.8356552633499597,False
+offerings,9,0,1.8356552633499597,False
+cyber,9,0,1.8356552633499597,True
+medical procedures,9,0,1.8356552633499597,False
+buildings using,9,0,1.8356552633499597,False
+firefighters,9,0,1.8356552633499597,False
+flight,19,1,1.8356552633499597,False
+vital signs,9,0,1.8356552633499597,False
+communications,19,1,1.8356552633499597,False
+recorded,9,0,1.8356552633499597,False
+tissues,9,0,1.8356552633499597,False
+therapists,9,0,1.8356552633499597,False
+conservation,19,1,1.8356552633499597,False
+school programs,9,0,1.8356552633499597,False
+harmful,9,0,1.8356552633499597,False
+microorganisms,9,0,1.8356552633499597,False
+coverings,9,0,1.8356552633499597,False
+special education,9,0,1.8356552633499597,False
+geographic,29,2,1.8356552633499588,False
+land,39,3,1.8356552633499588,False
+information systems,28,2,1.8017537116742774,False
+dining,18,1,1.7843619689624086,False
+using test,8,0,1.7302947476921329,False
+medical conditions,8,0,1.7302947476921329,False
+prostheses,8,0,1.7302947476921329,False
+professionals develop,8,0,1.7302947476921329,False
+steel members,8,0,1.7302947476921329,False
+extracurricular,8,0,1.7302947476921329,False
+extracurricular activities,8,0,1.7302947476921329,False
+exercises,8,0,1.7302947476921329,False
+employing,8,0,1.7302947476921329,False
+adapted physical,8,0,1.7302947476921329,False
+evaluate new,8,0,1.7302947476921329,False
+subpoenas,8,0,1.7302947476921329,False
+analyze interpret,8,0,1.7302947476921329,False
+traps,8,0,1.7302947476921329,False
+flowers,8,0,1.7302947476921329,False
+alloys,8,0,1.7302947476921329,False
+advise clients,17,1,1.7302947476921329,False
+plans ieps,8,0,1.7302947476921329,False
+compound,8,0,1.7302947476921329,False
+relationship,8,0,1.7302947476921329,False
+chemical solutions,8,0,1.7302947476921329,False
+citations,8,0,1.7302947476921329,False
+confer parents,17,1,1.7302947476921329,False
+perform emergency,8,0,1.7302947476921329,False
+duties school,8,0,1.7302947476921329,False
+procedures using,8,0,1.7302947476921329,False
+prepare serve,8,0,1.7302947476921329,False
+walls ceilings,8,0,1.7302947476921329,False
+remains,8,0,1.7302947476921329,False
+gems,8,0,1.7302947476921329,False
+conclusions,8,0,1.7302947476921329,False
+researchers,8,0,1.7302947476921329,False
+patients using,8,0,1.7302947476921329,False
+estate,17,1,1.7302947476921329,False
+assistance hall,8,0,1.7302947476921329,False
+library assistance,8,0,1.7302947476921329,False
+structural steel,8,0,1.7302947476921329,False
+dishes,17,1,1.7302947476921329,False
+sellers,8,0,1.7302947476921329,False
+hunting,8,0,1.7302947476921329,False
+sensory,8,0,1.7302947476921329,False
+theories,8,0,1.7302947476921329,False
+altitudes,8,0,1.7302947476921329,False
+continuity,8,0,1.7302947476921329,False
+ships,17,1,1.7302947476921329,False
+school library,8,0,1.7302947476921329,False
+sites determine,8,0,1.7302947476921329,False
+special needs,17,1,1.7302947476921329,False
+government regulations,8,0,1.7302947476921329,False
+anesthesia,8,0,1.7302947476921329,False
+anesthetic,8,0,1.7302947476921329,False
+tissue specimens,8,0,1.7302947476921329,False
+opinions,8,0,1.7302947476921329,False
+menu items,8,0,1.7302947476921329,False
+develop evaluate,8,0,1.7302947476921329,False
+injuries,25,2,1.6925544197092854,False
+health safety,16,1,1.6731363338521845,False
+dental,16,1,1.6731363338521845,False
+values,16,1,1.6731363338521845,False
+plan direct,16,1,1.6731363338521845,False
+clients,210,24,1.6660524789637794,False
+rivets,7,0,1.61251171203575,False
+rigging,7,0,1.61251171203575,False
+consultation,15,1,1.61251171203575,False
+representations,7,0,1.61251171203575,False
+conceptual,7,0,1.61251171203575,False
+topographical,7,0,1.61251171203575,False
+clubs student,7,0,1.61251171203575,False
+climate,15,1,1.61251171203575,False
+weather conditions,7,0,1.61251171203575,False
+worker performance,7,0,1.61251171203575,False
+written material,7,0,1.61251171203575,False
+academic contests,7,0,1.61251171203575,False
+warnings,7,0,1.61251171203575,False
+activities clubs,7,0,1.61251171203575,False
+physiological,7,0,1.61251171203575,False
+computer assisted,7,0,1.61251171203575,False
+reinforcement,7,0,1.61251171203575,False
+rehabilitation,15,1,1.61251171203575,False
+community members,7,0,1.61251171203575,False
+positive reinforcement,7,0,1.61251171203575,False
+clarity,7,0,1.61251171203575,False
+wallboard,7,0,1.61251171203575,False
+organizations academic,7,0,1.61251171203575,False
+timbers,7,0,1.61251171203575,False
+information security,7,0,1.61251171203575,False
+braces,7,0,1.61251171203575,False
+shoe,7,0,1.61251171203575,False
+share,7,0,1.61251171203575,False
+arrest,7,0,1.61251171203575,False
+hydroelectric plants,7,0,1.61251171203575,False
+nursing practice,7,0,1.61251171203575,False
+needing,7,0,1.61251171203575,False
+disposition,7,0,1.61251171203575,False
+orthopedic,7,0,1.61251171203575,False
+operative,7,0,1.61251171203575,False
+operating room,7,0,1.61251171203575,False
+sanitary,7,0,1.61251171203575,False
+sandwiches,7,0,1.61251171203575,False
+options,15,1,1.61251171203575,False
+business intelligence,7,0,1.61251171203575,False
+desserts,7,0,1.61251171203575,False
+students later,7,0,1.61251171203575,False
+life support,7,0,1.61251171203575,False
+blockchain,7,0,1.61251171203575,True
+speakers experiential,7,0,1.61251171203575,False
+direct preparation,7,0,1.61251171203575,False
+submit reports,7,0,1.61251171203575,False
+develop individual,7,0,1.61251171203575,False
+provide advice,15,1,1.61251171203575,False
+vulnerabilities,7,0,1.61251171203575,False
+entries,7,0,1.61251171203575,False
+diamonds,7,0,1.61251171203575,False
+study blueprints,7,0,1.61251171203575,False
+property values,7,0,1.61251171203575,False
+prosthetic devices,7,0,1.61251171203575,False
+fabricating,7,0,1.61251171203575,False
+geographic information,22,2,1.5699520976169534,False
+home,22,2,1.5699520976169534,False
+brakes,14,1,1.5479731908981789,False
+buyers,14,1,1.5479731908981789,False
+hospital,14,1,1.5479731908981789,False
+ladders,14,1,1.5479731908981789,False
+injured,14,1,1.5479731908981789,False
+specimens,36,4,1.534550170566038,False
+nursing,21,2,1.5255003350461198,False
+evaluate students,21,2,1.5255003350461198,False
+efficient,21,2,1.5255003350461198,False
+administrators,35,4,1.5071511963779232,False
+reporters,6,0,1.4789803194112272,False
+educational plans,6,0,1.4789803194112272,False
+using special,6,0,1.4789803194112272,False
+funerals,6,0,1.4789803194112272,False
+personal development,6,0,1.4789803194112272,False
+pharmaceutical,6,0,1.4789803194112272,False
+compliance environmental,6,0,1.4789803194112272,False
+adherence specifications,6,0,1.4789803194112272,False
+regional,6,0,1.4789803194112272,False
+financial goals,6,0,1.4789803194112272,False
+resource management,6,0,1.4789803194112272,False
+consoles,6,0,1.4789803194112272,False
+cad software,6,0,1.4789803194112272,True
+acceptable behavior,6,0,1.4789803194112272,False
+paneling,6,0,1.4789803194112272,False
+components assemblies,6,0,1.4789803194112272,False
+reviewing,13,1,1.4789803194112272,False
+warrants,6,0,1.4789803194112272,False
+gps,6,0,1.4789803194112272,False
+groups issues,6,0,1.4789803194112272,False
+perceptual motor,6,0,1.4789803194112272,False
+buyers sellers,6,0,1.4789803194112272,False
+operation maintenance,6,0,1.4789803194112272,False
+treat conditions,6,0,1.4789803194112272,False
+capture aerial,6,0,1.4789803194112272,False
+construction projects,6,0,1.4789803194112272,False
+geophysical,6,0,1.4789803194112272,False
+socially acceptable,6,0,1.4789803194112272,False
+sponsor,6,0,1.4789803194112272,False
+behavior employing,6,0,1.4789803194112272,False
+suppression,6,0,1.4789803194112272,False
+locate mark,6,0,1.4789803194112272,False
+burial,6,0,1.4789803194112272,False
+employing techniques,6,0,1.4789803194112272,False
+residential,6,0,1.4789803194112272,False
+garbage,6,0,1.4789803194112272,False
+delays,13,1,1.4789803194112272,False
+legal documents,6,0,1.4789803194112272,False
+deceased,13,1,1.4789803194112272,False
+orthotic,6,0,1.4789803194112272,False
+acute,6,0,1.4789803194112272,False
+prefabricated,6,0,1.4789803194112272,False
+tenants,6,0,1.4789803194112272,False
+apparatus,13,1,1.4789803194112272,False
+techniques behavior,6,0,1.4789803194112272,False
+telephone calls,6,0,1.4789803194112272,False
+telecommunications equipment,6,0,1.4789803194112272,False
+affect,13,1,1.4789803194112272,False
+translate,6,0,1.4789803194112272,False
+computer models,6,0,1.4789803194112272,False
+culture,6,0,1.4789803194112272,False
+hard reach,6,0,1.4789803194112272,False
+ieps students,6,0,1.4789803194112272,False
+high risk,6,0,1.4789803194112272,False
+disasters,6,0,1.4789803194112272,False
+help clients,6,0,1.4789803194112272,False
+arrival,6,0,1.4789803194112272,False
+technology aerial,6,0,1.4789803194112272,False
+sea,6,0,1.4789803194112272,False
+tile,13,1,1.4789803194112272,False
+necessary adjustments,6,0,1.4789803194112272,False
+science,13,1,1.4789803194112272,False
+nanotechnology,6,0,1.4789803194112272,False
+schedules budgets,6,0,1.4789803194112272,False
+teach skills,6,0,1.4789803194112272,False
+selected,6,0,1.4789803194112272,False
+teach socially,6,0,1.4789803194112272,False
+differences,6,0,1.4789803194112272,False
+neuropsychological,6,0,1.4789803194112272,False
+survivors,6,0,1.4789803194112272,False
+students performance,13,1,1.4789803194112272,False
+architects,6,0,1.4789803194112272,False
+technical information,6,0,1.4789803194112272,False
+drums,6,0,1.4789803194112272,False
+medical staff,6,0,1.4789803194112272,False
+solar installation,6,0,1.4789803194112272,True
+socially,6,0,1.4789803194112272,False
+bicycles,6,0,1.4789803194112272,False
+shingles,6,0,1.4789803194112272,False
+specimen,6,0,1.4789803194112272,False
+motor skills,6,0,1.4789803194112272,False
+monitor analyze,6,0,1.4789803194112272,False
+modification positive,6,0,1.4789803194112272,False
+informatics,6,0,1.4789803194112272,False
+sponsor extracurricular,6,0,1.4789803194112272,False
+jigs,13,1,1.4789803194112272,False
+develop modify,6,0,1.4789803194112272,False
+introduce,6,0,1.4789803194112272,False
+moldings,6,0,1.4789803194112272,False
+improving,6,0,1.4789803194112272,False
+intelligence data,6,0,1.4789803194112272,True
+invasive,6,0,1.4789803194112272,False
+environmental conditions,6,0,1.4789803194112272,False
+equipment systems,6,0,1.4789803194112272,False
+radar,6,0,1.4789803194112272,False
+cognition,6,0,1.4789803194112272,False
+respiratory,6,0,1.4789803194112272,False
+provide consultation,6,0,1.4789803194112272,False
+pressure vessel,6,0,1.4789803194112272,False
+clubs,13,1,1.4789803194112272,False
+foods,20,2,1.4789803194112272,False
+clients patients,6,0,1.4789803194112272,False
+food beverages,6,0,1.4789803194112272,False
+witness,6,0,1.4789803194112272,False
+export,6,0,1.4789803194112272,False
+employ,6,0,1.4789803194112272,False
+therapy,33,4,1.4499927825379748,False
+intelligence,26,3,1.442612675240352,False
+real,19,2,1.430190155241795,False
+buildings,39,5,1.430190155241795,False
+court,38,5,1.4048723472575055,False
+officers,12,1,1.4048723472575047,False
+tire,12,1,1.4048723472575047,False
+threats,12,1,1.4048723472575047,False
+capture,12,1,1.4048723472575047,False
+cad,12,1,1.4048723472575047,False
+closing,12,1,1.4048723472575047,False
+death,12,1,1.4048723472575047,False
+keeping,12,1,1.4048723472575047,False
+emergency,70,10,1.3978547745988585,False
+weather,31,4,1.3893681607215393,False
+accidents,18,2,1.378896860854244,False
+requests,43,6,1.3713496552188618,False
+behavioral,24,3,1.365651634104224,False
+large,24,3,1.365651634104224,False
+surgical,30,4,1.3576194624069595,False
+legal,60,9,1.3413589415351792,False
+presence,5,0,1.3248296395839692,False
+chromosomes,5,0,1.3248296395839692,False
+electrocardiograms,5,0,1.3248296395839692,False
+administrators testing,5,0,1.3248296395839692,False
+employ special,5,0,1.3248296395839692,False
+food service,5,0,1.3248296395839692,False
+recording equipment,5,0,1.3248296395839692,False
+preparations,5,0,1.3248296395839692,False
+provide assistive,5,0,1.3248296395839692,False
+psychologists,5,0,1.3248296395839692,False
+support structures,5,0,1.3248296395839692,False
+assemblies systems,5,0,1.3248296395839692,False
+erect scaffolding,5,0,1.3248296395839692,False
+equipment storage,5,0,1.3248296395839692,False
+interpreting,5,0,1.3248296395839692,False
+intervention,5,0,1.3248296395839692,False
+jigs fixtures,5,0,1.3248296395839692,False
+joint,5,0,1.3248296395839692,False
+judges,5,0,1.3248296395839692,False
+strengths needs,5,0,1.3248296395839692,False
+determine students,5,0,1.3248296395839692,False
+charts graphs,5,0,1.3248296395839692,False
+flight plans,5,0,1.3248296395839692,False
+financial planning,5,0,1.3248296395839692,False
+information sources,5,0,1.3248296395839692,False
+diabetes,5,0,1.3248296395839692,False
+statistical data,5,0,1.3248296395839692,True
+special educational,5,0,1.3248296395839692,False
+development sensory,5,0,1.3248296395839692,False
+development skills,5,0,1.3248296395839692,False
+microscopy,5,0,1.3248296395839692,False
+microscopic,5,0,1.3248296395839692,False
+monitor teachers,5,0,1.3248296395839692,False
+counseling services,5,0,1.3248296395839692,False
+human factors,5,0,1.3248296395839692,False
+improve development,5,0,1.3248296395839692,False
+obligations,5,0,1.3248296395839692,False
+box,5,0,1.3248296395839692,False
+covered,5,0,1.3248296395839692,False
+monitor evaluate,5,0,1.3248296395839692,False
+modify general,5,0,1.3248296395839692,False
+modules,5,0,1.3248296395839692,False
+mortgages,5,0,1.3248296395839692,False
+skills required,5,0,1.3248296395839692,False
+specialists social,5,0,1.3248296395839692,False
+specialize,5,0,1.3248296395839692,False
+curriculum students,5,0,1.3248296395839692,False
+students impairments,5,0,1.3248296395839692,False
+students adjustments,5,0,1.3248296395839692,False
+students variety,5,0,1.3248296395839692,False
+students educational,5,0,1.3248296395839692,False
+association,5,0,1.3248296395839692,False
+assurance programs,5,0,1.3248296395839692,False
+information obtained,5,0,1.3248296395839692,False
+implement strategies,5,0,1.3248296395839692,False
+directives,5,0,1.3248296395839692,False
+education program,5,0,1.3248296395839692,False
+practices ensure,5,0,1.3248296395839692,False
+cognition memory,5,0,1.3248296395839692,False
+adjustments academic,5,0,1.3248296395839692,False
+expression,5,0,1.3248296395839692,False
+products determine,5,0,1.3248296395839692,False
+workers professionals,5,0,1.3248296395839692,False
+windshield wipers,5,0,1.3248296395839692,False
+resources teach,5,0,1.3248296395839692,False
+property owners,5,0,1.3248296395839692,False
+programs services,5,0,1.3248296395839692,False
+floral,5,0,1.3248296395839692,False
+elementary,5,0,1.3248296395839692,False
+wills,5,0,1.3248296395839692,False
+sciences,5,0,1.3248296395839692,False
+school bus,5,0,1.3248296395839692,False
+brooms,5,0,1.3248296395839692,False
+nets,5,0,1.3248296395839692,False
+nature extent,5,0,1.3248296395839692,False
+individual educational,5,0,1.3248296395839692,False
+mitigate,5,0,1.3248296395839692,False
+arrays,5,0,1.3248296395839692,False
+arterial,5,0,1.3248296395839692,False
+tea,5,0,1.3248296395839692,False
+tax returns,5,0,1.3248296395839692,False
+archives,5,0,1.3248296395839692,False
+speech,5,0,1.3248296395839692,False
+tactics,5,0,1.3248296395839692,False
+security operations,5,0,1.3248296395839692,False
+mouth,5,0,1.3248296395839692,False
+plans patients,5,0,1.3248296395839692,False
+techniques instruction,5,0,1.3248296395839692,False
+self sufficiency,5,0,1.3248296395839692,False
+teachers teacher,5,0,1.3248296395839692,False
+cooked,5,0,1.3248296395839692,False
+cardiopulmonary,5,0,1.3248296395839692,False
+fuel systems,5,0,1.3248296395839692,False
+educational vocational,5,0,1.3248296395839692,False
+physical social,5,0,1.3248296395839692,False
+placement students,5,0,1.3248296395839692,False
+tune,5,0,1.3248296395839692,False
+plant animal,5,0,1.3248296395839692,False
+ambulances,5,0,1.3248296395839692,False
+sensory perceptual,5,0,1.3248296395839692,False
+semiconductor,5,0,1.3248296395839692,False
+therapy sessions,5,0,1.3248296395839692,False
+deaths,5,0,1.3248296395839692,False
+death certificates,5,0,1.3248296395839692,False
+data related,5,0,1.3248296395839692,True
+instruments supplies,5,0,1.3248296395839692,False
+entertain,5,0,1.3248296395839692,False
+vulnerability,5,0,1.3248296395839692,False
+determine scope,5,0,1.3248296395839692,False
+determine quality,5,0,1.3248296395839692,False
+decks,5,0,1.3248296395839692,False
+inspect work,5,0,1.3248296395839692,False
+mathematics social,5,0,1.3248296395839692,False
+dancers,5,0,1.3248296395839692,False
+standards met,5,0,1.3248296395839692,False
+crime scenes,5,0,1.3248296395839692,False
+slicing,5,0,1.3248296395839692,False
+subjects english,5,0,1.3248296395839692,False
+skills dealing,5,0,1.3248296395839692,False
+social service,5,0,1.3248296395839692,False
+statutes,5,0,1.3248296395839692,False
+social studies,5,0,1.3248296395839692,False
+strategies techniques,5,0,1.3248296395839692,False
+skills language,5,0,1.3248296395839692,False
+organisms,5,0,1.3248296395839692,False
+salads,5,0,1.3248296395839692,False
+government officials,5,0,1.3248296395839692,False
+diving,5,0,1.3248296395839692,False
+scaffolds,5,0,1.3248296395839692,False
+peer,5,0,1.3248296395839692,False
+opinion,5,0,1.3248296395839692,False
+harvest,5,0,1.3248296395839692,False
+goal,5,0,1.3248296395839692,False
+testing specialists,5,0,1.3248296395839692,False
+roofing materials,5,0,1.3248296395839692,False
+resuscitation,5,0,1.3248296395839692,False
+review financial,5,0,1.3248296395839692,False
+cell cultures,5,0,1.3248296395839692,False
+performance reports,5,0,1.3248296395839692,False
+rig,5,0,1.3248296395839692,False
+casts,5,0,1.3248296395839692,False
+caskets,5,0,1.3248296395839692,False
+conditions using,5,0,1.3248296395839692,False
+personal property,5,0,1.3248296395839692,False
+web based,5,0,1.3248296395839692,False
+activity reports,5,0,1.3248296395839692,False
+absorbing,5,0,1.3248296395839692,False
+parents administrators,5,0,1.3248296395839692,False
+patients family,5,0,1.3248296395839692,False
+carvings,5,0,1.3248296395839692,False
+confidentiality,5,0,1.3248296395839692,False
+conformance established,5,0,1.3248296395839692,False
+orthopedic prosthetic,5,0,1.3248296395839692,False
+assistants ensure,5,0,1.3248296395839692,False
+judicial,5,0,1.3248296395839692,False
+designs determine,5,0,1.3248296395839692,False
+landscape,5,0,1.3248296395839692,False
+assisted drafting,5,0,1.3248296395839692,False
+language cognition,5,0,1.3248296395839692,False
+dealing students,5,0,1.3248296395839692,False
+lawns,5,0,1.3248296395839692,False
+lease,5,0,1.3248296395839692,False
+legal proceedings,5,0,1.3248296395839692,False
+instruction improve,5,0,1.3248296395839692,False
+installation operation,5,0,1.3248296395839692,False
+educational strategies,5,0,1.3248296395839692,False
+educational physical,5,0,1.3248296395839692,False
+gis databases,5,0,1.3248296395839692,False
+duration,5,0,1.3248296395839692,False
+performed properly,5,0,1.3248296395839692,False
+expected,5,0,1.3248296395839692,False
+factors affect,5,0,1.3248296395839692,False
+english mathematics,5,0,1.3248296395839692,False
+energy management,5,0,1.3248296395839692,False
+using telephones,5,0,1.3248296395839692,False
+upper,5,0,1.3248296395839692,False
+publishing,5,0,1.3248296395839692,False
+pulmonary,5,0,1.3248296395839692,False
+various forms,5,0,1.3248296395839692,False
+farmers,5,0,1.3248296395839692,False
+factors affecting,5,0,1.3248296395839692,False
+falls,5,0,1.3248296395839692,False
+evaluate effectiveness,5,0,1.3248296395839692,False
+evaluate information,5,0,1.3248296395839692,False
+flood,5,0,1.3248296395839692,False
+regarding students,5,0,1.3248296395839692,False
+regulatory affairs,5,0,1.3248296395839692,False
+wipers,5,0,1.3248296395839692,False
+regulatory agency,5,0,1.3248296395839692,False
+rehabilitation plans,5,0,1.3248296395839692,False
+uncrewed,5,0,1.3248296395839692,True
+using community,5,0,1.3248296395839692,False
+use drones,5,0,1.3248296395839692,True
+use variety,5,0,1.3248296395839692,False
+potentially hazardous,5,0,1.3248296395839692,False
+ways improve,5,0,1.3248296395839692,False
+fingerprints,5,0,1.3248296395839692,False
+vents,5,0,1.3248296395839692,False
+vessel,11,1,1.3248296395839683,False
+coffee,11,1,1.3248296395839683,False
+commercial,17,2,1.3248296395839683,False
+prevent injuries,11,1,1.3248296395839683,False
+request,29,4,1.3248296395839683,False
+dealing,11,1,1.3248296395839683,False
+describing,11,1,1.3248296395839683,False
+later,11,1,1.3248296395839683,False
+music,29,4,1.3248296395839683,False
+modification,17,2,1.3248296395839683,False
+environmental regulations,11,1,1.3248296395839683,False
+attending,11,1,1.3248296395839683,False
+maintained,11,1,1.3248296395839683,False
+hearings,17,2,1.3248296395839683,False
+teachers administrators,17,2,1.3248296395839683,False
+treatment plans,28,4,1.290928087908287,False
+patient,80,13,1.288461995413094,False
+community groups,16,2,1.26767122574402,False
+tracks,16,2,1.26767122574402,False
+consumption,16,2,1.26767122574402,False
+proceedings,16,2,1.26767122574402,False
+worker,16,2,1.26767122574402,False
+pollution,16,2,1.26767122574402,False
+kitchen,16,2,1.26767122574402,False
+cable,16,2,1.26767122574402,False
+biological,16,2,1.26767122574402,False
+properties,61,10,1.2623092826026348,False
+patients,189,33,1.2537337179002384,False
+affecting,21,3,1.237818262594339,False
+towers,10,1,1.237818262594339,False
+title,10,1,1.237818262594339,False
+achievement,10,1,1.237818262594339,False
+collecting,10,1,1.237818262594339,False
+radios,10,1,1.237818262594339,False
+guardians teachers,10,1,1.237818262594339,False
+scene,10,1,1.237818262594339,False
+stakeholders,10,1,1.237818262594339,False
+behavioral academic,10,1,1.237818262594339,False
+switching,10,1,1.237818262594339,False
+basis,10,1,1.237818262594339,False
+creating,10,1,1.237818262594339,False
+nurses,10,1,1.237818262594339,False
+consumer,10,1,1.237818262594339,False
+modifying,10,1,1.237818262594339,False
+social workers,10,1,1.237818262594339,False
+medical histories,10,1,1.237818262594339,False
+students behavioral,10,1,1.237818262594339,False
+injuries damage,10,1,1.237818262594339,False
+assignments evaluate,10,1,1.237818262594339,False
+interns,10,1,1.237818262594339,False
+regulations policies,10,1,1.237818262594339,False
+relating,10,1,1.237818262594339,False
+evidence,48,8,1.2276658911303215,False
+inspections,26,4,1.2194691239261424,False
+structural,42,7,1.2148287443696404,False
+professionals,58,10,1.2127123414632628,False
+freight,15,2,1.2070466039275853,False
+counselors,15,2,1.2070466039275853,False
+musical,15,2,1.2070466039275853,False
+psychological,15,2,1.2070466039275853,False
+marine,15,2,1.2070466039275853,False
+teachers,52,9,1.2007769909139894,False
+food,110,20,1.198077933944825,False
+goods,36,6,1.198077933944825,False
+effective,20,3,1.1912982469594464,False
+response,20,3,1.1912982469594464,False
+life,30,5,1.1752979056130055,False
+spa,4,0,1.1425080827900143,False
+monitor patient,4,0,1.1425080827900143,False
+monitor progress,4,0,1.1425080827900143,False
+sources information,4,0,1.1425080827900143,False
+specialty,9,1,1.1425080827900143,False
+minimize carbon,4,0,1.1425080827900143,False
+beam,4,0,1.1425080827900143,False
+customer feedback,4,0,1.1425080827900143,False
+monitoring devices,4,0,1.1425080827900143,False
+intelligence tools,4,0,1.1425080827900143,False
+counseling,29,5,1.1425080827900143,False
+brazing,4,0,1.1425080827900143,False
+sewage,4,0,1.1425080827900143,False
+microtomes,4,0,1.1425080827900143,False
+microscope,4,0,1.1425080827900143,False
+significant,4,0,1.1425080827900143,False
+news stories,4,0,1.1425080827900143,False
+operate control,4,0,1.1425080827900143,False
+counselors administrators,9,1,1.1425080827900143,False
+masks,4,0,1.1425080827900143,False
+mathematics,9,1,1.1425080827900143,False
+cutting slicing,4,0,1.1425080827900143,False
+data assess,4,0,1.1425080827900143,True
+management systems,4,0,1.1425080827900143,False
+jobs,9,1,1.1425080827900143,False
+job sites,4,0,1.1425080827900143,False
+joints using,4,0,1.1425080827900143,False
+metal alloys,4,0,1.1425080827900143,False
+crisis,9,1,1.1425080827900143,False
+crime scene,4,0,1.1425080827900143,False
+crowbars,4,0,1.1425080827900143,False
+dashboards,4,0,1.1425080827900143,False
+official,4,0,1.1425080827900143,False
+inspect facilities,4,0,1.1425080827900143,False
+installation projects,4,0,1.1425080827900143,False
+instruct lectures,4,0,1.1425080827900143,False
+injured persons,4,0,1.1425080827900143,False
+injections,4,0,1.1425080827900143,False
+independence self,4,0,1.1425080827900143,False
+boarding,9,1,1.1425080827900143,False
+skills goal,4,0,1.1425080827900143,False
+size shape,4,0,1.1425080827900143,False
+slicing machines,4,0,1.1425080827900143,False
+installation repair,4,0,1.1425080827900143,False
+instruct patients,4,0,1.1425080827900143,False
+intelligence information,4,0,1.1425080827900143,False
+diagnostic purposes,4,0,1.1425080827900143,False
+diesel electric,4,0,1.1425080827900143,False
+direct flow,4,0,1.1425080827900143,False
+operate vehicles,4,0,1.1425080827900143,False
+operations identify,4,0,1.1425080827900143,False
+operational sequences,4,0,1.1425080827900143,False
+opinion polls,4,0,1.1425080827900143,False
+organize material,4,0,1.1425080827900143,False
+switching orders,4,0,1.1425080827900143,False
+systems electrical,4,0,1.1425080827900143,False
+systems including,4,0,1.1425080827900143,False
+disability,4,0,1.1425080827900143,False
+surgeon,4,0,1.1425080827900143,False
+service training,4,0,1.1425080827900143,False
+identify develop,4,0,1.1425080827900143,False
+import,4,0,1.1425080827900143,False
+scientists engineers,4,0,1.1425080827900143,False
+seams,9,1,1.1425080827900143,False
+archival materials,4,0,1.1425080827900143,False
+array,4,0,1.1425080827900143,False
+arrange payment,4,0,1.1425080827900143,False
+indications,4,0,1.1425080827900143,False
+index,4,0,1.1425080827900143,False
+independent maintenance,4,0,1.1425080827900143,False
+newspaper,4,0,1.1425080827900143,False
+scrub,4,0,1.1425080827900143,False
+seating,4,0,1.1425080827900143,False
+surveying,9,1,1.1425080827900143,False
+operate cash,4,0,1.1425080827900143,False
+medical professionals,4,0,1.1425080827900143,False
+cooking,19,3,1.1425080827900143,False
+coordinate placement,4,0,1.1425080827900143,False
+sing,4,0,1.1425080827900143,False
+bleach,4,0,1.1425080827900143,False
+bioinformatics tools,4,0,1.1425080827900143,False
+blueprints determine,4,0,1.1425080827900143,False
+setting independence,4,0,1.1425080827900143,False
+shoe parts,4,0,1.1425080827900143,False
+shock,4,0,1.1425080827900143,False
+silverware,4,0,1.1425080827900143,False
+needs specific,4,0,1.1425080827900143,False
+improvement efforts,4,0,1.1425080827900143,False
+cranes hoists,4,0,1.1425080827900143,False
+motor vehicles,4,0,1.1425080827900143,False
+mourners,4,0,1.1425080827900143,False
+musculoskeletal,4,0,1.1425080827900143,False
+site conditions,4,0,1.1425080827900143,False
+independence,4,0,1.1425080827900143,False
+individuals families,4,0,1.1425080827900143,False
+individualized,9,1,1.1425080827900143,False
+infested,4,0,1.1425080827900143,False
+information identify,4,0,1.1425080827900143,False
+municipal,4,0,1.1425080827900143,False
+navigational,4,0,1.1425080827900143,False
+navigation,4,0,1.1425080827900143,False
+needs mainstream,4,0,1.1425080827900143,False
+examination results,4,0,1.1425080827900143,False
+visible,4,0,1.1425080827900143,False
+adapted,9,1,1.1425080827900143,False
+demonstrations subjects,4,0,1.1425080827900143,False
+depositions,4,0,1.1425080827900143,False
+labor relations,4,0,1.1425080827900143,False
+lasers,9,1,1.1425080827900143,False
+laundering,4,0,1.1425080827900143,False
+lath,4,0,1.1425080827900143,False
+latest,4,0,1.1425080827900143,False
+legal descriptions,4,0,1.1425080827900143,False
+lengths using,4,0,1.1425080827900143,False
+supervised,4,0,1.1425080827900143,False
+living skills,4,0,1.1425080827900143,False
+leasing,4,0,1.1425080827900143,False
+demographic,4,0,1.1425080827900143,False
+delivering,4,0,1.1425080827900143,False
+accessible,4,0,1.1425080827900143,False
+litigation,4,0,1.1425080827900143,False
+locomotives,9,1,1.1425080827900143,False
+long,9,1,1.1425080827900143,False
+lubricate maintain,4,0,1.1425080827900143,False
+data obtained,4,0,1.1425080827900143,True
+data evaluate,4,0,1.1425080827900143,True
+debt management,4,0,1.1425080827900143,False
+fans,4,0,1.1425080827900143,False
+legislative,4,0,1.1425080827900143,False
+facilities equipment,4,0,1.1425080827900143,False
+existing facilities,4,0,1.1425080827900143,False
+exhaust,4,0,1.1425080827900143,False
+experimentation,4,0,1.1425080827900143,False
+exporters,4,0,1.1425080827900143,False
+fabricating machines,4,0,1.1425080827900143,False
+work requirements,4,0,1.1425080827900143,False
+evaluate workers,4,0,1.1425080827900143,False
+ensure optimal,4,0,1.1425080827900143,False
+worn broken,4,0,1.1425080827900143,False
+equipment hand,4,0,1.1425080827900143,False
+equipment maintain,4,0,1.1425080827900143,False
+equipment services,4,0,1.1425080827900143,False
+water chemicals,4,0,1.1425080827900143,False
+employee performance,4,0,1.1425080827900143,False
+visibility,4,0,1.1425080827900143,False
+viewers,4,0,1.1425080827900143,False
+warm,4,0,1.1425080827900143,False
+ergonomics,4,0,1.1425080827900143,False
+equipment utensils,4,0,1.1425080827900143,False
+establish procedures,4,0,1.1425080827900143,False
+estate closing,4,0,1.1425080827900143,False
+evaluating,9,1,1.1425080827900143,False
+fall,4,0,1.1425080827900143,False
+waste disposal,4,0,1.1425080827900143,False
+water systems,4,0,1.1425080827900143,False
+water supply,4,0,1.1425080827900143,False
+employer,4,0,1.1425080827900143,False
+bent,4,0,1.1425080827900143,False
+lay draw,4,0,1.1425080827900143,False
+mainstream,4,0,1.1425080827900143,False
+maintain current,9,1,1.1425080827900143,False
+maintain contact,4,0,1.1425080827900143,False
+maintain company,4,0,1.1425080827900143,False
+maintain attendance,4,0,1.1425080827900143,False
+maintain patient,4,0,1.1425080827900143,False
+maintenance self,4,0,1.1425080827900143,False
+submit budget,4,0,1.1425080827900143,False
+summarize,9,1,1.1425080827900143,False
+suitability,9,1,1.1425080827900143,False
+witnesses suspects,4,0,1.1425080827900143,False
+determine changes,4,0,1.1425080827900143,False
+determine specific,4,0,1.1425080827900143,False
+determine requirements,4,0,1.1425080827900143,False
+attendants,4,0,1.1425080827900143,False
+marketing sales,4,0,1.1425080827900143,False
+market trends,4,0,1.1425080827900143,False
+determine products,4,0,1.1425080827900143,False
+interpretations,4,0,1.1425080827900143,False
+summonses,4,0,1.1425080827900143,False
+sedation,4,0,1.1425080827900143,False
+assist clients,4,0,1.1425080827900143,False
+mediation,4,0,1.1425080827900143,False
+medical records,9,1,1.1425080827900143,False
+sufficiency hygiene,4,0,1.1425080827900143,False
+wings,4,0,1.1425080827900143,False
+exercise programs,4,0,1.1425080827900143,False
+exiting,4,0,1.1425080827900143,False
+existing software,4,0,1.1425080827900143,True
+academic problems,19,3,1.1425080827900143,False
+write submit,4,0,1.1425080827900143,False
+students strengths,4,0,1.1425080827900143,False
+kitchen staff,4,0,1.1425080827900143,False
+straightening,4,0,1.1425080827900143,False
+authorities,14,2,1.1425080827900143,False
+authenticity,4,0,1.1425080827900143,False
+bacteria,4,0,1.1425080827900143,False
+stucco,4,0,1.1425080827900143,False
+beards,4,0,1.1425080827900143,False
+staff use,4,0,1.1425080827900143,False
+assure,4,0,1.1425080827900143,False
+keeping records,4,0,1.1425080827900143,False
+design plans,4,0,1.1425080827900143,False
+detergents,4,0,1.1425080827900143,False
+labeling,9,1,1.1425080827900143,False
+students daily,4,0,1.1425080827900143,False
+stock items,4,0,1.1425080827900143,False
+storage media,4,0,1.1425080827900143,False
+straps,4,0,1.1425080827900143,False
+deeds,4,0,1.1425080827900143,False
+machines machine,4,0,1.1425080827900143,False
+mainstream classes,4,0,1.1425080827900143,False
+jaw,4,0,1.1425080827900143,False
+reinforce learning,4,0,1.1425080827900143,False
+reinforce,9,1,1.1425080827900143,False
+related documents,4,0,1.1425080827900143,False
+complaints regarding,9,1,1.1425080827900143,False
+regarding worker,4,0,1.1425080827900143,False
+regarding food,4,0,1.1425080827900143,False
+precedents,4,0,1.1425080827900143,False
+precedent,4,0,1.1425080827900143,False
+predictions,4,0,1.1425080827900143,False
+prepare classrooms,4,0,1.1425080827900143,False
+changes affecting,4,0,1.1425080827900143,False
+polls,4,0,1.1425080827900143,False
+new developments,4,0,1.1425080827900143,False
+populations conditions,4,0,1.1425080827900143,False
+education curriculum,4,0,1.1425080827900143,False
+effect,4,0,1.1425080827900143,False
+efficient operation,4,0,1.1425080827900143,False
+fraud detection,4,0,1.1425080827900143,False
+forage,4,0,1.1425080827900143,False
+ecological,4,0,1.1425080827900143,False
+power distribution,4,0,1.1425080827900143,False
+facts,9,1,1.1425080827900143,False
+collective,4,0,1.1425080827900143,False
+provide clients,4,0,1.1425080827900143,False
+provide patients,4,0,1.1425080827900143,False
+classrooms variety,4,0,1.1425080827900143,False
+portion,4,0,1.1425080827900143,False
+general maintenance,4,0,1.1425080827900143,False
+drugs,9,1,1.1425080827900143,False
+compliance laws,4,0,1.1425080827900143,False
+components parts,4,0,1.1425080827900143,False
+pianos,4,0,1.1425080827900143,False
+pilot,9,1,1.1425080827900143,False
+personnel ensure,4,0,1.1425080827900143,False
+pesticides,4,0,1.1425080827900143,False
+pertinent,9,1,1.1425080827900143,False
+personnel problems,4,0,1.1425080827900143,False
+title searches,4,0,1.1425080827900143,False
+towels,4,0,1.1425080827900143,False
+regimens,4,0,1.1425080827900143,False
+track switches,4,0,1.1425080827900143,False
+train direct,4,0,1.1425080827900143,False
+plans specifications,4,0,1.1425080827900143,False
+plans budgets,4,0,1.1425080827900143,False
+plot,4,0,1.1425080827900143,False
+emergency response,4,0,1.1425080827900143,False
+emotional behavioral,4,0,1.1425080827900143,False
+following prescribed,4,0,1.1425080827900143,False
+user manuals,4,0,1.1425080827900143,False
+advanced life,4,0,1.1425080827900143,False
+administrators resolve,9,1,1.1425080827900143,False
+air traffic,4,0,1.1425080827900143,False
+refrigeration,4,0,1.1425080827900143,False
+tow,4,0,1.1425080827900143,False
+aeronautical,4,0,1.1425080827900143,False
+advocate,4,0,1.1425080827900143,False
+using methods,4,0,1.1425080827900143,False
+accept payment,4,0,1.1425080827900143,False
+abilities needs,4,0,1.1425080827900143,False
+zoning,4,0,1.1425080827900143,False
+wastewater,4,0,1.1425080827900143,False
+colleges,4,0,1.1425080827900143,False
+working order,4,0,1.1425080827900143,False
+energy efficient,4,0,1.1425080827900143,False
+unclaimed,4,0,1.1425080827900143,False
+dental health,4,0,1.1425080827900143,False
+clean sterilize,4,0,1.1425080827900143,False
+coffee tea,4,0,1.1425080827900143,False
+programs events,4,0,1.1425080827900143,False
+pressure vessels,4,0,1.1425080827900143,False
+primary,4,0,1.1425080827900143,False
+prisoners,4,0,1.1425080827900143,False
+procedures ensure,9,1,1.1425080827900143,False
+procedures functions,4,0,1.1425080827900143,False
+processors,4,0,1.1425080827900143,False
+prepare specimens,4,0,1.1425080827900143,False
+families friends,4,0,1.1425080827900143,False
+findings recommendations,4,0,1.1425080827900143,False
+firm,4,0,1.1425080827900143,False
+flights,9,1,1.1425080827900143,False
+clients skin,4,0,1.1425080827900143,False
+clinicians,4,0,1.1425080827900143,False
+comfort,14,2,1.1425080827900143,False
+combs,4,0,1.1425080827900143,False
+cleaning duties,4,0,1.1425080827900143,False
+clients obtaining,4,0,1.1425080827900143,False
+pursue,4,0,1.1425080827900143,False
+quality safety,4,0,1.1425080827900143,False
+prepare present,4,0,1.1425080827900143,False
+prepare lesson,4,0,1.1425080827900143,False
+recording sessions,4,0,1.1425080827900143,False
+record numbers,4,0,1.1425080827900143,False
+records document,4,0,1.1425080827900143,False
+chromosome,4,0,1.1425080827900143,False
+advertise,4,0,1.1425080827900143,False
+quality cost,4,0,1.1425080827900143,False
+rangeland,4,0,1.1425080827900143,False
+receive store,4,0,1.1425080827900143,False
+videography,4,0,1.1425080827900143,False
+uniforms,4,0,1.1425080827900143,False
+flames,4,0,1.1425080827900143,False
+flow coolant,4,0,1.1425080827900143,False
+electronically,4,0,1.1425080827900143,False
+electronic systems,4,0,1.1425080827900143,False
+aircraft maintenance,4,0,1.1425080827900143,False
+recommended,4,0,1.1425080827900143,False
+valves regulate,4,0,1.1425080827900143,False
+vacuuming,4,0,1.1425080827900143,False
+combine,4,0,1.1425080827900143,False
+buying,9,1,1.1425080827900143,False
+control monitor,4,0,1.1425080827900143,False
+control measures,4,0,1.1425080827900143,False
+safety food,4,0,1.1425080827900143,False
+samples materials,4,0,1.1425080827900143,False
+sanitation,9,1,1.1425080827900143,False
+scaffolding,9,1,1.1425080827900143,False
+drawings sketches,4,0,1.1425080827900143,False
+threat,4,0,1.1425080827900143,False
+timely delivery,4,0,1.1425080827900143,False
+timbers lumber,4,0,1.1425080827900143,False
+analyze data,14,2,1.1425080827900143,True
+performance requirements,4,0,1.1425080827900143,False
+donors,4,0,1.1425080827900143,False
+domestic international,4,0,1.1425080827900143,False
+drawings schematics,4,0,1.1425080827900143,False
+harnesses,4,0,1.1425080827900143,False
+harm,4,0,1.1425080827900143,False
+health services,4,0,1.1425080827900143,False
+health information,4,0,1.1425080827900143,False
+tissue samples,4,0,1.1425080827900143,False
+dough,4,0,1.1425080827900143,False
+dressings,4,0,1.1425080827900143,False
+safely efficiently,4,0,1.1425080827900143,False
+cardiopulmonary resuscitation,4,0,1.1425080827900143,False
+restaurant,4,0,1.1425080827900143,False
+animal control,4,0,1.1425080827900143,False
+select prepare,4,0,1.1425080827900143,False
+self advocacy,4,0,1.1425080827900143,False
+selections,4,0,1.1425080827900143,False
+flavor,4,0,1.1425080827900143,False
+heating ventilating,4,0,1.1425080827900143,False
+heating cooling,4,0,1.1425080827900143,False
+hire staff,4,0,1.1425080827900143,False
+hoists winches,4,0,1.1425080827900143,False
+hot cold,4,0,1.1425080827900143,False
+arrests,4,0,1.1425080827900143,False
+construction work,4,0,1.1425080827900143,False
+disputants,4,0,1.1425080827900143,False
+hygiene safety,4,0,1.1425080827900143,False
+burning,4,0,1.1425080827900143,False
+technology applications,4,0,1.1425080827900143,False
+technology capture,4,0,1.1425080827900143,False
+appropriateness,4,0,1.1425080827900143,False
+appropriate methods,4,0,1.1425080827900143,False
+teachers counselors,9,1,1.1425080827900143,False
+building sites,4,0,1.1425080827900143,False
+business continuity,4,0,1.1425080827900143,False
+contested,4,0,1.1425080827900143,False
+control consoles,4,0,1.1425080827900143,False
+contractual,4,0,1.1425080827900143,False
+care treatment,4,0,1.1425080827900143,False
+salary,4,0,1.1425080827900143,False
+disseminate information,4,0,1.1425080827900143,False
+hvac,4,0,1.1425080827900143,False
+required independent,4,0,1.1425080827900143,False
+resolve students,9,1,1.1425080827900143,False
+characteristics using,4,0,1.1425080827900143,False
+chemicals make,4,0,1.1425080827900143,False
+chemical processes,4,0,1.1425080827900143,False
+replace repair,4,0,1.1425080827900143,False
+architectural designs,4,0,1.1425080827900143,False
+theatre,4,0,1.1425080827900143,False
+carpeting,4,0,1.1425080827900143,False
+casket,4,0,1.1425080827900143,False
+carving,4,0,1.1425080827900143,False
+castings,4,0,1.1425080827900143,False
+review existing,4,0,1.1425080827900143,False
+requirements ensure,4,0,1.1425080827900143,False
+drones aerial,4,0,1.1425080827900143,True
+duplicating,4,0,1.1425080827900143,False
+tires,14,2,1.1425080827900143,False
+tire casings,4,0,1.1425080827900143,False
+fuel water,4,0,1.1425080827900143,False
+friends,4,0,1.1425080827900143,False
+gear,9,1,1.1425080827900143,False
+phenomena,9,1,1.1425080827900143,False
+compliance regulations,4,0,1.1425080827900143,False
+perform food,4,0,1.1425080827900143,False
+perform diagnostic,4,0,1.1425080827900143,False
+performance services,4,0,1.1425080827900143,False
+conductors,4,0,1.1425080827900143,False
+organs,4,0,1.1425080827900143,False
+connection,4,0,1.1425080827900143,False
+ceilings,14,2,1.1425080827900143,False
+outline,4,0,1.1425080827900143,False
+outdated,4,0,1.1425080827900143,False
+orthotic prosthetic,4,0,1.1425080827900143,False
+packaging labeling,4,0,1.1425080827900143,False
+oxygen,9,1,1.1425080827900143,False
+parks,4,0,1.1425080827900143,False
+safety efficiency,4,0,1.1425080827900143,False
+safes,4,0,1.1425080827900143,False
+handled,4,0,1.1425080827900143,False
+global,9,1,1.1425080827900143,False
+required information,4,0,1.1425080827900143,False
+green building,4,0,1.1425080827900143,False
+transporting,4,0,1.1425080827900143,False
+tubeless,4,0,1.1425080827900143,False
+girders,4,0,1.1425080827900143,False
+reports records,4,0,1.1425080827900143,False
+reports financial,4,0,1.1425080827900143,False
+parts form,4,0,1.1425080827900143,False
+patient data,4,0,1.1425080827900143,True
+patient care,9,1,1.1425080827900143,False
+pathologists,4,0,1.1425080827900143,False
+patients medical,4,0,1.1425080827900143,False
+hairpieces,4,0,1.1425080827900143,False
+required materials,4,0,1.1425080827900143,False
+goal setting,4,0,1.1425080827900143,False
+aircraft,48,9,1.1223053754724948,False
+property,72,14,1.115479410402095,False
+administration,28,5,1.108606531114333,False
+communication,23,4,1.1016860882697586,False
+contractors,18,3,1.0912147884024632,False
+structures,74,15,1.0779695616524423,False
+relationships,27,5,1.0735152113030635,False
+agricultural,13,2,1.0735152113030626,False
+emissions,13,2,1.0735152113030626,False
+diagnosis,13,2,1.0735152113030626,False
+short,13,2,1.0735152113030626,False
+classification,13,2,1.0735152113030626,False
+suspects,13,2,1.0735152113030626,False
+students progress,13,2,1.0735152113030626,False
+green,13,2,1.0735152113030626,False
+scientists,13,2,1.0735152113030626,False
+enhance,13,2,1.0735152113030626,False
+modify,50,10,1.0670005302818693,False
+families,22,4,1.059126473850963,False
+natural,22,4,1.059126473850963,False
+tax,22,4,1.059126473850963,False
+engineers,45,9,1.059126473850963,False
+medical,127,27,1.0528959241003264,False
+plants,40,8,1.0494176597240026,False
+family,26,5,1.0371475671321884,False
+determining,8,1,1.0371475671321875,False
+games recreational,8,1,1.0371475671321875,False
+refer patients,8,1,1.0371475671321875,False
+certificates,8,1,1.0371475671321875,False
+craft,8,1,1.0371475671321875,False
+installing,8,1,1.0371475671321875,False
+grade tests,8,1,1.0371475671321875,False
+repairing,8,1,1.0371475671321875,False
+different,17,3,1.0371475671321875,False
+genetics,8,1,1.0371475671321875,False
+comprehensive,8,1,1.0371475671321875,False
+systems ensure,8,1,1.0371475671321875,False
+networks,17,3,1.0371475671321875,False
+referring,8,1,1.0371475671321875,False
+computational,8,1,1.0371475671321875,False
+community resources,8,1,1.0371475671321875,False
+collect data,8,1,1.0371475671321875,True
+design cad,8,1,1.0371475671321875,False
+stability,8,1,1.0371475671321875,False
+state federal,8,1,1.0371475671321875,False
+reactions,17,3,1.0371475671321875,False
+recipes,8,1,1.0371475671321875,False
+updated,8,1,1.0371475671321875,False
+supervise games,8,1,1.0371475671321875,False
+mortgage,8,1,1.0371475671321875,False
+wall,17,3,1.0371475671321875,False
+caulking,8,1,1.0371475671321875,False
+obtaining,8,1,1.0371475671321875,False
+tests assignments,8,1,1.0371475671321875,False
+archival,8,1,1.0371475671321875,False
+restrictions,8,1,1.0371475671321875,False
+rescue,8,1,1.0371475671321875,False
+new equipment,8,1,1.0371475671321875,False
+sterile,8,1,1.0371475671321875,False
+advertisements,8,1,1.0371475671321875,False
+resource needs,8,1,1.0371475671321875,False
+teaching materials,8,1,1.0371475671321875,False
+testify court,8,1,1.0371475671321875,False
+technologists technicians,8,1,1.0371475671321875,False
+results determine,8,1,1.0371475671321875,False
+safety regulations,8,1,1.0371475671321875,False
+columns,8,1,1.0371475671321875,False
+prepare written,8,1,1.0371475671321875,False
+aid,30,6,1.0211472257857466,False
+client,52,11,1.0184554341200354,False
+trends,52,11,1.0184554341200354,False
+planning,43,9,1.0146747112801293,False
+develop new,21,4,1.0146747112801293,False
+cranes,21,4,1.0146747112801293,False
+educational,69,15,1.0089766901654915,False
+impact,25,5,0.9994072391493409,False
+present,51,11,0.9994072391493409,False
+architectural,12,2,0.99940723914934,False
+legislation,12,2,0.99940723914934,False
+stories,12,2,0.99940723914934,False
+decorative,12,2,0.99940723914934,False
+perceptual,12,2,0.99940723914934,False
+attorneys,12,2,0.99940723914934,False
+formats,12,2,0.99940723914934,False
+materials prevent,12,2,0.99940723914934,False
+educational conferences,12,2,0.99940723914934,False
+tool,12,2,0.99940723914934,False
+drug,12,2,0.99940723914934,False
+instruct monitor,12,2,0.99940723914934,False
+teeth,12,2,0.99940723914934,False
+care equipment,12,2,0.99940723914934,False
+meetings educational,12,2,0.99940723914934,False
+audiences,12,2,0.99940723914934,False
+walls,29,6,0.9883574029627553,False
+construction,80,18,0.9830803458619126,False
+ways,16,3,0.9799891532922391,False
+laws regulations,16,3,0.9799891532922391,False
+schools,33,7,0.9799891532922391,False
+roofing,16,3,0.9799891532922391,False
+makeup,16,3,0.9799891532922391,False
+assistive devices,16,3,0.9799891532922391,False
+way,16,3,0.9799891532922391,False
+assistive,16,3,0.9799891532922391,False
+histories,20,4,0.9681546956452367,False
+health care,24,5,0.9601865259960602,False
+advice,24,5,0.9601865259960602,False
+stations,28,6,0.954455851287074,False
+exercise,28,6,0.954455851287074,False
+aerial,28,6,0.954455851287074,False
+techniques,106,25,0.9478024667963378,False
+study,88,21,0.9306640867297373,False
+meets,7,1,0.9193645314758045,False
+medium,7,1,0.9193645314758045,False
+clients community,7,1,0.9193645314758045,False
+achievement tests,7,1,0.9193645314758045,False
+activities promote,7,1,0.9193645314758045,False
+collect information,7,1,0.9193645314758045,False
+using brushes,7,1,0.9193645314758045,False
+chronic,7,1,0.9193645314758045,False
+emergencies,15,3,0.9193645314758045,False
+meteorological,7,1,0.9193645314758045,False
+supplies equipment,19,4,0.9193645314758045,False
+supervise coordinate,7,1,0.9193645314758045,False
+courts,7,1,0.9193645314758045,False
+modified,7,1,0.9193645314758045,False
+start pumps,7,1,0.9193645314758045,False
+students disabilities,15,3,0.9193645314758045,False
+standardized ability,7,1,0.9193645314758045,False
+determine effectiveness,7,1,0.9193645314758045,False
+string,7,1,0.9193645314758045,False
+structures using,7,1,0.9193645314758045,False
+materials tools,7,1,0.9193645314758045,False
+dances,7,1,0.9193645314758045,False
+isolate,7,1,0.9193645314758045,False
+issues related,7,1,0.9193645314758045,False
+join,15,3,0.9193645314758045,False
+assisted,7,1,0.9193645314758045,False
+measuring instruments,27,6,0.9193645314758045,False
+foundations,7,1,0.9193645314758045,False
+perform tests,7,1,0.9193645314758045,False
+gathering,7,1,0.9193645314758045,False
+genetic,7,1,0.9193645314758045,False
+shop,15,3,0.9193645314758045,False
+mathematical,19,4,0.9193645314758045,False
+marketing strategies,7,1,0.9193645314758045,False
+significance,7,1,0.9193645314758045,False
+surgical procedures,7,1,0.9193645314758045,False
+boilers,7,1,0.9193645314758045,False
+interactions,7,1,0.9193645314758045,False
+plan implement,7,1,0.9193645314758045,False
+agent,7,1,0.9193645314758045,False
+training workshops,15,3,0.9193645314758045,False
+installations,15,3,0.9193645314758045,False
+seminars,19,4,0.9193645314758045,False
+services provided,7,1,0.9193645314758045,False
+survey data,7,1,0.9193645314758045,True
+arrangement,7,1,0.9193645314758045,False
+door,15,3,0.9193645314758045,False
+past,7,1,0.9193645314758045,False
+surgeons,7,1,0.9193645314758045,False
+directed,7,1,0.9193645314758045,False
+patients health,7,1,0.9193645314758045,False
+inspection,23,5,0.9193645314758045,False
+ship,7,1,0.9193645314758045,False
+observing,7,1,0.9193645314758045,False
+brake,7,1,0.9193645314758045,False
+resolution,15,3,0.9193645314758045,False
+analyzers,7,1,0.9193645314758045,False
+origin,7,1,0.9193645314758045,False
+teacher,23,5,0.9193645314758045,False
+hoisting,7,1,0.9193645314758045,False
+restock,7,1,0.9193645314758045,False
+contaminated,7,1,0.9193645314758045,False
+vacuum,7,1,0.9193645314758045,False
+fish,15,3,0.9193645314758045,False
+affairs,7,1,0.9193645314758045,False
+vehicles equipment,7,1,0.9193645314758045,False
+later grades,7,1,0.9193645314758045,False
+living,7,1,0.9193645314758045,False
+way radios,7,1,0.9193645314758045,False
+data identify,7,1,0.9193645314758045,True
+ability achievement,7,1,0.9193645314758045,False
+work area,7,1,0.9193645314758045,False
+works,7,1,0.9193645314758045,False
+energy,55,13,0.9193645314758045,False
+order students,11,2,0.9193645314758037,False
+prescribe,11,2,0.9193645314758037,False
+regulatory agencies,11,2,0.9193645314758037,False
+behavior social,11,2,0.9193645314758037,False
+development physical,11,2,0.9193645314758037,False
+physical health,11,2,0.9193645314758037,False
+surveys,31,7,0.9193645314758037,False
+government agencies,11,2,0.9193645314758037,False
+traffic control,11,2,0.9193645314758037,False
+conferences teacher,11,2,0.9193645314758037,False
+analyzing,11,2,0.9193645314758037,False
+alternative,11,2,0.9193645314758037,False
+reservations,11,2,0.9193645314758037,False
+cell,11,2,0.9193645314758037,False
+indicators,11,2,0.9193645314758037,False
+performance behavior,11,2,0.9193645314758037,False
+forecast,11,2,0.9193645314758037,False
+predict,11,2,0.9193645314758037,False
+advanced,11,2,0.9193645314758037,False
+administrative regulations,11,2,0.9193645314758037,False
+standardized,11,2,0.9193645314758037,False
+submissions,11,2,0.9193645314758037,False
+reach,11,2,0.9193645314758037,False
+social,66,16,0.9045494456906633,False
+contract,22,5,0.8768049170570089,False
+met,18,4,0.8680712370882535,False
+blood,37,9,0.8680712370882535,False
+stones,18,4,0.8680712370882535,False
+educate,14,3,0.8548260103382335,False
+environmental impact,14,3,0.8548260103382335,False
+district,14,3,0.8548260103382335,False
+police,14,3,0.8548260103382335,False
+accessing,14,3,0.8548260103382335,False
+maps,36,9,0.8414029900060926,False
+statistical,36,9,0.8414029900060926,False
+identifying,21,5,0.8323531544861753,False
+safety standards,10,2,0.8323531544861744,False
+lectures discussions,10,2,0.8323531544861744,False
+collaboration,10,2,0.8323531544861744,False
+adequate,10,2,0.8323531544861744,False
+cabinets,10,2,0.8323531544861744,False
+utensils,10,2,0.8323531544861744,False
+classify,10,2,0.8323531544861744,False
+laws district,10,2,0.8323531544861744,False
+experience,10,2,0.8323531544861744,False
+bus loading,10,2,0.8323531544861744,False
+responsible,10,2,0.8323531544861744,False
+confirm,10,2,0.8323531544861744,False
+doctors,10,2,0.8323531544861744,False
+district policies,10,2,0.8323531544861744,False
+curriculum guidelines,10,2,0.8323531544861744,False
+interfaces,10,2,0.8323531544861744,False
+policies administrative,10,2,0.8323531544861744,False
+following curriculum,10,2,0.8323531544861744,False
+style,10,2,0.8323531544861744,False
+courses study,10,2,0.8323531544861744,False
+prepare objectives,10,2,0.8323531544861744,False
+study following,10,2,0.8323531544861744,False
+effectiveness,32,8,0.8323531544861744,False
+related information,10,2,0.8323531544861744,False
+review evaluate,10,2,0.8323531544861744,False
+teacher assistants,10,2,0.8323531544861744,False
+technical reports,10,2,0.8323531544861744,False
+variety,39,10,0.8240543516714789,False
+chemical,46,12,0.8182684146044359,False
+coordinate activities,17,4,0.8140040158179778,False
+manner,17,4,0.8140040158179778,False
+disabilities,35,9,0.8140040158179778,False
+distribution,35,9,0.8140040158179778,False
+screws,17,4,0.8140040158179778,False
+disorders,17,4,0.8140040158179778,False
+conditions,121,33,0.8107306904730089,False
+advertising,42,11,0.8093636362614767,False
+roofs,24,6,0.8060358461688013,False
+statements,24,6,0.8060358461688013,False
+social development,24,6,0.8060358461688013,False
+disease,24,6,0.8060358461688013,False
+bus,24,6,0.8060358461688013,False
+analyze,156,43,0.8051263417859604,False
+survey,31,8,0.8015814958194207,False
+treatment,108,30,0.7904308480999109,False
+doors,20,5,0.7858331388512827,False
+technology assistance,13,3,0.7858331388512818,False
+appraise,6,1,0.7858331388512818,False
+using techniques,6,1,0.7858331388512818,False
+operational problems,6,1,0.7858331388512818,False
+preventive,13,3,0.7858331388512818,False
+problems related,6,1,0.7858331388512818,False
+appraisal,6,1,0.7858331388512818,False
+care,104,29,0.7858331388512818,False
+established standards,6,1,0.7858331388512818,False
+using tools,6,1,0.7858331388512818,False
+prepared,13,3,0.7858331388512818,False
+vegetables,6,1,0.7858331388512818,False
+provide emergency,6,1,0.7858331388512818,False
+promote products,6,1,0.7858331388512818,False
+windshield,6,1,0.7858331388512818,False
+equipment necessary,6,1,0.7858331388512818,False
+equipment problems,6,1,0.7858331388512818,False
+experiences,6,1,0.7858331388512818,False
+accessing facilities,13,3,0.7858331388512818,False
+defense,6,1,0.7858331388512818,False
+exterior,6,1,0.7858331388512818,False
+facilities restrooms,13,3,0.7858331388512818,False
+programmers,6,1,0.7858331388512818,False
+program requirements,6,1,0.7858331388512818,False
+adequacy,6,1,0.7858331388512818,False
+fishing,6,1,0.7858331388512818,False
+new modified,6,1,0.7858331388512818,False
+sealing,13,3,0.7858331388512818,False
+devices supportive,13,3,0.7858331388512818,False
+diagnostic tests,6,1,0.7858331388512818,False
+determine feasibility,6,1,0.7858331388512818,False
+planned,6,1,0.7858331388512818,False
+computer aided,13,3,0.7858331388512818,False
+personnel actions,6,1,0.7858331388512818,False
+methods procedures,6,1,0.7858331388512818,False
+current knowledge,6,1,0.7858331388512818,False
+plan work,6,1,0.7858331388512818,False
+teach students,6,1,0.7858331388512818,False
+tack,6,1,0.7858331388512818,False
+switchboards,6,1,0.7858331388512818,False
+organize direct,6,1,0.7858331388512818,False
+governing,13,3,0.7858331388512818,False
+trenches,6,1,0.7858331388512818,False
+tools measuring,6,1,0.7858331388512818,False
+anticipated,6,1,0.7858331388512818,False
+drainage,6,1,0.7858331388512818,False
+healthcare,6,1,0.7858331388512818,False
+health professionals,6,1,0.7858331388512818,False
+consequences,6,1,0.7858331388512818,False
+configurations,6,1,0.7858331388512818,False
+rubber,13,3,0.7858331388512818,False
+technical specifications,6,1,0.7858331388512818,False
+bolts screws,6,1,0.7858331388512818,False
+oncology,6,1,0.7858331388512818,False
+requisitions,6,1,0.7858331388512818,False
+texture,6,1,0.7858331388512818,False
+dyes,6,1,0.7858331388512818,False
+needs students,6,1,0.7858331388512818,False
+bid,6,1,0.7858331388512818,False
+ingots,6,1,0.7858331388512818,False
+developers,6,1,0.7858331388512818,False
+interview clients,6,1,0.7858331388512818,False
+investigative,6,1,0.7858331388512818,False
+management plans,6,1,0.7858331388512818,False
+refer clients,6,1,0.7858331388512818,False
+materials determine,6,1,0.7858331388512818,False
+renewable,6,1,0.7858331388512818,False
+powered,6,1,0.7858331388512818,False
+forecasting,6,1,0.7858331388512818,False
+precautions,6,1,0.7858331388512818,False
+information determine,6,1,0.7858331388512818,False
+industry trends,6,1,0.7858331388512818,False
+dry cleaning,6,1,0.7858331388512818,False
+performance problems,6,1,0.7858331388512818,False
+permanent,6,1,0.7858331388512818,False
+method,13,3,0.7858331388512818,False
+irrigation,6,1,0.7858331388512818,False
+barriers,6,1,0.7858331388512818,False
+staples,6,1,0.7858331388512818,False
+bending,6,1,0.7858331388512818,False
+supportive technology,13,3,0.7858331388512818,False
+assistance accessing,13,3,0.7858331388512818,False
+breathing,6,1,0.7858331388512818,False
+electronic components,6,1,0.7858331388512818,False
+tutor,6,1,0.7858331388512818,False
+ultrasound,6,1,0.7858331388512818,False
+universities,6,1,0.7858331388512818,False
+aided,13,3,0.7858331388512818,False
+ray,6,1,0.7858331388512818,False
+children resource,6,1,0.7858331388512818,False
+colleagues participate,6,1,0.7858331388512818,False
+questions provide,6,1,0.7858331388512818,False
+regulatory,54,15,0.7678146333486033,False
+body,23,6,0.7652138516485456,False
+concerning,23,6,0.7652138516485456,False
+health,119,34,0.7652138516485456,False
+instruments,105,30,0.7625220599828344,False
+gather,40,11,0.7617355872722218,False
+responses,16,4,0.7568456019780294,False
+hot,16,4,0.7568456019780294,False
+growth,16,4,0.7568456019780294,False
+cracks,16,4,0.7568456019780294,False
+classrooms,16,4,0.7568456019780294,False
+add,16,4,0.7568456019780294,False
+hazards,16,4,0.7568456019780294,False
+behavior,43,12,0.7523104468126389,False
+welding,36,10,0.7460928102017679,False
+explore,19,5,0.7370429746818505,False
+building,49,14,0.7370429746818505,False
+skin,19,5,0.7370429746818505,False
+self,19,5,0.7370429746818505,False
+hair,19,5,0.7370429746818505,False
+publication,19,5,0.7370429746818505,False
+nuclear,19,5,0.7370429746818505,False
+similar,9,2,0.7370429746818496,False
+cook,9,2,0.7370429746818496,False
+deliveries,9,2,0.7370429746818496,False
+derricks,9,2,0.7370429746818496,False
+typing,9,2,0.7370429746818496,False
+cases,39,11,0.7370429746818496,False
+uses,9,2,0.7370429746818496,False
+diagnoses,9,2,0.7370429746818496,False
+situations,29,8,0.7370429746818496,False
+immediate,9,2,0.7370429746818496,False
+classroom equipment,9,2,0.7370429746818496,False
+physicians,29,8,0.7370429746818496,False
+financing,9,2,0.7370429746818496,False
+data determine,9,2,0.7370429746818496,True
+straighten,9,2,0.7370429746818496,False
+low,9,2,0.7370429746818496,False
+premises,9,2,0.7370429746818496,False
+medical history,9,2,0.7370429746818496,False
+visits guest,9,2,0.7370429746818496,False
+prescriptions,9,2,0.7370429746818496,False
+maintaining order,9,2,0.7370429746818496,False
+duplicate,9,2,0.7370429746818496,False
+crew members,9,2,0.7370429746818496,False
+applying knowledge,9,2,0.7370429746818496,False
+provided,9,2,0.7370429746818496,False
+conferences abreast,9,2,0.7370429746818496,False
+aided design,9,2,0.7370429746818496,False
+direct supervise,9,2,0.7370429746818496,False
+infrastructure,9,2,0.7370429746818496,False
+purchased,9,2,0.7370429746818496,False
+inspect equipment,9,2,0.7370429746818496,False
+incidents,9,2,0.7370429746818496,False
+terms,22,6,0.72265423722975,False
+heating,22,6,0.72265423722975,False
+officials,22,6,0.72265423722975,False
+school,48,14,0.716840267364331,False
+instruct students,12,3,0.7117251666975593,False
+winches,12,3,0.7117251666975593,False
+collaborate teachers,12,3,0.7117251666975593,False
+markets,12,3,0.7117251666975593,False
+establish enforce,12,3,0.7117251666975593,False
+students use,12,3,0.7117251666975593,False
+instrument,12,3,0.7117251666975593,False
+write reports,12,3,0.7117251666975593,False
+crop,12,3,0.7117251666975593,False
+bridges,12,3,0.7117251666975593,False
+use care,12,3,0.7117251666975593,False
+budgeting,12,3,0.7117251666975593,False
+accident,12,3,0.7117251666975593,False
+ability,12,3,0.7117251666975593,False
+diagnostic,41,12,0.7057904311777454,False
+track,28,8,0.7031414230061683,False
+available,28,8,0.7031414230061683,False
+adapt,15,4,0.6962209801615948,False
+language,15,4,0.6962209801615948,False
+restrooms,15,4,0.6962209801615948,False
+loan,15,4,0.6962209801615948,False
+professional meetings,15,4,0.6962209801615948,False
+guest,15,4,0.6962209801615948,False
+testify,15,4,0.6962209801615948,False
+stress,15,4,0.6962209801615948,False
+weld,15,4,0.6962209801615948,False
+plans,180,56,0.6885159337871891,False
+members,91,28,0.6875629174184805,False
+presentation,18,5,0.6857496802942995,False
+efforts,18,5,0.6857496802942995,False
+existing,59,18,0.6829757534115739,False
+models,59,18,0.6829757534115739,False
+parents,40,12,0.6816928795986854,False
+resource,21,6,0.6782024746589164,False
+assistants,24,7,0.6725044535442786,False
+relevant,24,7,0.6725044535442786,False
+protection,24,7,0.6725044535442786,False
+treatments,27,8,0.6680501031948989,False
+steel,27,8,0.6680501031948989,False
+assess,89,28,0.6655840106997051,False
+analyses,39,12,0.6570002670083133,False
+hardware,45,14,0.6536613657427992,False
+fit,48,15,0.6523017462267591,False
+strategies,57,18,0.6490742017358926,False
+results,93,30,0.6423777481407713,False
+regulatory submissions,5,1,0.6316824590240238,False
+dimensions materials,5,1,0.6316824590240238,False
+referral,5,1,0.6316824590240238,False
+registers,5,1,0.6316824590240238,False
+remain,5,1,0.6316824590240238,False
+airport,5,1,0.6316824590240238,False
+performance ensure,5,1,0.6316824590240238,False
+failure,5,1,0.6316824590240238,False
+chainsaws,5,1,0.6316824590240238,False
+long term,5,1,0.6316824590240238,False
+permits,17,5,0.6316824590240238,False
+ultraviolet,5,1,0.6316824590240238,False
+difficulties,5,1,0.6316824590240238,False
+diet,5,1,0.6316824590240238,False
+specialists,20,6,0.6316824590240238,False
+specifications blueprints,5,1,0.6316824590240238,False
+software applications,5,1,0.6316824590240238,True
+information individuals,5,1,0.6316824590240238,False
+software programs,5,1,0.6316824590240238,True
+impressions,5,1,0.6316824590240238,False
+bicycle,5,1,0.6316824590240238,False
+patients conditions,5,1,0.6316824590240238,False
+diagnosis treatment,5,1,0.6316824590240238,False
+initiatives,5,1,0.6316824590240238,False
+cooks,5,1,0.6316824590240238,False
+adverse,5,1,0.6316824590240238,False
+riveting,5,1,0.6316824590240238,False
+role,5,1,0.6316824590240238,False
+accessory,5,1,0.6316824590240238,False
+care plans,5,1,0.6316824590240238,False
+care professionals,5,1,0.6316824590240238,False
+wafers,5,1,0.6316824590240238,False
+violators,5,1,0.6316824590240238,False
+views,5,1,0.6316824590240238,False
+ventilating,5,1,0.6316824590240238,False
+equipment installation,5,1,0.6316824590240238,False
+landscaping,5,1,0.6316824590240238,False
+determine best,5,1,0.6316824590240238,False
+destruction,5,1,0.6316824590240238,False
+writing reports,5,1,0.6316824590240238,False
+vehicles using,5,1,0.6316824590240238,False
+vessels,20,6,0.6316824590240238,False
+satisfaction,5,1,0.6316824590240238,False
+iron,5,1,0.6316824590240238,False
+develop strategies,5,1,0.6316824590240238,False
+cash registers,5,1,0.6316824590240238,False
+keys,14,4,0.6316824590240238,False
+leather,5,1,0.6316824590240238,False
+passes,5,1,0.6316824590240238,False
+convey,5,1,0.6316824590240238,False
+reports presentations,5,1,0.6316824590240238,False
+session,5,1,0.6316824590240238,False
+baked,5,1,0.6316824590240238,False
+punch,5,1,0.6316824590240238,False
+standard procedures,5,1,0.6316824590240238,False
+financial reports,5,1,0.6316824590240238,False
+public regarding,5,1,0.6316824590240238,False
+drawings specifications,5,1,0.6316824590240238,False
+publishers,5,1,0.6316824590240238,False
+handles,5,1,0.6316824590240238,False
+crew,17,5,0.6316824590240238,False
+piece,5,1,0.6316824590240238,False
+planes,5,1,0.6316824590240238,False
+playing,5,1,0.6316824590240238,False
+competitions,5,1,0.6316824590240238,False
+avoid,5,1,0.6316824590240238,False
+stay informed,5,1,0.6316824590240238,False
+audience,5,1,0.6316824590240238,False
+tolerance,5,1,0.6316824590240238,False
+mixed,5,1,0.6316824590240238,False
+foliage,5,1,0.6316824590240238,False
+tests interpret,5,1,0.6316824590240238,False
+strategies meet,5,1,0.6316824590240238,False
+financial information,5,1,0.6316824590240238,False
+training needs,5,1,0.6316824590240238,False
+motor,14,4,0.6316824590240238,False
+english,5,1,0.6316824590240238,False
+beverage,5,1,0.6316824590240238,False
+diseases,20,6,0.6316824590240238,False
+sponges,5,1,0.6316824590240238,False
+components systems,5,1,0.6316824590240238,False
+comply,14,4,0.6316824590240238,False
+compute record,5,1,0.6316824590240238,False
+machinery equipment,17,5,0.6316824590240238,False
+standards policies,5,1,0.6316824590240238,False
+appeals,5,1,0.6316824590240238,False
+protractors,5,1,0.6316824590240238,False
+prototypes,14,4,0.6316824590240238,False
+tariff,5,1,0.6316824590240238,False
+targeted,5,1,0.6316824590240238,False
+tar,5,1,0.6316824590240238,False
+teach classes,5,1,0.6316824590240238,False
+taxes,14,4,0.6316824590240238,False
+grades encouraging,5,1,0.6316824590240238,False
+assemble install,5,1,0.6316824590240238,False
+surrounding,5,1,0.6316824590240238,False
+minimum,5,1,0.6316824590240238,False
+systems determine,5,1,0.6316824590240238,False
+assess patients,5,1,0.6316824590240238,False
+sufficiency,5,1,0.6316824590240238,False
+habitat,5,1,0.6316824590240238,False
+architecture,5,1,0.6316824590240238,False
+appraisals,5,1,0.6316824590240238,False
+drywall,5,1,0.6316824590240238,False
+optimal,5,1,0.6316824590240238,False
+electricity,5,1,0.6316824590240238,False
+following standard,5,1,0.6316824590240238,False
+commodities,5,1,0.6316824590240238,False
+prepare technical,5,1,0.6316824590240238,False
+driving,5,1,0.6316824590240238,False
+generating,5,1,0.6316824590240238,False
+metal parts,5,1,0.6316824590240238,False
+ensure efficient,5,1,0.6316824590240238,False
+wigs,5,1,0.6316824590240238,False
+establish maintain,5,1,0.6316824590240238,False
+operating equipment,5,1,0.6316824590240238,False
+ensure accurate,5,1,0.6316824590240238,False
+park,14,4,0.6316824590240238,False
+constructing,5,1,0.6316824590240238,False
+administer aid,5,1,0.6316824590240238,False
+utility,8,2,0.6316824590240229,False
+businesses,11,3,0.6316824590240229,False
+food items,8,2,0.6316824590240229,False
+case,23,7,0.6316824590240229,False
+academic interests,8,2,0.6316824590240229,False
+develop test,8,2,0.6316824590240229,False
+develop plans,8,2,0.6316824590240229,False
+coordinate work,8,2,0.6316824590240229,False
+participate professional,8,2,0.6316824590240229,False
+graphic,11,3,0.6316824590240229,False
+cutting lines,8,2,0.6316824590240229,False
+problems special,8,2,0.6316824590240229,False
+preserve,11,3,0.6316824590240229,False
+power saws,8,2,0.6316824590240229,False
+reports students,8,2,0.6316824590240229,False
+administration policies,8,2,0.6316824590240229,False
+extent,11,3,0.6316824590240229,False
+procedures maintaining,8,2,0.6316824590240229,False
+meet parents,11,3,0.6316824590240229,False
+teacher training,11,3,0.6316824590240229,False
+enforce administration,8,2,0.6316824590240229,False
+legal requirements,8,2,0.6316824590240229,False
+equipment work,8,2,0.6316824590240229,False
+scientific,32,10,0.6316824590240229,False
+abnormal,8,2,0.6316824590240229,False
+electrical electronic,8,2,0.6316824590240229,False
+diesel,8,2,0.6316824590240229,False
+sides,8,2,0.6316824590240229,False
+behavior procedures,8,2,0.6316824590240229,False
+bases,11,3,0.6316824590240229,False
+clean work,11,3,0.6316824590240229,False
+transmission,11,3,0.6316824590240229,False
+stain,8,2,0.6316824590240229,False
+monitoring bus,8,2,0.6316824590240229,False
+hoist,8,2,0.6316824590240229,False
+adherence,29,9,0.6316824590240229,False
+oral,23,7,0.6316824590240229,False
+organize supervise,8,2,0.6316824590240229,False
+cafeteria monitoring,8,2,0.6316824590240229,False
+special academic,8,2,0.6316824590240229,False
+students activities,8,2,0.6316824590240229,False
+clarify,8,2,0.6316824590240229,False
+circumstances,8,2,0.6316824590240229,False
+massage,8,2,0.6316824590240229,False
+literature talk,8,2,0.6316824590240229,False
+concepts,11,3,0.6316824590240229,False
+compensation,11,3,0.6316824590240229,False
+information regarding,8,2,0.6316824590240229,False
+approved,11,3,0.6316824590240229,False
+aids equipment,11,3,0.6316824590240229,False
+hall cafeteria,8,2,0.6316824590240229,False
+efficiently,8,2,0.6316824590240229,False
+guide counsel,8,2,0.6316824590240229,False
+guidelines requirements,8,2,0.6316824590240229,False
+openings,11,3,0.6316824590240229,False
+nutrition,8,2,0.6316824590240229,False
+discuss children,11,3,0.6316824590240229,False
+cafeteria,8,2,0.6316824590240229,False
+disseminate,8,2,0.6316824590240229,False
+display students,8,2,0.6316824590240229,False
+development evaluation,8,2,0.6316824590240229,False
+diagnostic procedures,8,2,0.6316824590240229,False
+supplement,11,3,0.6316824590240229,False
+suitable,8,2,0.6316824590240229,False
+special,94,31,0.6212111591567275,False
+progress,70,23,0.6176962170492839,False
+articles,58,19,0.6148753407076422,False
+traffic,49,16,0.611879831727844,False
+diagnose,40,13,0.6075849074449629,False
+analysis,78,26,0.6066811568186061,False
+regulations,139,47,0.6035115820573278,False
+treat,34,11,0.6035115820573278,False
+based,95,32,0.6009108003572701,False
+identify,167,57,0.5965911392127534,False
+regarding,97,33,0.5916771244103245,False
+art,22,7,0.5891228446052272,False
+floors,19,6,0.5828922948545916,False
+sample,19,6,0.5828922948545916,False
+formulate,19,6,0.5828922948545916,False
+curriculum,19,6,0.5828922948545916,False
+best,19,6,0.5828922948545916,False
+people,19,6,0.5828922948545916,False
+promotional,19,6,0.5828922948545916,False
+instruct,56,19,0.5803891646364727,False
+tests,104,36,0.576112607869212,False
+fluid,16,5,0.5745240451840754,False
+lay,33,11,0.5745240451840754,False
+sources,50,17,0.5745240451840754,False
+pre,16,5,0.5745240451840754,False
+price,16,5,0.5745240451840754,False
+teach,64,22,0.5719632243224009,False
+measuring,44,15,0.5671439378864518,False
+skills,44,15,0.5671439378864518,False
+use,263,93,0.5657244912322259,False
+attend professional,13,4,0.5626895875370721,False
+numerical,13,4,0.5626895875370721,False
+recording,27,9,0.5626895875370721,False
+maintain improve,13,4,0.5626895875370721,False
+menus,13,4,0.5626895875370721,False
+interview,41,14,0.5626895875370721,False
+organizational,13,4,0.5626895875370721,False
+data using,13,4,0.5626895875370721,True
+direct activities,13,4,0.5626895875370721,False
+provide students,13,4,0.5626895875370721,False
+information,419,149,0.5626895875370721,False
+eliminate,13,4,0.5626895875370721,False
+student records,13,4,0.5626895875370721,False
+strength,13,4,0.5626895875370721,False
+jacks,13,4,0.5626895875370721,False
+carbon,13,4,0.5626895875370721,False
+accurate,27,9,0.5626895875370721,False
+apply,91,32,0.5583511859384744,False
+equipment ensure,24,8,0.5547214178878956,False
+parents guardians,24,8,0.5547214178878956,False
+help,60,21,0.552901581170909,False
+equipment materials,35,12,0.5516397513504874,False
+presentations,46,16,0.550004428009756,False
+notes,21,7,0.5446710820343936,False
+nozzles,10,3,0.5446710820343936,False
+using variety,10,3,0.5446710820343936,False
+range,10,3,0.5446710820343936,False
+magnetic,10,3,0.5446710820343936,False
+rules behavior,10,3,0.5446710820343936,False
+law,32,11,0.5446710820343936,False
+emerging,10,3,0.5446710820343936,False
+solve,10,3,0.5446710820343936,False
+activities workers,10,3,0.5446710820343936,False
+technicians,32,11,0.5446710820343936,False
+equipment supplies,10,3,0.5446710820343936,False
+layers,10,3,0.5446710820343936,False
+members plan,10,3,0.5446710820343936,False
+install repair,10,3,0.5446710820343936,False
+preparing,21,7,0.5446710820343936,False
+prepare administer,10,3,0.5446710820343936,False
+data analysis,10,3,0.5446710820343936,True
+potentially,10,3,0.5446710820343936,False
+required laws,10,3,0.5446710820343936,False
+user,21,7,0.5446710820343936,False
+objectives outlines,10,3,0.5446710820343936,False
+security systems,10,3,0.5446710820343936,False
+photographs,21,7,0.5446710820343936,False
+records required,10,3,0.5446710820343936,False
+make recommendations,10,3,0.5446710820343936,False
+hazardous,32,11,0.5446710820343936,False
+guardians discuss,10,3,0.5446710820343936,False
+code,21,7,0.5446710820343936,False
+professionals discuss,10,3,0.5446710820343936,False
+supplement presentations,10,3,0.5446710820343936,False
+education,62,22,0.5407106808182967,False
+business,59,21,0.5363722792196981,False
+staff members,29,10,0.5363722792196981,False
+draw,29,10,0.5363722792196981,False
+arrangements,18,6,0.5315990004670406,False
+fuel,37,13,0.5315990004670406,False
+descriptions,18,6,0.5315990004670406,False
+medications,18,6,0.5315990004670406,False
+interpret,64,23,0.5294036099036052,False
+written,45,16,0.5284982227887927,False
+compare,26,9,0.526321943366197,False
+public,88,32,0.5251989786215736,False
+environmental,112,41,0.5227883707848866,False
+learning,50,18,0.5204568239137997,False
+laws,58,21,0.5195651609033174,False
+technology,82,30,0.5179235736673657,False
+question,15,5,0.5138994233676408,False
+logistics,15,5,0.5138994233676408,False
+using power,15,5,0.5138994233676408,False
+drawings,55,20,0.5138994233676408,False
+measurements,15,5,0.5138994233676408,False
+critical,7,2,0.5138994233676399,False
+objectives students,7,2,0.5138994233676399,False
+obstructions,7,2,0.5138994233676399,False
+term,7,2,0.5138994233676399,False
+cells,7,2,0.5138994233676399,False
+equipment machinery,7,2,0.5138994233676399,False
+interviewing,7,2,0.5138994233676399,False
+frameworks,7,2,0.5138994233676399,False
+test new,7,2,0.5138994233676399,False
+assets,7,2,0.5138994233676399,False
+assigning,7,2,0.5138994233676399,False
+mechanical equipment,7,2,0.5138994233676399,False
+determine appropriate,7,2,0.5138994233676399,False
+carriers,7,2,0.5138994233676399,False
+requirements states,7,2,0.5138994233676399,False
+administrators development,7,2,0.5138994233676399,False
+administer standardized,7,2,0.5138994233676399,False
+production costs,7,2,0.5138994233676399,False
+asbestos,7,2,0.5138994233676399,False
+services rendered,7,2,0.5138994233676399,False
+required administration,7,2,0.5138994233676399,False
+compile maintain,7,2,0.5138994233676399,False
+monitoring,47,17,0.5138994233676399,False
+discussions demonstrations,7,2,0.5138994233676399,False
+rendered,7,2,0.5138994233676399,False
+release,7,2,0.5138994233676399,False
+progress determine,7,2,0.5138994233676399,False
+select store,7,2,0.5138994233676399,False
+integrity,7,2,0.5138994233676399,False
+studies,31,11,0.5138994233676399,False
+emergency medical,7,2,0.5138994233676399,False
+independent,7,2,0.5138994233676399,False
+time,71,26,0.5138994233676399,False
+read blueprints,7,2,0.5138994233676399,False
+atmospheric,7,2,0.5138994233676399,False
+squares,7,2,0.5138994233676399,False
+transfers,7,2,0.5138994233676399,False
+states schools,7,2,0.5138994233676399,False
+films,7,2,0.5138994233676399,False
+analytical,7,2,0.5138994233676399,False
+dispose,7,2,0.5138994233676399,False
+design conduct,7,2,0.5138994233676399,False
+calibration,7,2,0.5138994233676399,False
+issue inventory,7,2,0.5138994233676399,False
+known,7,2,0.5138994233676399,False
+experts,7,2,0.5138994233676399,False
+evaluation revision,7,2,0.5138994233676399,False
+ordinances,7,2,0.5138994233676399,False
+contours,7,2,0.5138994233676399,False
+conflicts,7,2,0.5138994233676399,False
+outlines courses,7,2,0.5138994233676399,False
+coordinate,150,56,0.5072987393362878,False
+market,28,10,0.5024707275440168,False
+room,20,7,0.498151066399501,False
+hold,20,7,0.498151066399501,False
+soil,20,7,0.498151066399501,False
+general,46,17,0.49284601416980767,False
+assurance,12,4,0.48858161538334954,False
+mental,25,9,0.48858161538334954,False
+quality assurance,12,4,0.48858161538334954,False
+sound,25,9,0.48858161538334954,False
+detailed,25,9,0.48858161538334954,False
+completeness,12,4,0.48858161538334954,False
+tapes,12,4,0.48858161538334954,False
+therapeutic,12,4,0.48858161538334954,False
+composition,12,4,0.48858161538334954,False
+key,12,4,0.48858161538334954,False
+guardians,25,9,0.48858161538334954,False
+new products,12,4,0.48858161538334954,False
+windows,12,4,0.48858161538334954,False
+checking,17,6,0.4775317791967648,False
+ensure adherence,17,6,0.4775317791967648,False
+strips,17,6,0.4775317791967648,False
+function,17,6,0.4775317791967648,False
+ensuring,17,6,0.4775317791967648,False
+location,22,8,0.4713398089488443,False
+evaluation,22,8,0.4713398089488443,False
+provide technical,22,8,0.4713398089488443,False
+financial,83,32,0.46737940773274733,False
+activity,32,12,0.46462837436085724,False
+following,77,30,0.4557917925603592,False
+represent,14,5,0.44936090223006975,False
+international,14,5,0.44936090223006975,False
+maintain accurate,14,5,0.44936090223006975,False
+broadcast,14,5,0.44936090223006975,False
+outcomes,14,5,0.44936090223006975,False
+wear,14,5,0.44936090223006975,False
+date,14,5,0.44936090223006975,False
+volume,14,5,0.44936090223006975,False
+auxiliary,14,5,0.44936090223006975,False
+placing,14,5,0.44936090223006975,False
+machine parts,14,5,0.44936090223006975,False
+talk,14,5,0.44936090223006975,False
+plan schedule,14,5,0.44936090223006975,False
+criminal,14,5,0.44936090223006975,False
+monitor students,14,5,0.44936090223006975,False
+loads,14,5,0.44936090223006975,False
+needs,164,65,0.4493609022300693,False
+danger,4,1,0.44936090223006886,False
+symbols,4,1,0.44936090223006886,False
+collect payments,4,1,0.44936090223006886,False
+preliminary,4,1,0.44936090223006886,False
+foot,9,3,0.44936090223006886,False
+sustainable,9,3,0.44936090223006886,False
+relation,4,1,0.44936090223006886,False
+minimize environmental,4,1,0.44936090223006886,False
+practitioners,4,1,0.44936090223006886,False
+following approved,9,3,0.44936090223006886,False
+assigned,19,7,0.44936090223006886,False
+test operation,9,3,0.44936090223006886,False
+testers,4,1,0.44936090223006886,False
+agencies regarding,4,1,0.44936090223006886,False
+industries,4,1,0.44936090223006886,False
+information clients,4,1,0.44936090223006886,False
+slings,4,1,0.44936090223006886,False
+soap,4,1,0.44936090223006886,False
+conduct tests,4,1,0.44936090223006886,False
+security standards,4,1,0.44936090223006886,False
+security threats,4,1,0.44936090223006886,False
+bond,4,1,0.44936090223006886,False
+shape trim,4,1,0.44936090223006886,False
+lift,19,7,0.44936090223006886,False
+liabilities,4,1,0.44936090223006886,False
+shrubs,4,1,0.44936090223006886,False
+sick,4,1,0.44936090223006886,False
+development programs,4,1,0.44936090223006886,False
+methods techniques,4,1,0.44936090223006886,False
+needed complete,4,1,0.44936090223006886,False
+neck,4,1,0.44936090223006886,False
+masonry,4,1,0.44936090223006886,False
+supervision,9,3,0.44936090223006886,False
+supervising,4,1,0.44936090223006886,False
+insertion,4,1,0.44936090223006886,False
+repair adjust,4,1,0.44936090223006886,False
+bleaching,4,1,0.44936090223006886,False
+replace electrical,4,1,0.44936090223006886,False
+repairs necessary,4,1,0.44936090223006886,False
+challenging tasks,9,3,0.44936090223006886,False
+challenging,9,3,0.44936090223006886,False
+security procedures,4,1,0.44936090223006886,False
+select materials,4,1,0.44936090223006886,False
+instruments using,4,1,0.44936090223006886,False
+interactive,4,1,0.44936090223006886,False
+cerebral,4,1,0.44936090223006886,False
+kits,4,1,0.44936090223006886,False
+activities required,9,3,0.44936090223006886,False
+abreast industry,4,1,0.44936090223006886,False
+yard,4,1,0.44936090223006886,False
+electronic test,4,1,0.44936090223006886,False
+foundation,9,3,0.44936090223006886,False
+artists,4,1,0.44936090223006886,False
+reverse,4,1,0.44936090223006886,False
+determination,4,1,0.44936090223006886,False
+destinations,9,3,0.44936090223006886,False
+contests,9,3,0.44936090223006886,False
+questionnaires,4,1,0.44936090223006886,False
+numerical control,4,1,0.44936090223006886,False
+nutritional,9,3,0.44936090223006886,False
+lathes drill,4,1,0.44936090223006886,False
+slabs,4,1,0.44936090223006886,False
+wood metal,4,1,0.44936090223006886,False
+write review,4,1,0.44936090223006886,False
+work site,4,1,0.44936090223006886,False
+warning,4,1,0.44936090223006886,False
+enhanced,4,1,0.44936090223006886,False
+verify dimensions,4,1,0.44936090223006886,False
+videotape,4,1,0.44936090223006886,False
+laboratory tests,4,1,0.44936090223006886,False
+ventilation systems,4,1,0.44936090223006886,False
+explain use,4,1,0.44936090223006886,False
+opportunities persevere,9,3,0.44936090223006886,False
+organic,4,1,0.44936090223006886,False
+wound,4,1,0.44936090223006886,False
+ropes,4,1,0.44936090223006886,False
+respond customer,4,1,0.44936090223006886,False
+results using,4,1,0.44936090223006886,False
+vegetation,4,1,0.44936090223006886,False
+encountered,4,1,0.44936090223006886,False
+eye,4,1,0.44936090223006886,False
+explore learning,9,3,0.44936090223006886,False
+customers information,4,1,0.44936090223006886,False
+cut bend,4,1,0.44936090223006886,False
+grass,4,1,0.44936090223006886,False
+goals objectives,4,1,0.44936090223006886,False
+assemble components,4,1,0.44936090223006886,False
+liability,4,1,0.44936090223006886,False
+reports determine,4,1,0.44936090223006886,False
+object,4,1,0.44936090223006886,False
+obtain data,4,1,0.44936090223006886,True
+patient condition,4,1,0.44936090223006886,False
+parties,19,7,0.44936090223006886,False
+user needs,4,1,0.44936090223006886,False
+carve,4,1,0.44936090223006886,False
+ceiling,4,1,0.44936090223006886,False
+reset,4,1,0.44936090223006886,False
+research results,4,1,0.44936090223006886,False
+comments,4,1,0.44936090223006886,False
+commercial industrial,4,1,0.44936090223006886,False
+food processing,4,1,0.44936090223006886,False
+determine priorities,9,3,0.44936090223006886,False
+laborers,4,1,0.44936090223006886,False
+bulletins,4,1,0.44936090223006886,False
+building codes,4,1,0.44936090223006886,False
+irregularities,4,1,0.44936090223006886,False
+jaws,4,1,0.44936090223006886,False
+cans,4,1,0.44936090223006886,False
+exit,4,1,0.44936090223006886,False
+water levels,4,1,0.44936090223006886,False
+lamps,4,1,0.44936090223006886,False
+buy,4,1,0.44936090223006886,False
+transcripts,4,1,0.44936090223006886,False
+finances,4,1,0.44936090223006886,False
+automobiles,4,1,0.44936090223006886,False
+bag,4,1,0.44936090223006886,False
+structural integrity,4,1,0.44936090223006886,False
+stencils,4,1,0.44936090223006886,False
+guest speakers,9,3,0.44936090223006886,False
+ph,4,1,0.44936090223006886,False
+analysis using,4,1,0.44936090223006886,False
+client groups,4,1,0.44936090223006886,False
+clerks,4,1,0.44936090223006886,False
+clean polish,4,1,0.44936090223006886,False
+make necessary,4,1,0.44936090223006886,False
+mark reference,4,1,0.44936090223006886,False
+mark identifying,4,1,0.44936090223006886,False
+connect electrical,4,1,0.44936090223006886,False
+tomography,4,1,0.44936090223006886,False
+decision,4,1,0.44936090223006886,False
+lotions,4,1,0.44936090223006886,False
+debt,9,3,0.44936090223006886,False
+beginning,4,1,0.44936090223006886,False
+bench grinders,4,1,0.44936090223006886,False
+spinal,4,1,0.44936090223006886,False
+nails screws,4,1,0.44936090223006886,False
+fix,4,1,0.44936090223006886,False
+hazardous conditions,4,1,0.44936090223006886,False
+state local,4,1,0.44936090223006886,False
+statistical analyses,4,1,0.44936090223006886,False
+spraying,4,1,0.44936090223006886,False
+stained,4,1,0.44936090223006886,False
+disputes,9,3,0.44936090223006886,False
+emergency situations,9,3,0.44936090223006886,False
+fixtures using,4,1,0.44936090223006886,False
+hazardous material,4,1,0.44936090223006886,False
+research develop,4,1,0.44936090223006886,False
+accessibility,4,1,0.44936090223006886,False
+equipment operating,4,1,0.44936090223006886,False
+delays accidents,4,1,0.44936090223006886,False
+defects determine,4,1,0.44936090223006886,False
+departure,4,1,0.44936090223006886,False
+research data,4,1,0.44936090223006886,True
+targets,4,1,0.44936090223006886,False
+oscilloscopes,4,1,0.44936090223006886,False
+organizations conferences,9,3,0.44936090223006886,False
+consider,4,1,0.44936090223006886,False
+work related,4,1,0.44936090223006886,False
+operated,4,1,0.44936090223006886,False
+activities including,4,1,0.44936090223006886,False
+freehand,4,1,0.44936090223006886,False
+quality quantity,4,1,0.44936090223006886,False
+research analyze,4,1,0.44936090223006886,False
+task,4,1,0.44936090223006886,False
+gather analyze,4,1,0.44936090223006886,False
+privacy,4,1,0.44936090223006886,False
+present evidence,4,1,0.44936090223006886,False
+advance,4,1,0.44936090223006886,False
+advocacy,4,1,0.44936090223006886,False
+using drafting,4,1,0.44936090223006886,False
+requisition supplies,4,1,0.44936090223006886,False
+problems ensure,4,1,0.44936090223006886,False
+processing plants,4,1,0.44936090223006886,False
+meet needs,9,3,0.44936090223006886,False
+seal joints,4,1,0.44936090223006886,False
+interview patients,4,1,0.44936090223006886,False
+interpret results,9,3,0.44936090223006886,False
+schedule coordinate,4,1,0.44936090223006886,False
+develop document,4,1,0.44936090223006886,False
+using cranes,4,1,0.44936090223006886,False
+cold,9,3,0.44936090223006886,False
+clips,4,1,0.44936090223006886,False
+clippers,4,1,0.44936090223006886,False
+climb ladders,4,1,0.44936090223006886,False
+codes,24,9,0.44936090223006886,False
+specialties,4,1,0.44936090223006886,False
+direct coordinate,19,7,0.44936090223006886,False
+machine setups,4,1,0.44936090223006886,False
+refinish,4,1,0.44936090223006886,False
+reference points,9,3,0.44936090223006886,False
+rejection,4,1,0.44936090223006886,False
+mathematical models,4,1,0.44936090223006886,False
+specifications met,4,1,0.44936090223006886,False
+hygiene,9,3,0.44936090223006886,False
+illegal,4,1,0.44936090223006886,False
+identities,4,1,0.44936090223006886,False
+recruit hire,9,3,0.44936090223006886,False
+tube,4,1,0.44936090223006886,False
+federal state,9,3,0.44936090223006886,False
+perform various,4,1,0.44936090223006886,False
+persevere challenging,9,3,0.44936090223006886,False
+persevere,9,3,0.44936090223006886,False
+conduct environmental,4,1,0.44936090223006886,False
+conduct chemical,4,1,0.44936090223006886,False
+programs meet,4,1,0.44936090223006886,False
+emission,4,1,0.44936090223006886,False
+educational programs,9,3,0.44936090223006886,False
+pharmacy,4,1,0.44936090223006886,False
+arrange transportation,4,1,0.44936090223006886,False
+moving equipment,4,1,0.44936090223006886,False
+unpack,4,1,0.44936090223006886,False
+align fit,4,1,0.44936090223006886,False
+summary,4,1,0.44936090223006886,False
+daily living,4,1,0.44936090223006886,False
+cleaning solvents,4,1,0.44936090223006886,False
+clients determine,4,1,0.44936090223006886,False
+maintain clean,4,1,0.44936090223006886,False
+maintain relationships,4,1,0.44936090223006886,False
+maintenance minor,4,1,0.44936090223006886,False
+radiographs,4,1,0.44936090223006886,False
+radiation treatment,4,1,0.44936090223006886,False
+spatial,4,1,0.44936090223006886,False
+spending,4,1,0.44936090223006886,False
+identify potential,4,1,0.44936090223006886,False
+illustrate,4,1,0.44936090223006886,False
+record results,4,1,0.44936090223006886,False
+record operational,4,1,0.44936090223006886,False
+recommendations regarding,4,1,0.44936090223006886,False
+read current,9,3,0.44936090223006886,False
+reactors,4,1,0.44936090223006886,False
+court proceedings,4,1,0.44936090223006886,False
+specifications materials,4,1,0.44936090223006886,False
+specific projects,4,1,0.44936090223006886,False
+dollies,4,1,0.44936090223006886,False
+public records,4,1,0.44936090223006886,False
+provide guidance,4,1,0.44936090223006886,False
+psychology,4,1,0.44936090223006886,False
+providing information,4,1,0.44936090223006886,False
+materials supplement,9,3,0.44936090223006886,False
+cleanup,4,1,0.44936090223006886,False
+competitors,4,1,0.44936090223006886,False
+completeness accuracy,4,1,0.44936090223006886,False
+dress,9,3,0.44936090223006886,False
+credentials,4,1,0.44936090223006886,False
+transport patients,4,1,0.44936090223006886,False
+engine,19,7,0.44936090223006886,False
+trainers,4,1,0.44936090223006886,False
+quality service,4,1,0.44936090223006886,False
+inclusion,4,1,0.44936090223006886,False
+staff,186,74,0.44669067367419046,False
+personal,41,16,0.43752644458306555,False
+improve,68,27,0.4349721647779692,False
+groups,63,25,0.43385671569410356,False
+refer,26,10,0.4310117635618722,False
+factors,48,19,0.42915819491254936,False
+television,21,8,0.4268880463780107,False
+lead,21,8,0.4268880463780107,False
+improvement,21,8,0.4268880463780107,False
+agencies,60,24,0.4250682096610241,False
+safety,133,54,0.4235767850743537,False
+physical,94,38,0.4233854158268082,False
+development,128,52,0.4225906611654642,False
+organization,16,6,0.42037336535681646,False
+preparation,62,25,0.41810835872596464,False
+prescribed,28,11,0.41545935055438754,False
+sequence,11,4,0.40853890770981316,False
+microscopes,11,4,0.40853890770981316,False
+confer staff,11,4,0.40853890770981316,False
+poles,11,4,0.40853890770981316,False
+customs,11,4,0.40853890770981316,False
+gases,11,4,0.40853890770981316,False
+approval,11,4,0.40853890770981316,False
+improve professional,11,4,0.40853890770981316,False
+cleanliness,11,4,0.40853890770981316,False
+professional competence,11,4,0.40853890770981316,False
+promoting,11,4,0.40853890770981316,False
+children progress,11,4,0.40853890770981316,False
+bend,11,4,0.40853890770981316,False
+hammers,23,9,0.40853890770981316,False
+procedure,11,4,0.40853890770981316,False
+pay,11,4,0.40853890770981316,False
+understanding,11,4,0.40853890770981316,False
+station,11,4,0.40853890770981316,False
+story,11,4,0.40853890770981316,False
+accurate complete,11,4,0.40853890770981316,False
+cardiac,11,4,0.40853890770981316,False
+staff meetings,11,4,0.40853890770981316,False
+ventilation,11,4,0.40853890770981316,False
+facilities,78,32,0.40601046135645547,False
+workshops,30,12,0.40210801737952373,False
+stay,18,7,0.3980676078425178,False
+representatives,18,7,0.3980676078425178,False
+performed,18,7,0.3980676078425178,False
+assessment,18,7,0.3980676078425178,False
+stops,18,7,0.3980676078425178,False
+confer,101,42,0.3968428679466216,False
+establish,77,32,0.39327143557902566,False
+rates,25,10,0.3932714355790248,False
+reports,208,88,0.38676805258858504,False
+management,114,48,0.386182000608537,False
+generate,13,5,0.3803680307431181,False
+proposed,20,8,0.3803680307431181,False
+centers,20,8,0.3803680307431181,False
+loading unloading,13,5,0.3803680307431181,False
+search,20,8,0.3803680307431181,False
+plan supervise,13,5,0.3803680307431181,False
+feasibility,13,5,0.3803680307431181,False
+accept,13,5,0.3803680307431181,False
+visit,13,5,0.3803680307431181,False
+network,48,20,0.3803680307431181,False
+positioning,13,5,0.3803680307431181,False
+communicate,55,23,0.3803680307431181,False
+prepare maintain,13,5,0.3803680307431181,False
+directions,13,5,0.3803680307431181,False
+welding equipment,13,5,0.3803680307431181,False
+ensure quality,13,5,0.3803680307431181,False
+solar,27,11,0.3803680307431181,True
+rails,13,5,0.3803680307431181,False
+disposal,20,8,0.3803680307431181,False
+cut shape,6,2,0.3803680307431172,False
+temperature humidity,6,2,0.3803680307431172,False
+technical manuals,6,2,0.3803680307431172,False
+blood pressure,6,2,0.3803680307431172,False
+custody,6,2,0.3803680307431172,False
+alternatives,6,2,0.3803680307431172,False
+bone,6,2,0.3803680307431172,False
+modify existing,6,2,0.3803680307431172,False
+simple,6,2,0.3803680307431172,False
+transmit,6,2,0.3803680307431172,False
+patches,6,2,0.3803680307431172,False
+sampling,6,2,0.3803680307431172,False
+resolve customer,6,2,0.3803680307431172,False
+pedals,6,2,0.3803680307431172,False
+coordinate direct,6,2,0.3803680307431172,False
+confer clients,6,2,0.3803680307431172,False
+consistent,6,2,0.3803680307431172,False
+written evidence,6,2,0.3803680307431172,False
+interiors,6,2,0.3803680307431172,False
+prepare detailed,6,2,0.3803680307431172,False
+pins,6,2,0.3803680307431172,False
+computer systems,6,2,0.3803680307431172,False
+preparation request,6,2,0.3803680307431172,False
+motions,6,2,0.3803680307431172,False
+prepare assigned,6,2,0.3803680307431172,False
+linens,6,2,0.3803680307431172,False
+alcohol,6,2,0.3803680307431172,False
+job training,6,2,0.3803680307431172,False
+determine causes,6,2,0.3803680307431172,False
+compressors,6,2,0.3803680307431172,False
+order supplies,6,2,0.3803680307431172,False
+establishing,6,2,0.3803680307431172,False
+using statistical,6,2,0.3803680307431172,False
+varnish,6,2,0.3803680307431172,False
+routing,6,2,0.3803680307431172,False
+variety materials,6,2,0.3803680307431172,False
+evidence preparation,6,2,0.3803680307431172,False
+according instructions,6,2,0.3803680307431172,False
+according blueprints,6,2,0.3803680307431172,False
+wine,6,2,0.3803680307431172,False
+envelopes,6,2,0.3803680307431172,False
+work stations,6,2,0.3803680307431172,False
+design construction,6,2,0.3803680307431172,False
+special events,6,2,0.3803680307431172,False
+stage,6,2,0.3803680307431172,False
+maintain update,6,2,0.3803680307431172,False
+maintain order,6,2,0.3803680307431172,False
+pulleys,6,2,0.3803680307431172,False
+inventory classroom,6,2,0.3803680307431172,False
+axes,6,2,0.3803680307431172,False
+store order,6,2,0.3803680307431172,False
+rule,6,2,0.3803680307431172,False
+safety rules,6,2,0.3803680307431172,False
+progress reports,6,2,0.3803680307431172,False
+medical equipment,6,2,0.3803680307431172,False
+medical care,6,2,0.3803680307431172,False
+small groups,6,2,0.3803680307431172,False
+implications,6,2,0.3803680307431172,False
+regulations standards,6,2,0.3803680307431172,False
+sold,6,2,0.3803680307431172,False
+good,6,2,0.3803680307431172,False
+meet clients,6,2,0.3803680307431172,False
+selling,6,2,0.3803680307431172,False
+bids,6,2,0.3803680307431172,False
+compasses,6,2,0.3803680307431172,False
+restoration,6,2,0.3803680307431172,False
+fitting,6,2,0.3803680307431172,False
+research findings,6,2,0.3803680307431172,False
+install maintain,6,2,0.3803680307431172,False
+request immediate,6,2,0.3803680307431172,False
+hydroelectric plant,6,2,0.3803680307431172,False
+dealers,6,2,0.3803680307431172,False
+assembled,6,2,0.3803680307431172,False
+classes written,6,2,0.3803680307431172,False
+oral written,6,2,0.3803680307431172,False
+illnesses,6,2,0.3803680307431172,False
+recommending,6,2,0.3803680307431172,False
+assigned classes,6,2,0.3803680307431172,False
+domestic,6,2,0.3803680307431172,False
+sustainability,6,2,0.3803680307431172,False
+materials resources,6,2,0.3803680307431172,False
+submission,6,2,0.3803680307431172,False
+immediate supervisors,6,2,0.3803680307431172,False
+general public,6,2,0.3803680307431172,False
+pricing,6,2,0.3803680307431172,False
+product development,6,2,0.3803680307431172,False
+releases,6,2,0.3803680307431172,False
+objectives,50,21,0.37385334972192386,False
+recommendations,45,19,0.3659792932910175,False
+decisions,22,9,0.3659792932910175,False
+recovery,22,9,0.3659792932910175,False
+documents,70,30,0.36176284291208294,False
+owners,15,6,0.3597487435403819,False
+tubes,15,6,0.3597487435403819,False
+learning activities,15,6,0.3597487435403819,False
+nature,15,6,0.3597487435403819,False
+observe evaluate,15,6,0.3597487435403819,False
+ground,15,6,0.3597487435403819,False
+include,15,6,0.3597487435403819,False
+floor,15,6,0.3597487435403819,False
+offices,15,6,0.3597487435403819,False
+installation,72,31,0.3577937087045777,False
+costs,56,24,0.357245613322263,False
+application,24,10,0.3540507224257441,False
+steam,24,10,0.3540507224257441,False
+joints,24,10,0.3540507224257441,False
+counsel,24,10,0.3540507224257441,False
+human,24,10,0.3540507224257441,False
+recommend,83,36,0.3529690565550023,False
+programs,212,93,0.35106755379533494,False
+consult,51,22,0.34881967300819117,False
+check,69,30,0.34757820792012684,False
+data,288,127,0.34746659454872875,True
+projects,96,42,0.34658103316573374,False
+state,26,11,0.34400038657224297,False
+vehicle,26,11,0.34400038657224297,False
+ongoing,8,3,0.3440003865722421,False
+contracts,35,15,0.3440003865722421,False
+person,8,3,0.3440003865722421,False
+accompany,8,3,0.3440003865722421,False
+policies rules,8,3,0.3440003865722421,False
+precision measuring,8,3,0.3440003865722421,False
+communities,8,3,0.3440003865722421,False
+train workers,8,3,0.3440003865722421,False
+trial,8,3,0.3440003865722421,False
+possible,8,3,0.3440003865722421,False
+firefighting,8,3,0.3440003865722421,False
+photograph,8,3,0.3440003865722421,False
+functional,17,7,0.3440003865722421,False
+approved curricula,8,3,0.3440003865722421,False
+learning following,8,3,0.3440003865722421,False
+temporary,8,3,0.3440003865722421,False
+text,8,3,0.3440003865722421,False
+mental social,8,3,0.3440003865722421,False
+customer complaints,8,3,0.3440003865722421,False
+integration,8,3,0.3440003865722421,False
+taken,8,3,0.3440003865722421,False
+areas equipment,8,3,0.3440003865722421,False
+lessons promoting,8,3,0.3440003865722421,False
+producers,8,3,0.3440003865722421,False
+prepare submit,8,3,0.3440003865722421,False
+promoting learning,8,3,0.3440003865722421,False
+talk colleagues,8,3,0.3440003865722421,False
+promote physical,8,3,0.3440003865722421,False
+glasses,8,3,0.3440003865722421,False
+summaries,8,3,0.3440003865722421,False
+disabilities assistive,8,3,0.3440003865722421,False
+disaster recovery,8,3,0.3440003865722421,False
+supports,8,3,0.3440003865722421,False
+marble,8,3,0.3440003865722421,False
+auxiliary equipment,8,3,0.3440003865722421,False
+rail,8,3,0.3440003865722421,False
+sterilize,8,3,0.3440003865722421,False
+awareness,8,3,0.3440003865722421,False
+rules governing,8,3,0.3440003865722421,False
+operational data,8,3,0.3440003865722421,True
+use equipment,8,3,0.3440003865722421,False
+ensure accuracy,8,3,0.3440003865722421,False
+estimate costs,8,3,0.3440003865722421,False
+equipment including,8,3,0.3440003865722421,False
+guests,28,12,0.33541664288085116,False
+direction,19,8,0.33157786657368593,False
+trade,19,8,0.33157786657368593,False
+products services,19,8,0.33157786657368593,False
+requirements,163,73,0.32887150497594275,False
+meetings,61,27,0.3280000452258012,False
+industrial,30,13,0.3280000452258012,False
+status,30,13,0.3280000452258012,False
+class projects,10,4,0.3215275307201839,False
+reliability,10,4,0.3215275307201839,False
+removal,10,4,0.3215275307201839,False
+maintain knowledge,10,4,0.3215275307201839,False
+slides,10,4,0.3215275307201839,False
+graphs,10,4,0.3215275307201839,False
+professional organizations,10,4,0.3215275307201839,False
+soldering irons,10,4,0.3215275307201839,False
+areas ensure,10,4,0.3215275307201839,False
+beds,10,4,0.3215275307201839,False
+instruction demonstration,10,4,0.3215275307201839,False
+signals,21,9,0.3215275307201839,False
+future,21,9,0.3215275307201839,False
+computers audio,10,4,0.3215275307201839,False
+attend staff,10,4,0.3215275307201839,False
+physical mental,10,4,0.3215275307201839,False
+tubing,10,4,0.3215275307201839,False
+counters,10,4,0.3215275307201839,False
+pipe,21,9,0.3215275307201839,False
+trips,21,9,0.3215275307201839,False
+roof,10,4,0.3215275307201839,False
+routines,10,4,0.3215275307201839,False
+understand,10,4,0.3215275307201839,False
+scope,10,4,0.3215275307201839,False
+old,10,4,0.3215275307201839,False
+work procedures,10,4,0.3215275307201839,False
+workshops maintain,10,4,0.3215275307201839,False
+complete student,10,4,0.3215275307201839,False
+timely,10,4,0.3215275307201839,False
+operate maintain,10,4,0.3215275307201839,False
+gain,10,4,0.3215275307201839,False
+scenes,10,4,0.3215275307201839,False
+develop,349,159,0.3158295096055461,False
+vehicles,69,31,0.3158295096055461,False
+classes,36,16,0.3107747389439224,False
+employers,12,5,0.30626005858939553,False
+goals,38,17,0.30626005858939553,False
+requested,12,5,0.30626005858939553,False
+fraud,12,5,0.30626005858939553,False
+account,12,5,0.30626005858939553,False
+injury,12,5,0.30626005858939553,False
+practices,38,17,0.30626005858939553,False
+completion,12,5,0.30626005858939553,False
+athletic,12,5,0.30626005858939553,False
+interior,12,5,0.30626005858939553,False
+experiments,12,5,0.30626005858939553,False
+submit,27,12,0.3003253230695817,False
+workers,102,47,0.2965981476776589,False
+shipment,14,6,0.2952102224028108,False
+impacts,14,6,0.2952102224028108,False
+torches,14,6,0.2952102224028108,False
+internet,14,6,0.2952102224028108,False
+technologists,14,6,0.2952102224028108,False
+computerized,14,6,0.2952102224028108,False
+associated,14,6,0.2952102224028108,False
+engineering,59,27,0.2952102224028099,False
+glass,29,13,0.2952102224028099,False
+grinding,16,7,0.2868419727322937,False
+sections,33,15,0.2868419727322937,False
+supportive,16,7,0.2868419727322937,False
+non,16,7,0.2868419727322937,False
+compounds,16,7,0.2868419727322937,False
+labor,16,7,0.2868419727322937,False
+feedback,16,7,0.2868419727322937,False
+measures,33,15,0.2868419727322937,False
+make,103,48,0.28564077138665933,False
+maintenance,124,58,0.28384646375249556,False
+cables,37,17,0.2802845721861349,False
+lessons,18,8,0.2802845721861349,False
+leaks,18,8,0.2802845721861349,False
+procedures,283,134,0.2767696300786904,False
+estimate,41,19,0.2750075150852904,False
+potential,45,21,0.27066911348669276,False
+hardware software,22,10,0.27066911348669276,True
+federal,24,11,0.26703934543611485,False
+assistance,76,36,0.2659576795653731,False
+service,103,49,0.26543806406913983,False
+cars,26,12,0.2639576788987066,False
+routes,26,12,0.2639576788987066,False
+follow,28,13,0.2613086707271286,False
+features,28,13,0.2613086707271286,False
+persons,28,13,0.2613086707271286,False
+actions,30,14,0.2590071737388504,False
+file,30,14,0.2590071737388504,False
+necessary,123,59,0.2590071737388504,False
+contact,38,18,0.2521928373191198,False
+transportation,38,18,0.2521928373191198,False
+guide,38,18,0.2521928373191198,False
+working,38,18,0.2521928373191198,False
+damage,46,22,0.2477235561368225,False
+individuals,48,23,0.24683663811859535,False
+related,156,76,0.24551055385053777,False
+including,125,61,0.24221769226230006,False
+changes,82,40,0.23833871144820407,False
+review,165,81,0.23833871144820362,False
+determine,387,191,0.23658013795140587,False
+budget,25,12,0.22621735091585915,False
+engage,5,2,0.22621735091585915,False
+enforcement,21,10,0.22621735091585915,False
+encourage,9,4,0.22621735091585915,False
+lifts,7,3,0.22621735091585915,False
+negotiate contracts,5,2,0.22621735091585915,False
+committees required,9,4,0.22621735091585915,False
+collectors,5,2,0.22621735091585915,False
+lifting,5,2,0.22621735091585915,False
+boundaries,5,2,0.22621735091585915,False
+following blueprints,5,2,0.22621735091585915,False
+encouraging explore,7,3,0.22621735091585915,False
+explore manipulate,5,2,0.22621735091585915,False
+interface,5,2,0.22621735091585915,False
+use computer,5,2,0.22621735091585915,False
+mobile,7,3,0.22621735091585915,False
+time provides,9,4,0.22621735091585915,False
+mud,7,3,0.22621735091585915,False
+ties,5,2,0.22621735091585915,False
+updates,7,3,0.22621735091585915,False
+breaks,5,2,0.22621735091585915,False
+cause,7,3,0.22621735091585915,False
+interview hire,5,2,0.22621735091585915,False
+cargo,13,6,0.22621735091585915,False
+determine product,5,2,0.22621735091585915,False
+usability,5,2,0.22621735091585915,False
+emotional,9,4,0.22621735091585915,False
+fluids,9,4,0.22621735091585915,False
+patients families,5,2,0.22621735091585915,False
+patch,5,2,0.22621735091585915,False
+rings,5,2,0.22621735091585915,False
+review work,11,5,0.22621735091585915,False
+sales service,5,2,0.22621735091585915,False
+carry,15,7,0.22621735091585915,False
+accordingly,7,3,0.22621735091585915,False
+reproduce,5,2,0.22621735091585915,False
+resistance,5,2,0.22621735091585915,False
+scribes,5,2,0.22621735091585915,False
+scribe,5,2,0.22621735091585915,False
+searches,9,4,0.22621735091585915,False
+firms,5,2,0.22621735091585915,False
+resources children,5,2,0.22621735091585915,False
+motion,11,5,0.22621735091585915,False
+inspecting,5,2,0.22621735091585915,False
+develop implement,35,17,0.22621735091585915,False
+scripts,13,6,0.22621735091585915,False
+lands,5,2,0.22621735091585915,False
+label materials,5,2,0.22621735091585915,False
+rough spots,5,2,0.22621735091585915,False
+period,7,3,0.22621735091585915,False
+confer customers,9,4,0.22621735091585915,False
+workplace,5,2,0.22621735091585915,False
+writers,5,2,0.22621735091585915,False
+imaginative play,5,2,0.22621735091585915,False
+identifying information,9,4,0.22621735091585915,False
+readings,17,8,0.22621735091585915,False
+grinding wheels,5,2,0.22621735091585915,False
+activities imaginative,5,2,0.22621735091585915,False
+rotating,5,2,0.22621735091585915,False
+calculating,5,2,0.22621735091585915,False
+calibrate,17,8,0.22621735091585915,False
+timber,7,3,0.22621735091585915,False
+vats,5,2,0.22621735091585915,False
+using water,5,2,0.22621735091585915,False
+wash,19,9,0.22621735091585915,False
+examination,15,7,0.22621735091585915,False
+environmental impacts,7,3,0.22621735091585915,False
+exhibits,9,4,0.22621735091585915,False
+safely,5,2,0.22621735091585915,False
+opportunities observe,9,4,0.22621735091585915,False
+enhancements,5,2,0.22621735091585915,False
+use learning,5,2,0.22621735091585915,False
+vertical,5,2,0.22621735091585915,False
+observations,11,5,0.22621735091585915,False
+objectives lessons,9,4,0.22621735091585915,False
+observe question,9,4,0.22621735091585915,False
+wheelchairs,7,3,0.22621735091585915,False
+conduct activities,9,4,0.22621735091585915,False
+ensure adequate,5,2,0.22621735091585915,False
+compliance safety,7,3,0.22621735091585915,False
+bundles,5,2,0.22621735091585915,False
+needs progress,7,3,0.22621735091585915,False
+negotiate,29,14,0.22621735091585915,False
+units projects,9,4,0.22621735091585915,False
+building plans,5,2,0.22621735091585915,False
+agreements,17,8,0.22621735091585915,False
+aids,25,12,0.22621735091585915,False
+demonstration work,9,4,0.22621735091585915,False
+email,5,2,0.22621735091585915,False
+competitive,5,2,0.22621735091585915,False
+plumb,7,3,0.22621735091585915,False
+field trips,15,7,0.22621735091585915,False
+fields,13,6,0.22621735091585915,False
+considering,9,4,0.22621735091585915,False
+controlling,7,3,0.22621735091585915,False
+organize label,5,2,0.22621735091585915,False
+accommodate,5,2,0.22621735091585915,False
+yield,5,2,0.22621735091585915,False
+written reports,5,2,0.22621735091585915,False
+land use,5,2,0.22621735091585915,False
+work manner,5,2,0.22621735091585915,False
+overhaul,5,2,0.22621735091585915,False
+washers,5,2,0.22621735091585915,False
+estimated,5,2,0.22621735091585915,False
+work time,9,4,0.22621735091585915,False
+contrast,5,2,0.22621735091585915,False
+abuse,9,4,0.22621735091585915,False
+acceptable,11,5,0.22621735091585915,False
+participate continuing,5,2,0.22621735091585915,False
+writing,13,6,0.22621735091585915,False
+errands,5,2,0.22621735091585915,False
+note,5,2,0.22621735091585915,False
+assignments teacher,5,2,0.22621735091585915,False
+switch,7,3,0.22621735091585915,False
+ascertain,9,4,0.22621735091585915,False
+generated,5,2,0.22621735091585915,False
+driven,5,2,0.22621735091585915,False
+programs including,5,2,0.22621735091585915,False
+promotion,9,4,0.22621735091585915,False
+valve,5,2,0.22621735091585915,False
+clothing,11,5,0.22621735091585915,False
+dye,5,2,0.22621735091585915,False
+governing students,7,3,0.22621735091585915,False
+guidelines,35,17,0.22621735091585915,False
+guidance,15,7,0.22621735091585915,False
+manipulate use,5,2,0.22621735091585915,False
+subject matter,5,2,0.22621735091585915,False
+properly,23,11,0.22621735091585915,False
+mapping,7,3,0.22621735091585915,False
+draft,7,3,0.22621735091585915,False
+specify,7,3,0.22621735091585915,False
+circuits,9,4,0.22621735091585915,False
+maintain required,5,2,0.22621735091585915,False
+class activities,7,3,0.22621735091585915,False
+disaster,9,4,0.22621735091585915,False
+imaginative,5,2,0.22621735091585915,False
+clear objectives,9,4,0.22621735091585915,False
+program instruction,9,4,0.22621735091585915,False
+assemble,51,25,0.22621735091585915,False
+assessments,21,10,0.22621735091585915,False
+providers,7,3,0.22621735091585915,False
+public relations,5,2,0.22621735091585915,False
+close,19,9,0.22621735091585915,False
+climb,5,2,0.22621735091585915,False
+coatings,5,2,0.22621735091585915,False
+coaches,7,3,0.22621735091585915,False
+support staff,5,2,0.22621735091585915,False
+heart,7,3,0.22621735091585915,False
+homes,13,6,0.22621735091585915,False
+stitching,5,2,0.22621735091585915,False
+stay abreast,9,4,0.22621735091585915,False
+students needs,7,3,0.22621735091585915,False
+assistants volunteers,5,2,0.22621735091585915,False
+distributed,5,2,0.22621735091585915,False
+question investigate,9,4,0.22621735091585915,False
+market conditions,5,2,0.22621735091585915,False
+species,7,3,0.22621735091585915,False
+purchasing,5,2,0.22621735091585915,False
+storing,5,2,0.22621735091585915,False
+balanced program,9,4,0.22621735091585915,False
+manner appropriate,5,2,0.22621735091585915,False
+receive instructions,5,2,0.22621735091585915,False
+ready,7,3,0.22621735091585915,False
+hazardous materials,7,3,0.22621735091585915,False
+direct workers,7,3,0.22621735091585915,False
+materials display,5,2,0.22621735091585915,False
+maximize,15,7,0.22621735091585915,False
+provides students,9,4,0.22621735091585915,False
+provides,9,4,0.22621735091585915,False
+geological,11,5,0.22621735091585915,False
+removed,7,3,0.22621735091585915,False
+repair maintenance,5,2,0.22621735091585915,False
+shows,17,8,0.22621735091585915,False
+disciplinary,7,3,0.22621735091585915,False
+students opportunities,9,4,0.22621735091585915,False
+propose,5,2,0.22621735091585915,False
+lumber,7,3,0.22621735091585915,False
+children explore,5,2,0.22621735091585915,False
+basic,19,9,0.22621735091585915,False
+behalf,5,2,0.22621735091585915,False
+stains,5,2,0.22621735091585915,False
+spray guns,5,2,0.22621735091585915,False
+dirt,7,3,0.22621735091585915,False
+gasoline,7,3,0.22621735091585915,False
+editorial,5,2,0.22621735091585915,False
+formal,5,2,0.22621735091585915,False
+appearances,5,2,0.22621735091585915,False
+demand,5,2,0.22621735091585915,False
+demonstrations,17,8,0.22621735091585915,False
+perceptual skills,5,2,0.22621735091585915,False
+drafts,5,2,0.22621735091585915,False
+team members,5,2,0.22621735091585915,False
+formulas,15,7,0.22621735091585915,False
+new materials,5,2,0.22621735091585915,False
+serve food,5,2,0.22621735091585915,False
+simulations,7,3,0.22621735091585915,False
+signs,23,11,0.22621735091585915,False
+patrol,15,7,0.22621735091585915,False
+billing,9,4,0.22621735091585915,False
+correctly,5,2,0.22621735091585915,False
+alternate,5,2,0.22621735091585915,False
+announce,5,2,0.22621735091585915,False
+conduct training,5,2,0.22621735091585915,False
+positive,9,4,0.22621735091585915,False
+analyze information,7,3,0.22621735091585915,False
+tooling,5,2,0.22621735091585915,False
+topographic,5,2,0.22621735091585915,False
+trade shows,5,2,0.22621735091585915,False
+functionality,5,2,0.22621735091585915,False
+conducted,5,2,0.22621735091585915,False
+financial statements,5,2,0.22621735091585915,False
+financial activities,5,2,0.22621735091585915,False
+penetration,5,2,0.22621735091585915,False
+practice,13,6,0.22621735091585915,False
+modifications,15,7,0.22621735091585915,False
+funds,17,8,0.22621735091585915,False
+fundraising,9,4,0.22621735091585915,False
+pick,13,6,0.22621735091585915,False
+lesson,5,2,0.22621735091585915,False
+licenses,7,3,0.22621735091585915,False
+mechanical systems,5,2,0.22621735091585915,False
+medicine,5,2,0.22621735091585915,False
+using portable,7,3,0.22621735091585915,False
+regulatory requirements,5,2,0.22621735091585915,False
+humidity,7,3,0.22621735091585915,False
+individually,9,4,0.22621735091585915,False
+blocks,19,9,0.22621735091585915,False
+energy efficiency,5,2,0.22621735091585915,False
+enforce rules,11,5,0.22621735091585915,False
+means,5,2,0.22621735091585915,False
+devices,121,60,0.22621735091585915,False
+live,11,5,0.22621735091585915,False
+liquor,5,2,0.22621735091585915,False
+activities balanced,9,4,0.22621735091585915,False
+maintaining,25,12,0.22621735091585915,False
+using equipment,11,5,0.22621735091585915,False
+use computers,11,5,0.22621735091585915,False
+learning opportunities,9,4,0.22621735091585915,False
+sessions,27,13,0.22621735091585915,False
+channels,5,2,0.22621735091585915,False
+check ensure,5,2,0.22621735091585915,False
+installed,7,3,0.22621735091585915,False
+interested parties,5,2,0.22621735091585915,False
+seeds,5,2,0.22621735091585915,False
+lessons units,9,4,0.22621735091585915,False
+memory,9,4,0.22621735091585915,False
+meetings serve,9,4,0.22621735091585915,False
+correct problems,5,2,0.22621735091585915,False
+drive vehicles,5,2,0.22621735091585915,False
+drill presses,7,3,0.22621735091585915,False
+drill holes,11,5,0.22621735091585915,False
+aerial photographs,5,2,0.22621735091585915,False
+snow,5,2,0.22621735091585915,False
+sending,5,2,0.22621735091585915,False
+ensure compliance,31,15,0.22621735091585826,False
+standards,122,61,0.21812014068323915,False
+collect,86,43,0.214788655092236,False
+operating,82,41,0.21424115986914405,False
+organize,54,27,0.20819884541318068,False
+attend,54,27,0.20819884541318068,False
+marketing,36,18,0.19954910383369828,False
+various,32,16,0.19636438776617737,False
+quality,107,55,0.18984970674498491,False
+telephone,26,13,0.18984970674498403,False
+cost,53,27,0.18984970674498403,False
+replacement,26,13,0.18984970674498403,False
+ensure,346,179,0.18943809941256262,False
+problems,184,95,0.1890778039664025,False
+history,22,11,0.18365773649706352,False
+services,177,92,0.18225422749474296,False
+new,171,89,0.1807549768391019,False
+layout,20,10,0.17969733528096654,False
+inform,41,21,0.17969733528096565,False
+manage,56,29,0.174924056528309,False
+needed,75,39,0.17492405652830811,False
+construct,18,9,0.17492405652830811,False
+publications,18,9,0.17492405652830811,False
+structure,18,9,0.17492405652830811,False
+soldering,18,9,0.17492405652830811,False
+establishments,18,9,0.17492405652830811,False
+blueprints,50,26,0.1690589370759108,False
+seal,16,8,0.1690589370759108,False
+drills,16,8,0.1690589370759108,False
+design,218,115,0.16855170906605021,False
+respond,31,16,0.16559272909942369,False
+budgets,46,24,0.16434194719777118,False
+filing,14,7,0.16167882977828807,False
+appointments,14,7,0.16167882977828807,False
+priorities,14,7,0.16167882977828807,False
+unloading,14,7,0.16167882977828807,False
+diagrams,29,15,0.16167882977828718,False
+enforce,29,15,0.16167882977828718,False
+wheels,29,15,0.16167882977828718,False
+direct,177,94,0.16097682904745803,False
+systems,280,149,0.16078954559340408,False
+discuss,72,38,0.1599679653746584,False
+clinical,27,14,0.15722447942890838,False
+engines,27,14,0.15722447942890838,False
+company,40,21,0.15559978370190564,False
+shape,40,21,0.15559978370190564,False
+fixtures,40,21,0.15559978370190564,False
+explain,53,28,0.15475838693371458,False
+competence,12,6,0.1521093787621366,False
+complex,12,6,0.1521093787621366,False
+protective,12,6,0.1521093787621366,False
+lathes,12,6,0.1521093787621366,False
+drafting,12,6,0.1521093787621366,False
+designs,64,34,0.1521093787621366,False
+high,25,13,0.1521093787621366,False
+metal,88,47,0.1505055291801627,False
+area,36,19,0.14825580944614725,False
+edges,23,12,0.14617464324232277,False
+passengers,23,12,0.14617464324232277,False
+safe,23,12,0.14617464324232277,False
+test results,23,12,0.14617464324232277,False
+work areas,34,18,0.14397925267888745,False
+record data,10,5,0.1392059739262299,True
+maintain equipment,10,5,0.1392059739262299,False
+experiential,10,5,0.1392059739262299,False
+serve committees,10,5,0.1392059739262299,False
+experimental,10,5,0.1392059739262299,False
+tie,10,5,0.1392059739262299,False
+speakers,10,5,0.1392059739262299,False
+bolt,10,5,0.1392059739262299,False
+input,10,5,0.1392059739262299,False
+suggest,10,5,0.1392059739262299,False
+sale,10,5,0.1392059739262299,False
+support,76,41,0.1392059739262299,False
+counsel students,10,5,0.1392059739262299,False
+projects field,10,5,0.1392059739262299,False
+team,21,11,0.1392059739262299,False
+regular,10,5,0.1392059739262299,False
+insurance,32,17,0.13920597392622902,False
+used,85,46,0.13726986489936266,False
+vendors,19,10,0.13090717111153438,False
+accounting,19,10,0.13090717111153438,False
+dry,19,10,0.13090717111153438,False
+obtain information,19,10,0.13090717111153438,False
+provide,288,158,0.13059265624811456,False
+files,37,20,0.12613389235887684,False
+conduct,203,112,0.1238023454877899,False
+managers,26,14,0.12085683525803326,False
+payment,26,14,0.12085683525803326,False
+erect,8,4,0.12085683525803237,False
+opportunities,35,19,0.12085683525803237,False
+model,8,4,0.12085683525803237,False
+fasteners,8,4,0.12085683525803237,False
+replacing,8,4,0.12085683525803237,False
+orientation,8,4,0.12085683525803237,False
+expenses,8,4,0.12085683525803237,False
+engaged,17,9,0.12085683525803237,False
+research projects,8,4,0.12085683525803237,False
+followed,8,4,0.12085683525803237,False
+tools power,17,9,0.12085683525803237,False
+chalk,8,4,0.12085683525803237,False
+contamination,8,4,0.12085683525803237,False
+recreation,8,4,0.12085683525803237,False
+abnormalities,8,4,0.12085683525803237,False
+environmentally,8,4,0.12085683525803237,False
+collect samples,8,4,0.12085683525803237,False
+plan develop,8,4,0.12085683525803237,False
+illness,8,4,0.12085683525803237,False
+mental health,8,4,0.12085683525803237,False
+edit,17,9,0.12085683525803237,False
+condition,44,24,0.12085683525803237,False
+schedule lessons,8,4,0.12085683525803237,False
+compliance applicable,8,4,0.12085683525803237,False
+states,8,4,0.12085683525803237,False
+plan organize,8,4,0.12085683525803237,False
+discharge,8,4,0.12085683525803237,False
+earth,8,4,0.12085683525803237,False
+taking,17,9,0.12085683525803237,False
+pest,8,4,0.12085683525803237,False
+group,17,9,0.12085683525803237,False
+principles,17,9,0.12085683525803237,False
+risk,24,13,0.11288866560885591,False
+sales,74,41,0.11288866560885591,False
+mechanical,49,27,0.11288866560885591,False
+modeling,15,8,0.10843431525947622,False
+developing,15,8,0.10843431525947622,False
+plan conduct,15,8,0.10843431525947622,False
+using knowledge,15,8,0.10843431525947622,False
+corrective,15,8,0.10843431525947622,False
+subjects,15,8,0.10843431525947622,False
+law enforcement,15,8,0.10843431525947622,False
+layouts,15,8,0.10843431525947622,False
+bars,15,8,0.10843431525947622,False
+resolve,54,30,0.10641615110323865,False
+issue,38,21,0.10558936312724398,False
+rough,22,12,0.10361502882352713,False
+specific,68,38,0.10361502882352713,False
+technical,98,55,0.10283832975535478,False
+action,29,16,0.1010542079618526,False
+personnel,122,69,0.09675928367897146,False
+complete,64,36,0.09653952760732576,False
+applying,20,11,0.0926859582913373,False
+calls,20,11,0.0926859582913373,False
+number,20,11,0.0926859582913373,False
+workpieces using,6,3,0.09268595829133641,False
+air conditioning,6,3,0.09268595829133641,False
+mallets,6,3,0.09268595829133641,False
+electrical mechanical,6,3,0.09268595829133641,False
+substances,13,7,0.09268595829133641,False
+assign duties,6,3,0.09268595829133641,False
+applied,6,3,0.09268595829133641,False
+clearances,6,3,0.09268595829133641,False
+equipment performance,6,3,0.09268595829133641,False
+recommend changes,6,3,0.09268595829133641,False
+raw materials,6,3,0.09268595829133641,False
+manipulate,13,7,0.09268595829133641,False
+fees,13,7,0.09268595829133641,False
+machine controls,6,3,0.09268595829133641,False
+chutes,6,3,0.09268595829133641,False
+purchases,13,7,0.09268595829133641,False
+classrooms class,6,3,0.09268595829133641,False
+character,6,3,0.09268595829133641,False
+limbs,6,3,0.09268595829133641,False
+schematic,6,3,0.09268595829133641,False
+informed,13,7,0.09268595829133641,False
+titles,6,3,0.09268595829133641,False
+transmissions,6,3,0.09268595829133641,False
+electronics,6,3,0.09268595829133641,False
+angle,6,3,0.09268595829133641,False
+speeds,13,7,0.09268595829133641,False
+bore,6,3,0.09268595829133641,False
+tracking,13,7,0.09268595829133641,False
+incorporate,6,3,0.09268595829133641,False
+piping,6,3,0.09268595829133641,False
+embed,6,3,0.09268595829133641,False
+tiles,6,3,0.09268595829133641,False
+utilization,6,3,0.09268595829133641,False
+locate defects,6,3,0.09268595829133641,False
+mechanical electrical,6,3,0.09268595829133641,False
+prepare review,6,3,0.09268595829133641,False
+cardiovascular,6,3,0.09268595829133641,False
+hospitals,6,3,0.09268595829133641,False
+relations,13,7,0.09268595829133641,False
+cognitive,6,3,0.09268595829133641,False
+reference,27,15,0.09268595829133641,False
+sweep,6,3,0.09268595829133641,False
+drinks,6,3,0.09268595829133641,False
+detection,13,7,0.09268595829133641,False
+running,6,3,0.09268595829133641,False
+road,6,3,0.09268595829133641,False
+medical personnel,6,3,0.09268595829133641,False
+lacquer,6,3,0.09268595829133641,False
+priorities children,6,3,0.09268595829133641,False
+forecasts,6,3,0.09268595829133641,False
+monitors,6,3,0.09268595829133641,False
+software hardware,6,3,0.09268595829133641,True
+admission,6,3,0.09268595829133641,False
+felt,6,3,0.09268595829133641,False
+soiled,6,3,0.09268595829133641,False
+implementing,6,3,0.09268595829133641,False
+seats,6,3,0.09268595829133641,False
+meet professionals,6,3,0.09268595829133641,False
+procedures related,6,3,0.09268595829133641,False
+journal,6,3,0.09268595829133641,False
+customer needs,6,3,0.09268595829133641,False
+authorized,6,3,0.09268595829133641,False
+hand using,13,7,0.09268595829133641,False
+voice,6,3,0.09268595829133641,False
+answer inquiries,6,3,0.09268595829133641,False
+assemblies,27,15,0.09268595829133641,False
+plan,179,102,0.09129803301648831,False
+control,135,77,0.08901622940237441,False
+write,107,61,0.088067012435042,False
+types,46,26,0.08738090606164306,False
+prevent,46,26,0.08738090606164306,False
+proper,72,41,0.08585999322093674,False
+methods,138,79,0.08551746881272404,False
+security,98,56,0.08513875265595328,False
+site,58,33,0.0842470896454719,False
+saws,25,14,0.08311650727518582,False
+arrange,77,44,0.08311650727518582,False
+functioning,25,14,0.08311650727518582,False
+locations,44,25,0.08163612210475168,False
+monitor,198,114,0.08144286671715584,False
+accessories,18,10,0.07961387672398335,False
+stone,18,10,0.07961387672398335,False
+cover,18,10,0.07961387672398335,False
+evaluations,18,10,0.07961387672398335,False
+investigate,49,28,0.07779734579758646,False
+prepare reports,30,17,0.07668561694489551,False
+instructions,61,35,0.07668561694489551,False
+software,104,60,0.07615665634012547,True
+efficiency,42,24,0.07539446118127557,False
+conducting,11,6,0.07206667108860021,False
+baths,11,6,0.07206667108860021,False
+enter,23,13,0.07206667108860021,False
+inspect test,11,6,0.07206667108860021,False
+filters,11,6,0.07206667108860021,False
+adjustment,11,6,0.07206667108860021,False
+templates,23,13,0.07206667108860021,False
+private,11,6,0.07206667108860021,False
+demonstration,11,6,0.07206667108860021,False
+space,23,13,0.07206667108860021,False
+environment,11,6,0.07206667108860021,False
+water,112,65,0.07080324704182939,False
+equipment,727,425,0.06893187228322928,False
+plant,40,23,0.0685884067122764,False
+waste,40,23,0.0685884067122764,False
+ingredients,28,16,0.06715265628617129,False
+inspect,149,87,0.06636864997396286,False
+receive,45,26,0.0658747008406797,False
+resources,45,26,0.0658747008406797,False
+manuals,33,19,0.06369842141808402,False
+scale,16,9,0.06369842141808402,False
+setting,16,9,0.06369842141808402,False
+play,16,9,0.06369842141808402,False
+assist,106,62,0.06276427842628696,False
+change,38,22,0.061137600556410376,False
+applicable,21,12,0.059163266252693525,False
+order,90,53,0.05494563030848898,False
+databases,31,18,0.05436709398919959,False
+align,36,21,0.05294562964182248,False
+complaints,36,21,0.05294562964182248,False
+place,71,42,0.048536173678406236,False
+master,9,5,0.04389579412190514,False
+matter,9,5,0.04389579412190514,False
+visual aids,14,8,0.04389579412190514,False
+dates,9,5,0.04389579412190514,False
+recruit,14,8,0.04389579412190514,False
+workers engaged,9,5,0.04389579412190514,False
+entertainment,9,5,0.04389579412190514,False
+expenditures,9,5,0.04389579412190514,False
+visits,14,8,0.04389579412190514,False
+packages,19,11,0.04389579412190514,False
+design specifications,9,5,0.04389579412190514,False
+production processes,9,5,0.04389579412190514,False
+systems using,9,5,0.04389579412190514,False
+functions,19,11,0.04389579412190514,False
+collections,9,5,0.04389579412190514,False
+athletes,14,8,0.04389579412190514,False
+gates,9,5,0.04389579412190514,False
+ideas,14,8,0.04389579412190514,False
+sketches,24,14,0.04389579412190514,False
+conditioning,9,5,0.04389579412190514,False
+continuing education,9,5,0.04389579412190514,False
+final,14,8,0.04389579412190514,False
+controlled,9,5,0.04389579412190514,False
+continuing,9,5,0.04389579412190514,False
+specification,9,5,0.04389579412190514,False
+violence,4,2,0.04389579412190425,False
+order purchase,4,2,0.04389579412190425,False
+operating conditions,4,2,0.04389579412190425,False
+ensure safe,4,2,0.04389579412190425,False
+addressed,4,2,0.04389579412190425,False
+entering,4,2,0.04389579412190425,False
+additional information,4,2,0.04389579412190425,False
+weighing,4,2,0.04389579412190425,False
+promotional material,4,2,0.04389579412190425,False
+make change,4,2,0.04389579412190425,False
+using trowels,4,2,0.04389579412190425,False
+using various,4,2,0.04389579412190425,False
+housing,4,2,0.04389579412190425,False
+highways,4,2,0.04389579412190425,False
+issued,4,2,0.04389579412190425,False
+salvage,4,2,0.04389579412190425,False
+compositions,4,2,0.04389579412190425,False
+provide instructions,4,2,0.04389579412190425,False
+brackets,4,2,0.04389579412190425,False
+plans based,4,2,0.04389579412190425,False
+brush spray,4,2,0.04389579412190425,False
+devices using,4,2,0.04389579412190425,False
+blueprints specifications,4,2,0.04389579412190425,False
+bobs,4,2,0.04389579412190425,False
+information local,4,2,0.04389579412190425,False
+community agencies,4,2,0.04389579412190425,False
+completed workpieces,4,2,0.04389579412190425,False
+woodworking machines,4,2,0.04389579412190425,False
+power sources,4,2,0.04389579412190425,False
+seat,4,2,0.04389579412190425,False
+seed,4,2,0.04389579412190425,False
+section,4,2,0.04389579412190425,False
+service providers,4,2,0.04389579412190425,False
+sensitive,4,2,0.04389579412190425,False
+mitigation,4,2,0.04389579412190425,False
+intellectual,4,2,0.04389579412190425,False
+informational,4,2,0.04389579412190425,False
+social skills,4,2,0.04389579412190425,False
+slice,4,2,0.04389579412190425,False
+solar energy,4,2,0.04389579412190425,True
+direct participate,4,2,0.04389579412190425,False
+specified lengths,4,2,0.04389579412190425,False
+specified forms,4,2,0.04389579412190425,False
+credit terms,4,2,0.04389579412190425,False
+schedules determine,4,2,0.04389579412190425,False
+audit,4,2,0.04389579412190425,False
+new improved,4,2,0.04389579412190425,False
+compressed,4,2,0.04389579412190425,False
+rights,4,2,0.04389579412190425,False
+ride,4,2,0.04389579412190425,False
+respond emergency,4,2,0.04389579412190425,False
+leadership,4,2,0.04389579412190425,False
+carrying,4,2,0.04389579412190425,False
+catalogs,4,2,0.04389579412190425,False
+responding,4,2,0.04389579412190425,False
+names,4,2,0.04389579412190425,False
+substance abuse,4,2,0.04389579412190425,False
+hammer,4,2,0.04389579412190425,False
+attention,4,2,0.04389579412190425,False
+students adjustment,4,2,0.04389579412190425,False
+designated areas,4,2,0.04389579412190425,False
+designs using,4,2,0.04389579412190425,False
+design concepts,4,2,0.04389579412190425,False
+needed repairs,4,2,0.04389579412190425,False
+periodic,4,2,0.04389579412190425,False
+college,4,2,0.04389579412190425,False
+knobs,4,2,0.04389579412190425,False
+detect problems,4,2,0.04389579412190425,False
+mesh,4,2,0.04389579412190425,False
+metalworking,4,2,0.04389579412190425,False
+campaign,4,2,0.04389579412190425,False
+plumb bobs,4,2,0.04389579412190425,False
+implement evaluate,4,2,0.04389579412190425,False
+batch,4,2,0.04389579412190425,False
+beams,4,2,0.04389579412190425,False
+disconnect,4,2,0.04389579412190425,False
+equipment machines,4,2,0.04389579412190425,False
+clean sanitize,4,2,0.04389579412190425,False
+materials components,4,2,0.04389579412190425,False
+mass,4,2,0.04389579412190425,False
+work homework,4,2,0.04389579412190425,False
+magazines,4,2,0.04389579412190425,False
+machines according,4,2,0.04389579412190425,False
+clients obtain,4,2,0.04389579412190425,False
+accepted,4,2,0.04389579412190425,False
+notification,4,2,0.04389579412190425,False
+using plumb,4,2,0.04389579412190425,False
+radio television,4,2,0.04389579412190425,False
+reclamation,4,2,0.04389579412190425,False
+recipients,4,2,0.04389579412190425,False
+lots,4,2,0.04389579412190425,False
+cylinders,4,2,0.04389579412190425,False
+control devices,4,2,0.04389579412190425,False
+exchange information,4,2,0.04389579412190425,False
+transferring,4,2,0.04389579412190425,False
+related documentation,4,2,0.04389579412190425,False
+regulations laws,4,2,0.04389579412190425,False
+referrals,4,2,0.04389579412190425,False
+overall,4,2,0.04389579412190425,False
+cutting blades,4,2,0.04389579412190425,False
+tests determine,4,2,0.04389579412190425,False
+flush,4,2,0.04389579412190425,False
+explain company,4,2,0.04389579412190425,False
+conjunction,4,2,0.04389579412190425,False
+presented,4,2,0.04389579412190425,False
+previous,4,2,0.04389579412190425,False
+computer hardware,4,2,0.04389579412190425,False
+automation,4,2,0.04389579412190425,True
+patterns templates,4,2,0.04389579412190425,False
+grade class,4,2,0.04389579412190425,False
+cores,4,2,0.04389579412190425,False
+frame,4,2,0.04389579412190425,False
+driers,4,2,0.04389579412190425,False
+arrange delivery,4,2,0.04389579412190425,False
+assign grade,4,2,0.04389579412190425,False
+symptoms,4,2,0.04389579412190425,False
+path,4,2,0.04389579412190425,False
+resin,4,2,0.04389579412190425,False
+newspapers,4,2,0.04389579412190425,False
+laboratory analysis,4,2,0.04389579412190425,False
+reservoirs,4,2,0.04389579412190425,False
+procurement,4,2,0.04389579412190425,False
+ownership,4,2,0.04389579412190425,False
+engineering personnel,4,2,0.04389579412190425,False
+certify,4,2,0.04389579412190425,False
+remove old,4,2,0.04389579412190425,False
+repair rebuild,4,2,0.04389579412190425,False
+licensing,4,2,0.04389579412190425,False
+delivery,39,23,0.04389579412190425,False
+leaving,4,2,0.04389579412190425,False
+limit,4,2,0.04389579412190425,False
+research new,4,2,0.04389579412190425,False
+member,4,2,0.04389579412190425,False
+depending,4,2,0.04389579412190425,False
+forestry,4,2,0.04389579412190425,False
+technicians technologists,4,2,0.04389579412190425,False
+approaches,4,2,0.04389579412190425,False
+flows,4,2,0.04389579412190425,False
+flooring,4,2,0.04389579412190425,False
+parts needed,4,2,0.04389579412190425,False
+tour,4,2,0.04389579412190425,False
+transit,4,2,0.04389579412190425,False
+program,52,31,0.03762618110830829,False
+electrical,68,41,0.029507056669805465,False
+documentation,45,27,0.029507056669804577,False
+set operate,22,13,0.029507056669804577,False
+install,114,69,0.029507056669804577,False
+providing,22,13,0.029507056669804577,False
+lines,53,32,0.02554665545370849,False
+packaging,17,10,0.0255466554537076,False
+tables,35,21,0.0255466554537076,False
+troubleshoot,17,10,0.0255466554537076,False
+sites,74,45,0.021916887403128804,False
+surfaces,69,42,0.02036529671171028,False
+aspects,12,7,0.018577986137613856,False
+fabricate,25,15,0.018577986137613856,False
+prices,25,15,0.018577986137613856,False
+gather information,12,7,0.018577986137613856,False
+covering,12,7,0.018577986137613856,False
+standard,33,20,0.014908257248652745,False
+recreational,20,12,0.012643250617800916,False
+value,20,12,0.012643250617800916,False
+evaluate,211,131,0.006854522441555044,False
+adhesives,7,4,0.0030737996016494407,False
+optimize,7,4,0.0030737996016494407,False
+ensure safety,7,4,0.0030737996016494407,False
+adhesive,7,4,0.0030737996016494407,False
+activities guide,7,4,0.0030737996016494407,False
+materials used,7,4,0.0030737996016494407,False
+using specialized,7,4,0.0030737996016494407,False
+breaches,7,4,0.0030737996016494407,False
+break,7,4,0.0030737996016494407,False
+statistics,7,4,0.0030737996016494407,False
+strategic,7,4,0.0030737996016494407,False
+screening,7,4,0.0030737996016494407,False
+developed,7,4,0.0030737996016494407,False
+solicit,7,4,0.0030737996016494407,False
+security breaches,7,4,0.0030737996016494407,False
+projects communicate,7,4,0.0030737996016494407,False
+make minor,7,4,0.0030737996016494407,False
+establish clear,7,4,0.0030737996016494407,False
+escort,7,4,0.0030737996016494407,False
+wedges,7,4,0.0030737996016494407,False
+students learning,7,4,0.0030737996016494407,False
+communicate objectives,7,4,0.0030737996016494407,False
+prepare students,7,4,0.0030737996016494407,False
+guide students,7,4,0.0030737996016494407,False
+discuss individual,7,4,0.0030737996016494407,False
+assessing,7,4,0.0030737996016494407,False
+automobile,7,4,0.0030737996016494407,False
+dismantle,7,4,0.0030737996016494407,False
+rulers,7,4,0.0030737996016494407,False
+supervise class,7,4,0.0030737996016494407,False
+subordinates,7,4,0.0030737996016494407,False
+bench,7,4,0.0030737996016494407,False
+passenger,7,4,0.0030737996016494407,False
+parameters,7,4,0.0030737996016494407,False
+painting,7,4,0.0030737996016494407,False
+locks,7,4,0.0030737996016494407,False
+experiential activities,7,4,0.0030737996016494407,False
+cutting tools,7,4,0.0030737996016494407,False
+advise customers,7,4,0.0030737996016494407,False
+tools equipment,15,9,0.0030737996016494407,False
+abrasives,7,4,0.0030737996016494407,False
+employee,31,19,0.0030737996016485525,False
+document,50,31,-0.0008400997194870641,False
+appropriate,85,53,-0.001566579954853431,False
+collection,34,21,-0.002624221512988356,False
+report,53,33,-0.004306307695973288,False
+prepare,394,248,-0.0054969612076716245,False
+reporting,18,11,-0.0073975002656458955,False
+tickets,18,11,-0.0073975002656458955,False
+using computers,18,11,-0.0073975002656458955,False
+additional,18,11,-0.0073975002656458955,False
+storage,59,37,-0.010171427148371492,False
+users,29,18,-0.010171427148371492,False
+equipment using,29,18,-0.010171427148371492,False
+meet,100,63,-0.010692396162498063,False
+benefits,10,6,-0.014944705901029032,False
+applications,65,41,-0.014944705901029032,False
+replacement parts,10,6,-0.014944705901029032,False
+game,10,6,-0.014944705901029032,False
+pieces,21,13,-0.014944705901029032,False
+cultural,10,6,-0.014944705901029032,False
+answering,10,6,-0.014944705901029032,False
+maintain inventory,10,6,-0.014944705901029032,False
+age,10,6,-0.014944705901029032,False
+perform general,10,6,-0.014944705901029032,False
+pull,10,6,-0.014944705901029032,False
+source,10,6,-0.014944705901029032,False
+information technology,10,6,-0.014944705901029032,False
+oversee,32,20,-0.014944705901029032,False
+run,10,6,-0.014944705901029032,False
+operational,46,29,-0.017979609596182833,False
+components,99,63,-0.02064272701566594,False
+points,24,15,-0.02064272701566683,False
+update,24,15,-0.02064272701566683,False
+reduce,24,15,-0.02064272701566683,False
+secure,38,24,-0.022244008382640956,False
+details,38,24,-0.022244008382640956,False
+perform,228,146,-0.02364041286858276,False
+connect,27,17,-0.025097077365046516,False
+restore,13,8,-0.025097077365046516,False
+courses,27,17,-0.025097077365046516,False
+training,98,63,-0.030693062869167953,False
+lights,16,10,-0.03161175838624075,False
+implement,84,54,-0.03161175838624075,False
+machinery,53,34,-0.033293844569225683,False
+records,193,125,-0.035353577532236,False
+inquiries,19,12,-0.03614691355163124,False
+moving,19,12,-0.03614691355163124,False
+purposes,19,12,-0.03614691355163124,False
+drilling,19,12,-0.03614691355163124,False
+using computer,22,14,-0.03948581481714619,False
+power,100,65,-0.04146405482925175,False
+duties,77,50,-0.04204663567881983,False
+sheets,25,16,-0.04204663567882072,False
+loading,25,16,-0.04204663567882072,False
+clean,150,98,-0.04476984296375175,False
+material,110,72,-0.04785906948014329,False
+compliance,88,58,-0.05583090381766631,False
+verbal,5,3,-0.06146472153592164,False
+distance,5,3,-0.06146472153592164,False
+putty,5,3,-0.06146472153592164,False
+card,5,3,-0.06146472153592164,False
+reviews,8,5,-0.06146472153592164,False
+center,5,3,-0.06146472153592164,False
+destination,5,3,-0.06146472153592164,False
+rigs,5,3,-0.06146472153592164,False
+training sessions,8,5,-0.06146472153592164,False
+connecting,5,3,-0.06146472153592164,False
+returns,8,5,-0.06146472153592164,False
+distributors,5,3,-0.06146472153592164,False
+manufacturer,5,3,-0.06146472153592164,False
+monitor compliance,5,3,-0.06146472153592164,False
+hang,5,3,-0.06146472153592164,False
+additives,5,3,-0.06146472153592164,False
+compliance specifications,5,3,-0.06146472153592164,False
+connections,14,9,-0.06146472153592164,False
+match,8,5,-0.06146472153592164,False
+quality standards,8,5,-0.06146472153592164,False
+hall,8,5,-0.06146472153592164,False
+duty,5,3,-0.06146472153592164,False
+disks,5,3,-0.06146472153592164,False
+rebuild,5,3,-0.06146472153592164,False
+balancing,5,3,-0.06146472153592164,False
+degree,5,3,-0.06146472153592164,False
+normal,5,3,-0.06146472153592164,False
+fiberglass,5,3,-0.06146472153592164,False
+problems using,5,3,-0.06146472153592164,False
+participant,5,3,-0.06146472153592164,False
+products ensure,8,5,-0.06146472153592164,False
+platforms,5,3,-0.06146472153592164,False
+shoes,5,3,-0.06146472153592164,False
+liquids,5,3,-0.06146472153592164,False
+setup,5,3,-0.06146472153592164,False
+places,5,3,-0.06146472153592164,False
+improve efficiency,5,3,-0.06146472153592164,False
+security measures,5,3,-0.06146472153592164,False
+determine need,5,3,-0.06146472153592164,False
+coolant,5,3,-0.06146472153592164,False
+sequences,20,13,-0.06146472153592164,False
+buffing,5,3,-0.06146472153592164,False
+seek,8,5,-0.06146472153592164,False
+angles,8,5,-0.06146472153592164,False
+involved,8,5,-0.06146472153592164,False
+store retrieve,5,3,-0.06146472153592164,False
+systems equipment,5,3,-0.06146472153592164,False
+gravel,5,3,-0.06146472153592164,False
+tops,5,3,-0.06146472153592164,False
+stripping,5,3,-0.06146472153592164,False
+substance,5,3,-0.06146472153592164,False
+national international,5,3,-0.06146472153592164,False
+work sites,5,3,-0.06146472153592164,False
+wire,26,17,-0.06146472153592164,False
+periods,5,3,-0.06146472153592164,False
+blueprints drawings,5,3,-0.06146472153592164,False
+shaping,5,3,-0.06146472153592164,False
+ups,8,5,-0.06146472153592164,False
+behaviors,5,3,-0.06146472153592164,False
+ignition,5,3,-0.06146472153592164,False
+poultry,5,3,-0.06146472153592164,False
+polish,20,13,-0.06146472153592164,False
+drivers,5,3,-0.06146472153592164,False
+benefit,5,3,-0.06146472153592164,False
+central,5,3,-0.06146472153592164,False
+sign,5,3,-0.06146472153592164,False
+food supplies,5,3,-0.06146472153592164,False
+appeal,5,3,-0.06146472153592164,False
+corrective action,5,3,-0.06146472153592164,False
+using measuring,14,9,-0.06146472153592164,False
+smoke,5,3,-0.06146472153592164,False
+individuals groups,5,3,-0.06146472153592164,False
+splice,5,3,-0.06146472153592164,False
+perform minor,8,5,-0.06146472153592164,False
+infrared,5,3,-0.06146472153592164,False
+data collection,5,3,-0.06146472153592164,True
+programs ensure,5,3,-0.06146472153592164,False
+using electronic,5,3,-0.06146472153592164,False
+fabrics,8,5,-0.06146472153592164,False
+technologies,35,23,-0.06146472153592164,False
+education programs,8,5,-0.06146472153592164,False
+shapes,8,5,-0.06146472153592164,False
+achieve,14,9,-0.06146472153592164,False
+equipment maintenance,5,3,-0.06146472153592164,False
+students work,8,5,-0.06146472153592164,False
+grounds,5,3,-0.06146472153592164,False
+acetylene,5,3,-0.06146472153592164,False
+permit,5,3,-0.06146472153592164,False
+testing,83,55,-0.06146472153592164,False
+operate machines,8,5,-0.06146472153592164,False
+equipment components,5,3,-0.06146472153592164,False
+roll,5,3,-0.06146472153592164,False
+operations ensure,5,3,-0.06146472153592164,False
+perform clerical,5,3,-0.06146472153592164,False
+materials required,5,3,-0.06146472153592164,False
+storage areas,11,7,-0.06146472153592253,False
+holding,11,7,-0.06146472153592253,False
+finishes,11,7,-0.06146472153592253,False
+hoses,29,19,-0.06146472153592253,False
+specifications using,23,15,-0.06146472153592253,False
+facility,23,15,-0.06146472153592253,False
+teams,11,7,-0.06146472153592253,False
+mixing,11,7,-0.06146472153592253,False
+items,99,66,-0.06645226304696017,False
+areas,166,111,-0.06743488852242585,False
+air,66,44,-0.06889970002344015,False
+pressure,39,26,-0.07388724153447956,False
+visual,39,26,-0.07388724153447956,False
+computers,58,39,-0.07827183985230324,False
+effects,27,18,-0.07916429863532226,False
+schedule,49,33,-0.0812673488321014,False
+patterns,49,33,-0.0812673488321014,False
+dies,24,16,-0.0812673488321014,False
+minor,24,16,-0.0812673488321014,False
+read,71,48,-0.08208400873865784,False
+specifications,178,121,-0.08356506853658763,False
+chemicals,21,14,-0.0839375773879798,False
+electric,21,14,-0.0839375773879798,False
+provide information,21,14,-0.0839375773879798,False
+operate,153,104,-0.08393757738798069,False
+maintain repair,18,12,-0.08744020793918228,False
+hydroelectric,18,12,-0.08744020793918228,False
+requisition,18,12,-0.08744020793918228,False
+need,18,12,-0.08744020793918228,False
+using,834,571,-0.0886370961730285,False
+adjustments,34,23,-0.0896355985026176,False
+fasten,15,10,-0.09223638020267533,False
+switches,15,10,-0.09223638020267533,False
+automatic,15,10,-0.09223638020267533,True
+machines equipment,15,10,-0.09223638020267533,False
+investigation,15,10,-0.09223638020267533,False
+power tools,31,21,-0.09223638020267622,False
+charts,31,21,-0.09223638020267622,False
+supplies,122,84,-0.09739673076198585,False
+activities,252,174,-0.09832631484007992,False
+route,12,8,-0.09920504951876907,False
+levels,38,26,-0.09920504951876907,False
+promote,38,26,-0.09920504951876907,False
+suppliers,12,8,-0.09920504951876907,False
+corporate,12,8,-0.09920504951876907,False
+settings,25,17,-0.09920504951876907,False
+polishing,12,8,-0.09920504951876907,False
+patrons,38,26,-0.09920504951876907,False
+physician,12,8,-0.09920504951876907,False
+rules regulations,12,8,-0.09920504951876907,False
+parking,12,8,-0.09920504951876907,False
+audits,12,8,-0.09920504951876907,False
+units,48,33,-0.1014700561496209,False
+train,71,49,-0.10228671605617734,False
+numbers,22,15,-0.10402433595471816,False
+performance,134,93,-0.10494983347566045,False
+imaging,9,6,-0.1102548857053538,False
+brochures,9,6,-0.1102548857053538,False
+shelves,9,6,-0.1102548857053538,False
+control systems,9,6,-0.1102548857053538,False
+pour,9,6,-0.1102548857053538,False
+meals,9,6,-0.1102548857053538,False
+abilities,9,6,-0.1102548857053538,False
+teaching methods,9,6,-0.1102548857053538,False
+manual,9,6,-0.1102548857053538,False
+load unload,9,6,-0.1102548857053538,False
+increase,19,13,-0.1102548857053538,False
+developmental,9,6,-0.1102548857053538,False
+remedial,9,6,-0.1102548857053538,False
+inventory,49,34,-0.1102548857053538,False
+authorize,9,6,-0.1102548857053538,False
+photography,9,6,-0.1102548857053538,False
+individual,36,25,-0.11410845502134315,False
+tasks,36,25,-0.11410845502134315,False
+operation,80,56,-0.11553194280619739,False
+prevention,26,18,-0.11553194280619739,False
+animal,26,18,-0.11553194280619739,False
+record,124,87,-0.1159529068199916,False
+computer,111,78,-0.11787881081601359,False
+set,111,78,-0.11787881081601359,False
+protect,23,16,-0.1220893433523571,False
+audio visual,23,16,-0.1220893433523571,False
+level,23,16,-0.1220893433523571,False
+orders,78,55,-0.1228336679122135,False
+compute,30,21,-0.12398507851725604,False
+type,30,21,-0.12398507851725604,False
+maintain,376,267,-0.12567162270693188,False
+develop maintain,20,14,-0.1304575930228724,False
+games,20,14,-0.1304575930228724,False
+protocols,20,14,-0.1304575930228724,False
+interests,20,14,-0.1304575930228724,False
+cool,6,4,-0.1304575930228733,False
+loaded,6,4,-0.1304575930228733,False
+operate equipment,6,4,-0.1304575930228733,False
+bonding,6,4,-0.1304575930228733,False
+integrated,6,4,-0.1304575930228733,False
+waterproof,6,4,-0.1304575930228733,False
+subcontractors,6,4,-0.1304575930228733,False
+order issue,6,4,-0.1304575930228733,False
+remove damaged,6,4,-0.1304575930228733,False
+locate,55,39,-0.1304575930228733,False
+manuscripts,6,4,-0.1304575930228733,False
+materials classrooms,6,4,-0.1304575930228733,False
+students varying,6,4,-0.1304575930228733,False
+fitness,6,4,-0.1304575930228733,False
+suspected,6,4,-0.1304575930228733,False
+needles,13,9,-0.1304575930228733,False
+movements,6,4,-0.1304575930228733,False
+varying needs,6,4,-0.1304575930228733,False
+adjusting,13,9,-0.1304575930228733,False
+maintenance repair,13,9,-0.1304575930228733,False
+tours,6,4,-0.1304575930228733,False
+toxic,6,4,-0.1304575930228733,False
+maintain logs,6,4,-0.1304575930228733,False
+conformity,6,4,-0.1304575930228733,False
+configuration,6,4,-0.1304575930228733,False
+savings,6,4,-0.1304575930228733,False
+coats,6,4,-0.1304575930228733,False
+difficult,6,4,-0.1304575930228733,False
+measure weigh,6,4,-0.1304575930228733,False
+improved,6,4,-0.1304575930228733,False
+moisture,6,4,-0.1304575930228733,False
+set adjust,6,4,-0.1304575930228733,False
+sheet,6,4,-0.1304575930228733,False
+controls regulate,6,4,-0.1304575930228733,False
+interested,6,4,-0.1304575930228733,False
+artistic,6,4,-0.1304575930228733,False
+instrumentation,13,9,-0.1304575930228733,False
+measure mark,6,4,-0.1304575930228733,False
+questions,31,22,-0.13668814277350982,False
+size,24,17,-0.13842576267204976,False
+cut,96,69,-0.14071409319006278,False
+policies procedures,35,25,-0.14150742920945802,False
+rods,17,12,-0.14150742920945802,False
+rules,53,38,-0.14150742920945802,False
+wood,28,20,-0.14415643738103512,False
+supervise work,10,7,-0.14847609852555177,False
+training programs,10,7,-0.14847609852555177,False
+laboratories,10,7,-0.14847609852555177,False
+label,10,7,-0.14847609852555177,False
+claims,10,7,-0.14847609852555177,False
+recreational activities,10,7,-0.14847609852555177,False
+clamps,10,7,-0.14847609852555177,False
+quantity,10,7,-0.14847609852555177,False
+mix,32,23,-0.14847609852555177,False
+wrap,10,7,-0.14847609852555177,False
+production,124,90,-0.14947559885863448,False
+cutting,62,45,-0.15243649974164875,False
+samples,55,40,-0.15515020561324455,False
+presses,14,10,-0.1567749013402464,False
+dance,14,10,-0.1567749013402464,False
+spots,14,10,-0.1567749013402464,False
+inventories,14,10,-0.1567749013402464,False
+pattern,14,10,-0.1567749013402464,False
+accounts,29,21,-0.1567749013402473,False
+stock,48,35,-0.15862846998956925,False
+transport,33,24,-0.1594451298961257,False
+calculate,33,24,-0.1594451298961257,False
+accuracy,33,24,-0.1594451298961257,False
+minimize,18,13,-0.16154818009290484,False
+established,22,16,-0.16464895777115274,False
+solutions,53,39,-0.16682523719374842,False
+operations,92,68,-0.16843684108808965,False
+conformance,42,31,-0.1714656167502504,False
+students,308,229,-0.17166786166953596,False
+knowledge,74,55,-0.17479340684292488,False
+tools,248,185,-0.1752236068925801,False
+wooden,7,5,-0.17924775719230457,False
+bins,7,5,-0.17924775719230457,False
+encouraging,7,5,-0.17924775719230457,False
+face,7,5,-0.17924775719230457,False
+local,27,20,-0.17924775719230457,False
+missing,7,5,-0.17924775719230457,False
+equipment malfunctions,7,5,-0.17924775719230457,False
+wax,7,5,-0.17924775719230457,False
+hazardous waste,7,5,-0.17924775719230457,False
+foreign,7,5,-0.17924775719230457,False
+payroll,7,5,-0.17924775719230457,False
+dig,7,5,-0.17924775719230457,False
+spaces,7,5,-0.17924775719230457,False
+underground,7,5,-0.17924775719230457,False
+broadcasts,7,5,-0.17924775719230457,False
+charge,7,5,-0.17924775719230457,False
+arts,7,5,-0.17924775719230457,False
+limits,7,5,-0.17924775719230457,False
+learn,7,5,-0.17924775719230457,False
+positions,19,14,-0.17924775719230457,False
+position align,7,5,-0.17924775719230457,False
+choose,7,5,-0.17924775719230457,False
+stamp,7,5,-0.17924775719230457,False
+select appropriate,7,5,-0.17924775719230457,False
+hire,19,14,-0.17924775719230457,False
+asphalt,7,5,-0.17924775719230457,False
+output,7,5,-0.17924775719230457,False
+national,7,5,-0.17924775719230457,False
+design develop,7,5,-0.17924775719230457,False
+revisions,7,5,-0.17924775719230457,False
+casings,7,5,-0.17924775719230457,False
+trips visits,7,5,-0.17924775719230457,False
+trowels,7,5,-0.17924775719230457,False
+supervise,143,107,-0.179247757192305,False
+hand power,11,8,-0.17924775719230546,False
+customer,71,53,-0.17924775719230546,False
+create,71,53,-0.17924775719230546,False
+telephones,11,8,-0.17924775719230546,False
+plumbing,11,8,-0.17924775719230546,False
+measurement,11,8,-0.17924775719230546,False
+wires,11,8,-0.17924775719230546,False
+according,121,91,-0.18469736195986997,False
+schedules,52,39,-0.18551737020590142,False
+test,163,123,-0.187344967424925,False
+project,61,46,-0.189943046309053,False
+observe,82,62,-0.19122394823902056,False
+job,45,34,-0.19363649464440513,False
+store,45,34,-0.19363649464440513,False
+irons,16,12,-0.19866584304940638,False
+ensure conformance,16,12,-0.19866584304940638,False
+build,16,12,-0.19866584304940638,False
+revision,12,9,-0.20456556517659585,False
+fires,12,9,-0.20456556517659585,False
+component,12,9,-0.20456556517659585,False
+surveillance,12,9,-0.20456556517659585,False
+agents,12,9,-0.20456556517659585,False
+weights,12,9,-0.20456556517659585,False
+hoists,26,20,-0.2156154013631797,False
+color,26,20,-0.2156154013631797,False
+nail,8,6,-0.21561540136318058,False
+designed,8,6,-0.21561540136318058,False
+stored,8,6,-0.21561540136318058,False
+train supervise,8,6,-0.21561540136318058,False
+runs,8,6,-0.21561540136318058,False
+upgrades,8,6,-0.21561540136318058,False
+materials using,8,6,-0.21561540136318058,False
+agency,8,6,-0.21561540136318058,False
+conferences,62,48,-0.21561540136318058,False
+listen,8,6,-0.21561540136318058,False
+board,8,6,-0.21561540136318058,False
+end,8,6,-0.21561540136318058,False
+drill,35,27,-0.21561540136318058,False
+process,62,48,-0.21561540136318058,False
+held,8,6,-0.21561540136318058,False
+open close,8,6,-0.21561540136318058,False
+multiple,8,6,-0.21561540136318058,False
+repair,157,122,-0.21651915198953686,False
+damaged,31,24,-0.22006975171256116,False
+form,36,28,-0.22330774698633515,False
+workpieces,50,39,-0.22398365103369677,False
+retrieve,13,10,-0.22576777282719807,False
+causes,13,10,-0.22576777282719807,False
+integrate,13,10,-0.22576777282719807,False
+appearance,13,10,-0.22576777282719807,False
+regulate,32,25,-0.22851880619908815,False
+pumps,32,25,-0.22851880619908815,False
+companies,18,14,-0.2305410515798556,False
+risks,14,11,-0.24378627832987565,False
+portable,14,11,-0.24378627832987565,False
+policy,14,11,-0.24378627832987565,False
+count,14,11,-0.24378627832987565,False
+identify opportunities,4,3,-0.24378627832987654,False
+examine test,4,3,-0.24378627832987654,False
+generation,4,3,-0.24378627832987654,False
+driver,4,3,-0.24378627832987654,False
+circulation,4,3,-0.24378627832987654,False
+verify proper,4,3,-0.24378627832987654,False
+adapt teaching,4,3,-0.24378627832987654,False
+hand signals,4,3,-0.24378627832987654,False
+hiring,9,7,-0.24378627832987654,False
+holding fixtures,4,3,-0.24378627832987654,False
+financial records,4,3,-0.24378627832987654,False
+gauge,9,7,-0.24378627832987654,False
+assemblies using,4,3,-0.24378627832987654,False
+claim,4,3,-0.24378627832987654,False
+anchor,4,3,-0.24378627832987654,False
+timing,9,7,-0.24378627832987654,False
+monitor equipment,4,3,-0.24378627832987654,False
+safety procedures,9,7,-0.24378627832987654,False
+cure,4,3,-0.24378627832987654,False
+inform customers,4,3,-0.24378627832987654,False
+sizes,24,19,-0.24378627832987654,False
+methods instructional,4,3,-0.24378627832987654,False
+milling,4,3,-0.24378627832987654,False
+intervals,4,3,-0.24378627832987654,False
+select order,4,3,-0.24378627832987654,False
+sanitize,4,3,-0.24378627832987654,False
+determine materials,4,3,-0.24378627832987654,False
+determine nature,4,3,-0.24378627832987654,False
+stationary,4,3,-0.24378627832987654,False
+lubricating,4,3,-0.24378627832987654,False
+stores,4,3,-0.24378627832987654,False
+arranging,4,3,-0.24378627832987654,False
+production equipment,4,3,-0.24378627832987654,False
+heights,4,3,-0.24378627832987654,False
+synchronize,4,3,-0.24378627832987654,False
+monitor work,4,3,-0.24378627832987654,False
+review records,4,3,-0.24378627832987654,False
+returned,4,3,-0.24378627832987654,False
+handling,24,19,-0.24378627832987654,False
+purchase,34,27,-0.24378627832987654,False
+pump,4,3,-0.24378627832987654,False
+photonic,4,3,-0.24378627832987654,False
+verification,4,3,-0.24378627832987654,False
+physical fitness,4,3,-0.24378627832987654,False
+wheel,4,3,-0.24378627832987654,False
+using standard,4,3,-0.24378627832987654,False
+students individually,4,3,-0.24378627832987654,False
+padding,4,3,-0.24378627832987654,False
+review approve,4,3,-0.24378627832987654,False
+reuse,4,3,-0.24378627832987654,False
+trash,4,3,-0.24378627832987654,False
+failures,4,3,-0.24378627832987654,False
+etching,4,3,-0.24378627832987654,False
+equipment produce,4,3,-0.24378627832987654,False
+operations maintenance,4,3,-0.24378627832987654,False
+prototype,4,3,-0.24378627832987654,False
+equipment according,4,3,-0.24378627832987654,False
+material requirements,4,3,-0.24378627832987654,False
+provide feedback,4,3,-0.24378627832987654,False
+mounting,4,3,-0.24378627832987654,False
+supervise train,9,7,-0.24378627832987654,False
+supervise construction,4,3,-0.24378627832987654,False
+alarm,4,3,-0.24378627832987654,False
+glassware,4,3,-0.24378627832987654,False
+performers,9,7,-0.24378627832987654,False
+vision,4,3,-0.24378627832987654,False
+paste,4,3,-0.24378627832987654,False
+electrical equipment,4,3,-0.24378627832987654,False
+resolving,4,3,-0.24378627832987654,False
+boreholes,4,3,-0.24378627832987654,False
+length,4,3,-0.24378627832987654,False
+signal,19,15,-0.24378627832987654,False
+unauthorized,4,3,-0.24378627832987654,False
+weeds,4,3,-0.24378627832987654,False
+periodically,4,3,-0.24378627832987654,False
+signal crane,4,3,-0.24378627832987654,False
+reinforcing,4,3,-0.24378627832987654,False
+electrocardiogram,4,3,-0.24378627832987654,False
+cutting machines,4,3,-0.24378627832987654,False
+conventions,4,3,-0.24378627832987654,False
+parts components,4,3,-0.24378627832987654,False
+advances,4,3,-0.24378627832987654,False
+environmental issues,4,3,-0.24378627832987654,False
+focus,4,3,-0.24378627832987654,False
+plugs,4,3,-0.24378627832987654,False
+answer customers,4,3,-0.24378627832987654,False
+scalp,4,3,-0.24378627832987654,False
+newsletters,4,3,-0.24378627832987654,False
+administering,4,3,-0.24378627832987654,False
+administrative tasks,4,3,-0.24378627832987654,False
+concentration,4,3,-0.24378627832987654,False
+completing,4,3,-0.24378627832987654,False
+dial,4,3,-0.24378627832987654,False
+point,4,3,-0.24378627832987654,False
+require,4,3,-0.24378627832987654,False
+closed,4,3,-0.24378627832987654,False
+parts equipment,4,3,-0.24378627832987654,False
+allow,9,7,-0.24378627832987654,False
+productivity,4,3,-0.24378627832987654,False
+incoming mail,4,3,-0.24378627832987654,False
+educational materials,4,3,-0.24378627832987654,False
+applicable regulations,4,3,-0.24378627832987654,False
+bricks,4,3,-0.24378627832987654,False
+install equipment,4,3,-0.24378627832987654,False
+install new,4,3,-0.24378627832987654,False
+parts using,30,24,-0.251818450027141,False
+obtain,108,87,-0.25291876189314966,False
+temperature,25,20,-0.2533557293460271,False
+repair replace,25,20,-0.2533557293460271,False
+government,51,41,-0.2533557293460271,False
+rooms,20,16,-0.25562073597687895,False
+dimensions,36,29,-0.2572092986620165,False
+examine,89,72,-0.2575796004622122,False
+replace,64,52,-0.26283447330057097,False
+required,130,106,-0.2645613409048404,False
+base,10,8,-0.2662591341819347,False
+trays,10,8,-0.2662591341819347,False
+package,10,8,-0.2662591341819347,False
+pack,10,8,-0.2662591341819347,False
+raise,10,8,-0.2662591341819347,False
+institutions,10,8,-0.2662591341819347,False
+exchange,10,8,-0.2662591341819347,False
+heavy,10,8,-0.2662591341819347,False
+prospective,10,8,-0.2662591341819347,False
+credit,21,17,-0.2662591341819347,False
+requiring,10,8,-0.2662591341819347,False
+schematics,10,8,-0.2662591341819347,False
+detect,49,40,-0.2684788909202478,False
+products,217,178,-0.2698205726957523,False
+access,27,22,-0.2702195353980317,False
+bolts,16,13,-0.27277381520312893,False
+correspondence,16,13,-0.27277381520312893,False
+employment,16,13,-0.27277381520312893,False
+outlines,16,13,-0.27277381520312893,False
+policies,120,99,-0.27630947003543627,False
+completed,28,23,-0.27768783000555786,False
+measure,75,62,-0.27933121574928776,False
+needs interests,5,4,-0.28460827285013135,False
+contacts,5,4,-0.28460827285013135,False
+laser,5,4,-0.28460827285013135,False
+responsibilities,5,4,-0.28460827285013135,False
+markings,5,4,-0.28460827285013135,False
+hand held,5,4,-0.28460827285013135,False
+cast,5,4,-0.28460827285013135,False
+steps,5,4,-0.28460827285013135,False
+mentor,5,4,-0.28460827285013135,False
+calculations,5,4,-0.28460827285013135,False
+consultants,5,4,-0.28460827285013135,False
+organizing,5,4,-0.28460827285013135,False
+customer service,5,4,-0.28460827285013135,False
+travel,17,14,-0.28460827285013135,False
+plant equipment,5,4,-0.28460827285013135,False
+recover,5,4,-0.28460827285013135,False
+data processing,5,4,-0.28460827285013135,True
+read interpret,5,4,-0.28460827285013135,False
+measure cut,5,4,-0.28460827285013135,False
+processes,71,59,-0.28460827285013135,False
+tools soldering,5,4,-0.28460827285013135,False
+maintenance repairs,5,4,-0.28460827285013135,False
+notices,5,4,-0.28460827285013135,False
+frames using,5,4,-0.28460827285013135,False
+servers,5,4,-0.28460827285013135,False
+selecting,5,4,-0.28460827285013135,False
+pencils,5,4,-0.28460827285013135,False
+plan coordinate,5,4,-0.28460827285013135,False
+thickness,5,4,-0.28460827285013135,False
+using hammers,5,4,-0.28460827285013135,False
+skill,5,4,-0.28460827285013135,False
+completed work,5,4,-0.28460827285013135,False
+refrigerators,5,4,-0.28460827285013135,False
+coat,5,4,-0.28460827285013135,False
+remedial programs,5,4,-0.28460827285013135,False
+diagnose malfunctions,5,4,-0.28460827285013135,False
+exposed,5,4,-0.28460827285013135,False
+sew,5,4,-0.28460827285013135,False
+habits,5,4,-0.28460827285013135,False
+sharpen,5,4,-0.28460827285013135,False
+alert,5,4,-0.28460827285013135,False
+air water,5,4,-0.28460827285013135,False
+waste management,5,4,-0.28460827285013135,False
+promotions,5,4,-0.28460827285013135,False
+phones,5,4,-0.28460827285013135,False
+accommodations,5,4,-0.28460827285013135,False
+materials equipment,11,9,-0.28460827285013224,False
+scrapers,11,9,-0.28460827285013224,False
+database,11,9,-0.28460827285013224,False
+levers,11,9,-0.28460827285013224,False
+distribute,23,19,-0.28460827285013224,False
+characteristics,29,24,-0.28460827285013224,False
+invoices,11,9,-0.28460827285013224,False
+customers,138,115,-0.28604608761975925,False
+forms,48,40,-0.2886815982377673,False
+radio,24,20,-0.2925764424993078,False
+controls,50,42,-0.2963043126133229,False
+oil,38,32,-0.29987574498091973,False
+mark,38,32,-0.29987574498091973,False
+sports,12,10,-0.2998757449809206,False
+perform routine,12,10,-0.2998757449809206,False
+alignment,12,10,-0.2998757449809206,False
+implementation,19,16,-0.3044109001463111,False
+investigations,19,16,-0.3044109001463111,False
+findings,46,39,-0.3056616820479645,False
+parts,184,157,-0.3091690375927283,False
+roles,6,5,-0.3127791498168273,False
+open,20,17,-0.3127791498168273,False
+malfunctioning,6,5,-0.3127791498168273,False
+single,6,5,-0.3127791498168273,False
+relay,6,5,-0.3127791498168273,False
+tape,20,17,-0.3127791498168273,False
+strengths,6,5,-0.3127791498168273,False
+sets,6,5,-0.3127791498168273,False
+varying,6,5,-0.3127791498168273,False
+meats,6,5,-0.3127791498168273,False
+identified,6,5,-0.3127791498168273,False
+violations,13,11,-0.3127791498168273,False
+expertise,6,5,-0.3127791498168273,False
+supervisory,6,5,-0.3127791498168273,False
+scan,6,5,-0.3127791498168273,False
+rate,13,11,-0.3127791498168273,False
+acceptance,6,5,-0.3127791498168273,False
+meetings conferences,6,5,-0.3127791498168273,False
+electrical systems,6,5,-0.3127791498168273,False
+meet students,6,5,-0.3127791498168273,False
+format,6,5,-0.3127791498168273,False
+political,6,5,-0.3127791498168273,False
+train staff,6,5,-0.3127791498168273,False
+received,13,11,-0.3127791498168273,False
+regulate flow,6,5,-0.3127791498168273,False
+participation,6,5,-0.3127791498168273,False
+minor repairs,13,11,-0.3127791498168273,False
+trucks,27,23,-0.3127791498168273,False
+imperfections,6,5,-0.3127791498168273,False
+window,6,5,-0.3127791498168273,False
+collaborate,63,54,-0.3153799315168859,False
+circuit,14,12,-0.32382898600341203,False
+volunteers,14,12,-0.32382898600341203,False
+lengths,14,12,-0.32382898600341203,False
+line,14,12,-0.32382898600341203,False
+resolve problems,14,12,-0.32382898600341203,False
+display,22,19,-0.32716788726892787,False
+start,45,39,-0.32716788726892787,False
+trim,30,26,-0.3287794911632691,False
+hand,201,175,-0.32914612728103343,False
+bills,15,13,-0.3333984370195635,False
+unit,7,6,-0.3333984370195635,False
+heat,23,20,-0.3333984370195635,False
+research development,7,6,-0.3333984370195635,False
+executives,7,6,-0.3333984370195635,False
+civil,7,6,-0.3333984370195635,False
+areas using,7,6,-0.3333984370195635,False
+lists,15,13,-0.3333984370195635,False
+broken,23,20,-0.3333984370195635,False
+individual students,7,6,-0.3333984370195635,False
+alter,7,6,-0.3333984370195635,False
+test data,7,6,-0.3333984370195635,True
+forklifts,7,6,-0.3333984370195635,False
+devise,7,6,-0.3333984370195635,False
+finishing,7,6,-0.3333984370195635,False
+extra,7,6,-0.3333984370195635,False
+collected,7,6,-0.3333984370195635,False
+machine operations,7,6,-0.3333984370195635,False
+lost,7,6,-0.3333984370195635,False
+assisting,7,6,-0.3333984370195635,False
+turbines,7,6,-0.3333984370195635,False
+limitations,7,6,-0.3333984370195635,False
+pipes,23,20,-0.3333984370195635,False
+drawing,7,6,-0.3333984370195635,False
+mold,7,6,-0.3333984370195635,False
+prepare materials,7,6,-0.3333984370195635,False
+directly,7,6,-0.3333984370195635,False
+dressing,7,6,-0.3333984370195635,False
+audio,31,27,-0.3333984370195644,False
+topics,40,35,-0.3368767013958882,False
+times,24,21,-0.3390964581342013,False
+unload,16,14,-0.3417666866900797,False
+verify,84,74,-0.3417666866900797,False
+provide assistance,16,14,-0.3417666866900797,False
+selection,16,14,-0.3417666866900797,False
+manufacturing,25,22,-0.34432750755175423,False
+spray,25,22,-0.34432750755175423,False
+handle,8,7,-0.3491467939877033,False
+subject,8,7,-0.3491467939877033,False
+defective,35,31,-0.3491467939877033,False
+shears,8,7,-0.3491467939877033,False
+assembly,17,15,-0.3491467939877033,False
+investment,8,7,-0.3491467939877033,False
+read work,8,7,-0.3491467939877033,False
+livestock,8,7,-0.3491467939877033,False
+standard operating,8,7,-0.3491467939877033,False
+specifications determine,8,7,-0.3491467939877033,False
+testing equipment,8,7,-0.3491467939877033,False
+worn,18,16,-0.35570419453386215,False
+work orders,28,25,-0.35773053767909424,False
+approve,9,8,-0.36156931398625947,False
+designers,9,8,-0.36156931398625947,False
+establishment,9,8,-0.36156931398625947,False
+press,19,17,-0.36156931398625947,False
+subassemblies,9,8,-0.36156931398625947,False
+balanced,9,8,-0.36156931398625947,False
+improvements,9,8,-0.36156931398625947,False
+quality control,9,8,-0.36156931398625947,False
+equipment used,9,8,-0.36156931398625947,False
+chisels,9,8,-0.36156931398625947,False
+hand tools,129,116,-0.3615693139862599,False
+making,29,26,-0.36156931398626035,False
+administer,60,54,-0.36338915070324607,False
+routine,20,18,-0.36684637108710305,False
+wiring,20,18,-0.36684637108710305,False
+charges,20,18,-0.36684637108710305,False
+prior,21,19,-0.3716196498397615,False
+clear,21,19,-0.3716196498397615,False
+clean maintain,10,9,-0.3716196498397615,False
+elements,10,9,-0.3716196498397615,False
+performances,10,9,-0.3716196498397615,False
+according specifications,22,20,-0.37595805143835914,False
+molds,22,20,-0.37595805143835914,False
+turn valves,11,10,-0.379918452654457,False
+performing,23,21,-0.379918452654457,False
+ensure proper,23,21,-0.379918452654457,False
+hydraulic,11,10,-0.379918452654457,False
+pertaining,11,10,-0.379918452654457,False
+scheduling,11,10,-0.379918452654457,False
+operating procedures,11,10,-0.379918452654457,False
+answer,36,33,-0.382372441616023,False
+brushes,24,22,-0.3835482207050349,False
+work,296,273,-0.3863257972294569,False
+drive,25,23,-0.38688712197054986,False
+generators,12,11,-0.38688712197054986,False
+lighting,12,11,-0.38688712197054986,False
+messages,12,11,-0.38688712197054986,False
+using hand,109,101,-0.3914222771359408,False
+wrenches,13,12,-0.3928218574903637,False
+grind,13,12,-0.3928218574903637,False
+solvents,13,12,-0.3928218574903637,False
+participants,13,12,-0.3928218574903637,False
+precision,13,12,-0.3928218574903637,False
+productions,13,12,-0.3928218574903637,False
+optical,13,12,-0.3928218574903637,False
+grinders,14,13,-0.3979369581571346,False
+logs,30,28,-0.4002384551454137,False
+post,15,14,-0.4023913085065143,False
+operators,15,14,-0.4023913085065143,False
+containers,31,29,-0.40239130850651517,False
+position,63,59,-0.40239130850651517,False
+research,181,170,-0.4045866990699505,False
+produce,33,31,-0.40630520782765167,False
+remove,110,104,-0.41135997848927586,False
+machine,92,87,-0.41166715096903683,False
+conformance specifications,18,17,-0.4128626083738105,False
+correct,39,37,-0.4156365352565361,False
+speed,20,19,-0.4181396654746541,False
+cleaning,42,40,-0.41930178065483137,False
+maintain records,21,20,-0.42040981400919275,False
+laboratory,66,63,-0.421120293612792,False
+tanks,24,23,-0.42610783512383055,False
+library,24,23,-0.42610783512383055,False
+valves,33,32,-0.43707686649440447,False
+processing,70,68,-0.43835645720003047,False
+select,95,94,-0.4564585297767909,False
+languages,5,5,-0.46692982964408536,False
+interpretation,5,5,-0.46692982964408536,False
+giving,5,5,-0.46692982964408536,False
+ice,5,5,-0.46692982964408536,False
+cycle,5,5,-0.46692982964408536,False
+products verify,5,5,-0.46692982964408536,False
+sanding,5,5,-0.46692982964408536,False
+table,5,5,-0.46692982964408536,False
+suspicious,5,5,-0.46692982964408536,False
+hire train,5,5,-0.46692982964408536,False
+mailing,5,5,-0.46692982964408536,False
+logging,5,5,-0.46692982964408536,False
+incoming,14,14,-0.46692982964408536,False
+unusual,5,5,-0.46692982964408536,False
+gravity,5,5,-0.46692982964408536,False
+quantities,14,14,-0.46692982964408536,False
+blowers,5,5,-0.46692982964408536,False
+coverage,5,5,-0.46692982964408536,False
+page,5,5,-0.46692982964408536,False
+decide,5,5,-0.46692982964408536,False
+enter data,5,5,-0.46692982964408536,True
+reduction,5,5,-0.46692982964408536,False
+catch,5,5,-0.46692982964408536,False
+yards,5,5,-0.46692982964408536,False
+performing activities,5,5,-0.46692982964408536,False
+materials needed,5,5,-0.46692982964408536,False
+phone,5,5,-0.46692982964408536,False
+company policies,5,5,-0.46692982964408536,False
+repair work,5,5,-0.46692982964408536,False
+shut,5,5,-0.46692982964408536,False
+production schedules,5,5,-0.46692982964408536,False
+procedural,5,5,-0.46692982964408536,False
+rotate,5,5,-0.46692982964408536,False
+formations,4,4,-0.46692982964408625,False
+decorate,7,7,-0.46692982964408625,False
+tape measures,4,4,-0.46692982964408625,False
+programs students,4,4,-0.46692982964408625,False
+chip,4,4,-0.46692982964408625,False
+pliers,4,4,-0.46692982964408625,False
+soften,4,4,-0.46692982964408625,False
+scissors,8,8,-0.46692982964408625,False
+burners,4,4,-0.46692982964408625,False
+scales,11,11,-0.46692982964408625,False
+panels,15,15,-0.46692982964408625,False
+implement remedial,4,4,-0.46692982964408625,False
+paperwork,9,9,-0.46692982964408625,False
+install adjust,4,4,-0.46692982964408625,False
+reference materials,6,6,-0.46692982964408625,False
+expansion,4,4,-0.46692982964408625,False
+excess,12,12,-0.46692982964408625,False
+cutters,13,13,-0.46692982964408625,False
+crane,8,8,-0.46692982964408625,False
+artificial,6,6,-0.46692982964408625,False
+secondary,4,4,-0.46692982964408625,False
+truck,9,9,-0.46692982964408625,False
+conveyor,7,7,-0.46692982964408625,False
+requiring extra,4,4,-0.46692982964408625,False
+correct errors,4,4,-0.46692982964408625,False
+directories,4,4,-0.46692982964408625,False
+register,7,7,-0.46692982964408625,False
+equipment operation,6,6,-0.46692982964408625,False
+accordance,19,19,-0.46692982964408625,False
+grout,6,6,-0.46692982964408625,False
+voltage,6,6,-0.46692982964408625,False
+movement,10,10,-0.46692982964408625,False
+proper functioning,8,8,-0.46692982964408625,False
+project personnel,4,4,-0.46692982964408625,False
+laboratory field,6,6,-0.46692982964408625,False
+weigh measure,6,6,-0.46692982964408625,False
+drawers,4,4,-0.46692982964408625,False
+students requiring,4,4,-0.46692982964408625,False
+greet,9,9,-0.46692982964408625,False
+provide support,4,4,-0.46692982964408625,False
+public health,4,4,-0.46692982964408625,False
+grazing,4,4,-0.46692982964408625,False
+washing,6,6,-0.46692982964408625,False
+nails,12,12,-0.46692982964408625,False
+materials meet,4,4,-0.46692982964408625,False
+woodworking,4,4,-0.46692982964408625,False
+documenting,4,4,-0.46692982964408625,False
+conferences workshops,4,4,-0.46692982964408625,False
+technical support,7,7,-0.46692982964408625,False
+programming,18,18,-0.46692982964408625,False
+eligibility,7,7,-0.46692982964408625,False
+copy,11,11,-0.46692982964408625,False
+figures,4,4,-0.46692982964408625,False
+maintenance work,4,4,-0.46692982964408625,False
+mix ingredients,4,4,-0.46692982964408625,False
+reassemble,8,8,-0.46692982964408625,False
+micrometers,11,11,-0.46692982964408625,False
+using wire,4,4,-0.46692982964408625,False
+capabilities,10,10,-0.46692982964408625,False
+cement,13,13,-0.46692982964408625,False
+supporting,4,4,-0.46692982964408625,False
+leaders,4,4,-0.46692982964408625,False
+stretch,4,4,-0.46692982964408625,False
+street,4,4,-0.46692982964408625,False
+stop,13,13,-0.46692982964408625,False
+audition,4,4,-0.46692982964408625,False
+configure,7,7,-0.46692982964408625,False
+outgoing,4,4,-0.46692982964408625,False
+tolerances,6,6,-0.46692982964408625,False
+answer questions,12,12,-0.46692982964408625,False
+cut trim,4,4,-0.46692982964408625,False
+customers questions,4,4,-0.46692982964408625,False
+product specifications,6,6,-0.46692982964408625,False
+fiber,4,4,-0.46692982964408625,False
+liaisons,4,4,-0.46692982964408625,False
+prepare implement,4,4,-0.46692982964408625,False
+staffing,10,10,-0.46692982964408625,False
+stamps,4,4,-0.46692982964408625,False
+hotel,7,7,-0.46692982964408625,False
+spread,11,11,-0.46692982964408625,False
+logic,4,4,-0.46692982964408625,False
+replace worn,6,6,-0.46692982964408625,False
+rental,7,7,-0.46692982964408625,False
+chains,6,6,-0.46692982964408625,False
+replace defective,9,9,-0.46692982964408625,False
+styles,8,8,-0.46692982964408625,False
+summarizing,4,4,-0.46692982964408625,False
+desired,19,19,-0.46692982964408625,False
+lab,4,4,-0.46692982964408625,False
+deterioration,4,4,-0.46692982964408625,False
+remote,12,12,-0.46692982964408625,False
+testing devices,4,4,-0.46692982964408625,False
+test equipment,18,18,-0.46692982964408625,False
+temperature pressure,4,4,-0.46692982964408625,False
+shipments,6,6,-0.46692982964408625,False
+shift,4,4,-0.46692982964408625,False
+flat,4,4,-0.46692982964408625,False
+design implement,10,10,-0.46692982964408625,False
+current,57,57,-0.46692982964408625,False
+crops,4,4,-0.46692982964408625,False
+items using,4,4,-0.46692982964408625,False
+colors,13,13,-0.46692982964408625,False
+assembling,4,4,-0.46692982964408625,False
+metals,6,6,-0.46692982964408625,False
+physical security,4,4,-0.46692982964408625,False
+new existing,4,4,-0.46692982964408625,False
+adjustments necessary,4,4,-0.46692982964408625,False
+adjust equipment,8,8,-0.46692982964408625,False
+clean lubricate,9,9,-0.46692982964408625,False
+clean oil,4,4,-0.46692982964408625,False
+availability,15,15,-0.46692982964408625,False
+components using,9,9,-0.46692982964408625,False
+estimates,15,15,-0.46692982964408625,False
+measuring devices,7,7,-0.46692982964408625,False
+ovens,7,7,-0.46692982964408625,False
+transactions,16,16,-0.46692982964408625,False
+customers determine,4,4,-0.46692982964408625,False
+printed,6,6,-0.46692982964408625,False
+opening,4,4,-0.46692982964408625,False
+work schedules,7,7,-0.46692982964408625,False
+provide customers,6,6,-0.46692982964408625,False
+manually,17,17,-0.46692982964408625,False
+community,63,64,-0.48243401618005155,False
+repairs,54,55,-0.48494833514676383,False
+media,44,45,-0.4889087363628617,False
+malfunctions,37,38,-0.4929053160473469,False
+materials,370,383,-0.5013703196243777,False
+paper,26,27,-0.5032974738149614,False
+turn,25,26,-0.5046701576269337,False
+smooth,24,25,-0.5061505427973669,False
+weigh,21,22,-0.5113815922149199,False
+lubricate,21,22,-0.5113815922149199,False
+assign,41,43,-0.5134498452789797,False
+film,18,19,-0.5182231240316373,False
+payments,17,18,-0.520997050914362,False
+glue,16,17,-0.5240882434840346,False
+supervisors,33,35,-0.5240882434840346,False
+industry,33,35,-0.5240882434840346,False
+blades,15,16,-0.5275544514605208,False
+digital,14,15,-0.5314683507816573,True
+designated,14,15,-0.5314683507816573,False
+specified,73,78,-0.5323125889069376,False
+automated,13,14,-0.535922701131037,True
+cash,26,28,-0.5383887936262308,False
+product,79,85,-0.5392504912237124,False
+employees,37,40,-0.5429157366220085,False
+receipts,11,12,-0.5469725373176226,False
+small,11,12,-0.5469725373176226,False
+events,58,63,-0.548275469098038,False
+holes,33,36,-0.5514872176721495,False
+rolls,10,11,-0.5539412066337155,False
+adjust controls,10,11,-0.5539412066337155,False
+advise,75,82,-0.5550370971543535,False
+trees,20,22,-0.5579016078498125,False
+supply,20,22,-0.5579016078498125,False
+fabrication,9,10,-0.562240009448411,False
+adjust,96,106,-0.5650476856026097,False
+electronic,47,52,-0.5660207322883171,False
+machines,180,199,-0.5667501649262974,False
+serve,46,51,-0.5680259465154549,False
+buttons,8,9,-0.572290345301913,False
+exposure,8,9,-0.572290345301913,False
+using hoists,8,9,-0.572290345301913,False
+meter,8,9,-0.572290345301913,False
+materials products,17,19,-0.572290345301913,False
+images,16,18,-0.5781554647543103,False
+demonstrate,16,18,-0.5781554647543103,False
+literature,32,36,-0.5813401808218313,False
+proper operation,7,8,-0.5847128653004692,False
+sell,15,17,-0.5847128653004692,False
+deposits,7,8,-0.5847128653004692,False
+bodies,7,8,-0.5847128653004692,False
+criteria,7,8,-0.5847128653004692,False
+deadlines,7,8,-0.5847128653004692,False
+records reports,7,8,-0.5847128653004692,False
+related equipment,7,8,-0.5847128653004692,False
+conduct research,31,35,-0.5847128653004701,False
+frames,22,25,-0.5895321517364183,False
+plates,14,16,-0.5920929725980919,False
+load,36,41,-0.5936815352832294,False
+radiation,20,23,-0.6004612222686081,False
+dimensional,6,7,-0.600461222268609,False
+corrections,6,7,-0.600461222268609,False
+background,6,7,-0.600461222268609,False
+concerns,6,7,-0.600461222268609,False
+solder,6,7,-0.600461222268609,False
+instructional,13,15,-0.600461222268609,False
+weight,13,15,-0.600461222268609,False
+validate,6,7,-0.600461222268609,False
+work performed,6,7,-0.600461222268609,False
+occur,6,7,-0.600461222268609,False
+trimming,6,7,-0.600461222268609,False
+project plans,6,7,-0.600461222268609,False
+attach,26,30,-0.6050801681249034,False
+notify,19,22,-0.6066917720192446,False
+mechanisms,19,22,-0.6066917720192446,False
+raw,12,14,-0.6100306732847596,False
+organizations,42,49,-0.6177527193786698,False
+evaluate performance,5,6,-0.6210805094713443,False
+activities ensure,5,6,-0.6210805094713443,False
+campaigns,5,6,-0.6210805094713443,False
+setups,5,6,-0.6210805094713443,False
+define,5,6,-0.6210805094713443,False
+marks,5,6,-0.6210805094713443,False
+using wrenches,5,6,-0.6210805094713443,False
+extra help,5,6,-0.6210805094713443,False
+immerse,5,6,-0.6210805094713443,False
+adding,5,6,-0.6210805094713443,False
+audio video,5,6,-0.6210805094713443,False
+losses,5,6,-0.6210805094713443,False
+screens,5,6,-0.6210805094713443,False
+removing,5,6,-0.6210805094713443,False
+processing equipment,5,6,-0.6210805094713443,False
+defects,29,34,-0.6210805094713452,False
+rollers,11,13,-0.6210805094713452,False
+children,40,47,-0.624558773847669,False
+sort,22,26,-0.6272724797192657,False
+departments,22,26,-0.6272724797192657,False
+verify conformance,10,12,-0.6339839143072519,False
+depths,10,12,-0.6339839143072519,False
+activate,10,12,-0.6339839143072519,False
+sand,15,18,-0.6387800865707449,False
+knives,15,18,-0.6387800865707449,False
+objects,20,24,-0.6412832167888638,False
+original,9,11,-0.6492513864380403,False
+helping,4,5,-0.6492513864380403,False
+distributing,4,5,-0.6492513864380403,False
+bearings,4,5,-0.6492513864380403,False
+punches,4,5,-0.6492513864380403,False
+rent,4,5,-0.6492513864380403,False
+rinse,4,5,-0.6492513864380403,False
+yarn,4,5,-0.6492513864380403,False
+orderly,4,5,-0.6492513864380403,False
+actors,4,5,-0.6492513864380403,False
+workpiece,4,5,-0.6492513864380403,False
+fold,4,5,-0.6492513864380403,False
+instructional materials,4,5,-0.6492513864380403,False
+brick,4,5,-0.6492513864380403,False
+cycles,4,5,-0.6492513864380403,False
+distances,4,5,-0.6492513864380403,False
+convert,4,5,-0.6492513864380403,False
+turbine,4,5,-0.6492513864380403,False
+appliances,14,17,-0.6492513864380403,False
+block,4,5,-0.6492513864380403,False
+technical assistance,4,5,-0.6492513864380403,False
+changing,9,11,-0.6492513864380403,False
+loans,4,5,-0.6492513864380403,False
+libraries,4,5,-0.6492513864380403,False
+surfaces using,9,11,-0.6492513864380403,False
+clamp,4,5,-0.6492513864380403,False
+illustrations,4,5,-0.6492513864380403,False
+daily,18,22,-0.6579850664067957,False
+proposals,36,44,-0.6626744067701811,False
+shipping,22,27,-0.6636401238901408,False
+balance,8,10,-0.6676005251062378,False
+entry,8,10,-0.6676005251062378,False
+separate,8,10,-0.6676005251062378,False
+transfer,21,26,-0.6717242422900993,False
+thread,12,15,-0.6745691944223315,False
+brush,12,15,-0.6745691944223315,False
+machines using,11,14,-0.690073380958296,False
+labels,7,9,-0.690073380958296,False
+errors,11,14,-0.690073380958296,False
+mount,11,14,-0.690073380958296,False
+using precision,7,9,-0.690073380958296,False
+video,18,23,-0.7005446808255913,False
+merchandise,33,42,-0.7017694207214875,False
+forest,14,18,-0.703318607708316,False
+light,14,18,-0.703318607708316,False
+paint,14,18,-0.703318607708316,False
+contents,6,8,-0.7182442579249919,False
+acid,6,8,-0.7182442579249919,False
+push,6,8,-0.7182442579249919,False
+verify accuracy,6,8,-0.7182442579249919,False
+controllers,6,8,-0.7182442579249919,False
+mortar,6,8,-0.7182442579249919,False
+produced,6,8,-0.7182442579249919,False
+retail,6,8,-0.7182442579249919,False
+tension,6,8,-0.7182442579249919,False
+internal,13,17,-0.7182442579249919,False
+gas,23,30,-0.7228632037812872,False
+involving,9,12,-0.7292940941115766,False
+clerical,9,12,-0.7292940941115766,False
+field,68,89,-0.7326329953770916,False
+deliver,35,46,-0.7335584928980348,False
+flow,34,45,-0.7402231646437674,False
+remove excess,5,7,-0.754611902095867,False
+governmental,5,7,-0.754611902095867,False
+liquid,5,7,-0.754611902095867,False
+scrape,5,7,-0.754611902095867,False
+problem,5,7,-0.754611902095867,False
+finish,17,23,-0.754611902095867,False
+work activities,5,7,-0.754611902095867,False
+graphics,5,7,-0.754611902095867,False
+cloths,5,7,-0.754611902095867,False
+log,8,11,-0.754611902095867,False
+dust,5,7,-0.754611902095867,False
+execute,5,7,-0.754611902095867,False
+major,5,7,-0.754611902095867,False
+receiving,5,7,-0.754611902095867,False
+detect malfunctions,5,7,-0.754611902095867,False
+ends,8,11,-0.754611902095867,False
+boards,13,18,-0.7723114791952677,False
+return,10,14,-0.7770847579479252,False
+facilitate,34,47,-0.782782779062563,False
+start machines,7,10,-0.7853835607626207,False
+gauges,31,43,-0.7853835607626216,False
+abreast,28,39,-0.7885134537715492,False
+address,33,46,-0.7907169067379831,False
+participate,67,93,-0.7907169067379831,False
+meters,22,31,-0.7971715165146636,False
+hands,4,6,-0.8034020662652992,False
+enforcement agencies,4,6,-0.8034020662652992,False
+spindles,4,6,-0.8034020662652992,False
+chain,9,13,-0.8034020662652992,False
+recommendation,4,6,-0.8034020662652992,False
+record production,4,6,-0.8034020662652992,False
+quote,4,6,-0.8034020662652992,False
+lubricants,4,6,-0.8034020662652992,False
+entire,4,6,-0.8034020662652992,False
+adjust repair,4,6,-0.8034020662652992,False
+sprayers,4,6,-0.8034020662652992,False
+standards regulations,4,6,-0.8034020662652992,False
+create maintain,4,6,-0.8034020662652992,False
+furniture,9,13,-0.8034020662652992,False
+pages,4,6,-0.8034020662652992,False
+faulty,4,6,-0.8034020662652992,False
+screen,4,6,-0.8034020662652992,False
+postage,4,6,-0.8034020662652992,False
+pneumatic,4,6,-0.8034020662652992,False
+slips,4,6,-0.8034020662652992,False
+indicate,4,6,-0.8034020662652992,False
+editing,4,6,-0.8034020662652992,False
+demonstrate use,4,6,-0.8034020662652992,False
+reserve,4,6,-0.8034020662652992,False
+finished products,9,13,-0.8034020662652992,False
+pressures,4,6,-0.8034020662652992,False
+filled,4,6,-0.8034020662652992,False
+manually using,9,13,-0.8034020662652992,False
+manufacturing processes,4,6,-0.8034020662652992,False
+given,4,6,-0.8034020662652992,False
+surface,23,33,-0.8152365239123025,False
+developments,25,36,-0.8197512042668293,False
+cooling,6,9,-0.8236047735828187,False
+copies,6,9,-0.8236047735828187,False
+print,6,9,-0.8236047735828187,False
+remote sensing,6,9,-0.8236047735828187,False
+air hoses,6,9,-0.8236047735828187,False
+defective parts,6,9,-0.8236047735828187,False
+send,6,9,-0.8236047735828187,False
+trace,6,9,-0.8236047735828187,False
+serving,24,35,-0.8315729432319952,False
+farm,8,12,-0.8346546097694034,False
+displays,17,25,-0.8346546097694034,False
+letters,12,18,-0.8464194513489902,False
+amounts,20,30,-0.8563945964058091,False
+classroom,22,33,-0.8577961383310981,False
+instruction,28,42,-0.8608341153511754,False
+identification,21,32,-0.87239493775225,False
+parcels,5,8,-0.87239493775225,False
+mounted,5,8,-0.87239493775225,False
+visual equipment,5,8,-0.87239493775225,False
+railroad,5,8,-0.87239493775225,False
+springs,5,8,-0.87239493775225,False
+bags,5,8,-0.87239493775225,False
+batteries,5,8,-0.87239493775225,True
+heads,7,11,-0.87239493775225,False
+dials,5,8,-0.87239493775225,False
+alarms,5,8,-0.87239493775225,False
+repaired,9,14,-0.87239493775225,False
+conform,7,11,-0.87239493775225,False
+bank,5,8,-0.87239493775225,False
+lower,9,14,-0.87239493775225,False
+attachments,5,8,-0.87239493775225,False
+neurological,5,8,-0.87239493775225,False
+tend,11,17,-0.8723949377522509,False
+class,29,44,-0.8723949377522509,False
+event,10,16,-0.9022479009019317,False
+disassemble,10,16,-0.9022479009019317,False
+usage,8,13,-0.908762581923126,False
+papers,22,35,-0.9149545521710465,False
+particular,22,35,-0.9149545521710465,False
+customer requirements,6,10,-0.9189149533871435,False
+artwork,6,10,-0.9189149533871435,False
+computer software,6,10,-0.9189149533871435,True
+child,6,10,-0.9189149533871435,False
+loose,6,10,-0.9189149533871435,False
+image,6,10,-0.9189149533871435,False
+checks,19,31,-0.9369334588898219,False
+depth,4,7,-0.9369334588898219,False
+leads,4,7,-0.9369334588898219,False
+determine types,4,7,-0.9369334588898219,False
+orders determine,4,7,-0.9369334588898219,False
+markers,4,7,-0.9369334588898219,False
+rakes,4,7,-0.9369334588898219,False
+warehouses,4,7,-0.9369334588898219,False
+manufacturers,4,7,-0.9369334588898219,False
+map,4,7,-0.9369334588898219,False
+wells,9,15,-0.9369334588898219,False
+printing,4,7,-0.9369334588898219,False
+roads,4,7,-0.9369334588898219,False
+terminals,4,7,-0.9369334588898219,False
+house,4,7,-0.9369334588898219,False
+dump,4,7,-0.9369334588898219,False
+debris,4,7,-0.9369334588898219,False
+tree,7,12,-0.9524376454257864,False
+calipers,7,12,-0.9524376454257864,False
+saw,7,12,-0.9524376454257864,False
+gears,7,12,-0.9524376454257864,False
+web site,10,17,-0.9594063147418801,False
+web,30,50,-0.9647682578832653,False
+matters,19,32,-0.9677051175565747,False
+finished,26,44,-0.9777554534100767,False
+clay,5,9,-0.9777554534100767,False
+plastic,14,24,-0.9777554534100767,False
+academic,41,69,-0.9777554534100776,False
+compile,46,78,-0.9862300804010493,False
+issues,75,127,-0.9882267532773725,False
+animals,28,48,-0.9914542977682395,False
+insert,12,21,-0.993022925540866,False
+device,12,21,-0.993022925540866,False
+administrative,47,81,-1.002448066000449,False
+hoppers,6,11,-1.0059263303767727,False
+placement,20,35,-1.0059263303767727,False
+guides,13,23,-1.0059263303767727,False
+tractors,6,11,-1.0059263303767727,False
+sensing,7,13,-1.026545617579509,False
+administrative duties,17,31,-1.0422939745476487,False
+guns,9,17,-1.0547164945462049,False
+book,4,8,-1.0547164945462049,False
+thermal,4,8,-1.0547164945462049,False
+racks,4,8,-1.0547164945462049,False
+signatures,4,8,-1.0547164945462049,False
+products using,4,8,-1.0547164945462049,False
+server,4,8,-1.0547164945462049,False
+players,4,8,-1.0547164945462049,False
+residents,5,10,-1.0730656332144015,False
+cost estimates,5,10,-1.0730656332144015,False
+operate tend,6,12,-1.085969038050309,False
+tags,6,12,-1.085969038050309,False
+crews,6,12,-1.085969038050309,False
+department,20,38,-1.085969038050309,False
+professional,55,103,-1.085969038050309,False
+directors,8,16,-1.1029185963640833,False
+laboratory equipment,9,18,-1.1087837158164806,False
+cuts,10,20,-1.1135569945691381,False
+boxes,11,22,-1.117517395785236,False
+perform administrative,16,32,-1.1302240470543499,False
+materials supplies,20,40,-1.1359794586249707,False
+specialized,22,44,-1.1380981034852562,False
+car,5,11,-1.1600770102040308,False
+fittings,5,11,-1.1600770102040308,False
+supervise students,6,13,-1.1600770102040316,False
+journals,19,39,-1.1600770102040316,False
+revise,16,33,-1.1600770102040316,False
+garments,7,15,-1.1600770102040316,False
+adjust machine,6,13,-1.1600770102040316,False
+vocational,15,32,-1.1908486688707844,False
+content,22,47,-1.2026366246228273,False
+temperatures,10,22,-1.2045287727748653,False
+money,9,20,-1.208867174373463,False
+applicants,7,16,-1.2207016320204662,False
+feed,14,31,-1.2246155313416027,False
+committees,20,44,-1.2290698816909824,False
+belts,5,12,-1.2401197178775671,False
+act,16,36,-1.2446343982320949,False
+lectures,16,36,-1.2446343982320949,False
+extraction,4,10,-1.2553871900083564,False
+pictures,4,10,-1.2553871900083564,False
+cameras,8,19,-1.2654375258618584,False
+examinations,14,33,-1.2852401531580373,False
+grade,31,72,-1.291653367992751,False
+outside,16,39,-1.3225959397018068,False
+current literature,13,32,-1.3243800614953072,False
+abreast developments,13,32,-1.3243800614953072,False
+mail,24,58,-1.325591448681605,False
+cards,7,18,-1.3319272671306903,False
+administer grade,12,30,-1.3359676766676962,False
+office,22,54,-1.3387687989474077,False
+motors,4,11,-1.3423985669979857,False
+chips,4,11,-1.3423985669979857,False
+funding,13,33,-1.354233024644989,False
+fabric,6,16,-1.354233024644989,False
+student,45,111,-1.3567873044500858,False
+concrete,12,31,-1.367716374982277,False
+sewing,5,14,-1.3832205615182405,False
+pressing,5,14,-1.3832205615182405,False
+insulation,5,14,-1.3832205615182405,False
+meat,7,19,-1.3832205615182414,False
+discussions,13,34,-1.3832205615182414,False
+teaching,29,74,-1.3832205615182414,False
+homework,12,32,-1.3984880336490297,False
+wind,11,30,-1.4160103843412326,False
+mining,4,12,-1.422441274671522,False
+conveyors,12,33,-1.4283409967987115,False
+web sites,7,20,-1.4320107256876726,False
+faculty,5,15,-1.4477590826558124,False
+frequency,5,15,-1.4477590826558124,False
+participating,11,31,-1.4477590826558133,False
+hours,11,31,-1.4477590826558133,False
+books,24,66,-1.452746624166851,False
+attendance,13,37,-1.465458659755213,False
+student organizations,10,29,-1.4702319385078706,False
+assignments,37,103,-1.473734569059073,False
+loss,8,24,-1.4885810771760681,False
+grades,14,41,-1.4965492468252437,False
+career,11,34,-1.5373712413455003,False
+colleagues,21,64,-1.550274646181407,False
+professional conferences,9,29,-1.5655421183121954,False
+external,12,38,-1.5655421183121963,False
+departmental,11,36,-1.5929410925003111,False
+initiate,10,33,-1.5953950814618771,False
+shovels,5,18,-1.619609339582471,False
+processed,4,15,-1.6300806394497673,False
+procure,9,31,-1.6300806394497673,False
+scheduled,9,32,-1.6608522981165201,False
+curricula,19,65,-1.6608522981165201,False
+validation,5,19,-1.6709026339700221,False
+consulting,7,26,-1.6833251539685792,False
+grant,10,37,-1.7066207165721012,False
+registration,9,34,-1.7196927981394543,False
+reading,18,66,-1.7271834698686117,False
+assist students,8,31,-1.7354411551075941,False
+publish,7,28,-1.7547841179507238,False
+head,8,32,-1.766212813774347,False
+textbooks,7,29,-1.788685669626405,False
+grant proposals,8,33,-1.7960657769240287,False
+regularly,8,33,-1.7960657769240287,False
+community events,7,30,-1.8214754924493963,False
+graduate students,7,30,-1.8214754924493963,False
+class work,7,31,-1.853224190763977,False
+deal,7,32,-1.8839958494307298,False
+furnaces,5,24,-1.8940461852842319,False
+assign work,6,29,-1.9222170622509278,False
+work assignments,6,29,-1.9222170622509278,False
+write grant,6,29,-1.9222170622509278,False
+evaluate revise,6,29,-1.9222170622509278,False
+attendance records,6,30,-1.955006885073919,False
+prepare deliver,6,30,-1.955006885073919,False
+recycling,5,27,-2.007374870591235,False
+online,4,23,-2.035545747557931,True
+internship,5,29,-2.076367742078186,False
+plan evaluate,5,29,-2.076367742078186,False
+regularly scheduled,5,29,-2.076367742078186,False
+homework assignments,5,29,-2.076367742078186,False
+talking,5,29,-2.076367742078186,False
+government industry,4,24,-2.0763677420781868,False
+field reading,5,30,-2.109157564901177,False
+bibliographies,5,30,-2.109157564901177,False
+consulting services,4,25,-2.1155884552314674,False
+professional journals,5,31,-2.140906263215758,False
+academic vocational,5,31,-2.140906263215758,False
+graduate,10,58,-2.1465720007514353,False
+findings professional,4,27,-2.18969642738519,False
+participating professional,4,28,-2.2247877471964594,False
+journals books,4,28,-2.2247877471964594,False
+colleagues participating,4,28,-2.2247877471964594,False
+course,12,75,-2.232713812468881,False
+materials outside,4,29,-2.2586892988721408,False
+maintain student,4,29,-2.2586892988721408,False
+reading current,4,29,-2.2586892988721408,False
+moderate,4,29,-2.2586892988721408,False
+particular field,4,29,-2.2586892988721408,False
+required records,4,29,-2.2586892988721408,False
+research particular,4,29,-2.2586892988721408,False
+talking colleagues,4,29,-2.2586892988721408,False
+literature talking,4,29,-2.2586892988721408,False
+grade students,4,29,-2.2586892988721408,False
+teaching research,4,30,-2.291479121695132,False
+developments field,4,30,-2.291479121695132,False
+recruitment,5,38,-2.338732006545677,False
+institutional,4,33,-2.3838524418261473,False
+undergraduate graduate,7,57,-2.447931298510669,False
+undergraduate,7,58,-2.4650257318699698,False
+course materials,7,59,-2.4818328501863505,False

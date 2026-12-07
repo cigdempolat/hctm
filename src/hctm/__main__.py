@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 import argparse
+
+import pandas as pd
 import sys
 
 import duckdb
@@ -28,6 +30,8 @@ def main(argv: list[str] | None = None) -> int:
     p8 = sub.add_parser("phase8", help="Phase 8 scientific corrections")
     p8.add_argument("--part", default="all")
     p8.add_argument("--quick", action="store_true")
+    p9 = sub.add_parser("phase9", help="emerging occupation engine")
+    p9.add_argument("--quick", action="store_true")
     sub.add_parser("provenance", help="regenerate docs/DATA_PROVENANCE.md and docs/ASSUMPTION_REGISTRY.md")
     p7 = sub.add_parser("phase7", help="historical validation, invariants, promotion decisions")
     p7.add_argument("--quick", action="store_true")
@@ -63,6 +67,15 @@ def main(argv: list[str] | None = None) -> int:
         res = run8(paths, part=args.part, quick=args.quick)
         for k, v in res.items():
             print(k, {a: b for a, b in v.items() if not hasattr(b, "to_string")})
+        return 0
+
+    if args.cmd == "phase9":
+        from hctm.emerging.phase9 import run as run9, sensitivity, write_report
+        res = run9(paths, quick=args.quick)
+        sens = sensitivity(paths) if not args.quick else pd.DataFrame()
+        write_report(paths, res, sens)
+        print(res["candidates"][res["candidates"]["part_of"] == ""][["rank", "label", "index", "n_evidence"]].head(10).to_string(index=False))
+        print("report: reports/phase9/report.md")
         return 0
 
     if args.cmd == "provenance":
