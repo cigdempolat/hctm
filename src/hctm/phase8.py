@@ -226,7 +226,22 @@ def part_activity(paths: Paths, quick: bool = False) -> dict:
     tab = pd.DataFrame(rows)
     tab.to_csv(out / "activity_2030.csv", index=False)
     piv = tab.pivot_table(index="component", columns="scenario", values="mean_m")
+    # status split: share of new-activity jobs at newly born establishments if the 2023 BDS sector pattern holds
+    from hctm.labor_v3 import activity as A
+    bds = pd.read_csv(paths.raw / "processed" / "bds_sector.csv", dtype={"sector": str})
+    b23 = bds[bds["year"] == bds["year"].max()].set_index("sector")
+    births = (b23["job_creation_births"] / b23["job_creation"]).reindex(ai["sectors"]).fillna(0.0).to_numpy()
+    rng = np.random.default_rng(1)
+    F = A.to_sector_demand(A.investment_demand(ai["par"], "base", YEARS, rng),
+                           A.new_products_demand(ai["par"], "base", YEARS, ai["gdp0"], rng), ai["par"], ai["sectors"])
+    js, _ = A.jobs_from_demand(F, inp["Ls"].to_numpy(), ai["intensity"], np.zeros_like(F), YEARS, 0.015, ai["staff_share"])
+    yi = int(np.where(YEARS == 2030)[0][0])
+    split = float((js[yi] * births).sum() / max(js[yi].sum(), 1))
+    bfs = pd.read_csv(paths.raw / "processed" / "bfs_national_annual.csv")
     res = {"net_v3_m": piv.loc["net_v3"].to_dict(), "net_v2_m": piv.loc["net_v2"].to_dict(),
+           "new_activity_jobs_at_new_establishments_share": split,
+           "bds_year": int(bds["year"].max()),
+           "business_applications": {int(r.year): float(r.business_applications) for r in bfs.itertuples() if r.year >= 2017},
            "self_employment_share_note": "status split of the same jobs (CPS ~6% unincorporated self-employed), not added"}
     (out / "activity.json").write_text(json.dumps(res, indent=2, default=float), encoding="utf-8")
     return {"table": tab, **res}

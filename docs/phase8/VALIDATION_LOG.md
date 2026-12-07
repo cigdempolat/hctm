@@ -116,3 +116,10 @@ Each entry: date, step, what was run, result, decision. Negative results stay in
 - Decision: v3 task framework promoted for documented explanatory value (which tasks are blocked by
   reliability, complexity or regulation; traceable updates), not for accuracy. Job-zone task lengths, the
   reliability mapping and the regulation proxy are assumptions to be replaced by evidence when available.
+
+## 2026-12-07 — 8.1 business formation (now with data)
+- Census BDS 2023 by sector: share of gross job creation that comes from newly born establishments, applied to
+  the sector mix of new-activity jobs: 26% of new-activity jobs would sit in new establishments (status split of
+  the same jobs, not extra jobs).
+- Census BFS: business applications 3.5M (2019) → 5.7M (2025). The rise began in 2020, before generative AI, so
+  it is reported as context, not attributed to AI.

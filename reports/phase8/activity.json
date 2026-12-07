@@ -9,5 +9,18 @@
     "fast": -4.496008474524982,
     "slow": -1.051578489666484
   },
+  "new_activity_jobs_at_new_establishments_share": 0.26165274401996536,
+  "bds_year": 2023,
+  "business_applications": {
+    "2017": 3177314.0,
+    "2018": 3480911.0,
+    "2019": 3496489.0,
+    "2020": 4351088.0,
+    "2021": 5387124.0,
+    "2022": 5059648.0,
+    "2023": 5469331.0,
+    "2024": 5224184.0,
+    "2025": 5671898.0
+  },
   "self_employment_share_note": "status split of the same jobs (CPS ~6% unincorporated self-employed), not added"
 }
