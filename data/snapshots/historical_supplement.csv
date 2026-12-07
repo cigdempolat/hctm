@@ -1,0 +1,12 @@
+series,year,value,unit,source
+Farm tractors,1920,3.6,percent of farms reporting tractors,https://agcensus.library.cornell.edu/wp-content/uploads/1954-Farm_Facilities_Farm_Equipment-TABLES_FOR_THE_UNITED_STATES-1000-Table-02.pdf
+Farm tractors,1930,13.5,percent of farms reporting tractors,https://agcensus.library.cornell.edu/wp-content/uploads/1954-Farm_Facilities_Farm_Equipment-TABLES_FOR_THE_UNITED_STATES-1000-Table-02.pdf
+Farm tractors,1940,23.1,percent of farms reporting tractors,https://agcensus.library.cornell.edu/wp-content/uploads/1954-Farm_Facilities_Farm_Equipment-TABLES_FOR_THE_UNITED_STATES-1000-Table-02.pdf
+Farm tractors,1945,34.2,percent of farms reporting tractors,https://agcensus.library.cornell.edu/wp-content/uploads/1954-Farm_Facilities_Farm_Equipment-TABLES_FOR_THE_UNITED_STATES-1000-Table-02.pdf
+Farm tractors,1950,46.9,percent of farms reporting tractors,https://agcensus.library.cornell.edu/wp-content/uploads/1954-Farm_Facilities_Farm_Equipment-TABLES_FOR_THE_UNITED_STATES-1000-Table-02.pdf
+Farm tractors,1954,60.1,percent of farms reporting tractors,https://agcensus.library.cornell.edu/wp-content/uploads/1954-Farm_Facilities_Farm_Equipment-TABLES_FOR_THE_UNITED_STATES-1000-Table-02.pdf
+US robot density,2015,176,industrial robots per 10000 manufacturing employees,https://www.therobotreport.com/us-robot-density-ranks-7th-in-the-world/
+US robot density,2016,189,industrial robots per 10000 manufacturing employees,https://www.therobotreport.com/us-robot-density-ranks-7th-in-the-world/
+US robot density,2017,200,industrial robots per 10000 manufacturing employees,https://www.therobotreport.com/us-robot-density-ranks-7th-in-the-world/
+US robot density,2023,295,industrial robots per 10000 manufacturing employees,https://www.automate.org/robotics/industry-insights/the-global-robot-density-race-the-u-s-is-gaining-ground-but-the-leaders-remain-far-ahead
+US robot density,2025,323,industrial robots per 10000 manufacturing employees,https://www.automate.org/robotics/industry-insights/the-global-robot-density-race-the-u-s-is-gaining-ground-but-the-leaders-remain-far-ahead

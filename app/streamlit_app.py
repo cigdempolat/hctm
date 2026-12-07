@@ -40,7 +40,8 @@ st.title("Human Civilization Transition Model")
 st.caption("Learning from past technology revolutions to explore AI and robotics futures, 2027–2035. "
            "Scenario estimates, not predictions.")
 
-tabs = st.tabs(["Overview", "History", "AI capability", "Jobs", "Households & policy", "Backtests", "Simulator", "v2 validation"])
+tabs = st.tabs(["Overview", "History", "AI capability", "Jobs", "Households & policy", "Backtests", "Simulator", "v2 validation",
+                "v2 jobs & economy", "v2 day in 2030"])
 
 # ------------------------------------------------------------------ Overview
 with tabs[0]:
@@ -242,3 +243,62 @@ with tabs[7]:
         if ad is not None:
             st.markdown("**Technology adoption forecasts, rolling origin** (MASE < 1 beats 'share stays the same').")
             st.dataframe(ad.round(2), hide_index=True, width="stretch")
+
+
+# ------------------------------------------------------------------ v2 jobs & economy (Phases 3-5, 7)
+with tabs[8]:
+    agg, p4, occ = csv("phase3/aggregate.csv"), csv("phase4/results.csv"), csv("phase3/occupations_2030_base.csv")
+    if agg is None:
+        missing("Phase 3")
+    else:
+        st.markdown("**Jobs vs the BLS no-AI projection** (Phase 3, millions; means of joint simulations).")
+        a = agg.copy()
+        for c in ("baseline", "displaced", "gained", "new_work", "self_employment", "net", "net_p10", "net_p90"):
+            a[c] = a[c] / 1e6
+        st.dataframe(a[["scenario", "year", "baseline", "displaced", "new_work", "net", "net_p10", "net_p90"]].round(2),
+                     hide_index=True, width="stretch")
+    if p4 is not None:
+        st.markdown("**Economy with feedback** (Phase 4, stock-flow consistent; 2030 vs no-AI).")
+        pick = st.radio("Scenario", ["slow", "base", "fast"], index=1, horizontal=True, key="v2scen")
+        d = p4[(p4["year"] == 2030) & (p4["scenario"] == pick)]
+        cols = ["policy", "real_gdp_pct", "unemployment_rate", "labor_share"] + [f"real_income_q{k}_pct" for k in range(1, 6)]
+        st.dataframe(d[cols].round(2), hide_index=True, width="stretch")
+    if occ is not None:
+        st.markdown("**Occupation lookup** (base scenario, end-2030).")
+        q = st.text_input("Search occupation", "nurse", key="occq")
+        hit = occ[occ["occupation"].str.contains(q, case=False, na=False)]
+        st.dataframe(hit[["occupation", "employment", "ai_hours_saved_pct", "robot_hours_saved_pct", "ai_effect_jobs_pct",
+                          "ai_effect_p10", "ai_effect_p90"]].round(1).head(25), hide_index=True, width="stretch")
+    ev, inv, promo = csv("phase5/event_study.csv"), csv("phase7/invariants.csv"), csv("phase7/promotion_decisions.csv")
+    if ev is not None:
+        st.markdown("**Early evidence: event study** (Phase 5, % per sd of AI exposure in 2025 vs 2022).")
+        st.dataframe(ev.round(3), hide_index=True, width="stretch")
+    if promo is not None:
+        st.markdown("**Model promotion decisions** (Phase 7).")
+        st.dataframe(promo, hide_index=True, width="stretch")
+    if inv is not None:
+        st.dataframe(inv, hide_index=True, width="stretch")
+
+# ------------------------------------------------------------------ v2 day in 2030 (Phase 6)
+with tabs[9]:
+    hours, prof = csv("phase6/profile_hours.csv"), js("phase6/profiles_2030.json")
+    if hours is None:
+        missing("Phase 6")
+    else:
+        st.caption("Fictional composite households. Numbers come from the simulation; clock ordering is illustrative.")
+        ids = list(hours["profile"].unique())
+        who = st.selectbox("Household", ids, key="who")
+        long = hours[hours["profile"] == who].melt(id_vars=["profile", "year"], var_name="activity", value_name="hours")
+        st.altair_chart(alt.Chart(long).mark_bar().encode(
+            y="year:O", x=alt.X("sum(hours):Q", title="hours", scale=alt.Scale(domain=[0, 24])), color="activity:N",
+            tooltip=["activity", alt.Tooltip("hours:Q", format=".2f")]).properties(height=160), width="stretch")
+        rec = next((p for p in prof if p["profile"]["id"] == who), None) if isinstance(prof, list) else None
+        if rec:
+            c1, c2, c3 = st.columns(3)
+            c1.metric("Uses AI chatbots (2030)", f"{rec['ai_use_prob']:.0%}")
+            if rec["profile"]["soc"]:
+                c2.metric("Still in same job, end-2030", f"{rec['same_job']:.0%}")
+                c3.metric("Unemployed, end-2030", f"{rec['unemployed']:.0%}")
+        if (R / "phase6/report.md").exists():
+            with st.expander("Narratives and modules (report)"):
+                st.markdown((R / "phase6/report.md").read_text(encoding="utf-8"))

@@ -80,3 +80,11 @@ Polat Dautov, C. (2026). *HCTM: Human Civilization Transition Model*. https://gi
 ## License
 
 Code: MIT. Data: see each source's license above.
+
+## v2 results (branch v2-dev)
+
+Run everything: `python -m hctm run-all` (needs the manual downloads in `data/raw/manual/`, see
+`docs/DATA_DOWNLOADS.md`). Phases: `phase2` capability and diffusion, `phase3` labor, `phase4` stock-flow economy,
+`phase5` event study and Sobol, `phase6` civilization modules and a day in 2030, `phase7` validation.
+Reports are in `reports/phase2` … `reports/phase7`; start with `docs/V1_VS_V2.md`, `docs/MODEL.md` and
+`docs/LIMITATIONS.md`. Dashboard: `streamlit run app/streamlit_app.py`.

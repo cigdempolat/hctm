@@ -38,4 +38,4 @@ def test_dashboard_renders_without_errors():
     from streamlit.testing.v1 import AppTest
     at = AppTest.from_file(str(ROOT / "app" / "streamlit_app.py"), default_timeout=120).run()
     assert not at.exception
-    assert len(at.tabs) == 8
+    assert len(at.tabs) == 10

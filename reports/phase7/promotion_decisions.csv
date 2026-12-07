@@ -1,0 +1,7 @@
+component,v1,v2 candidate,evidence,decision
+AI capability forecast,exponential trend,growth-model ensemble,"Phase 2 rolling-origin CRPS 0.88 -> 0.48, coverage 32% -> 85%",promoted (measured gain)
+Technology adoption shares (5-10 y),v1_bayes,hierarchical Bayes,"Phase 7 all families: best CRPS at 5 y = linear_5y, at 10 y = linear_5y; hierarchical MASE 1.08 (5 y), 0.84 (10 y)",not promoted for share forecasts; simpler models kept
+New-technology diffusion time (gen AI prior),speed-trend regression,"hierarchical Bayes, new family","Phase 2 leave-one-family-out: similar error, 80% interval covers 95% vs v1 73% for its 90% interval",promoted (calibration gain)
+Labor market,"occupation-group elasticities, 2021 data",task pipeline + BLS baseline + BEA supply chains,no long history to backtest; Phase 5: model-implied 2025 effect (-1.2%/sd) inside the event-study range,promoted for documented explanatory value
+Household economy,agent model with money leaks (C5),stock-flow consistent,accounting invariants hold to 1e-9 of GDP (v1 failed them),promoted (correctness)
+Civilization modules,none,calibrated descriptive modules,calibrated to observed 2024-26 data; not forecast-validated,"reported as scenarios, not forecasts"

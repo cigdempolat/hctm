@@ -33,3 +33,27 @@ displaced_earnings_loss,0.15-0.25,share,L,https://research.upjohn.org/up_working
 wealth_shares,2.5/30.5/34.5/32.5,%,L+X,Fed DFA (ends); middle approximate,society/model.py,re-verify (audit M9)
 cpi_basket,shelter 35 food 13.7 energy 6.3 medical 8.4 goods 19.2 services 17.4,%,L+X,BLS CPI relative importance (approx.),society/model.py,re-verify (audit M9)
 basket_shift_by_quintile,see society_parameters.yaml,pp,X,assumed,society/model.py,assumption
+oews_2025_national,May 2025 (rebuilt from industry files 2021-25),workers / $,O,BLS OEWS (user-downloaded; checksums in manual_sources.yaml),labor_v2,verified
+onet_task_ratings,2025 (frequency; importance; relevance),-,O,O*NET Task Ratings,labor_v2,verified
+task_weight_gamma,0.5 (0-1 in sensitivity),-,X,frequency exponent,labor_v2/model.py,assumption
+ai_saving_per_task,0.25-0.6,share,X,assumed,labor_v2/model.py,assumption (Sobol: minor)
+robot_reach,0.2-0.5,share,X,assumed,labor_v2/model.py,assumption
+robot_center,slow 2034.0 base 2032.3 fast 2030.8 +- N(0;1),year,S,scenario definition,labor_v2/model.py,scenario
+bea_labor_share_by_sector,compensation / gross output,share,O,BEA Use table 2025 summary,labor_v2/phase3.py,verified
+bea_total_requirements,2025 summary industry-by-industry,-,O,BEA,labor_v2,verified
+bea_final_demand,via Make-table market shares,$M,O,BEA Use and Make 2025,labor_v2; economy,verified
+demand_elasticity_sector,0.3-1.5,-,X,assumed,labor_v2/model.py,assumption (Sobol: major)
+new_work_rho,slow 0.5-1.0 base 0.3-0.8 fast 0.15-0.6,share of displaced,S,scenario definition,labor_v2; economy,scenario (Sobol: largest)
+bls_ep_baseline,2025-35 occupational projections,workers,O,BLS Employment Projections,labor_v2,verified
+sfc_mpc_by_quintile,0.97/0.92/0.87/0.80/0.62 scaled to BEA PCE,-,X,assumed,economy/sfc.py,assumption
+sfc_tax_rates,tau_w 0.25 tau_k 0.20 tau_c 0.20,share,X,chosen for a 5-6% deficit,economy/sfc.py,assumption
+sfc_social_transfers,0.15 of GDP,share,X,rounded US magnitude,economy/sfc.py,assumption
+sfc_initial_stocks,debt 1.0 firm debt 0.8 ROW 0.85 x GDP,share,X,order of magnitude,economy/sfc.py,assumption
+atus_2025,hours by activity and age,hours/day,O,https://www.bls.gov/news.release/atus.t03.htm,civilization,verified
+pew_ai_chatbot_use,2024 and 2026 by age,%,O,https://www.pewresearch.org/?p=305184,civilization,verified
+pew_broadband_income,54/75/88/94,%,O,https://www.pewresearch.org/short-reads/2026/01/08/internet-use-smartphone-ownership-digital-divides-in-u-s/,civilization,verified
+nhe_share_gdp,18.0 (2024); 20.3 projected 2033,%,O/L,CMS,civilization,verified
+data_center_electricity,4.4% (2023); 11.8% (9.5-15.3) 2030,%,O/L,LBNL 2024 report and 2025 update,civilization,verified
+home_time_savings,see civilization_parameters.yaml,share,X,assumed,civilization,assumption
+tractor_share_farms,1920-1954 census points,% of farms,O,Census of Agriculture 1954 Table 2,validation/phase7.py,verified
+us_robot_density,2015-2017; 2023; 2025,robots per 10k workers,O,IFR via The Robot Report and A3,validation/phase7.py,verified

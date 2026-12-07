@@ -25,6 +25,8 @@ def main(argv: list[str] | None = None) -> int:
     p3.add_argument("--quick", action="store_true")
     p4 = sub.add_parser("phase4", help="v2 stock-flow consistent economy (needs phase3 inputs)")
     p4.add_argument("--quick", action="store_true")
+    p7 = sub.add_parser("phase7", help="historical validation, invariants, promotion decisions")
+    p7.add_argument("--quick", action="store_true")
     p6 = sub.add_parser("phase6", help="civilization modules and a simulated day in 2030")
     p6.add_argument("--quick", action="store_true")
     p5 = sub.add_parser("phase5", help="event study, Sobol sensitivity, posterior predictive checks")
@@ -50,6 +52,15 @@ def main(argv: list[str] | None = None) -> int:
         e = res["early_evidence"]
         print(f"early evidence slope {e['slope'] * 100:+.1f} (95% CI {e['slope_ci95'][0] * 100:+.1f} to {e['slope_ci95'][1] * 100:+.1f})")
         print("report: reports/phase3/report.md")
+        return 0
+
+    if args.cmd == "phase7":
+        from hctm.validation.phase7 import run as run7
+        res = run7(paths, quick=args.quick)
+        print(res["overall"].round(3).to_string(index=False))
+        print(res["invariants"][["invariant", "max_error", "pass"]].to_string(index=False))
+        print(f"leakage violations: {res['leakage_violations']}")
+        print("report: reports/phase7/report.md")
         return 0
 
     if args.cmd == "phase6":
@@ -128,7 +139,7 @@ def main(argv: list[str] | None = None) -> int:
                  ["analyze", "society"], ["backtest"]]
         if (paths.raw / "manual").exists():
             steps.insert(1, ["manual"])
-            steps += [["phase3"], ["phase4"], ["phase5"], ["phase6"]]
+            steps += [["phase3"], ["phase4"], ["phase5"], ["phase6"], ["phase7"]]
         for s in steps:
             print(f"\n=== hctm {' '.join(s)} ===")
             rc = main(s)

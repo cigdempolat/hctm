@@ -1,0 +1,5 @@
+invariant,max_error,unit,pass
+Stock-flow model: sector net lending sums to zero and claims = liabilities (all scenario x policy runs),8.532211629334671e-10,share of GDP,True
+Stock-flow model under 40 random parameter sets and policies,4.660172177593104e-10,share of GDP,True
+Labor model: net = gained + new work + new businesses - displaced,1.862645149230957e-09,workers,True
+Time use: each simulated day sums to 24 h (ATUS rows sum to 23.97-24.03),0.020000000000003126,hours,True

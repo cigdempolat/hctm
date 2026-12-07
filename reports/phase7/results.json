@@ -1,0 +1,14 @@
+{
+  "leakage_violations": 0,
+  "n_forecasts": 788,
+  "families": [
+    "agri_mechanization",
+    "appliances",
+    "computing",
+    "electrification",
+    "internet",
+    "media",
+    "mobile",
+    "transport"
+  ]
+}

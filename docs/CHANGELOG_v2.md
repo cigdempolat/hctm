@@ -54,3 +54,12 @@ C5, H1 (partly addressed by the hierarchical model), H3, H4–H10, M1, M2, M4, M
 - `ingest/manual.py`: Employment Projections table now keeps typical entry education.
 - `economy/sfc.py`: also stores household financial assets and dividends per year.
 - `hctm phase6`; report in `reports/phase6/`; tests in `tests/test_phase6.py`.
+
+## Phase 7: historical validation and final deliverables
+- `validation/phase7.py`: rolling-origin backtests across the brief's families (electrification, agricultural
+  mechanization via Census tractor data, industrial robotics via IFR robot density, computers, internet,
+  smartphones); MAE, MASE, CRPS, 80% coverage, Brier; leakage check; leave-one-family-out summary; accounting
+  invariants on saved and randomized runs; seed stability (audit L3); model promotion decisions.
+- `data/snapshots/historical_supplement.csv`: tractor and robot-density series with sources.
+- Dashboard: new tabs "v2 jobs & economy" and "v2 day in 2030".
+- Docs: `MODEL.md` (equations), `V1_VS_V2.md`, `LIMITATIONS.md` (audit status, open questions); registry extended.
