@@ -25,3 +25,8 @@ assumptions:
   new_products_sector_mix: {class: X, "51": 0.35, "54": 0.25, "62": 0.15, "61": 0.10, "52": 0.15}
   investment_sector_mix: {class: X, construction: {"23": 1.0}, equipment: {"31-33": 1.0}, software: {"51": 0.6, "54": 0.4}}
   labor_productivity_growth: {value: 0.015, class: X, note: "jobs per $ output fall 1.5%/yr, as in Phase 4"}
+social_security_cola:
+  class: O
+  text: "COLAs are based on increases in the CPI-W (Social Security Act formula); no COLA when the CPI-W does not rise"
+  source: [https://www.ssa.gov/oact/cola/latestCOLA.html, https://www.aarp.org/retirement/social-security/questions-answers/social-security-calculate-cola.html]
+  used_in: economy/msfc.py index_transfers

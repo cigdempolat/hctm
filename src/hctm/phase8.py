@@ -344,15 +344,17 @@ def economy_draw_inputs(paths: Paths, inp: dict, scen: str, n: int, seed: int = 
     T, no, ns = len(YEARS), len(inp["base"]), len(ai["sectors"])
     S, dw, inv = np.zeros((n, T, no)), np.zeros((n, T, no)), np.zeros((n, T, ns))
     pt, eps = np.zeros(n), np.zeros(n)
+    SR = np.zeros((n, T, no))
     for i, d in enumerate(draws):
         s_ai = v3_saving_for_draw(d, inp, ti, rng)
         s_rb = np.vstack([d["years"][int(t)]["S_rb"] for t in YEARS])
+        SR[i] = s_rb
         S[i] = np.clip(s_ai + s_rb, 0, 0.95)
         dw[i] = np.vstack([d["years"][int(t)]["wage_change"] for t in YEARS])
         pt[i], eps[i] = d["params"]["pass_through"], d["params"]["elasticity"]
         invd = A.investment_demand(ai["par"], scen, YEARS, rng)
         inv[i] = A.to_sector_demand(invd, np.zeros(T), ai["par"], ai["sectors"])
-    return {"S_occ": S, "dw_occ": dw, "pass_through": pt, "eps": eps, "ai_inv": inv}
+    return {"S_occ": S, "dw_occ": dw, "pass_through": pt, "eps": eps, "ai_inv": inv, "S_robot": SR}
 
 
 def part_economy(paths: Paths, quick: bool = False) -> dict:
@@ -486,13 +488,86 @@ def part_structural(paths: Paths, quick: bool = False) -> dict:
     return res
 
 
+def part_adversarial(paths: Paths, quick: bool = False) -> dict:
+    """8.11: stress scenarios on the full v3 chain; checks identities, bounds, convergence and expected signs."""
+    import dataclasses
+    from hctm.economy import mcalib, msfc
+    out = _out(paths)
+    inp = load_inputs(paths)
+    cal = mcalib.build(paths, inp)
+    T, no = len(YEARS), len(inp["base"])
+    t30 = int(np.where(YEARS == 2030)[0][0])
+    n = 6 if quick else 12
+    e = economy_draw_inputs(paths, inp, "base", n, seed=111)
+    ramp = np.clip((YEARS - 2025) / 5, 0, 1)[None, :, None]
+
+    def run(c, **over):
+        ee = {**e, **over}
+        b0 = msfc.run(c, np.zeros((1, T, no)), np.zeros(1), np.ones(1))
+        kw = dict(G_real=over.pop("G_scale", 1.0) * b0["G_real_solved"] if "G_scale" in over else b0["G_real_solved"],
+                  k_mpc=b0["k_mpc"] * ee.pop("mpc_scale", 1.0))
+        base = msfc.run(c, np.zeros((n, T, no)), ee["pass_through"], ee["eps"], G_real=b0["G_real_solved"], k_mpc=b0["k_mpc"])
+        r = msfc.run(c, ee["S_occ"], ee["pass_through"], ee["eps"], dw_occ=ee["dw_occ"], ai_inv=ee["ai_inv"],
+                     policy=ee.get("policy", "status_quo"), **kw)
+        return r, base
+
+    zero = {"S_occ": np.zeros_like(e["S_occ"]), "ai_inv": np.zeros_like(e["ai_inv"]), "dw_occ": np.zeros_like(e["dw_occ"])}
+    extreme = {"S_occ": np.full_like(e["S_occ"], 0.8) * ramp}
+    e_robot = e.pop("S_robot")
+    cases = {"baseline AI (base scenario)": ({}, cal), "zero AI progress": (zero, cal), "extreme AI (80% of hours by 2030)": (extreme, cal),
+             "demand collapse (G -30%, consumption propensity -20%)": ({"G_scale": 0.7, "mpc_scale": 0.8}, cal),
+             "robotics stagnation (no robot channel)": ({"S_occ": np.clip(e["S_occ"] - e_robot, 0, 1)}, cal),
+             "rapid robotics (3x robot channel)": ({"S_occ": np.clip(e["S_occ"] + 2 * e_robot, 0, 0.95)}, cal),
+             "very low demand elasticity (0.05)": ({"eps": np.full(n, 0.05)}, cal),
+             "very high demand elasticity (3.0)": ({"eps": np.full(n, 3.0)}, cal),
+             "equal ownership": ({}, dataclasses.replace(cal, equity_q=np.full(5, 0.2))),
+             "concentrated ownership (top fifth 90%)": ({}, dataclasses.replace(cal, equity_q=np.array([0.01, 0.02, 0.03, 0.04, 0.9]))),
+             "extreme AI, transfers fixed in dollars (v2)": (extreme, dataclasses.replace(cal, index_transfers=False)),
+             "baseline AI, transfers fixed in dollars (v2)": ({}, dataclasses.replace(cal, index_transfers=False))}
+    for pol in msfc.POLICIES:
+        cases[f"extreme AI + {pol}"] = ({**extreme, "policy": pol}, cal)
+    rows = []
+    for name, (over, c) in cases.items():
+        try:
+            r, base = run(c, **dict(over))
+            ok, err = True, ""
+        except AssertionError as ex:
+            ok, err, r, base = False, str(ex), None, None
+        row = {"case": name, "identities_and_bounds_pass": ok, "error": err}
+        if ok:
+            row.update({"jobs_change_m": float(np.mean(r["jobs"][:, t30] - base["jobs"][:, t30]) / 1e6),
+                        "unemployment_rate": float(np.mean(r["unemployed"][:, t30] / r["LF"][t30]) * 100),
+                        "real_gdp_pct": float(np.mean(r["Yreal"][:, t30] / base["Yreal"][:, t30] - 1) * 100),
+                        "q1_income_pct": float(np.mean(r["YDreal_q"][:, t30, 0] / base["YDreal_q"][:, t30, 0] - 1) * 100),
+                        "q5_income_pct": float(np.mean(r["YDreal_q"][:, t30, 4] / base["YDreal_q"][:, t30, 4] - 1) * 100),
+                        "max_identity_error": float(max(np.abs(r["resid_flow"]).max(), np.abs(r["resid_stock"]).max(),
+                                                        np.abs(r["resid_va"]).max()) / np.abs(r["Y"]).max()),
+                        "max_iters": int(r["iters"].max()), "min_price": float(r["p"].min()), "shortage_m": float(r["shortage"].max() / 1e6)})
+        rows.append(row)
+    t = pd.DataFrame(rows).set_index("case")
+    g = lambda k, c: t.loc[k, c]  # noqa: E731
+    expect = {"zero AI progress gives zero effect": abs(g("zero AI progress", "jobs_change_m")) < 1e-6,
+              "extreme AI loses more jobs than baseline AI": g("extreme AI (80% of hours by 2030)", "jobs_change_m") < g("baseline AI (base scenario)", "jobs_change_m"),
+              "demand collapse raises unemployment": g("demand collapse (G -30%, consumption propensity -20%)", "unemployment_rate") > g("baseline AI (base scenario)", "unemployment_rate"),
+              "rapid robotics loses more jobs than stagnation": g("rapid robotics (3x robot channel)", "jobs_change_m") < g("robotics stagnation (no robot channel)", "jobs_change_m"),
+              "indexing transfers removes the price windfall for the lowest fifth": g("extreme AI (80% of hours by 2030)", "q1_income_pct") < g("extreme AI, transfers fixed in dollars (v2)", "q1_income_pct"),
+              "higher elasticity keeps more jobs": g("very high demand elasticity (3.0)", "jobs_change_m") > g("very low demand elasticity (0.05)", "jobs_change_m"),
+              "equal ownership helps the lowest fifth more than concentrated": g("equal ownership", "q1_income_pct") > g("concentrated ownership (top fifth 90%)", "q1_income_pct"),
+              "shorter week keeps more jobs under extreme AI": g("extreme AI + shorter_week", "jobs_change_m") > g("extreme AI + status_quo", "jobs_change_m"),
+              "all cases pass identities and bounds": bool(t["identities_and_bounds_pass"].all())}
+    t.to_csv(out / "adversarial.csv")
+    res = {"expectations": {k: bool(v) for k, v in expect.items()}, "all_pass": bool(all(expect.values()))}
+    (out / "adversarial.json").write_text(json.dumps(res, indent=2), encoding="utf-8")
+    return {"table": t, **res}
+
+
 def cal_sectors():
     from hctm.labor_v2.phase3 import SECTORS
     return SECTORS
 
 
 PARTS = {"counterfactuals": part_counterfactuals, "causal": part_causal, "activity": part_activity, "tasks": part_tasks,
-         "economy": part_economy, "structural": part_structural, "selection_bias": part_selection_bias, "calibration": part_calibration}
+         "economy": part_economy, "structural": part_structural, "adversarial": part_adversarial, "selection_bias": part_selection_bias, "calibration": part_calibration}
 
 
 def run(paths: Paths, part: str = "all", quick: bool = False) -> dict:

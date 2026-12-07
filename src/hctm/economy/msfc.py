@@ -64,6 +64,10 @@ class MCalib:
     shorter_week_share: float = 0.5
     social_transfers: float = 0.15
     transfer_q: np.ndarray = field(default_factory=lambda: np.array([0.3, 0.25, 0.2, 0.15, 0.1]))
+    # Social transfers follow consumer prices (Social Security COLA is set by the CPI-W by law [O]). The model has
+    # no background inflation, so a lower AI price level means smaller COLAs than on the no-AI path. False gives
+    # the v2 behavior (fixed dollars), which creates a real windfall for transfer recipients when prices fall.
+    index_transfers: bool = True
     jobs_per_worker: float = U.JOBS_PER_WORKER
     weekly_hours: float = U.WEEKLY_HOURS_PER_JOB
     max_iter: int = 300
@@ -125,6 +129,9 @@ def run(c: MCalib, S_occ: np.ndarray, pass_through: np.ndarray, eps: np.ndarray,
         dw_sec = (dw_occ[:, ti, :] @ wb_os) / wb_os.sum(axis=0)[None, :]
         p = prices(c, S_sec, dw_sec, pass_through)
         trans_q = (c.social_transfers * gdp0 * (1 + c.g_prod) ** yrs * c.emp_path[ti] / c.emp_path[0] * c.transfer_q)
+        if c.index_transfers:
+            cpi = (p @ c.c0) / c.c0.sum()                                                # (n,)
+            trans_q = trans_q[None, :] * cpi[:, None]
         LF = c.emp_path[ti] / c.jobs_per_worker / (1 - c.u0)
         LF_q = LF * jobs_q0 / jobs_q0.sum()
         i_real = c.i0[None, :] / c.i0.sum() * (c.i0.sum() / gdp0) * Yreal_prev[:, None] + ai_inv[:, ti, :]
@@ -176,7 +183,7 @@ def run(c: MCalib, S_occ: np.ndarray, pass_through: np.ndarray, eps: np.ndarray,
             int_fd, int_row = int_total * Ffd / claims, int_total * Frow / claims
             W_q = jobs_q / c.jobs_per_worker
             U_q = np.maximum(LF_q[None, :] - W_q, 0)
-            UI_q = c.ui_repl * c.ui_cover * (WB_q / np.maximum(jobs_q, 1)) * U_q + trans_q[None, :]
+            UI_q = c.ui_repl * c.ui_cover * (WB_q / np.maximum(jobs_q, 1)) * U_q + np.broadcast_to(trans_q, (n, NQ))
             ubi_q = (levy / NQ)[:, None] * np.ones(NQ) if policy == "ubi" else np.zeros((n, NQ))
             fund_pay = Div_fd + int_fd
             fund_q = (fund_pay / NQ)[:, None] * np.ones(NQ)

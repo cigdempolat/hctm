@@ -158,3 +158,19 @@ Each entry: date, step, what was run, result, decision. Negative results stay in
 - Finding: whether AI creates new tasks inside existing jobs is the single largest uncertainty about 2030
   employment, larger than how fast AI improves. It is not identified by current data (8.8 found no robust
   employment effect yet). Kept as an explicit alternative, not a default.
+
+## 2026-12-07 — 8.11 adversarial validation, and a correction to 8.3
+- 17 stress cases on the full v3 chain (zero AI, AI doing 80% of hours by 2030, demand collapse, no robots,
+  3x robots, demand elasticity 0.05 and 3.0, equal vs concentrated ownership, five policies under extreme AI,
+  transfers fixed vs indexed). All pass the identities, bounds and convergence checks; all 9 expected-sign checks
+  hold (zero AI gives exactly zero effect; more automation, demand collapse and more robots raise unemployment;
+  higher elasticity keeps more jobs; equal ownership helps the lowest fifth more; shorter week keeps more jobs).
+- Finding (negative, kept): under extreme AI the v2 assumption of social transfers fixed in dollars gave the
+  lowest fifth +24% real income at 78% unemployment — a price-level windfall, not a welfare gain. Social
+  Security COLAs follow the CPI-W by law, and the model has no background inflation, so transfers are now indexed
+  to consumer prices by default (`index_transfers=True`); fixed dollars kept as the v2 alternative.
+- 8.3 numbers re-run with indexed transfers (supersede the entry above): base status quo jobs −9.0M
+  (80%: −14.6 to −4.5), unemployment 10.1%, real GDP +0.7%, lowest-fifth real income +0.7%, highest +0.1%;
+  slow −8.6M, fast −8.6M. Shorter week −2.9M (6.1%); profit-funded UBI −6.6M (8.5%).
+- 8.10 re-run: reinstatement remains the largest driver of 2030 jobs (total-effect share 0.41), then capability
+  timing 0.25 and AI investment 0.10.

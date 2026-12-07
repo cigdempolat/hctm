@@ -74,3 +74,18 @@ def test_ai_saving_lowers_jobs_and_prices_without_investment():
     S = np.full((1, T, 5), 0.1)
     r = msfc.run(c, S, np.ones(1), np.ones(1), G_real=b["G_real_solved"], k_mpc=b["k_mpc"])
     assert r["jobs"][0, -1] < b["jobs"][0, -1] and np.all(r["p"][0, -1] < 1)
+
+
+def test_adversarial_signs_on_small_economy():
+    import dataclasses
+    c = _cal()
+    b = msfc.run(c, np.zeros((1, T, 5)), np.zeros(1), np.ones(1))
+    kw = dict(G_real=b["G_real_solved"], k_mpc=b["k_mpc"])
+    one = (np.ones(1), np.ones(1))
+    lo = msfc.run(c, np.full((1, T, 5), 0.05), *one, **kw)
+    hi = msfc.run(c, np.full((1, T, 5), 0.5), *one, **kw)
+    assert hi["jobs"][0, -1] < lo["jobs"][0, -1]
+    hi_fixed = msfc.run(dataclasses.replace(c, index_transfers=False), np.full((1, T, 5), 0.5), *one, **kw)
+    assert hi["YDreal_q"][0, -1, 0] < hi_fixed["YDreal_q"][0, -1, 0]
+    sw = msfc.run(c, np.full((1, T, 5), 0.5), *one, policy="shorter_week", **kw)
+    assert sw["jobs"][0, -1] > hi["jobs"][0, -1]

@@ -1,0 +1,14 @@
+{
+  "expectations": {
+    "zero AI progress gives zero effect": true,
+    "extreme AI loses more jobs than baseline AI": true,
+    "demand collapse raises unemployment": true,
+    "rapid robotics loses more jobs than stagnation": true,
+    "indexing transfers removes the price windfall for the lowest fifth": true,
+    "higher elasticity keeps more jobs": true,
+    "equal ownership helps the lowest fifth more than concentrated": true,
+    "shorter week keeps more jobs under extreme AI": true,
+    "all cases pass identities and bounds": true
+  },
+  "all_pass": true
+}
