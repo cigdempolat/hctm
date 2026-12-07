@@ -1,0 +1,78 @@
+{
+  "n_occupations": 675,
+  "n_bootstrap": 120,
+  "table": [
+    {
+      "spec": "A group x year",
+      "b2025_pct": -0.133,
+      "ci_low": -2.399,
+      "ci_high": 2.354,
+      "pretrend_p": 0.018,
+      "breakdown_M": 0.0,
+      "placebo_b2022_pct": NaN
+    },
+    {
+      "spec": "A + industry mix x year",
+      "b2025_pct": -0.672,
+      "ci_low": -2.679,
+      "ci_high": 1.386,
+      "pretrend_p": 0.002,
+      "breakdown_M": 0.0,
+      "placebo_b2022_pct": NaN
+    },
+    {
+      "spec": "A + wage level x year",
+      "b2025_pct": -0.393,
+      "ci_low": -2.538,
+      "ci_high": 2.166,
+      "pretrend_p": 0.191,
+      "breakdown_M": 0.0,
+      "placebo_b2022_pct": NaN
+    },
+    {
+      "spec": "A + industry mix + wage level",
+      "b2025_pct": -0.757,
+      "ci_low": -2.845,
+      "ci_high": 1.504,
+      "pretrend_p": 0.05,
+      "breakdown_M": 0.0,
+      "placebo_b2022_pct": NaN
+    },
+    {
+      "spec": "B exposure pre-trend",
+      "b2025_pct": -4.291,
+      "ci_low": -7.61,
+      "ci_high": 0.059,
+      "pretrend_p": 0.575,
+      "breakdown_M": 0.0,
+      "placebo_b2022_pct": NaN
+    },
+    {
+      "spec": "B + industry mix + wage level",
+      "b2025_pct": -5.524,
+      "ci_low": -8.492,
+      "ci_high": -0.844,
+      "pretrend_p": 0.445,
+      "breakdown_M": 0.39,
+      "placebo_b2022_pct": NaN
+    },
+    {
+      "spec": "placebo ref 2020, A",
+      "b2025_pct": NaN,
+      "ci_low": 1.302,
+      "ci_high": 5.489,
+      "pretrend_p": NaN,
+      "breakdown_M": NaN,
+      "placebo_b2022_pct": 3.023
+    },
+    {
+      "spec": "placebo ref 2020, A + controls",
+      "b2025_pct": NaN,
+      "ci_low": 0.354,
+      "ci_high": 4.18,
+      "pretrend_p": NaN,
+      "breakdown_M": NaN,
+      "placebo_b2022_pct": 2.588
+    }
+  ]
+}

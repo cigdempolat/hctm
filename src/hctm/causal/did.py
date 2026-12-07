@@ -58,11 +58,14 @@ def _demean(df: pd.DataFrame, cols: list[str], w: np.ndarray, iters: int = 50) -
     return M
 
 
-def event_study(df: pd.DataFrame, trend: bool = False, group_year: bool = True) -> pd.Series:
-    """trend=True adds an exposure-specific linear trend x_o (t - 2022) and drops the first year (needed for
-    identification): the b_k then measure breaks from each exposure level's own pre-2022 trend line.
-    group_year=False uses plain year effects instead of major-group x year effects."""
-    years = sorted(y for y in df["year"].unique() if y != REF)
+def event_study(df: pd.DataFrame, trend: bool = False, group_year: bool = True, controls: list[str] | None = None,
+                ref: int = REF) -> pd.Series:
+    """trend=True adds an exposure-specific linear trend x_o (t - ref) and drops the first year (needed for
+    identification): the b_k then measure breaks from each exposure level's own pre-ref trend line.
+    group_year=False uses plain year effects instead of major-group x year effects.
+    controls: occupation-level, time-invariant columns of df (e.g. 2022 industry staffing shares, wage level),
+    each interacted with year dummies (Phase 8.8 alternative controls). ref: reference year (placebo tests)."""
+    years = sorted(y for y in df["year"].unique() if y != ref)
     if trend:
         years = years[1:]
     d = df.copy()
@@ -70,8 +73,14 @@ def event_study(df: pd.DataFrame, trend: bool = False, group_year: bool = True) 
         d["group"] = "all"
     cols = []
     if trend:
-        d["trend"] = d["x"] * (d["year"] - REF)
+        d["trend"] = d["x"] * (d["year"] - ref)
         cols.append("trend")
+    ctrl = []
+    for z in controls or []:
+        for k in years:
+            d[f"c_{z}_{k}"] = d[z] * (d["year"] == k)
+            ctrl.append(f"c_{z}_{k}")
+    cols = ctrl + cols
     for k in years:
         d[f"b{k}"] = d["x"] * (d["year"] == k)
         cols.append(f"b{k}")
@@ -79,7 +88,7 @@ def event_study(df: pd.DataFrame, trend: bool = False, group_year: bool = True) 
     M = _demean(d, ["y"] + cols, w)
     y, X = M[:, 0], M[:, 1:]
     sw = np.sqrt(w)
-    beta = np.linalg.lstsq(X * sw[:, None], y * sw, rcond=None)[0]
+    beta = np.linalg.lstsq(X * sw[:, None], y * sw, rcond=None)[0][len(ctrl):]
     return pd.Series(beta[1:] if trend else beta, index=years)
 
 
@@ -118,9 +127,9 @@ def summarize(beta: pd.Series, boot: pd.DataFrame, perm: pd.DataFrame | None = N
     return t
 
 
-def pretrend_test(beta: pd.Series, boot: pd.DataFrame) -> dict:
-    """Wald test that all pre-2022 coefficients are zero, using the bootstrap covariance."""
-    pre = [k for k in beta.index if k < REF]
+def pretrend_test(beta: pd.Series, boot: pd.DataFrame, ref: int = REF) -> dict:
+    """Wald test that all pre-reference coefficients are zero, using the bootstrap covariance."""
+    pre = [k for k in beta.index if k < ref]
     if not pre:
         return {"years": [], "wald": float("nan"), "df": 0, "p": float("nan")}
     b = beta[pre].to_numpy()

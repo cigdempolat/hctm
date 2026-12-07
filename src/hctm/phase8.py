@@ -117,7 +117,55 @@ def part_calibration(paths: Paths, quick: bool = False) -> dict:
     return res
 
 
-PARTS = {"counterfactuals": part_counterfactuals, "selection_bias": part_selection_bias, "calibration": part_calibration}
+def part_causal(paths: Paths, quick: bool = False) -> dict:
+    """8.8: event study robustness: alternative controls, placebo year, relative-magnitude sensitivity bounds."""
+    from hctm.causal import did
+    from hctm.causal import robustness as RB
+    out = _out(paths)
+    nb = 30 if quick else 120
+    inp = load_inputs(paths)
+    x = inp["shares"]["e1"] + 0.5 * inp["shares"]["e2"]
+    eby = _emp_by_year(paths)
+    proc = paths.raw / "processed"
+    wage19 = pd.read_csv(proc / "oews_national_2019.csv").set_index("soc")["mean_wage"]
+    df = did.panel(eby, x)
+    Z = RB.sector_shares(pd.read_csv(proc / "oews_sector_2022.csv", dtype={"sector": str}))
+    Z["log_wage_2019"] = np.log(wage19.reindex(Z.index)).fillna(np.log(wage19.median()))
+    Z["log_wage_2019"] -= Z["log_wage_2019"].mean()
+    df, zc = RB.add_controls(df, Z)
+    sec = [c for c in zc if c.startswith("sec_")]
+    specs = {"A group x year": {}, "A + industry mix x year": {"controls": sec},
+             "A + wage level x year": {"controls": ["log_wage_2019"]},
+             "A + industry mix + wage level": {"controls": zc},
+             "B exposure pre-trend": {"trend": True}, "B + industry mix + wage level": {"trend": True, "controls": zc}}
+    rows, bounds = [], []
+    for name, kw in specs.items():
+        b = did.event_study(df, **kw)
+        bs = did.bootstrap(df, n=nb, seed=4, **kw)
+        pt = did.pretrend_test(b, bs)
+        rm, brk = RB.relative_magnitude_bounds(b, bs, 2025)
+        rm.insert(0, "spec", name)
+        bounds.append(rm)
+        rows.append({"spec": name, "b2025_pct": b[2025] * 100, "ci_low": bs[2025].quantile(0.025) * 100,
+                     "ci_high": bs[2025].quantile(0.975) * 100, "pretrend_p": pt["p"], "breakdown_M": brk})
+    # placebo: treatment "in 2020" using 2019-2022 only
+    dp = df[df["year"] <= 2022]
+    for name, kw in (("placebo ref 2020, A", {}), ("placebo ref 2020, A + controls", {"controls": zc})):
+        b = did.event_study(dp, ref=2020, **kw)
+        bs = did.bootstrap(dp, n=nb, seed=5, ref=2020, **kw)
+        rows.append({"spec": name, "b2025_pct": np.nan, "placebo_b2022_pct": b[2022] * 100,
+                     "ci_low": bs[2022].quantile(0.025) * 100, "ci_high": bs[2022].quantile(0.975) * 100,
+                     "pretrend_p": np.nan, "breakdown_M": np.nan})
+    tab = pd.DataFrame(rows)
+    tab.to_csv(out / "causal_robustness.csv", index=False)
+    pd.concat(bounds).to_csv(out / "causal_rm_bounds.csv", index=False)
+    res = {"n_occupations": int(df["soc"].nunique()), "n_bootstrap": nb,
+           "table": tab.round(3).to_dict("records")}
+    (out / "causal.json").write_text(json.dumps(res, indent=2, default=float), encoding="utf-8")
+    return res
+
+
+PARTS = {"counterfactuals": part_counterfactuals, "causal": part_causal, "selection_bias": part_selection_bias, "calibration": part_calibration}
 
 
 def run(paths: Paths, part: str = "all", quick: bool = False) -> dict:

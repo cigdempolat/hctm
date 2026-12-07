@@ -67,3 +67,19 @@ Each entry: date, step, what was run, result, decision. Negative results stay in
 - Best by interval score: 5 y linear_5y + conformal (coverage 84%, CRPS 4.04); 10 y linear_5y + scaled conformal
   (87%, CRPS 5.78).
 - Decision: promote pooled, horizon-specific split conformal as the interval layer for adoption forecasts.
+
+## 2026-12-07 — 8.8 causal evidence
+- `causal/did.py` gains controls (time-invariant occupation covariates × year) and a reference-year argument;
+  `causal/robustness.py` adds placebo reference years and relative-magnitude bounds (Rambachan–Roth style).
+- 675 occupations, OEWS 2019–2025, 120 occupation-cluster bootstrap draws.
+- Main specification (major group × year) with industry-mix and/or 2019 wage-level controls: 2025 effect
+  −0.1% to −0.8% per sd of exposure; every 95% interval includes zero. Adding the wage-level control removes the
+  pre-trend violation (p = 0.19).
+- Exposure-specific pre-trend specification: −4.3% (interval −7.6 to +0.1, now includes zero with 120 draws) and
+  −5.5% with controls (−8.5 to −0.8). Breakdown M = 0.39: the effect is no longer identified if the post-2022
+  trend violation may change by 39% of the largest pre-period change per year.
+- Placebo ("ChatGPT in 2020", sample 2019–22): exposed occupations show a +3.0% "effect" by 2022 (interval
+  1.3 to 5.5; +2.6% with controls). A spurious pre-ChatGPT "effect" of the same size as the claimed post effect
+  means differential trends of exposed occupations are large in normal times.
+- Conclusion (negative result, kept): no robust causal evidence that AI exposure changed US occupational
+  employment through May 2025. Reports must call these correlations.
