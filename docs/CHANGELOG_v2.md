@@ -43,3 +43,14 @@ C5, H1 (partly addressed by the hierarchical model), H3, H4–H10, M1, M2, M4, M
 - `labor_v2.model.simulate_draw(..., fixed=...)` and deterministic adoption quantiles for Sobol runs.
 - Posterior predictive check and 2-point holdout for the adoption fit.
 - `hctm phase5 [--part did|sobol|ppc|report]`; report in `reports/phase5/`.
+
+## Phase 6: civilization modules and a day in 2030
+- `data/catalog/civilization_parameters.yaml`: observed inputs with sources (ATUS 2025, Pew 2024-26, CMS NHE 2024,
+  Census, LBNL 2024/2025) and labeled assumptions (class O/L/X).
+- `civilization/modules.py`: social adaptation (AI use by age and access), time use, education (jobs by typical
+  entry education), health (aging demand, prices, staffing), electricity (data centers), wealth distribution.
+- `civilization/phase6.py`: eight fictional composite households; 24-hour days for 2025 and 2030; narratives built
+  only from the saved structured output, each sentence tagged [data]/[model]/[assumption]/[illustrative].
+- `ingest/manual.py`: Employment Projections table now keeps typical entry education.
+- `economy/sfc.py`: also stores household financial assets and dividends per year.
+- `hctm phase6`; report in `reports/phase6/`; tests in `tests/test_phase6.py`.

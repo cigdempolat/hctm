@@ -25,6 +25,8 @@ def main(argv: list[str] | None = None) -> int:
     p3.add_argument("--quick", action="store_true")
     p4 = sub.add_parser("phase4", help="v2 stock-flow consistent economy (needs phase3 inputs)")
     p4.add_argument("--quick", action="store_true")
+    p6 = sub.add_parser("phase6", help="civilization modules and a simulated day in 2030")
+    p6.add_argument("--quick", action="store_true")
     p5 = sub.add_parser("phase5", help="event study, Sobol sensitivity, posterior predictive checks")
     p5.add_argument("--part", choices=["all", "did", "sobol", "ppc", "report"], default="all")
     p5.add_argument("--quick", action="store_true")
@@ -48,6 +50,16 @@ def main(argv: list[str] | None = None) -> int:
         e = res["early_evidence"]
         print(f"early evidence slope {e['slope'] * 100:+.1f} (95% CI {e['slope_ci95'][0] * 100:+.1f} to {e['slope_ci95'][1] * 100:+.1f})")
         print("report: reports/phase3/report.md")
+        return 0
+
+    if args.cmd == "phase6":
+        from hctm.civilization.phase6 import run as run6
+        res = run6(paths, quick=args.quick)
+        for p in res["profiles"]:
+            pr = p["profile"]
+            extra = f"  still in job {p['same_job']:.0%}, unemployed {p['unemployed']:.0%}" if pr["soc"] else ""
+            print(f"{pr['name']:7} {pr['role'][:28]:28} AI use {p['ai_use_prob']:.0%}{extra}")
+        print("report: reports/phase6/report.md")
         return 0
 
     if args.cmd == "phase5":
@@ -116,7 +128,7 @@ def main(argv: list[str] | None = None) -> int:
                  ["analyze", "society"], ["backtest"]]
         if (paths.raw / "manual").exists():
             steps.insert(1, ["manual"])
-            steps += [["phase3"], ["phase4"], ["phase5"]]
+            steps += [["phase3"], ["phase4"], ["phase5"], ["phase6"]]
         for s in steps:
             print(f"\n=== hctm {' '.join(s)} ===")
             rc = main(s)

@@ -93,6 +93,8 @@ def run(c: Calib, S: np.ndarray, S_q: np.ndarray, rho: np.ndarray, pass_through:
     out = {k: np.zeros((n, T)) for k in ("Y", "Yreal", "C", "I", "G", "N", "U", "WB", "GOS", "B", "Lf", "Frow", "Ffd",
                                           "phi", "levy", "resid_flow", "resid_stock", "p", "hours")}
     out["YDreal_q"] = np.zeros((n, T, NQ))
+    out["FA_q"] = np.zeros((n, T, NQ))
+    out["Div"] = np.zeros((n, T))
     out["U_q"] = np.zeros((n, T, NQ))
     G_solved = np.zeros(T)
     Y_prev = np.full(n, c.gdp0)
@@ -185,6 +187,8 @@ def run(c: Calib, S: np.ndarray, S_q: np.ndarray, rho: np.ndarray, pass_through:
                      ("hours", hours * np.ones(n))):
             out[k][:, t] = v
         out["YDreal_q"][:, t, :] = YD_q / p[:, t][:, None]
+        out["FA_q"][:, t, :] = FA
+        out["Div"][:, t] = Div
         out["U_q"][:, t, :] = U_q
         Y_prev = Y
     out["G_real_solved"] = G_solved

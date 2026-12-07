@@ -173,11 +173,13 @@ def ep_occupation_table(p: Path) -> pd.DataFrame:
     emp = [c for c in d.columns if c.lower().startswith("employment, 20")]
     wage = [c for c in d.columns if "median annual wage" in c.lower()][0]
     openings = [c for c in d.columns if "openings" in c.lower()][0]
+    edu = [c for c in d.columns if "typical education" in c.lower()]
     out = pd.DataFrame({"soc": d[code], "occupation": d[title].astype(str).str.strip(), "type": d[typ],
                         "emp_base_k": pd.to_numeric(d[emp[0]], errors="coerce"),
                         "emp_proj_k": pd.to_numeric(d[emp[1]], errors="coerce"),
                         "openings_k_per_year": pd.to_numeric(d[openings], errors="coerce"),
-                        "median_wage": pd.to_numeric(d[wage], errors="coerce")})
+                        "median_wage": pd.to_numeric(d[wage], errors="coerce"),
+                        "education": d[edu[0]].astype(str).str.strip() if edu else None})
     out["base_year"], out["proj_year"] = [int(re.findall(r"20\d\d", c)[0]) for c in emp[:2]]
     return out
 

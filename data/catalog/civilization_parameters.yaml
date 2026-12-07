@@ -1,0 +1,79 @@
+# Phase 6 civilization modules: inputs with provenance.
+# class: O observed, L literature/official projection, X assumption (varied where a range is given), S scenario.
+
+time_use_2025:                       # BLS American Time Use Survey 2025, average hours per day, all persons in group
+  class: O
+  source: https://www.bls.gov/news.release/atus.t03.htm
+  activities: [personal_care, eating, household, purchasing, care_household, care_nonhousehold, work, education,
+               civic, leisure, phone_mail, other]
+  by_age:
+    "15-19": [10.93, 1.18, 0.71, 0.38, 0.07, 0.06, 0.71, 3.45, 0.51, 5.66, 0.18, 0.16]
+    "20-24": [10.44, 1.13, 1.37, 0.62, 0.41, 0.07, 3.85, 0.88, 0.19, 4.67, 0.17, 0.21]
+    "25-34": [9.82, 1.13, 1.58, 0.59, 0.79, 0.04, 4.58, 0.42, 0.13, 4.50, 0.11, 0.29]
+    "35-44": [9.40, 1.16, 1.98, 0.72, 1.23, 0.09, 4.83, 0.09, 0.17, 3.89, 0.12, 0.32]
+    "45-54": [9.49, 1.22, 2.18, 0.66, 0.51, 0.27, 4.70, 0.03, 0.25, 4.30, 0.17, 0.23]
+    "55-64": [9.67, 1.19, 2.18, 0.75, 0.16, 0.24, 3.83, 0.04, 0.28, 5.21, 0.19, 0.26]
+    "65-74": [9.63, 1.27, 2.74, 0.88, 0.13, 0.25, 1.14, 0.03, 0.46, 6.90, 0.31, 0.28]
+    "75+":   [9.87, 1.49, 2.73, 0.82, 0.09, 0.14, 0.26, 0.00, 0.42, 7.39, 0.41, 0.37]
+  sleep_share_of_personal_care:      # all ages: sleeping 9.03 of personal care 9.80 (Table 1)
+    value: 0.921
+    source: https://www.bls.gov/news.release/atus.t01.htm
+  workday_hours_full_time: {value: 8.07, source: https://www.bls.gov/news.release/atus.t04.htm}
+  workday_hours_part_time: {value: 5.36, source: https://www.bls.gov/news.release/atus.t04.htm}
+
+ai_chatbot_use_by_age:               # % of US adults who ever use AI chatbots (ChatGPT, Gemini, Copilot)
+  class: O
+  source: https://www.pewresearch.org/?p=305184
+  appendix: https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-appendix-detailed-chart-and-tables/
+  years: [2024, 2026]
+  "18-29": [55, 66]
+  "30-49": [41, 61]
+  "50-64": [25, 42]
+  "65+": [12, 23]
+  all: [33, 49]
+  note: "2024 question wording differs slightly (Pew marks a change in wording)."
+
+home_broadband_by_income_2025:       # % of US adults with home broadband
+  class: O
+  source: https://www.pewresearch.org/short-reads/2026/01/08/internet-use-smartphone-ownership-digital-divides-in-u-s/
+  under_30k: 54
+  30k_70k: 75
+  70k_100k: 88
+  over_100k: 94
+  all: 78
+
+teen_chatgpt_schoolwork:             # % of US teens 13-17 who used ChatGPT for schoolwork
+  class: O
+  source: https://www.pewresearch.org/short-reads/2025/01/15/about-a-quarter-of-us-teens-have-used-chatgpt-for-schoolwork-double-the-share-in-2023/
+  years: [2023, 2024]
+  values: [13, 26]
+
+health:
+  nhe_share_gdp_2024: {value: 18.0, class: O, source: https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet}
+  nhe_share_gdp_2033_projected: {value: 20.3, class: L, source: https://www.cms.gov/files/document/nhe-projections-forecast-summary.pdf,
+                                 note: "CMS projection made before 2024 actuals (base 17.6% in 2023)"}
+  share_65_plus_2025: {value: 18.9, class: O, source: https://www.census.gov/library/stories/2026/09/an-aging-world.html}
+  share_65_plus_2030: {value: 20.0, class: L, source: https://www.aarp.org/livable-communities/livable-in-action/info-2019/us-census-and-aging.html,
+                       note: "Census statement (older projection series) that 1 in 5 will be 65+ by 2030"}
+  # Older adults use more care; relative per-person spending 65+ vs under 65 (assumption, wide range)
+  spending_ratio_65_plus: {range: [2.5, 3.5], class: X}
+
+resources:
+  data_center_share_us_electricity_2023: {value: 4.4, class: O, source: https://newscenter.lbl.gov/2025/01/15/berkeley-lab-report-evaluates-increase-in-electricity-demand-from-data-centers/}
+  data_center_share_2030: {central: 11.8, range: [9.5, 15.3], class: L,
+                           source: https://eta-publications.lbl.gov/publications/united-states-data-center-energy-2025}
+  # retail price response to demand growth not met by cheap new supply (assumption)
+  price_elasticity_to_demand_growth: {range: [0.2, 0.8], class: X}
+  electricity_share_of_household_spending: {low_income: 4.0, high_income: 1.5, class: X,
+                                            note: "illustrative energy-burden levels; energy basket weights in society_parameters.yaml"}
+
+home_time_savings:                   # share of time an AI user saves on these home tasks by 2030 (speculative)
+  class: X
+  purchasing: [0.05, 0.25]
+  phone_mail: [0.10, 0.30]
+  household: [0.00, 0.05]          # chores need robots; home robots not modeled as mainstream by 2030
+  education: [0.00, 0.15]          # learning is faster with AI tutors, but time may not fall
+displaced_time:                      # how a displaced worker's former work hours are reallocated (assumption)
+  class: X
+  job_search_training: 1.5
+  rest: "proportional to ATUS non-work activities of the same age group"
