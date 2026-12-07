@@ -332,7 +332,87 @@ def part_tasks(paths: Paths, quick: bool = False) -> dict:
     return res
 
 
-PARTS = {"counterfactuals": part_counterfactuals, "causal": part_causal, "activity": part_activity, "tasks": part_tasks, "selection_bias": part_selection_bias, "calibration": part_calibration}
+def economy_draw_inputs(paths: Paths, inp: dict, scen: str, n: int, seed: int = 91, ti: dict | None = None,
+                        ai: dict | None = None) -> dict:
+    """Per-draw inputs for the multi-sector model from Phase 3 draws: task-level AI saving (8.5) plus robots,
+    wage effects, pass-through, demand elasticity and AI investment (8.1). No rho."""
+    from hctm.labor_v3 import activity as A
+    ti = ti or task_inputs(paths, inp)
+    ai = ai or activity_inputs(paths, inp)
+    rng = np.random.default_rng(seed)
+    draws = run_mc(inp, n=n, scenarios=(scen,), seed=seed)[scen]
+    T, no, ns = len(YEARS), len(inp["base"]), len(ai["sectors"])
+    S, dw, inv = np.zeros((n, T, no)), np.zeros((n, T, no)), np.zeros((n, T, ns))
+    pt, eps = np.zeros(n), np.zeros(n)
+    for i, d in enumerate(draws):
+        s_ai = v3_saving_for_draw(d, inp, ti, rng)
+        s_rb = np.vstack([d["years"][int(t)]["S_rb"] for t in YEARS])
+        S[i] = np.clip(s_ai + s_rb, 0, 0.95)
+        dw[i] = np.vstack([d["years"][int(t)]["wage_change"] for t in YEARS])
+        pt[i], eps[i] = d["params"]["pass_through"], d["params"]["elasticity"]
+        invd = A.investment_demand(ai["par"], scen, YEARS, rng)
+        inv[i] = A.to_sector_demand(invd, np.zeros(T), ai["par"], ai["sectors"])
+    return {"S_occ": S, "dw_occ": dw, "pass_through": pt, "eps": eps, "ai_inv": inv}
+
+
+def part_economy(paths: Paths, quick: bool = False) -> dict:
+    """8.3: multi-sector stock-flow model, AI scenarios x policies vs the no-AI run, compared with v2 Phase 4."""
+    from hctm.economy import mcalib, msfc
+    out = _out(paths)
+    inp = load_inputs(paths)
+    cal = mcalib.build(paths, inp)
+    T, no = len(YEARS), len(inp["base"])
+    b0 = msfc.run(cal, np.zeros((1, T, no)), np.zeros(1), np.ones(1))
+    kw = dict(G_real=b0["G_real_solved"], k_mpc=b0["k_mpc"])
+    ti, ai = task_inputs(paths, inp), activity_inputs(paths, inp)
+    n = 12 if quick else 40
+    t30 = int(np.where(YEARS == 2030)[0][0])
+    rows = []
+    for scen in M.SCENARIOS:
+        e = economy_draw_inputs(paths, inp, scen, n, ti=ti, ai=ai)
+        base = msfc.run(cal, np.zeros((n, T, no)), e["pass_through"], e["eps"], **kw)
+        for pol in msfc.POLICIES:
+            for inv_on in (True, False) if pol == "status_quo" else (True,):
+                r = msfc.run(cal, e["S_occ"], e["pass_through"], e["eps"], dw_occ=e["dw_occ"],
+                             ai_inv=e["ai_inv"] if inv_on else None, policy=pol, **kw)
+                yd = r["YDreal_q"][:, t30] / base["YDreal_q"][:, t30] - 1
+                rows.append({"scenario": scen, "policy": pol, "ai_investment": inv_on,
+                             "real_gdp_pct": float(np.mean(r["Yreal"][:, t30] / base["Yreal"][:, t30] - 1) * 100),
+                             "jobs_change_m": float(np.mean(r["jobs"][:, t30] - base["jobs"][:, t30]) / 1e6),
+                             "jobs_p10_m": float(np.quantile(r["jobs"][:, t30] - base["jobs"][:, t30], 0.1) / 1e6),
+                             "jobs_p90_m": float(np.quantile(r["jobs"][:, t30] - base["jobs"][:, t30], 0.9) / 1e6),
+                             "unemployment_rate": float(np.mean(r["unemployed"][:, t30] / r["LF"][t30]) * 100),
+                             "labor_share": float(np.mean(r["WB"][:, t30] / r["Y"][:, t30]) * 100),
+                             "hours_saved_pct": float(np.mean(np.average(e["S_occ"][:, t30], axis=1, weights=cal.staff.sum(axis=1))) * 100),
+                             **{f"real_income_q{k + 1}_pct": float(np.mean(yd[:, k]) * 100) for k in range(5)},
+                             "max_identity_error": float(max(np.abs(r["resid_flow"]).max(), np.abs(r["resid_stock"]).max(),
+                                                             np.abs(r["resid_va"]).max()) / np.abs(r["Y"]).max()),
+                             "max_iters": int(r["iters"].max())})
+                if scen == "base" and pol == "status_quo" and inv_on:
+                    sec = pd.DataFrame({"sector": cal_sectors(), "jobs_change_k": np.mean(r["jobs_sec"][:, t30] - base["jobs_sec"][:, t30], axis=0) / 1e3,
+                                        "output_change_pct": np.mean(r["x"][:, t30] / base["x"][:, t30] - 1, axis=0) * 100,
+                                        "price_change_pct": np.mean(r["p"][:, t30] - 1, axis=0) * 100})
+                    sec.to_csv(out / "economy_sectors_2030.csv", index=False)
+    tab = pd.DataFrame(rows)
+    tab.to_csv(out / "economy_2030.csv", index=False)
+    v2 = pd.read_csv(paths.root / "reports" / "phase4" / "results.csv")
+    v2 = v2[(v2["year"] == 2030)][["scenario", "policy", "real_gdp_pct", "employment_pct", "unemployment_rate"] +
+                                  [f"real_income_q{k}_pct" for k in range(1, 6)]]
+    v2.to_csv(out / "economy_v2_phase4_2030.csv", index=False)
+    res = {"baseline_reproduces_bea_2025": {"G_2025_musd": float(b0["G_real_solved"][0]), "bea_government_musd": float(cal.g0.sum()),
+                                            "unemployment_2025": float(b0["unemployed"][0, 0] / b0["LF"][0])},
+           "max_identity_error": float(tab["max_identity_error"].max()), "n_draws": n}
+    (out / "economy.json").write_text(json.dumps(res, indent=2, default=float), encoding="utf-8")
+    return {"table": tab, **res}
+
+
+def cal_sectors():
+    from hctm.labor_v2.phase3 import SECTORS
+    return SECTORS
+
+
+PARTS = {"counterfactuals": part_counterfactuals, "causal": part_causal, "activity": part_activity, "tasks": part_tasks,
+         "economy": part_economy, "selection_bias": part_selection_bias, "calibration": part_calibration}
 
 
 def run(paths: Paths, part: str = "all", quick: bool = False) -> dict:

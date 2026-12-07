@@ -123,3 +123,23 @@ Each entry: date, step, what was run, result, decision. Negative results stay in
   the same jobs, not extra jobs).
 - Census BFS: business applications 3.5M (2019) → 5.7M (2025). The rise began in 2020, before generative AI, so
   it is reported as context, not attributed to AI.
+
+## 2026-12-07 — 8.3 multi-sector stock-flow economy
+- `economy/msfc.py`, `economy/mcalib.py`: 20 sectors (BEA 2025 total requirements, compensation, taxes, final
+  demand by component via the Make table), 771 occupations (OEWS 2025 sector staffing), 5 pay fifths; prices by
+  cost push with partial pass-through; CES household demand across sectors; AI investment from 8.1 as extra
+  investment demand; task-level AI saving from 8.5 plus robots; no ρ.
+- Checks: 2025 baseline reproduces BEA government purchases ($5.355T) and output, prices = 1, unemployment 4.2%;
+  every run: sector value added = GDP, Σ net lending = 0, claims = liabilities (max error 5.5e-10 of GDP),
+  Σ sector jobs = Σ occupation jobs, convergence ≤ 64 iterations; splitting a sector into two identical halves
+  gives the same results (aggregation invariance test).
+- 2030, status quo, vs no-AI (40 draws): jobs base −7.4M (80%: −12.8 to −3.7), slow −7.2M, fast −6.9M;
+  unemployment base 9.1% (no-AI 4.2%); real GDP +1.7% base; real disposable income up in every pay fifth
+  (lowest +2.7%, highest +1.1%) because prices fall ~3–5% and transfers are fixed in dollars.
+- AI investment matters: without it, base jobs −9.0M and unemployment 10.1%.
+- Compared with v2 Phase 4 (base −3.1% jobs ≈ −4.4M, unemployment 7.2%): v3 job losses are larger because the
+  assumed reinstatement ρ × displaced is gone; demand recycling through lower prices recovers only part.
+- Policies (base): corrected shorter week −1.3M jobs and 5.0% unemployment; profit-funded UBI −5.1M and 7.5%;
+  citizen fund worst by 2030 (−8.2M), as its payouts start small.
+- Decision: promoted for correctness (sector accounting, no unmotivated reinstatement). The larger job loss is a
+  consequence of removing ρ, not a new empirical finding; 8.10 tests reinstatement as an alternative mechanism.
