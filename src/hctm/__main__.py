@@ -25,6 +25,9 @@ def main(argv: list[str] | None = None) -> int:
     p3.add_argument("--quick", action="store_true")
     p4 = sub.add_parser("phase4", help="v2 stock-flow consistent economy (needs phase3 inputs)")
     p4.add_argument("--quick", action="store_true")
+    p5 = sub.add_parser("phase5", help="event study, Sobol sensitivity, posterior predictive checks")
+    p5.add_argument("--part", choices=["all", "did", "sobol", "ppc", "report"], default="all")
+    p5.add_argument("--quick", action="store_true")
     p2 = sub.add_parser("phase2", help="v2 forecasting corrections: growth ensemble, hierarchical adoption, validation")
     p2.add_argument("--quick", action="store_true", help="fewer samples and origins (for testing)")
     sub.add_parser("run-all", help="fetch, build and run every step and the backtests")
@@ -45,6 +48,23 @@ def main(argv: list[str] | None = None) -> int:
         e = res["early_evidence"]
         print(f"early evidence slope {e['slope'] * 100:+.1f} (95% CI {e['slope_ci95'][0] * 100:+.1f} to {e['slope_ci95'][1] * 100:+.1f})")
         print("report: reports/phase3/report.md")
+        return 0
+
+    if args.cmd == "phase5":
+        from hctm.phase5 import run as run5
+        from hctm.phase5 import write_report
+        if args.part == "report":
+            write_report(paths)
+        else:
+            res = run5(paths, part=args.part, quick=args.quick)
+            if "did" in res:
+                print(res["did"]["table"][["outcome", "exposure", "spec", "b2025_pct", "ci_low", "ci_high", "pretrend_p"]]
+                      .round(3).to_string(index=False))
+            if "sobol" in res:
+                print({k: round(v["mean"], 2) for k, v in res["sobol"].items() if isinstance(v, dict)})
+            if "ppc" in res:
+                print(f"PPC coverage of 80% band: {res['ppc']['coverage_80']:.0%}")
+        print("report: reports/phase5/report.md")
         return 0
 
     if args.cmd == "phase4":
@@ -96,7 +116,7 @@ def main(argv: list[str] | None = None) -> int:
                  ["analyze", "society"], ["backtest"]]
         if (paths.raw / "manual").exists():
             steps.insert(1, ["manual"])
-            steps += [["phase3"], ["phase4"]]
+            steps += [["phase3"], ["phase4"], ["phase5"]]
         for s in steps:
             print(f"\n=== hctm {' '.join(s)} ===")
             rc = main(s)

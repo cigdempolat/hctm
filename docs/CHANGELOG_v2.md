@@ -35,3 +35,11 @@ C5, H1 (partly addressed by the hierarchical model), H3, H4–H10, M1, M2, M4, M
 - No-AI run solves government spending so employment follows the BLS projection; AI runs keep that path.
 - Policies funded inside the model (levy on profits above the 2025 share); the citizen fund pays only what it earns.
 - `hctm phase4`; report in `reports/phase4/`; tests in `tests/test_phase4.py`.
+
+## Phase 5: causal evidence, sensitivity, model checks
+- `causal/did.py`: weighted two-way fixed-effects event study on OEWS 2019-2025 (occupation and major-group x year
+  effects), cluster bootstrap, permutation test, pre-trend Wald test, optional exposure-specific pre-trend.
+- `sensitivity/sobol.py`: Saltelli/Jansen first-order and total indices with bootstrap CIs (validated on Ishigami).
+- `labor_v2.model.simulate_draw(..., fixed=...)` and deterministic adoption quantiles for Sobol runs.
+- Posterior predictive check and 2-point holdout for the adoption fit.
+- `hctm phase5 [--part did|sobol|ppc|report]`; report in `reports/phase5/`.

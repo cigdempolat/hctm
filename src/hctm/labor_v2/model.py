@@ -161,7 +161,7 @@ def logistic(t, center, width):
     return 1 / (1 + np.exp(-(np.asarray(t, float) - center) / width))
 
 
-def fit_adoption(t_obs, y_obs, potential_at_obs, D_med, D_pi90, rng, n_prior=20000, noise_pp=0.15):
+def fit_adoption(t_obs, y_obs, potential_at_obs, D_med, D_pi90, rng, n_prior=20000, noise_pp=0.15, q=None):
     """Importance-sampled logistic adoption so that adoption x potential matches measured hours saved."""
     sd = np.log(D_pi90[1] / D_med) / 1.645
     D = np.exp(rng.normal(np.log(D_med), sd, n_prior))
@@ -170,6 +170,12 @@ def fit_adoption(t_obs, y_obs, potential_at_obs, D_med, D_pi90, rng, n_prior=200
     pred = potential_at_obs[None, :] / (1 + np.exp(-r[:, None] * (t_obs[None, :] - t50[:, None])))
     ll = -0.5 * np.sum(((pred - y_obs[None, :]) * 100 / noise_pp) ** 2, axis=1)
     w = np.exp(ll - ll.max())
+    if q is not None:   # deterministic: weighted quantile q of the posterior, ordered by implied 2030 adoption
+        a30 = 1 / (1 + np.exp(-r * (2030.0 - t50)))
+        o = np.argsort(a30)
+        cw = np.cumsum(w[o]) / w.sum()
+        k = o[min(np.searchsorted(cw, q), n_prior - 1)]
+        return float(t50[k]), float(D[k])
     k = rng.choice(n_prior, p=w / w.sum())
     return float(t50[k]), float(D[k])
 
@@ -177,15 +183,21 @@ def fit_adoption(t_obs, y_obs, potential_at_obs, D_med, D_pi90, rng, n_prior=200
 # ------------------------------------------------------------------ one Monte Carlo draw
 def simulate_draw(rng, scen: str, P: Params, shares: pd.DataFrame, base: pd.DataFrame, staff: np.ndarray,
                   wagebill: np.ndarray, Ls: np.ndarray, years: np.ndarray, ww_cdf: tuple, obs: tuple, prior: dict,
-                  sector_ls: np.ndarray | None = None, f_sec: np.ndarray | None = None) -> dict:
+                  sector_ls: np.ndarray | None = None, f_sec: np.ndarray | None = None, fixed: dict | None = None) -> dict:
+    """fixed: optional values replacing random draws (used by the Sobol analysis): s_ai, robot_reach, u_ww, adopt_q,
+    accel, robot_shift, robot_D, ls_scale, pass_through, elasticity, wage_eta, new_work, self_employment."""
+    fx = fixed or {}
+
+    def draw(key, fn):
+        return fx[key] if key in fx else fn()
     socs = base.index
     sh = shares.reindex(socs).fillna(0.0)
     e1, e2, rb = sh["e1"].to_numpy(), sh["e2"].to_numpy(), sh["robot"].to_numpy()
-    s_ai = rng.uniform(*P.ai_saving)
-    reach = rng.uniform(*P.robot_reach)
+    s_ai = draw("s_ai", lambda: rng.uniform(*P.ai_saving))
+    reach = draw("robot_reach", lambda: rng.uniform(*P.robot_reach))
     # E2 feasibility year from the capability ensemble's CDF (may be never)
     cdf_years, cdf_p = ww_cdf
-    u = rng.random()
+    u = draw("u_ww", rng.random)
     ww_year = float(np.interp(u, cdf_p, cdf_years)) if u <= cdf_p[-1] else np.inf
     feas_e2 = logistic(years, ww_year, 0.5) if np.isfinite(ww_year) else np.zeros(len(years))
     # AI adoption fitted to the survey series
@@ -193,22 +205,27 @@ def simulate_draw(rng, scen: str, P: Params, shares: pd.DataFrame, base: pd.Data
     emp0 = base["employment"].to_numpy()
     pot_obs = np.array([np.sum(emp0 * s_ai * (e1 + e2 * (logistic(tt, ww_year, 0.5) if np.isfinite(ww_year) else 0)))
                         / emp0.sum() for tt in t_obs])
-    t50, D = fit_adoption(t_obs, y_obs, pot_obs, prior["D_median"], prior["D_pi90"], rng)
+    if "adopt_q" in fx:
+        t50, D = fit_adoption(t_obs, y_obs, pot_obs, prior["D_median"], prior["D_pi90"], np.random.default_rng(123),
+                              n_prior=4000, q=fx["adopt_q"])
+    else:
+        t50, D = fit_adoption(t_obs, y_obs, pot_obs, prior["D_median"], prior["D_pi90"], rng)
     r = np.log(81) / D
-    acc = rng.uniform(*P.accel[scen])
+    acc = draw("accel", lambda: rng.uniform(*P.accel[scen]))
     logit = np.where(years > 2027, r * (2027 - t50) + acc * r * (years - 2027), r * (years - t50))
     adopt_ai = 1 / (1 + np.exp(-logit))
     # robots
-    rc = P.robot_center[scen] + rng.normal(0, 1.0)
-    adopt_rb = 1 / (1 + np.exp(-np.log(81) / rng.uniform(*P.robot_D) * (years - rc)))
+    rc = P.robot_center[scen] + draw("robot_shift", lambda: rng.normal(0, 1.0))
+    adopt_rb = 1 / (1 + np.exp(-np.log(81) / draw("robot_D", lambda: rng.uniform(*P.robot_D)) * (years - rc)))
     S_ai = adopt_ai[:, None] * s_ai * (e1[None, :] + e2[None, :] * feas_e2[:, None])     # (ny, n_occ)
     S_rb = adopt_rb[:, None] * reach * rb[None, :]
     S = np.clip(S_ai + S_rb, 0, 0.95)  # channels are disjoint task sets, so they add
-    ls = sector_ls * rng.uniform(*P.labor_share_scale) if sector_ls is not None else rng.uniform(*P.labor_share)
-    pt, el = rng.uniform(*P.pass_through), rng.uniform(*P.elasticity)
-    eta = rng.uniform(*P.wage_eta)
-    rho = rng.uniform(*P.new_work[scen])
-    se = rng.uniform(*P.self_employment)
+    ls = sector_ls * draw("ls_scale", lambda: rng.uniform(*P.labor_share_scale)) if sector_ls is not None else rng.uniform(*P.labor_share)
+    pt = draw("pass_through", lambda: rng.uniform(*P.pass_through))
+    el = draw("elasticity", lambda: rng.uniform(*P.elasticity))
+    eta = draw("wage_eta", lambda: rng.uniform(*P.wage_eta))
+    rho = draw("new_work", lambda: rng.uniform(*P.new_work[scen]))
+    se = draw("self_employment", lambda: rng.uniform(*P.self_employment))
     staff_share = staff / np.maximum(staff.sum(axis=1, keepdims=True), 1)
     out = {}
     for yi, y in enumerate(years):
