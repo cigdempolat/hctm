@@ -8,6 +8,10 @@ robotics developments, and simulates possible futures for 2026–2035: jobs, inc
 > **Central question:** when intelligence and labor become abundant, what stays scarce,
 > who captures the value, and how does society reorganize around it?
 
+**Start here:** the working paper [*The Future of Work and Human Civilization*](docs/WORKING_PAPER.md)
+(Dec 2026) explains the project's objectives, the research it builds on and its preliminary findings.
+Detailed literature review: [docs/research/LITERATURE_REVIEW.md](docs/research/LITERATURE_REVIEW.md).
+
 Everything here is a set of **scenario estimates with uncertainty ranges**, not predictions. Each
 step's assumptions are listed in its report and in `data/catalog/*.yaml`.
 
