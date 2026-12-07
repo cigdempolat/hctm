@@ -26,3 +26,20 @@ Each entry: date, step, what was run, result, decision. Negative results stay in
 - Tests: 17 new (unit conversions; baseline unemployment = u0 in persons; 12 random-parameter property runs for
   non-negativity, bounds, FTE identity, unemployed ≤ labor force, convergence, flow/stock identities; shorter
   week by fifth; documented v2 formula). Full suite: 105 passed.
+
+## 2026-12-07 — 8.2 economic counterfactuals
+- `labor_v3/counterfactuals.py`, `data/catalog/counterfactuals.yaml` (BLS technology assumptions with sources).
+- Finding: the BLS 2025–35 projection is not a no-AI world. It assumes technology "in line with historical
+  patterns", full employment in 2035, and includes AI judgments for some occupations (MLR Feb 2025 names
+  reductions for claims adjusters, auto-damage appraisers, credit analysts, paralegals, lawyers; sizes not
+  published). R2 neutralizes only those five (assumption-based).
+- AI effect (Phase 3 model, base 2030) against five references: −2.34M to −2.42M. The effect hardly depends on
+  the reference because the model applies AI multiplicatively to each occupation's reference path.
+- Baseline uncertainty is far larger than this at occupation level: employment-weighted range across references
+  is about 22 percentage points of 2025 employment by 2030 (median occupation 21 pp). Trend references use OEWS
+  2019–25 including the rebuilt 2021–25 totals and pandemic years, so they are noisy; reported as uncertainty,
+  not as better forecasts.
+- Aggregate reference uncertainty: if BLS repeats its past total-employment growth errors (projected − actual
+  CAGR from +1.26 to −0.2 pp, 2002–22 evaluations), 2030 total jobs move by several million (see
+  aggregate_reference_band.csv). BLS has overprojected total growth in four of five evaluated decades.
+- Negative result kept: R2 (removing named BLS AI adjustments) changes the AI effect by < 0.01M.

@@ -1,0 +1,13 @@
+{
+  "aggregate_reference_2030_m": {
+    "bls": 145.92433574697134,
+    "min_if_past_error": 137.06864192418627,
+    "max_if_past_error": 147.39237558742548
+  },
+  "ai_effect_range_across_references_m": [
+    -2.421816815138897,
+    -2.3438117131593375
+  ],
+  "median_occupation_baseline_range_pp": 20.79924607088175,
+  "employment_weighted_baseline_range_pp": 22.000100966935427
+}

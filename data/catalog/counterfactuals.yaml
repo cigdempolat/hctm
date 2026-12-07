@@ -1,0 +1,27 @@
+# Phase 8.2: what the published BLS projections assume (sources for labor_v3/counterfactuals.py)
+bls_2025_35:
+  total_employment: {y2025: 170.3, y2035: 176.2, unit: million jobs, class: O,
+                     source: https://www.bls.gov/news.release/archives/ecopro_08272026.htm}
+  technology_assumption: {text: "technological progress in line with historical patterns", class: O,
+                          source: https://www.bls.gov/news.release/archives/ecopro_08272026.htm}
+  full_employment: {text: "target year at full employment (labor force minus frictional unemployment)", class: O,
+                    source: https://www.bls.gov/news.release/archives/ecopro_08272026.htm}
+  ai_method: {text: "AI treated like other technologies; adjustments only with clear research, applied conservatively",
+              class: O, source: https://www.bls.gov/opub/mlr/2025/article/incorporating-ai-impacts-in-bls-employment-projections.htm}
+  named_ai_reductions:
+    class: O
+    source: https://www.bls.gov/opub/mlr/2025/article/incorporating-ai-impacts-in-bls-employment-projections.htm
+    note: "2023-33 projections; adjustment sizes not published"
+    occupations: {"13-1031": claims adjusters examiners investigators, "13-1032": insurance appraisers auto damage,
+                  "13-2041": credit analysts, "23-2011": paralegals and legal assistants, "23-1011": lawyers}
+  ai_exposure_categories: {class: O, source: https://www.bls.gov/emp/publications/ai-exposure-categories.htm,
+                           note: "four exposure categories released with 2025-35 projections; file not yet downloaded"}
+counterfactual_assumptions:
+  r2_replacement: {class: X, text: "named occupations take the employment-weighted growth of the rest of their SOC major group"}
+  trend_cap: {class: X, value: 0.15, text: "share drift capped at +-15% per year"}
+bls_projection_track_record:     # projected minus actual 10-year compound annual growth, total (nonag wage & salary) employment
+  class: O
+  source: [https://www.bls.gov/emp/evaluations/summary-industry-tables.htm, https://www.bls.gov/emp/evaluations/2012-2022-industry.htm]
+  cagr_error_pp: {"2002-12": 1.26, "2004-14": 0.77, "2006-16": 0.47, "2008-18": 0.18, "2012-22": -0.2}
+  occupations_direction_correct_pct: {"2002-12": 84, "2004-14": 82, "2006-16": 78, "2008-18": 78,
+                                      source: https://www.bls.gov/emp/evaluations/summary-occupational-tables.htm}
