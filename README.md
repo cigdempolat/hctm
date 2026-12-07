@@ -71,4 +71,4 @@ Polat Dautov, C. (2026). *HCTM: Human Civilization Transition Model*. https://gi
 
 ## License
 
-Code: MIT. Data: see each source's license above.
+Code: Cigdem Polat Dautov. Data: see each source's license above.
