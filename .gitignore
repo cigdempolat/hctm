@@ -14,3 +14,4 @@ data/warehouse/
 !data/raw/.gitkeep
 reports_step5.log
 *.tgz
+.idea/
