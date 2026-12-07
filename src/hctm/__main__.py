@@ -21,6 +21,8 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("summary", help="print what is in the warehouse")
     sub.add_parser("backtest", help="historical backtests")
     sub.add_parser("manual", help="identify and standardize files in data/raw/manual/")
+    p3 = sub.add_parser("phase3", help="v2 labor market model (needs `hctm manual` and `hctm phase2` first)")
+    p3.add_argument("--quick", action="store_true")
     p2 = sub.add_parser("phase2", help="v2 forecasting corrections: growth ensemble, hierarchical adoption, validation")
     p2.add_argument("--quick", action="store_true", help="fewer samples and origins (for testing)")
     sub.add_parser("run-all", help="fetch, build and run every step and the backtests")
@@ -30,6 +32,18 @@ def main(argv: list[str] | None = None) -> int:
     a.add_argument("--runs", type=int, default=30, help="Monte Carlo runs (society)")
     args = p.parse_args(argv)
     paths = get_paths()
+
+    if args.cmd == "phase3":
+        from hctm.labor_v2.phase3 import run as run3
+        res = run3(paths, quick=args.quick)
+        for s, d in res["aggregate"].items():
+            a = d[2030]
+            print(f"{s:5} 2030: displaced {a['displaced'] / 1e6:4.1f}M  new work {a['new_work'] / 1e6:4.1f}M  "
+                  f"net {a['net'] / 1e6:+5.1f}M (80% {a['net_p10'] / 1e6:+.1f} to {a['net_p90'] / 1e6:+.1f})")
+        e = res["early_evidence"]
+        print(f"early evidence slope {e['slope'] * 100:+.1f} (95% CI {e['slope_ci95'][0] * 100:+.1f} to {e['slope_ci95'][1] * 100:+.1f})")
+        print("report: reports/phase3/report.md")
+        return 0
 
     if args.cmd == "manual":
         from hctm.ingest.manual import process
@@ -67,6 +81,9 @@ def main(argv: list[str] | None = None) -> int:
     if args.cmd == "run-all":
         steps = [["fetch"], ["build"], ["analyze", "adoption"], ["phase2"], ["analyze", "clocks"], ["analyze", "jobs"],
                  ["analyze", "society"], ["backtest"]]
+        if (paths.raw / "manual").exists():
+            steps.insert(1, ["manual"])
+            steps.append(["phase3"])
         for s in steps:
             print(f"\n=== hctm {' '.join(s)} ===")
             rc = main(s)

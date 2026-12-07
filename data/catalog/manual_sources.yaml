@@ -70,6 +70,14 @@ files:
   sha256: 2da9b5426eba1a3a58aa9eab26accbd3b81c3b48b1a6084dd1a0b73c60a49c06
   bytes: 31801148
   source_page: https://www.bls.gov/oes/tables.htm
+- kind: oews_national
+  years:
+  - 2024
+  description: BLS OEWS national cross-industry estimates, May 2024
+  file: oesm24nat.zip
+  sha256: 5fa368aa034ca784f0a4f67f0f1bac67072c5a07992ac3e3de92db10a2821043
+  bytes: 282052
+  source_page: https://www.bls.gov/oes/tables.htm
 - kind: oews_industry
   years:
   - 2025
@@ -100,9 +108,9 @@ oews_years:
 - 2021
 - 2022
 - 2023
-- 2025
-oews_missing_years:
 - 2024
+- 2025
+oews_missing_years: []
 notes:
 - OEWS 2021-2025 national totals are rebuilt from the industry packages (private +
   all government); medians for those years are approximations (median_is_approx).

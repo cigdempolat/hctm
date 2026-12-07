@@ -1,0 +1,206 @@
+"""HCTM v2 labor market model (Phase 3).
+
+Five separate stages per task and occupation (audit H6):
+
+  exposure      could AI (E1/E2, Eloundou et al. 2023) or a robot (physical task) do part of this task?
+  feasibility   can it actually do it at time t?  E1: from 2025.  E2: once AI agents handle work-week tasks
+                (year drawn from the Phase 2 capability ensemble).  Physical: robot feasibility curve (scenario).
+  adoption      have employers reorganized around it?  AI: diffusion fitted to the measured share of US work hours
+                saved (FRED/Bick-Blandin-Deming), prior from the Phase 2 hierarchical model.  Robots: own diffusion.
+  productivity  share of a task's time saved once adopted (range, assumption).
+  displacement  jobs = baseline staffing x (1 - hours saved) x industry demand response, then mobility,
+                new work and new businesses.
+
+Task weights (audit H5): w = importance x relevance x frequency^gamma (O*NET 2025 ratings). O*NET has no task
+duration, so frequency stands in for time share (documented limitation; gamma varied in sensitivity runs).
+
+Each task belongs to at most ONE automation channel (AI if exposed, else robot if physical, else none), so
+cognitive and physical automation cannot be double counted (Phase 3.9).
+
+Industry layer (audit H7): occupation savings -> sector unit labor cost -> prices through the BEA total-requirements
+matrix (cost push through supply chains) -> sector demand (price elasticity) -> cross-sector output (Leontief).
+Labor shares and the final-demand weighting are provisional until the BEA Use table is added.
+
+No-AI baseline (audit H8): BLS Employment Projections 2025-2035 by occupation, interpolated linearly.
+Units: employment in workers, wages in dollars per year, time in decimal years.
+"""
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass, field
+
+import numpy as np
+import pandas as pd
+
+SCENARIOS = ("slow", "base", "fast")
+
+PHYSICAL_RE = re.compile(
+    r"\b(?:lift|load|unload|carry|move|stack|assemble|install|repair|clean|wash|sweep|mop|drive|operate|weld|cut|"
+    r"drill|paint|package|pack|sort|pick|harvest|plant|dig|pour|mix|cook|prepare food|serve|deliver|mount|"
+    r"position|align|fasten|tighten|grind|polish|sand|inspect equipment|maintain equipment|transport)\b", re.I)
+
+
+@dataclass
+class Params:
+    """Ranges sampled in the Monte Carlo. Class in brackets: X assumption, S scenario, L literature."""
+    gamma: float = 0.5                                   # frequency exponent in task weights [X]
+    ai_saving: tuple = (0.25, 0.6)                       # time saved on an adopted AI task [X]
+    robot_reach: tuple = (0.2, 0.5)                      # share of a physical task robots can take over [X]
+    robot_center: dict = field(default_factory=lambda: {"slow": 2034.0, "base": 2032.3, "fast": 2030.8})  # [S, mode L]
+    robot_D: tuple = (8.0, 15.0)                         # robot adoption 10->90% years [X]
+    labor_share: tuple = (0.2, 0.4)                      # labor compensation / gross output [X, ~0.3 US average; BEA Use table pending]
+    pass_through: tuple = (0.5, 1.0)                     # [X]
+    elasticity: tuple = (0.3, 1.5)                       # sector price elasticity of demand [X]
+    wage_eta: tuple = (0.1, 0.4)                         # wage response to labor demand gap [X]
+    new_work: dict = field(default_factory=lambda: {"slow": (0.5, 1.0), "base": (0.3, 0.8), "fast": (0.15, 0.6)})  # [S]
+    self_employment: tuple = (0.02, 0.08)                # share of displaced starting a business [X]
+    accel: dict = field(default_factory=lambda: {"slow": (0.6, 0.9), "base": (0.9, 1.2), "fast": (1.3, 2.0)})  # [S]
+
+
+# ------------------------------------------------------------------ task layer
+def task_table(onet: pd.DataFrame, labels: pd.DataFrame, exposure_col: str = "gpt4_exposure", gamma: float = 0.5) -> pd.DataFrame:
+    t = onet.merge(labels[["Task ID", exposure_col]].rename(columns={"Task ID": "task_id", exposure_col: "exposure"}),
+                   on="task_id", how="left")
+    t["soc"] = t["onet_soc"].str[:7]
+    freq = t["freq_per_year"].fillna(t.groupby("onet_soc")["freq_per_year"].transform("median")).fillna(250)
+    imp = t["importance"].fillna(3.0)
+    rel = (t["relevance_pct"].fillna(50) / 100).clip(0.05, 1)
+    t["weight"] = imp * rel * freq ** gamma
+    t["exposed_ai"] = t["exposure"].isin(["E1", "E2"])
+    t["physical"] = ~t["exposed_ai"] & t["Task"].str.contains(PHYSICAL_RE, na=False)
+    t["channel"] = np.where(t["exposed_ai"], "ai", np.where(t["physical"], "robot", "none"))
+    return t
+
+
+def occupation_shares(tasks: pd.DataFrame) -> pd.DataFrame:
+    """Per SOC-6 occupation: weighted share of task time in E1, E2, robot channel, none."""
+    t = tasks.copy()
+    t["w"] = t["weight"] / t.groupby("soc")["weight"].transform("sum")
+    out = pd.DataFrame({
+        "e1": t[t["exposure"] == "E1"].groupby("soc")["w"].sum(),
+        "e2": t[t["exposure"] == "E2"].groupby("soc")["w"].sum(),
+        "robot": t[t["channel"] == "robot"].groupby("soc")["w"].sum(),
+    }).fillna(0.0)
+    out["none"] = (1 - out.sum(axis=1)).clip(lower=0)
+    return out
+
+
+# ------------------------------------------------------------------ baseline
+def baseline_paths(oews: pd.DataFrame, ep: pd.DataFrame, years: np.ndarray) -> pd.DataFrame:
+    """No-AI baseline: OEWS 2025 employment grown at the BLS 2025-35 projected rate (linear in time)."""
+    e = ep[ep["type"].eq("Line item")].set_index("soc")
+    g = (e["emp_proj_k"] / e["emp_base_k"] - 1).rename("growth_10y")
+    o = oews.set_index("soc").join(g, how="left")
+    o["growth_10y"] = o["growth_10y"].fillna(float(ep.loc[ep["soc"] == "00-0000", "emp_proj_k"].iloc[0] /
+                                                   ep.loc[ep["soc"] == "00-0000", "emp_base_k"].iloc[0] - 1))
+    o["openings_rate"] = (e["openings_k_per_year"] / e["emp_base_k"]).reindex(o.index).fillna(0.1)
+    cols = {int(y): o["employment"] * (1 + o["growth_10y"] * (y - 2025) / 10) for y in years}
+    return pd.concat([o[["occupation", "employment", "mean_wage", "growth_10y", "openings_rate"]], pd.DataFrame(cols)], axis=1)
+
+
+# ------------------------------------------------------------------ industry layer
+BEA_TO_SECTOR = [("111CA", "11"), ("113FF", "11"), ("211", "21"), ("212", "21"), ("213", "21"), ("22", "22"), ("23", "23"),
+                 ("3", "31-33"), ("42", "42"), ("44", "44-45"), ("45", "44-45"), ("4A0", "44-45"), ("48", "48-49"),
+                 ("49", "48-49"), ("51", "51"), ("52", "52"), ("HS", "53"), ("ORE", "53"), ("53", "53"), ("54", "54"),
+                 ("55", "55"), ("56", "56"), ("61", "61"), ("62", "62"), ("71", "71"), ("72", "72"), ("81", "81"),
+                 ("G", "99")]
+
+
+def bea_sector(code: str) -> str:
+    for prefix, sec in BEA_TO_SECTOR:
+        if code.startswith(prefix):
+            return sec
+    return "other"
+
+
+def sector_leontief(L: pd.DataFrame) -> pd.DataFrame:
+    """Aggregate the 71x71 BEA total-requirements matrix to OEWS sectors: sum over rows in a group, mean over
+    columns in a group (approximation: equal output weights within a group until BEA output data is added)."""
+    sec = pd.Series([bea_sector(c) for c in L.index], index=L.index)
+    rows = L.groupby(sec.values).sum()
+    return rows.T.groupby(pd.Series([bea_sector(c) for c in rows.columns]).values).mean().T
+
+
+def industry_response(S_occ: np.ndarray, staff: np.ndarray, wagebill: np.ndarray, Ls: np.ndarray,
+                      labor_share: float, pass_through: float, elasticity: float) -> tuple[np.ndarray, np.ndarray]:
+    """Sector price and output change for occupation hours-saved shares S_occ.
+    staff: (n_occ, n_sec) employment; wagebill: (n_occ, n_sec) wage bill.
+    Returns (dp_sector, dx_sector) as proportional changes."""
+    wb_sec = wagebill.sum(axis=0)
+    direct = -labor_share * (S_occ @ wagebill) / np.maximum(wb_sec, 1)        # unit cost change from own labor
+    dp = pass_through * (Ls.T @ direct)                                        # pushed through supply chains
+    df = -elasticity * dp                                                      # final demand response
+    Ln = Ls / Ls.sum(axis=1, keepdims=True)                                    # row-normalized cross-sector link
+    dx = Ln @ df
+    return dp, dx
+
+
+# ------------------------------------------------------------------ adoption
+def logistic(t, center, width):
+    return 1 / (1 + np.exp(-(np.asarray(t, float) - center) / width))
+
+
+def fit_adoption(t_obs, y_obs, potential_at_obs, D_med, D_pi90, rng, n_prior=20000, noise_pp=0.15):
+    """Importance-sampled logistic adoption so that adoption x potential matches measured hours saved."""
+    sd = np.log(D_pi90[1] / D_med) / 1.645
+    D = np.exp(rng.normal(np.log(D_med), sd, n_prior))
+    t50 = rng.uniform(2026, 2060, n_prior)
+    r = np.log(81) / D
+    pred = potential_at_obs[None, :] / (1 + np.exp(-r[:, None] * (t_obs[None, :] - t50[:, None])))
+    ll = -0.5 * np.sum(((pred - y_obs[None, :]) * 100 / noise_pp) ** 2, axis=1)
+    w = np.exp(ll - ll.max())
+    k = rng.choice(n_prior, p=w / w.sum())
+    return float(t50[k]), float(D[k])
+
+
+# ------------------------------------------------------------------ one Monte Carlo draw
+def simulate_draw(rng, scen: str, P: Params, shares: pd.DataFrame, base: pd.DataFrame, staff: np.ndarray,
+                  wagebill: np.ndarray, Ls: np.ndarray, years: np.ndarray, ww_cdf: tuple, obs: tuple, prior: dict) -> dict:
+    socs = base.index
+    sh = shares.reindex(socs).fillna(0.0)
+    e1, e2, rb = sh["e1"].to_numpy(), sh["e2"].to_numpy(), sh["robot"].to_numpy()
+    s_ai = rng.uniform(*P.ai_saving)
+    reach = rng.uniform(*P.robot_reach)
+    # E2 feasibility year from the capability ensemble's CDF (may be never)
+    cdf_years, cdf_p = ww_cdf
+    u = rng.random()
+    ww_year = float(np.interp(u, cdf_p, cdf_years)) if u <= cdf_p[-1] else np.inf
+    feas_e2 = logistic(years, ww_year, 0.5) if np.isfinite(ww_year) else np.zeros(len(years))
+    # AI adoption fitted to the survey series
+    t_obs, y_obs = obs
+    emp0 = base["employment"].to_numpy()
+    pot_obs = np.array([np.sum(emp0 * s_ai * (e1 + e2 * (logistic(tt, ww_year, 0.5) if np.isfinite(ww_year) else 0)))
+                        / emp0.sum() for tt in t_obs])
+    t50, D = fit_adoption(t_obs, y_obs, pot_obs, prior["D_median"], prior["D_pi90"], rng)
+    r = np.log(81) / D
+    acc = rng.uniform(*P.accel[scen])
+    logit = np.where(years > 2027, r * (2027 - t50) + acc * r * (years - 2027), r * (years - t50))
+    adopt_ai = 1 / (1 + np.exp(-logit))
+    # robots
+    rc = P.robot_center[scen] + rng.normal(0, 1.0)
+    adopt_rb = 1 / (1 + np.exp(-np.log(81) / rng.uniform(*P.robot_D) * (years - rc)))
+    S_ai = adopt_ai[:, None] * s_ai * (e1[None, :] + e2[None, :] * feas_e2[:, None])     # (ny, n_occ)
+    S_rb = adopt_rb[:, None] * reach * rb[None, :]
+    S = np.clip(S_ai + S_rb, 0, 0.95)  # channels are disjoint task sets, so they add
+    ls, pt, el = rng.uniform(*P.labor_share), rng.uniform(*P.pass_through), rng.uniform(*P.elasticity)
+    eta = rng.uniform(*P.wage_eta)
+    rho = rng.uniform(*P.new_work[scen])
+    se = rng.uniform(*P.self_employment)
+    staff_share = staff / np.maximum(staff.sum(axis=1, keepdims=True), 1)
+    out = {}
+    for yi, y in enumerate(years):
+        dp, dx = industry_response(S[yi], staff, wagebill, Ls, ls, pt, el)
+        demand = (staff_share @ (1 + dx)) * (1 - S[yi])          # labor demand vs baseline, per occupation
+        b = base[int(y)].to_numpy()
+        target = b * demand
+        displaced = np.clip(b - target, 0, None)
+        gained = np.clip(target - b, 0, None)
+        new_work = rho * displaced.sum()
+        self_emp = se * displaced.sum()
+        wage_change = eta * (demand - 1)
+        out[int(y)] = {"S_ai": S_ai[yi], "S_rb": S_rb[yi], "demand": demand, "displaced": displaced, "gained": gained,
+                       "new_work": new_work, "self_employment": self_emp, "wage_change": wage_change, "dp": dp, "dx": dx,
+                       "baseline_total": b.sum()}
+    return {"years": out, "params": {"scenario": scen, "s_ai": s_ai, "robot_reach": reach, "ww_year": ww_year, "t50": t50,
+                                     "D": D, "accel": acc, "labor_share": ls, "pass_through": pt, "elasticity": el,
+                                     "wage_eta": eta, "new_work": rho, "self_employment": se}}

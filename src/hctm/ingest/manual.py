@@ -123,6 +123,19 @@ def oews_national_table(p: Path, year: int, kind: str) -> pd.DataFrame:
     return out.reset_index(drop=True)
 
 
+def oews_sector_table(p: Path) -> pd.DataFrame:
+    """Employment by NAICS sector x detailed occupation. Sectors 61/62 include public schools and hospitals and
+    48-49 includes the Postal Service (OEWS designations); sector 99 is the rest of government. Sums to the national total."""
+    z = zipfile.ZipFile(p)
+    sec = [n for n in z.namelist() if re.search(r"natsector_M\d{4}_dl\.xlsx$", n)][0]
+    d = pd.read_excel(io.BytesIO(z.read(sec)))
+    d.columns = [c.upper() for c in d.columns]
+    d = d[d["O_GROUP"].astype(str).str.lower().eq("detailed")]
+    out = pd.DataFrame({"sector": d["NAICS"].astype(str), "sector_title": d["NAICS_TITLE"], "soc": d["OCC_CODE"],
+                        "employment": _clean_num(d["TOT_EMP"]), "mean_wage": _clean_num(d["A_MEAN"])})
+    return out.reset_index(drop=True)  # natsector already contains government (NAICS 99, OEWS designation)
+
+
 def onet_task_weights(statements: Path, ratings: Path) -> pd.DataFrame:
     """Per task: expected occurrences per year (from FT category shares), importance (1-5), relevance (%)."""
     st = pd.read_csv(statements)
@@ -187,6 +200,11 @@ def process(root: Path) -> dict:
             f = out / f"oews_national_{y}.csv"
             t.to_csv(f, index=False)
             written.append(f.name)
+    for p, info in found.get("oews_industry", []):  # occupation x sector staffing (for industry demand, Phase 3)
+        y = info["years"][0]
+        t = oews_sector_table(p)
+        t.to_csv(out / f"oews_sector_{y}.csv", index=False)
+        written.append(f"oews_sector_{y}.csv")
     if "onet_task_statements" in found and "onet_task_ratings" in found:
         t = onet_task_weights(found["onet_task_statements"][0][0], found["onet_task_ratings"][0][0])
         t.to_csv(out / "onet_task_weights.csv", index=False)
