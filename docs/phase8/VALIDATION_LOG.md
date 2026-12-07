@@ -13,3 +13,16 @@ Each entry: date, step, what was run, result, decision. Negative results stay in
 - Not re-run at Stage 0 (time): Phase 2 PyMC fits, Phase 5 full Sobol/bootstraps, Phase 7 hierarchical refits.
   Their saved outputs are the baseline.
 - Push/PR: the build sandbox cannot push (GitHub write blocked); owner pushes from own terminal.
+
+## 2026-12-07 — 8.7 accounting corrections
+- Added `hctm/units.py` (jobs, workers, hours, FTE, labor force; CES 34.2 h/week, CPS 5.4% multiple jobholders).
+- Added `economy/sfc3.py` (v2 `sfc.py` untouched). Findings in v2, now corrected in sfc3:
+  1. Labor force and unemployment mixed jobs and persons (LF built from job counts). Now persons.
+  2. Shorter week used 1 − share × S × (1 − ρ) for every pay fifth: it mixed the new-work share into hours and
+     ignored differences between fifths. Now h_q = 1 − share × S_q. The same formula is in v2 Phase 6
+     (`civilization/phase6.py`); to be replaced when Phase 6 is regenerated on v3.
+  3. Excess labor demand was clipped silently; now reported as `shortage`.
+  4. Solver could stop after 60 iterations without reporting; now iterations and residual are stored and asserted.
+- Tests: 17 new (unit conversions; baseline unemployment = u0 in persons; 12 random-parameter property runs for
+  non-negativity, bounds, FTE identity, unemployed ≤ labor force, convergence, flow/stock identities; shorter
+  week by fifth; documented v2 formula). Full suite: 105 passed.
