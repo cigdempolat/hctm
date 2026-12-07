@@ -60,6 +60,72 @@ files:
   sha256: 55033fc68b4c13ec23e7f74dc6378660f6e854e75d55d6e333ae0a761d3987cd
   bytes: 16237378
   source_page: https://www.onetcenter.org/database.html
+- kind: onet_history
+  description: 'O*NET 20.1 (Oct 2015), Excel: task statements, emerging tasks, occupations'
+  file: db_20_1_excel.zip
+  sha256: 93d91900c6c01b9b1afae1b1659b25c61fa721562c740d06effb209d4d148fef
+  bytes: 47907178
+  source_page: https://www.onetcenter.org/db_releases.html
+- kind: onet_history
+  description: 'O*NET 25.1 (Nov 2020), Excel'
+  file: db_25_1_excel.zip
+  sha256: 7979b3b963337746cbbf9090943de93c34c71a0075817785cd3c2edefd029f79
+  bytes: 43120479
+  source_page: https://www.onetcenter.org/db_releases.html
+- kind: soc_crosswalk
+  description: 'SOC 2010 to 2018 crosswalk (BLS, Nov 2017)'
+  file: soc_2010_to_2018_crosswalk.xlsx
+  sha256: f3a847561562d3e5a30eb848f2902a5f7b02e9c48b3d7f2cc8879899fbc242a7
+  bytes: 46630
+  source_page: https://www.bls.gov/soc/2018/crosswalks.htm
+- kind: soc_crosswalk
+  description: 'SOC 2000 to 2010 type of change by detailed occupation (BLS, Jan 2010)'
+  file: soc_2010_type_of_change_by_detail_occup.xls
+  sha256: 43e02ca4a12ec96983fd4cc80f4b9c9195b0f7278548c9fdba6dcda163397e55
+  bytes: 126464
+  source_page: https://www.bls.gov/soc/2010/
+- kind: oews_history
+  description: 'OEWS national May 2012'
+  file: oesm12nat.zip
+  sha256: ffe118450bbcaf3064b456f96740cb9dfa589b01657ba61a3d818b3b0983b787
+  bytes: 125747
+  source_page: https://www.bls.gov/oes/tables.htm
+- kind: oews_history
+  description: 'OEWS national May 2013'
+  file: oesm13nat.zip
+  sha256: c8cc2f501267086ed135bc50535b4123fc5049948948e086b141569c48712e2e
+  bytes: 124532
+  source_page: https://www.bls.gov/oes/tables.htm
+- kind: oews_history
+  description: 'OEWS national May 2014'
+  file: oesm14nat.zip
+  sha256: a297661f3f46b0f1d677e705a225e5cbebf908c75a1d560514bb5a3301f95e62
+  bytes: 206341
+  source_page: https://www.bls.gov/oes/tables.htm
+- kind: oews_history
+  description: 'OEWS national May 2015'
+  file: oesm15nat.zip
+  sha256: cd82bfc9f3fa9df41099cd88cc1116eee645f5d5c7878c408e97a6dd12cabb0c
+  bytes: 206402
+  source_page: https://www.bls.gov/oes/tables.htm
+- kind: oews_history
+  description: 'OEWS national May 2016'
+  file: oesm16nat.zip
+  sha256: af505efc7af5b66aeb642ab8bd4814dc43dde6fe557aff9bb2f957b16199813c
+  bytes: 206569
+  source_page: https://www.bls.gov/oes/tables.htm
+- kind: oews_history
+  description: 'OEWS national May 2017'
+  file: oesm17nat.zip
+  sha256: acce9d7c13a2c02f9cc4ebdf1f577b6ca898c766ca3d2d235ef6e7ca1ee42863
+  bytes: 204689
+  source_page: https://www.bls.gov/oes/tables.htm
+- kind: oews_history
+  description: 'OEWS national May 2018'
+  file: oesm18nat.zip
+  sha256: 7ad399c96360c6abd3977574af958d49582f8dd33372b6d433b31669ddeb156c
+  bytes: 204029
+  source_page: https://www.bls.gov/oes/tables.htm
 - kind: ep_industry
   years:
   - 2035

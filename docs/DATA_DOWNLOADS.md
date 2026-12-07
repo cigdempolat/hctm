@@ -11,3 +11,13 @@ with the file name shown. Record the download date in `data/catalog/sources.yaml
 | 4 | BEA input-output: Use and Make tables, summary level, after redefinitions | https://www.bea.gov/industry/input-output-accounts-data | `bea_io_use_summary.xlsx`, `bea_io_make_summary.xlsx` | Phase 3 (H7), Phase 4 |
 | 5 | OEWS industry-by-occupation (national, by NAICS), latest year | https://www.bls.gov/oes/tables.htm → "National industry-specific" | `oews_nat_industry_<year>.zip` | Phase 3 (industry demand) |
 | 6 | (Optional) Our World in Data cross-country technology adoption (Comin & Hobijn CHAT-based) | https://ourworldindata.org/technology-adoption → download CSV of each chart | `owid_<chart>.csv` | Phase 2 country factors (currently not possible) |
+
+## Phase 9b / research benchmarking (optional, improves validation)
+| File | Where | Used for |
+|---|---|---|
+| OECD AI Papers No. 59 PDF (AI exposure measure) | https://www.oecd.org/en/publications/the-oecd-ai-exposure-measure_f3da0f0a-en | capability-gap benchmark |
+| del Rio-Chanona et al. code + data (Zenodo 4453162) | https://zenodo.org/record/4453162 | occupational mobility network (Phases 10, 12) |
+| ILO WP140 occupation scores; ISCO-08↔SOC crosswalk | ILO Observatory; https://www.bls.gov/soc/ | exposure benchmark |
+| Census Alphabetical Index of Occupations, 2010 and 2018 | https://www.census.gov/topics/employment/industry-occupation/guidance/indexes.html | title-based new work |
+| ATUS tables 2003–2025 (annual news-release tables or ATUS summary files) | https://www.bls.gov/tus/ | needs engine validation |
+| BEA NIPA Table 2.4.5 (PCE by type of product), full history | https://apps.bea.gov/iTable/ | needs engine validation |

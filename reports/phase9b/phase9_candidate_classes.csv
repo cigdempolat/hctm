@@ -1,0 +1,18 @@
+label,index,class,reason
+drones / drone / drone technology,0.658,unresolved,"missing: novelty, persistence, sources, employment/demand"
+vital,0.253,unresolved,"missing: novelty, persistence, sources, employment/demand"
+"monitor, aircraft, airport, airspace",0.192,unresolved,"missing: sources, employment/demand"
+interventions,0.157,unresolved,"missing: novelty, persistence, sources, employment/demand"
+family members,0.108,unresolved,"missing: novelty, sources, employment/demand"
+safety equipment,0.087,unresolved,"missing: novelty, persistence, sources, employment/demand"
+gis / systems gis,0.038,unresolved,"missing: novelty, persistence, sources, employment/demand"
+crime,0.012,unresolved,"missing: novelty, persistence, sources, employment/demand"
+"production, estimate, scale, analyzing",-0.043,unresolved,"missing: sources, employment/demand"
+physical education,-0.073,unresolved,"missing: novelty, persistence, sources, employment/demand"
+wildlife,-0.123,unresolved,"missing: novelty, persistence, sources, employment/demand"
+"employees, train, action, develop",-0.128,unresolved,"missing: sources, employment/demand"
+beverages,-0.213,unresolved,"missing: novelty, persistence, sources, employment/demand"
+"customers, apply, check, claimants",-0.311,unresolved,"missing: sources, employment/demand"
+economic,-0.36,renamed,similarity 0.96 to existing work
+jewelry,-0.549,renamed,similarity 0.93 to existing work
+"parts, appliances, contact vendors, equipment",-0.562,unresolved,"missing: sources, employment/demand"

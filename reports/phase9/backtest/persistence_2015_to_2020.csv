@@ -1,0 +1,403 @@
+soc,Title,text,write_ins,fate_2020,best_cos_2020
+11-2011,Advertising and Promotions Managers,Create media notices about events.,5,not_retained,0.390584518836425
+11-2031,Public Relations and Fundraising Managers,"Design and edit promotional publications, such as brochures.",9,not_retained,0.0
+11-2031,Public Relations and Fundraising Managers,"Develop, implement, and maintain crisis communication plans.",7,not_retained,0.0
+11-3051,Geothermal Production Managers,Conduct employee safety training.,9,still_emerging,0.4980749782005455
+11-3051,Biomass Power Plant Managers,Manage safety programs at power generation facilities.,5,incorporated,1.0
+11-3061,Purchasing Managers,Develop cost reduction strategies and savings plans.,10,incorporated,1.0
+11-3071,Storage and Distribution Managers,Monitor inventory levels of products or materials in warehouses.,7,incorporated,1.0
+11-9032,"Education Administrators, Elementary and Secondary School",Create school improvement plans by using student performance data.,5,incorporated,1.0
+11-9033,"Education Administrators, Postsecondary",Design or use assessments to monitor student learning outcomes.,8,incorporated,1.0
+11-9033,"Education Administrators, Postsecondary",Prepare reports on academic or institutional data.,6,incorporated,1.0000000000000002
+11-9039,Fitness and Wellness Coordinators,Evaluate fitness and wellness programs to determine their effectiveness.,6,still_emerging,0.0
+11-9061,Funeral Service Managers,Deliver death certificates to medical facilities or offices to obtain signatures from legally authorized persons.,6,still_emerging,0.0
+11-9071,Gaming Managers,"Monitor the performance of the gaming floor, relocating games and installing new games as necessary.",6,still_emerging,0.581268536405403
+11-9131,Postmasters and Mail Superintendents,Monitor employees' work schedules and attendance for payroll purposes.,9,incorporated,0.9999999999999998
+11-9199,Brownfield Redevelopment Specialists and Site Managers,Identify and apply for project funding.,8,still_emerging,0.4300578274627174
+13-1011,"Agents and Business Managers of Artists, Performers, and Athletes","Send samples of clients' work and other promotional material to potential employers to obtain auditions, sponsorships and endorsement deals.",9,incorporated,0.9999999999999998
+13-1031,"Claims Examiners, Property and Casualty Insurance",Attend mediations or trials.,5,incorporated,1.0
+13-1041,Equal Opportunity Representatives and Officers,"Train employees on equal opportunity laws, guidelines, or policies, such as discrimination, diversity, harassment, or affirmative action.",13,still_emerging,0.3345324463657437
+13-1041,Government Property Inspectors and Investigators,"Inspect government property, such as construction sites and public housing, to ensure compliance with contract specifications and legal requirements.",6,incorporated,1.0000000000000002
+13-1051,Cost Estimators,Collect historical cost data to estimate costs for current or future products.,5,incorporated,1.0
+13-1071,Human Resources Specialists,Administer employee benefit plans.,9,incorporated,1.0
+13-1081,Logisticians,"Perform managerial duties such as hiring and training employees, and overseeing facility needs/requirements.",10,incorporated,1.0
+13-2011,Accountants,Prepare adjusting journal entries.,5,incorporated,0.9999999999999999
+13-2011,Accountants,Review accounts for discrepancies and reconcile differences.,6,incorporated,1.0000000000000002
+13-2021,Assessors,Assist in the training of new staff.,6,not_retained,0.0
+13-2021,Assessors,Explain real and personal property taxes to property owners.,5,not_retained,0.0
+13-2041,Credit Analysts,Contact customers regarding delinquent accounts to collect payments.,8,incorporated,0.9357755620889804
+13-2071,Loan Counselors,"Counsel students on financial aid issues (e.g., providing entrance and exit loan counseling) and awards available.",12,not_retained,0.4927828049680902
+13-2082,Tax Preparers,Schedule appointments with clients.,5,incorporated,1.0
+15-1121,Computer Systems Analysts,Troubleshoot program and system malfunctions to restore normal functioning.,8,not_retained,0.0
+15-1131,Computer Programmers,Develop websites.,6,still_emerging,0.0
+15-1131,Computer Programmers,Train users on the use and function of computer programs.,7,not_retained,0.0
+15-2011,Actuaries,Negotiate terms and conditions of reinsurance with other companies.,4,incorporated,1.0
+15-2031,Operations Research Analysts,Educate staff in the use of mathematical models.,7,incorporated,1.0
+15-2031,Operations Research Analysts,Present the results of mathematical modeling and data analysis to management or other end users.,4,incorporated,1.0
+15-2041,Statisticians,Prepare and structure data warehouses for storing data.,6,incorporated,1.0000000000000002
+17-1022,Surveyors,"Testify as an expert witness in court cases on land survey issues, such as property boundaries.",6,incorporated,1.0
+17-2011,Aerospace Engineers,Develop software for aerospace systems.,6,still_emerging,0.3693637669513512
+17-2041,Chemical Engineers,Monitor and analyze data from processes and experiments.,5,incorporated,0.9999999999999999
+17-2071,Electrical Engineers,Develop software to control electrical systems.,9,still_emerging,0.46509085451939136
+17-2081,Water/Wastewater Engineers,Evaluate the operation and maintenance of water/wastewater systems to identify ways to improve their efficiency.,5,not_retained,0.3004503810247192
+17-2111,Product Safety Engineers,Develop industry standards of product safety.,4,incorporated,1.0000000000000002
+17-2111,Product Safety Engineers,Evaluate product designs for safety.,7,incorporated,1.0000000000000002
+17-2111,Product Safety Engineers,Provide expert testimony in litigation cases.,4,incorporated,1.0
+17-2131,Materials Engineers,Present technical information at conferences.,5,incorporated,1.0
+17-2199,Wind Energy Engineers,Analyze meteorological data.,7,still_emerging,0.6091643120927193
+17-2199,Wind Energy Engineers,Design electrical interconnections.,5,still_emerging,0.7919048667726947
+17-2199,Wind Energy Engineers,Design wind turbine components.,7,still_emerging,0.7021746319666835
+17-2199,Wind Energy Engineers,Estimate energy production by analyzing wind data.,15,still_emerging,0.5731314052254461
+17-3013,Mechanical Drafters,Produce three-dimensional models using computer-aided design (CAD) software.,6,incorporated,0.9999999999999997
+17-3021,Aerospace Engineering and Operations Technicians,Design electrical and mechanical systems used for avionic instrumentation applications.,5,incorporated,0.923126158549806
+17-3022,Civil Engineering Technicians,Develop project budgets by estimating the cost of project activities.,5,incorporated,1.0
+17-3022,Civil Engineering Technicians,Negotiate prices for new contracts or for modifications to existing contracts with contractors.,9,incorporated,0.9999999999999999
+17-3026,Industrial Engineering Technicians,"Create engineering drawings, schematics or blueprints.",5,incorporated,0.8403660984686556
+17-3031,Mapping Technicians,Prepare cost estimates for mapping projects.,6,incorporated,1.0
+19-1013,Soil and Plant Scientists,Conduct experiments to investigate the underlying mechanisms involved in plant growth and plant responses to the environment.,8,still_emerging,0.7215004081127343
+19-1020,Biologists,Write grant proposals to obtain funding for biological research.,5,still_emerging,0.0
+19-1021,Biochemists and Biophysicists,Write grant proposals to obtain funding for research.,8,incorporated,1.0
+19-1031,Soil and Water Conservationists,Develop soil maps.,6,incorporated,1.0
+19-1031,Range Managers,Coordinate with federal land managers and other agencies and organizations to manage and protect rangelands.,15,incorporated,0.9999999999999997
+19-1031,Park Naturalists,Develop environmental educational programs and curricula for schools.,5,incorporated,0.9999999999999997
+19-1031,Park Naturalists,Plan and organize public events at the park.,6,incorporated,1.0
+19-1042,"Medical Scientists, Except Epidemiologists",Write applications for research grants.,12,still_emerging,0.6247469354820627
+19-2011,Astronomers,Conduct question and answer presentations on astronomy topics with public audiences.,7,incorporated,1.0
+19-2011,Astronomers,Mentor graduate students and junior colleagues.,7,incorporated,1.0
+19-2011,Astronomers,Supervise students' research on celestial and astronomical phenomena.,4,incorporated,0.9999999999999999
+19-2012,Physicists,Write research proposals to receive funding.,8,incorporated,1.0000000000000002
+19-2021,Atmospheric and Space Scientists,Develop and deliver training on weather topics.,10,incorporated,1.0
+19-2021,Atmospheric and Space Scientists,Develop computer programs to collect meteorological data or to present meteorological information.,6,incorporated,1.0
+19-2021,Atmospheric and Space Scientists,Speak to the public to discuss weather topics or answer questions.,8,incorporated,1.0
+19-2032,Materials Scientists,Write research papers for publication in scientific journals.,18,incorporated,1.0
+19-2041,Environmental Restoration Planners,Write grants to obtain funding for restoration projects.,4,still_emerging,0.43191268606020794
+19-2042,"Geoscientists, Except Hydrologists and Geographers","Review environmental, historical, or technical reports and publications for accuracy.",4,incorporated,1.0
+19-3011,Economists,Explain economic impact of policies to the public.,11,incorporated,0.9999999999999999
+19-3011,Environmental Economists,Teach courses in environmental economics.,7,incorporated,0.9999999999999998
+19-3022,Survey Researchers,Write proposals to win new projects.,5,incorporated,1.0
+19-3031,Clinical Psychologists,Conduct assessments of patients' risk for harm to self or others.,5,not_retained,0.0
+19-3031,Clinical Psychologists,Prepare written evaluations of individuals' psychological competence for court hearings.,8,not_retained,0.0
+19-3039,Neuropsychologists and Clinical Neuropsychologists,Conduct research on neuropsychological disorders.,5,incorporated,0.9999999999999998
+19-3039,Neuropsychologists and Clinical Neuropsychologists,Consult with other professionals about patients' neurological conditions.,4,incorporated,1.0
+19-3041,Sociologists,Present research findings at professional meetings.,5,incorporated,1.0
+19-3091,Archeologists,Design exhibits of artifacts.,4,not_retained,0.3548681088775979
+19-3091,Archeologists,Educate the public about archeology.,11,incorporated,0.832829688307877
+19-3091,Archeologists,Mentor archeology students.,4,still_emerging,0.5355848889022254
+19-4011,Food Science Technicians,Supervise other food science technicians.,5,not_retained,0.0
+19-4021,Biological Technicians,Input data into databases.,7,incorporated,0.9999999999999999
+19-4021,Biological Technicians,Place orders for laboratory equipment and supplies.,5,incorporated,1.0
+19-4041,Geophysical Data Technicians,Evaluate and interpret seismic data with the aid of computers.,8,not_retained,0.0
+19-4041,Geophysical Data Technicians,Record geological data in a database.,6,not_retained,0.0
+19-4051,Nuclear Equipment Operation Technicians,Apply safety tags to equipment needing maintenance.,11,incorporated,1.0000000000000004
+19-4051,Nuclear Equipment Operation Technicians,Conduct surveillance testing to determine safety of nuclear equipment.,6,incorporated,1.0000000000000002
+19-4051,Nuclear Equipment Operation Technicians,Test plant equipment to ensure it is operating properly.,13,incorporated,1.0000000000000004
+19-4051,Nuclear Monitoring Technicians,Document results from radiation and contamination surveys.,5,still_emerging,0.5373391382501262
+19-4051,Nuclear Monitoring Technicians,"Inspect, test, and maintain respiratory protection equipment.",9,still_emerging,0.4375397994586202
+19-4051,Nuclear Monitoring Technicians,Write radiological work permits.,7,still_emerging,0.3242700422104796
+19-4092,Forensic Science Technicians,Analyze data from computers or other digital media sources for evidence related to criminal activity.,7,still_emerging,0.4379518736547199
+19-4092,Forensic Science Technicians,Analyze DNA data to identify DNA donor profiles.,9,still_emerging,0.5601253245003089
+19-4092,Forensic Science Technicians,"Examine footwear, tire tracks or other types of impressions.",7,still_emerging,0.5841636851080398
+19-4092,Forensic Science Technicians,Measure and sketch crime scenes to document evidence.,14,still_emerging,0.6752301214650249
+19-4092,Forensic Science Technicians,"Train others, such as new personnel, on crime scene investigation techniques, including the collection and packaging of evidence.",9,incorporated,0.823584237547127
+19-4093,Forest and Conservation Technicians,Map forest tract data using digital mapping systems.,4,not_retained,0.0
+21-1014,Mental Health Counselors,Perform crisis interventions to help ensure the safety of the patients and others.,8,still_emerging,0.39152519542288927
+21-1015,Rehabilitation Counselors,Supervise rehabilitation counselors and staff.,5,incorporated,1.0
+21-1022,Healthcare Social Workers,Educate clients about end of life symptoms and options to assist them in making informed decisions.,5,still_emerging,0.5311596320784313
+21-1093,Social and Human Service Assistants,"Assess clients' cognitive abilities, and physical and emotional needs to determine appropriate interventions.",8,incorporated,1.0000000000000002
+21-1093,Social and Human Service Assistants,Develop and implement behavioral management and care plans for clients.,6,incorporated,1.0
+23-1021,"Administrative Law Judges, Adjudicators, and Hearing Officers",Schedule hearings.,5,incorporated,1.0
+23-1023,"Judges, Magistrate Judges, and Magistrates",Issue arrest warrants.,6,incorporated,0.9999999999999999
+23-2091,Court Reporters,Log and store exhibits from court proceedings.,14,not_retained,0.0
+23-2091,Court Reporters,Proofread transcripts for correct spelling of words.,35,not_retained,0.0
+23-2091,Court Reporters,Type court orders for judges.,6,not_retained,0.0
+25-1011,"Business Teachers, Postsecondary",Mentor new faculty.,5,incorporated,1.0
+25-1021,"Computer Science Teachers, Postsecondary",Develop and maintain website for on-line courses.,5,not_retained,0.6967467215432546
+25-1022,"Mathematical Science Teachers, Postsecondary",Conduct faculty performance evaluations.,5,incorporated,0.9999999999999998
+25-1022,"Mathematical Science Teachers, Postsecondary",Develop department and course schedules.,5,incorporated,1.0
+25-1032,"Engineering Teachers, Postsecondary",Review manuscripts for professional journals.,6,incorporated,1.0
+25-1042,"Biological Science Teachers, Postsecondary",Maintain or repair lab equipment.,8,incorporated,0.9999999999999997
+25-1052,"Chemistry Teachers, Postsecondary",Clean laboratory facilities.,6,incorporated,0.9999999999999999
+25-1052,"Chemistry Teachers, Postsecondary",Write letters of recommendation for students.,7,incorporated,1.0
+25-1053,"Environmental Science Teachers, Postsecondary",Write letters of recommendation for students.,5,incorporated,1.0
+25-1061,"Anthropology and Archeology Teachers, Postsecondary",Conduct ethnographic field research.,6,incorporated,0.9999999999999998
+25-1061,"Anthropology and Archeology Teachers, Postsecondary",Write letters of recommendation for students.,6,incorporated,1.0
+25-1066,"Psychology Teachers, Postsecondary",Recruit and hire new faculty.,5,incorporated,1.0000000000000004
+25-1066,"Psychology Teachers, Postsecondary",Write letters of recommendation for students.,5,incorporated,1.0
+25-1067,"Sociology Teachers, Postsecondary",Mentor new faculty.,5,incorporated,1.0
+25-1072,"Nursing Instructors and Teachers, Postsecondary",Conduct faculty performance evaluations.,5,incorporated,0.9999999999999998
+25-1082,"Library Science Teachers, Postsecondary",Select and invite guest speakers to speak to classes.,5,incorporated,1.0
+25-1111,"Criminal Justice and Law Enforcement Teachers, Postsecondary",Write letters of recommendation for students.,6,incorporated,1.0
+25-1113,"Social Work Teachers, Postsecondary",Mentor new faculty members.,5,still_emerging,0.056676636970702805
+25-1121,"Art, Drama, and Music Teachers, Postsecondary",Maintain or repair studio facilities.,5,incorporated,1.0
+25-1122,"Communications Teachers, Postsecondary",Direct theatre productions and projects.,5,incorporated,0.9999999999999997
+25-1123,"English Language and Literature Teachers, Postsecondary",Review manuscripts for publication in professional journals.,7,incorporated,1.0
+25-1123,"English Language and Literature Teachers, Postsecondary",Schedule courses.,6,incorporated,0.9999999999999996
+25-1123,"English Language and Literature Teachers, Postsecondary",Write letters of recommendation for students.,12,incorporated,1.0
+25-1124,"Foreign Language and Literature Teachers, Postsecondary",Write letters of recommendation for students.,6,incorporated,1.0
+25-1191,Graduate Teaching Assistants,Tutor and mentor students who need additional instruction.,6,still_emerging,0.0
+25-1192,"Home Economics Teachers, Postsecondary",Conduct faculty performance evaluations.,5,incorporated,0.9999999999999998
+25-1193,"Recreation and Fitness Studies Teachers, Postsecondary",Coach athletic teams.,8,incorporated,1.0
+25-2053,"Special Education Teachers, Middle School",Collaborate with other teachers that provide instruction to special education students to ensure that the students receive appropriate supports.,5,not_retained,0.0
+25-2053,"Special Education Teachers, Middle School",Develop or write Individualized Education Programs (IEPs) for students.,5,not_retained,0.0
+25-2059,Adapted Physical Education Specialists,Collaborate with other educational personnel to provide inclusive activities or programs for children with disabilities.,8,incorporated,1.0000000000000002
+25-4013,Museum Technicians and Conservators,Enter information on museum collections into computer databases.,5,incorporated,1.0000000000000002
+25-4031,Library Technicians,Sort and deliver library mail and packages.,5,incorporated,1.0000000000000004
+25-9011,Audio-Visual and Multimedia Collections Specialists,Edit audiovisual material to enhance viewing quality.,10,not_retained,0.0
+25-9011,Audio-Visual and Multimedia Collections Specialists,Maintain inventory of audiovisual equipment.,8,not_retained,0.0
+25-9011,Audio-Visual and Multimedia Collections Specialists,Supervise student workers.,6,not_retained,0.0
+25-9011,Audio-Visual and Multimedia Collections Specialists,Train faculty and media staff on the use of audiovisual equipment.,6,not_retained,0.0
+25-9011,Audio-Visual and Multimedia Collections Specialists,Troubleshoot problems with audiovisual equipment.,6,not_retained,0.0
+25-9041,Teacher Assistants,Clean classrooms.,6,not_retained,0.0
+25-9041,Teacher Assistants,Teach social skills to students.,9,still_emerging,0.0
+27-1013,"Fine Artists, Including Painters, Sculptors, and Illustrators",Frame and mat artwork for display or sale.,8,incorporated,0.9999999999999998
+27-1013,"Fine Artists, Including Painters, Sculptors, and Illustrators","Market artwork through brochures, mailings, or websites.",11,not_retained,0.3611316982132684
+27-1013,"Fine Artists, Including Painters, Sculptors, and Illustrators","Photograph objects, places or scenes for reference material.",5,incorporated,0.9999999999999999
+27-1013,"Fine Artists, Including Painters, Sculptors, and Illustrators",Set up exhibitions of artwork for display or sale.,8,incorporated,1.0
+27-1013,"Fine Artists, Including Painters, Sculptors, and Illustrators",Submit artwork to shows or galleries.,8,incorporated,0.9999999999999998
+27-1013,"Fine Artists, Including Painters, Sculptors, and Illustrators",Teach artistic techniques to children and adults.,10,incorporated,0.9999999999999999
+27-1025,Interior Designers,Design plans to be safe and to be compliant with the American Disabilities Act (ADA).,7,incorporated,1.0
+27-1025,Interior Designers,"Design spaces to be environmentally friendly and to use sustainable, recycled materials when feasible.",6,not_retained,0.7582320685069139
+27-1025,Interior Designers,Inspect construction work on-site to ensure its adherence to the design plans.,5,incorporated,0.9999999999999999
+27-1025,Interior Designers,"Research and explore the use of new materials, technologies, and products to incorporate into designs.",7,incorporated,1.0
+27-2012,Producers,Monitor time during live broadcasts.,5,not_retained,0.49357380914458393
+27-2012,Producers,Schedule guests to appear on shows.,5,still_emerging,0.5181321067460429
+27-2012,Producers,Select news content that is relevant and important to viewers.,10,incorporated,0.9094816876458139
+27-2012,Talent Directors,"Direct shows, productions, and plays.",5,incorporated,1.0
+27-2012,Talent Directors,Teach acting classes.,5,incorporated,0.9999999999999998
+27-2023,"Umpires, Referees, and Other Sports Officials",Inspect game sites for compliance with regulations or safety requirements.,4,still_emerging,0.7077226195363643
+27-2031,Dancers,"Prepare pointe shoes (e.g., by sewing) for use in rehearsals and performance.",10,incorporated,0.9994614103166031
+27-2041,Music Composers and Arrangers,Produce recordings of music.,8,incorporated,1.0000000000000002
+27-2041,Music Composers and Arrangers,Stay abreast of the latest trends in music and music technology.,9,incorporated,1.0
+27-2042,"Musicians, Instrumental",Arrange and edit music to fit style and purpose.,6,incorporated,0.9999999999999999
+27-3011,Radio and Television Announcers,Develop story lines for broadcasts.,6,incorporated,1.0000000000000002
+27-3011,Radio and Television Announcers,Maintain organization of the music library.,5,incorporated,1.0000000000000004
+27-3011,Radio and Television Announcers,Write and edit video and scripts for broadcasts.,35,incorporated,1.0
+27-3012,Public Address System and Other Announcers,Select and play appropriate music for the crowd.,10,not_retained,0.0
+27-3012,Public Address System and Other Announcers,"Set up and test various equipment, including sound equipment, before each event.",11,not_retained,0.0
+27-3041,Editors,"Write text, such as stories, articles, editorials, or newsletters.",34,incorporated,1.0000000000000004
+27-3043,Copy Writers,Work with staff to develop advertising concepts.,5,incorporated,0.9985948665752425
+29-1011,Chiropractors,Provide guidance to patients on exercises they can perform to improve mobility.,5,still_emerging,0.4846546600359649
+29-1011,Chiropractors,Take x-rays.,6,still_emerging,0.723652779544005
+29-1022,Oral and Maxillofacial Surgeons,Evaluate and treat problems related to the temperomandibular joint (TMJ).,7,still_emerging,0.661452053182273
+29-1023,Orthodontists,Advise patients to comply with treatment plans.,13,still_emerging,0.642495473060992
+29-1024,Prosthodontists,Examine patients to diagnose oral health conditions and diseases.,11,still_emerging,0.4165188069621108
+29-1061,Anesthesiologists,Place invasive intravascular monitors into patients.,5,still_emerging,0.0
+29-1061,Anesthesiologists,Teach anesthesiology principles to residents.,12,still_emerging,0.0
+29-1065,"Pediatricians, General",Teach residents or medical students about pediatric topics.,13,not_retained,0.0
+29-1066,Psychiatrists,Perform mental health evaluations to provide information to courts of law on patients' mental states.,6,still_emerging,0.0
+29-1069,Hospitalists,Direct or support quality improvement projects or safety programs.,14,still_emerging,0.0
+29-1122,"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists",Teach self-advocacy skills to clients.,6,incorporated,0.8598032048177743
+29-1125,Recreational Therapists,Develop discharge plans for patients.,4,incorporated,0.9999999999999998
+29-1126,Respiratory Therapists,Attend high-risk and caesarian section infant deliveries to provide neonatal respiratory care as needed.,5,still_emerging,0.5289018176300845
+29-1127,Speech-Language Pathologists,Evaluate oral motor function in infants.,13,still_emerging,0.3002404419352703
+29-1127,Speech-Language Pathologists,Supervise students or assistants.,9,still_emerging,0.6418206744059775
+29-1141,Clinical Nurse Specialists,Provide coaching and mentoring to other caregivers to help facilitate their professional growth and development.,4,incorporated,1.0000000000000002
+29-1161,Nurse Midwives,"Instruct student nurse-midwives, medical students, or residents on the birthing process.",14,still_emerging,0.22567867336639796
+29-2011,Histotechnologists and Histologic Technicians,"Archive diagnostic material, such as histologic slides and blocks.",4,not_retained,0.5858931241012657
+29-2012,Medical and Clinical Laboratory Technicians,Perform quality control analyses to ensure accuracy of test results.,8,still_emerging,0.3534860254386295
+29-2021,Dental Hygienists,Attend continuing education courses to maintain or update skills.,7,still_emerging,0.0
+29-2033,Nuclear Medicine Technologists,Schedule patients for nuclear medicine exams and procedures.,8,still_emerging,0.47081773524536474
+29-2051,Dietetic Technicians,Attend interdisciplinary meetings with other health care professionals to discuss patient care.,7,still_emerging,0.34835118876314175
+29-2052,Pharmacy Technicians,Enter prescription information into computer databases.,5,still_emerging,0.4961803375209847
+29-2054,Respiratory Therapy Technicians,Assist with intubations.,6,not_retained,0.0
+29-2055,Surgical Technologists,Schedule surgical procedures for patients.,5,still_emerging,0.5050556220810363
+29-2055,Surgical Technologists,Transport patients to and from the operating room.,5,still_emerging,0.717816491986155
+29-2071,Medical Records and Health Information Technicians,Scan patients' health records into electronic formats.,6,not_retained,0.0
+29-2071,Medical Records and Health Information Technicians,Schedule medical appointments for patients.,5,not_retained,0.0
+29-2092,Hearing Aid Specialists,Counsel patients and families on communication strategies and the effects of hearing loss.,9,incorporated,1.0
+29-2099,Ophthalmic Medical Technologists,"Educate patients on ophthalmic medical procedures, conditions of the eye, and appropriate use of medications.",4,incorporated,1.0
+29-2099,Ophthalmic Medical Technologists,Perform ophthalmic triage in the office or via phone to assess severity of patients' conditions.,5,incorporated,1.0
+29-9011,Occupational Health and Safety Specialists,"Analyze incident data to identify trends in injuries, illnesses, accidents or other hazards.",7,still_emerging,0.0
+29-9091,Athletic Trainers,Clean and sanitize athletic training rooms.,5,still_emerging,0.4178635647560241
+29-9099,Midwives,"Perform annual gynecologic exams, including pap smears and breast exams.",10,still_emerging,0.46501575496545
+31-1011,Home Health Aides,Assist patients with toileting and incontinent care.,7,still_emerging,0.0
+31-1011,Home Health Aides,Feed patients.,6,still_emerging,0.0
+31-2021,Physical Therapist Assistants,"Document patient information, such as notes on their progress.",8,incorporated,0.9999999999999998
+31-2021,Physical Therapist Assistants,"Instruct patients in proper body mechanics and in ways to improve functional mobility, such as aquatic exercise.",13,incorporated,0.9999999999999998
+31-2021,Physical Therapist Assistants,Perform therapeutic wound care.,7,incorporated,1.0
+31-9011,Massage Therapists,Maintain massage areas by restocking supplies or sanitizing equipment.,6,still_emerging,0.26234647998589766
+31-9093,Medical Equipment Preparers,Order medical supplies for healthcare facilities or laboratories.,6,still_emerging,0.6432015840580121
+31-9096,Veterinary Assistants and Laboratory Animal Caretakers,Place orders to restock inventory of hospital or laboratory supplies.,6,incorporated,1.0000000000000002
+33-1011,First-Line Supervisors of Correctional Officers,Conduct evaluations of employees' performance.,5,incorporated,0.9999999999999999
+33-2011,Forest Firefighters,Train new employees to control and suppress forest fires.,6,incorporated,0.9974715600215027
+33-2021,Fire Investigators,Teach fire investigation techniques to other firefighter personnel.,8,incorporated,0.9999999999999998
+33-2022,Forest Fire Inspectors and Prevention Specialists,Conduct wildland firefighting training.,7,incorporated,1.0
+33-2022,Forest Fire Inspectors and Prevention Specialists,Educate the public about fire safety and prevention.,9,incorporated,1.0000000000000004
+33-3011,Bailiffs,Arrest persons in court when arrest warrants have been issued.,6,incorporated,1.0000000000000002
+33-3011,Bailiffs,"Provide assistance to the public, such as directions to court offices.",6,incorporated,1.0
+33-3021,Police Identification and Records Officers,Create sketches and diagrams by hand or with computer software to depict crime scenes.,5,incorporated,0.9999999999999999
+33-3021,Intelligence Analysts,Analyze intelligence data to identify patterns and trends in criminal activity.,4,incorporated,1.0000000000000002
+33-3021,Intelligence Analysts,Conduct presentations of analytic findings.,4,incorporated,1.0000000000000002
+33-3051,Sheriffs and Deputy Sheriffs,Conduct community programs for all ages concerning topics such as drugs and violence.,7,incorporated,1.0
+33-3052,Transit and Railroad Police,Enforce traffic laws regarding the transit system and reprimand individuals who violate them.,6,incorporated,1.0
+33-3052,Transit and Railroad Police,"Monitor transit areas and conduct security checks to protect railroad properties, patrons, and employees.",10,incorporated,1.0
+33-3052,Transit and Railroad Police,"Provide training to the public and law enforcement personnel regarding railroad safety, security, and other related issues.",7,incorporated,0.8879409453114397
+33-9021,Private Detectives and Investigators,Serve documents to parties named in legal proceedings.,5,still_emerging,0.4471961115901917
+33-9031,Gaming Surveillance Officers and Gaming Investigators,Develop and maintain log of surveillance observations.,5,incorporated,1.0
+33-9031,Gaming Surveillance Officers and Gaming Investigators,Inspect and monitor audio or video surveillance equipment to ensure it is working appropriately.,24,incorporated,0.9999999999999999
+33-9031,Gaming Surveillance Officers and Gaming Investigators,Review video surveillance footage.,12,incorporated,1.0
+33-9032,Security Guards,Lock doors and gates of entrances and exits to secure buildings.,8,incorporated,0.9999999999999998
+33-9032,Security Guards,Respond to medical emergencies by administering basic first aid or by obtaining assistance from paramedics.,7,incorporated,1.0
+35-2012,"Cooks, Institution and Cafeteria",Monitor and record food temperatures to ensure safety of food.,12,incorporated,0.9982283631158784
+35-2012,"Cooks, Institution and Cafeteria",Rotate and store food supplies.,7,incorporated,1.0000000000000002
+35-2013,"Cooks, Private Household","Cool, package, label, and freeze foods for later consumption and provide instructions for reheating.",6,incorporated,1.0000000000000002
+35-2013,"Cooks, Private Household","Keep records pertaining to menus, finances, and other business-related issues.",7,incorporated,1.0
+35-2021,Food Preparation Workers,Assemble meal trays with foods that are in accordance with patients' diets.,5,incorporated,1.0000000000000002
+35-9011,Dining Room and Cafeteria Attendants and Bartender Helpers,Greet and seat customers.,5,still_emerging,0.6103888830708573
+37-3011,Landscaping and Groundskeeping Workers,Move furniture.,8,still_emerging,0.20283844116774435
+37-3012,"Pesticide Handlers, Sprayers, and Applicators, Vegetation",Establish driving routes for pesticide applications.,7,still_emerging,0.07712163732783002
+37-3012,"Pesticide Handlers, Sprayers, and Applicators, Vegetation","Record information about pesticide applications, such as the type used and amount applied.",9,still_emerging,0.06346311954053724
+39-1012,Slot Supervisors,"Clean and maintain slot machines and surrounding areas, including stocking patron supplies and refreshments.",9,not_retained,0.0
+39-2011,Animal Trainers,Teach owners how to train their dogs.,13,still_emerging,0.6162216737995121
+39-2011,Animal Trainers,Teach people with visual impairments to use guide dogs.,22,still_emerging,0.42186982924178734
+39-2021,Nonfarm Animal Caretakers,Advise pet owners on how to care for their pets' health.,7,incorporated,0.9999999999999998
+39-3011,Gaming Dealers,Greet customers and make them feel welcome.,21,incorporated,0.9999999999999999
+39-3012,Gaming and Sports Book Writers and Runners,Provide race or game information to patrons.,7,still_emerging,0.5104655135265316
+39-3012,Gaming and Sports Book Writers and Runners,Serve drinks to patrons.,7,still_emerging,0.6366091383641888
+39-3021,Motion Picture Projectionists,Clean the projection booth.,9,incorporated,1.0000000000000002
+39-3093,"Locker Room, Coatroom, and Dressing Room Attendants",Maintain or repair athletic equipment.,5,still_emerging,0.6682203484213788
+39-4011,Embalmers,Clean and disinfect areas in which bodies are prepared and embalmed.,10,still_emerging,0.09845697020783369
+39-4031,"Morticians, Undertakers, and Funeral Directors",Remove deceased remains from place of death.,6,incorporated,1.0
+39-5012,"Hairdressers, Hairstylists, and Cosmetologists","Order, display, and maintain supplies.",6,incorporated,1.0000000000000002
+39-5093,Shampooers,"Assist hair stylists with chemical services, such as neutralizing perms and applying hair color.",7,still_emerging,0.11927077081512591
+39-5093,Shampooers,Launder and fold the towels that are used for drying customers' hair.,11,still_emerging,0.10146694676553566
+39-5093,Shampooers,"Refill and stock work stations with supplies, such as shampoos and conditioners.",7,still_emerging,0.019103943774621792
+39-5093,Shampooers,Rinse out hair color or permanent solutions from customers' hair.,10,still_emerging,0.16813068856804106
+39-5093,Shampooers,Sweep hair from the salon floor.,7,still_emerging,0.42089896101616875
+39-6012,Concierges,Order flowers for guests.,4,incorporated,1.0000000000000002
+39-9011,Nannies,"Shop for groceries, clothing, and other items needed for children's care.",8,incorporated,0.9999999999999999
+39-9032,Recreation Workers,Develop treatment goals for individuals based on their assessments.,6,incorporated,1.0
+39-9032,Recreation Workers,Document individuals' progress toward meeting their treatment goals.,7,incorporated,0.9999999999999998
+41-2011,Cashiers,Answer incoming phone calls.,7,incorporated,1.0
+41-2011,Cashiers,Help customers find the location of products.,6,incorporated,1.0
+41-2012,Gaming Change Persons and Booth Cashiers,Check identifications to verify age of players.,6,incorporated,0.9999999999999998
+41-2012,Gaming Change Persons and Booth Cashiers,Clean casino areas.,10,incorporated,1.0000000000000004
+41-3041,Travel Agents,"Record and maintain information on clients, vendors, and travel packages.",5,incorporated,1.0
+41-9022,Real Estate Sales Agents,Contact previous clients for prospecting of referral business.,6,incorporated,1.0
+43-3021,"Billing, Cost, and Rate Clerks","Perform general administrative tasks, such as answering telephones, scheduling appointments, or ordering supplies or equipment.",5,incorporated,1.0000000000000002
+43-3051,Payroll and Timekeeping Clerks,Balance cash and payroll accounts.,5,incorporated,0.9999999999999999
+43-3051,Payroll and Timekeeping Clerks,Train employees on organizations' timekeeping systems.,6,incorporated,0.9999999999999999
+43-3071,Tellers,Answer telephones and assist customers with their questions.,6,incorporated,0.9999999999999998
+43-4041,Credit Authorizers,Call customers to collect payment on delinquent accounts.,8,incorporated,0.9999999999999998
+43-4041,Credit Checkers,Call customers to collect past due payments.,6,incorporated,0.9258732791944289
+43-4111,"Interviewers, Except Eligibility and Loan",Recruit participants for focus groups.,5,still_emerging,0.23768774697731204
+43-4121,"Library Assistants, Clerical","Plan or participate in library events and programs, such as story time with children.",8,incorporated,1.0000000000000004
+43-4161,"Human Resources Assistants, Except Payroll and Timekeeping",Prepare and set-up for new employee orientations.,6,incorporated,1.0000000000000004
+43-4171,Receptionists and Information Clerks,"Enter and update databases of contact information, such as names, addresses, and phone numbers.",7,still_emerging,0.39382150397995813
+43-5021,Couriers and Messengers,"Deliver and pick up medical records, lab specimens, and medications to and from hospitals and other medical facilities.",8,incorporated,1.0
+43-5041,"Meter Readers, Utilities",Perform preventative maintenance or minor repairs on meters.,9,incorporated,0.9999999999999999
+43-5051,Postal Service Clerks,Order retail items and other supplies for office use.,6,incorporated,1.0
+43-5052,Postal Service Mail Carriers,Scan labels on letters or parcels to confirm receipt.,11,incorporated,1.0
+43-5081,Marking Clerks,Arrange merchandise on sales floor for sale.,12,not_retained,0.0
+43-5081,"Stock Clerks- Stockroom, Warehouse, or Storage Yard",Operate equipment such as forklifts.,6,still_emerging,0.0
+43-5081,"Stock Clerks- Stockroom, Warehouse, or Storage Yard",Rotate stock.,5,still_emerging,0.0
+43-5081,"Order Fillers, Wholesale and Retail Sales",Stock bins or shelves.,6,still_emerging,0.0
+43-6012,Legal Secretaries,Make travel arrangements for attorneys.,7,incorporated,1.0
+43-9022,Word Processors and Typists,"Manage schedules and set dates, times, and locations for meetings and appointments.",5,incorporated,1.0
+43-9081,Proofreaders and Copy Markers,"Archive documents, conduct research, and read copy using the internet and various computer programs.",12,incorporated,1.0000000000000002
+43-9081,Proofreaders and Copy Markers,Consult with authors and editors regarding manuscript changes and suggestions.,11,incorporated,1.0000000000000002
+43-9081,Proofreaders and Copy Markers,"Write original content such as headlines, cutlines, captions, and cover copy.",23,incorporated,1.0000000000000002
+43-9111,Statistical Assistants,Present results of statistical analyses to stakeholders.,10,still_emerging,0.5337448767128505
+43-9111,Statistical Assistants,Write code for statistical applications.,7,still_emerging,0.19659750944235316
+45-2021,Animal Breeders,Bathe and groom animals.,7,incorporated,0.9999999999999999
+45-2021,Animal Breeders,Exercise animals to keep them in healthy condition.,8,incorporated,1.0
+45-2021,Animal Breeders,Purchase and stock supplies of feed and medicines.,5,incorporated,1.0
+45-3021,Hunters and Trappers,Obtain permission from landowners to hunt or trap on their land.,7,not_retained,0.0
+45-4011,Forest and Conservation Workers,Create field maps using geographic information systems technology.,10,still_emerging,0.1405109609869925
+45-4023,Log Graders and Scalers,Arrange for hauling of logs to appropriate mill sites.,5,incorporated,1.0
+47-2011,Boilermakers,"Conduct pressure tests on vessels, such as boilers.",7,still_emerging,0.17545233965726575
+47-2041,Carpet Installers,Cut and install vinyl composition tile or vinyl base.,13,incorporated,0.9134837687327855
+47-2043,Floor Sanders and Finishers,Buff and vacuum floors to ensure their cleanliness prior to the application of finish.,7,still_emerging,0.24755495866274607
+47-2141,"Painters, Construction and Maintenance","Clean tools and equipment, such as brushes and rollers.",7,still_emerging,0.3119118228531047
+47-2141,"Painters, Construction and Maintenance",Hang wallpaper.,7,still_emerging,0.4329238891062429
+47-2152,Pipe Fitters and Steamfitters,Repair hydraulic or air pumps.,5,incorporated,1.0000000000000004
+47-2171,Reinforcing Iron and Rebar Workers,Unload rebar from trucks.,5,still_emerging,0.06587480475407012
+47-2171,Reinforcing Iron and Rebar Workers,"Use forklifts or cranes to move construction material, such as rebar.",20,still_emerging,0.15538263554562684
+47-3012,Helpers--Carpenters,Cut or weld metal.,5,still_emerging,0.5405972423070726
+47-3013,Helpers--Electricians,"Operate heavy equipment, such as backhoes.",7,still_emerging,0.44853793018135957
+47-4099,Weatherization Installers and Technicians,Determine amount of air leakage in buildings using a blower door machine.,6,incorporated,1.0
+47-4099,Weatherization Installers and Technicians,"Test combustible appliances, such as gas appliances.",4,incorporated,1.0000000000000004
+47-5021,"Earth Drillers, Except Oil and Gas",Create and lay out designs for drill and blast patterns.,6,still_emerging,0.0
+47-5041,Continuous Mining Machine Operators,Check the stability of roof and rib support systems before mining face areas.,6,incorporated,0.9999999999999999
+47-5041,Continuous Mining Machine Operators,Conduct methane gas checks to ensure breathing quality of air.,15,incorporated,1.0
+47-5041,Continuous Mining Machine Operators,Hang ventilation tubing and ventilation curtains to ensure that the mining face area is kept properly ventilated.,9,incorporated,0.9999999999999999
+47-5042,Mine Cutting and Channeling Machine Operators,Monitor methane gas levels in mines to avoid carbon monoxide poisoning.,12,not_retained,0.0
+47-5061,"Roof Bolters, Mining",Dust rocks after bolting.,8,not_retained,0.0
+47-5061,"Roof Bolters, Mining",Perform safety checks on equipment before operating.,6,not_retained,0.0
+47-5061,"Roof Bolters, Mining",Perform tests to determine whether methane gas is present.,26,not_retained,0.0
+47-5061,"Roof Bolters, Mining",Perform ventilation tasks such as hanging ventilation curtains and tubes.,21,still_emerging,0.0
+47-5061,"Roof Bolters, Mining",Pull down loose rock that cannot be supported.,6,not_retained,0.0
+47-5071,"Roustabouts, Oil and Gas",Clean trucks used in the fields.,5,still_emerging,0.5826747854825118
+47-5071,"Roustabouts, Oil and Gas",Lay gas and oil pipelines.,5,still_emerging,0.504993657951085
+49-3023,Automotive Specialty Technicians,Perform motor oil changes.,8,not_retained,0.6982829144833307
+49-3023,Automotive Specialty Technicians,Repair or rebuild transmissions.,10,incorporated,0.9999999999999998
+49-3031,Bus and Truck Mechanics and Diesel Engine Specialists,"Dismount, mount, and repair or replace tires.",6,still_emerging,0.5503644549488247
+49-3051,Motorboat Mechanics and Service Technicians,Explain repair procedures to customers.,6,still_emerging,0.29734719981973434
+49-3052,Motorcycle Mechanics,Install motorcycle accessories.,6,still_emerging,0.08959900137418937
+49-3091,Bicycle Repairers,Build wheels by cutting and threading new spokes.,7,incorporated,0.9999999999999999
+49-3091,Bicycle Repairers,Clean and lubricate bicycle parts.,12,incorporated,0.9999999999999996
+49-3091,Bicycle Repairers,Help customers select bicycles that fit their body size and intended use of the bicycle.,7,incorporated,0.8568719779524394
+49-3091,Bicycle Repairers,Install and adjust brakes and brake pads.,8,incorporated,0.9999999999999997
+49-3091,Bicycle Repairers,Install new tires and tubes.,11,incorporated,0.9999999999999998
+49-3091,Bicycle Repairers,Order bicycle parts.,8,incorporated,1.0
+49-3091,Bicycle Repairers,Sell bicycles and accessories.,10,incorporated,1.0
+49-9012,"Control and Valve Installers and Repairers, Except Mechanical Door","Calibrate instrumentation such as meters, gauges, and regulators for pressure, temperature, flow, and level.",10,incorporated,1.0
+49-9041,Industrial Machinery Mechanics,Assign work schedules to work crews.,8,still_emerging,0.05286260108249713
+49-9045,"Refractory Materials Repairers, Except Brickmasons",Reline furnaces using ramming material.,8,still_emerging,0.4962119709503147
+49-9062,Medical Equipment Repairers,Install medical equipment.,6,still_emerging,0.6329506977904326
+49-9064,Watch Repairers,"Order supplies, including replacement parts, for timing instruments.",5,incorporated,1.0
+49-9096,Riggers,Load machines onto trucks to prepare for transportation.,6,incorporated,1.0
+49-9097,Signal and Track Switch Repairers,Test and repair track circuits.,5,still_emerging,0.5716660314960694
+51-1011,First-Line Supervisors of Production and Operating Workers,Evaluate employee performance.,12,incorporated,0.9999999999999998
+51-4012,"Computer Numerically Controlled Machine Tool Programmers, Metal and Plastic",Perform preventative maintenance or minor repairs on machines.,5,still_emerging,0.0
+51-4031,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic","Use equipment designed to join sheet metal, such as spot welders.",6,still_emerging,0.5074408925325891
+51-4034,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Refill, change, and monitor the level of fluids, such as oil and coolant, in machines.",10,incorporated,0.9999999999999998
+51-4061,"Model Makers, Metal and Plastic",Program computer numerical control (CNC) machines to fabricate model parts.,9,incorporated,1.0000000000000002
+51-4061,"Model Makers, Metal and Plastic",Use computer aided design (CAD) and computer aided manufacture (CAM) software or hardware to fabricate model parts.,8,incorporated,0.9964025111510857
+51-4062,"Patternmakers, Metal and Plastic",Create computer models of patterns or parts using modeling software.,5,incorporated,1.0
+51-4081,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Write programs for computer numerical control (CNC) machines to cut metal and plastic materials.,7,still_emerging,0.3325151630202863
+51-5111,Prepress Technicians and Workers,Generate prepress proofs in digital or other format in order to approximate what the final printed piece will look like.,8,still_emerging,0.40302446553205806
+51-5111,Prepress Technicians and Workers,"Perform ""preflight"" check of required font, graphic, text and image files to ensure completeness prior to delivery to printer.",6,incorporated,0.9999999999999998
+51-5111,Prepress Technicians and Workers,Proofread and perform quality control of text and images.,8,incorporated,0.9999999999999997
+51-6021,"Pressers, Textile, Garment, and Related Materials",Identify and treat spots on garments.,7,incorporated,0.9999999999999999
+51-6042,Shoe Machine Operators and Tenders,Inspect finished products to ensure that shoes have been completed according to specifications.,6,still_emerging,0.2867905285000891
+51-6051,"Sewers, Hand","Fit garments on clients, altering as needed.",8,still_emerging,0.17369312544072413
+51-6092,Fabric and Apparel Patternmakers,Create design specifications to provide instructions on how each garment should be sewn and assembled.,5,incorporated,0.9954150781855249
+51-6092,Fabric and Apparel Patternmakers,Input specifications into computers to assist with pattern design and pattern cutting.,11,incorporated,1.0
+51-6092,Fabric and Apparel Patternmakers,Make adjustments to patterns following fittings.,5,incorporated,0.9527002989809477
+51-8099,Biomass Plant Technicians,"Operate heavy equipment, such as bulldozers and front-end loaders.",5,still_emerging,0.6366825184898852
+51-8099,Biomass Plant Technicians,Perform tests of water chemistry in boilers.,6,not_retained,0.4809220837514637
+51-9011,Chemical Equipment Operators and Tenders,Load products into tanks for shipment.,5,still_emerging,0.667087378326347
+51-9023,"Mixing and Blending Machine Setters, Operators, and Tenders",Clean work areas.,9,still_emerging,0.4866474466645193
+51-9082,Medical Appliance Technicians,Order parts or supplies for orthotic or prosthetic devices.,8,still_emerging,0.5613128859034997
+51-9083,Ophthalmic Laboratory Technicians,Tint lenses according to customer specifications.,6,still_emerging,0.5448723320330383
+51-9194,Etchers and Engravers,Use computer software to design patterns for engraving.,5,incorporated,1.0
+51-9195,"Potters, Manufacturing",Attach handles to pottery pieces.,6,incorporated,1.0
+51-9195,"Potters, Manufacturing",Design spaces to display pottery for sale.,5,incorporated,0.9999999999999999
+51-9195,"Potters, Manufacturing",Operate gas or electric kilns to fire pottery pieces.,9,incorporated,0.9999999999999999
+51-9195,"Potters, Manufacturing",Pack and ship pottery to stores or galleries for retail.,11,incorporated,0.9213430540356982
+51-9197,Tire Builders,Buff tires according to specifications for width and undertread depth.,6,incorporated,0.9999999999999999
+53-1011,Aircraft Cargo Handling Supervisors,Train new employees in areas such as safety procedures and equipment operation.,6,not_retained,0.0
+53-2022,Airfield Operations Specialists,Conduct inspections of the airport property and perimeter to maintain controlled access to airfields.,7,still_emerging,0.7084581587537632
+53-2022,Airfield Operations Specialists,Initiate or conduct airport-wide coordination of snow removal on runways and taxiways.,6,incorporated,0.8478687412665157
+53-2022,Airfield Operations Specialists,Inspect airfield conditions to ensure compliance with federal regulatory requirements.,21,still_emerging,0.2533823945315767
+53-2031,Flight Attendants,Monitor passenger behavior to identify threats to the safety of the crew and other passengers.,13,still_emerging,0.28689716993520636
+53-3011,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians","Clean and wash rigs, ambulances, and equipment.",7,incorporated,1.0000000000000004
+53-3011,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians","Perform minor maintenance on emergency medical services vehicles, such as ambulances.",6,incorporated,1.0
+53-3021,"Bus Drivers, Transit and Intercity",Announce stops to passengers.,6,not_retained,0.0
+53-3021,"Bus Drivers, Transit and Intercity",Read maps to plan bus routes.,6,not_retained,0.0
+53-3022,"Bus Drivers, School or Special Client",Record bus routes.,7,not_retained,0.0
+53-3022,"Bus Drivers, School or Special Client",Report delinquent student behaviors to school administration.,5,not_retained,0.0
+53-4012,Locomotive Firers,Operate locomotives under the instruction of engineers.,5,not_retained,0.0
+53-4021,"Railroad Brake, Signal, and Switch Operators",Conduct brake tests to determine the condition of brakes on trains.,6,still_emerging,0.0
+53-5021,"Mates- Ship, Boat, and Barge",Conduct safety drills such as man overboard or fire drills.,6,incorporated,0.9999999999999999
+53-6051,Freight and Cargo Inspectors,Visually inspect cargo for damage upon arrival or discharge.,6,incorporated,0.9999999999999998
+53-7021,Crane and Tower Operators,Inspect crane site conditions to determine ground stability.,6,still_emerging,0.3690922805176462
+53-7031,Dredge Operators,"Perform maintenance on dredge equipment, such as changing engine oil.",6,still_emerging,0.20236872577703924
+53-7062,"Laborers and Freight, Stock, and Material Movers, Hand","Check freight, stock, or other materials for damage.",6,still_emerging,0.4591277734077193
+53-7062,"Laborers and Freight, Stock, and Material Movers, Hand","Take inventory of freight, stock, or other materials used on site.",5,still_emerging,0.35724324116267614
+53-7073,Wellhead Pumpers,Change water filters.,5,incorporated,0.9999999999999998
+53-7073,Wellhead Pumpers,Gauge oil and gas production.,14,incorporated,0.9999999999999999
+53-7073,Wellhead Pumpers,Monitor pumps and flow lines for gas and fluid leaks.,7,incorporated,0.9999999999999998
+53-7111,Mine Shuttle Car Operators,Examine roadway and clear obstructions from the path of travel.,8,still_emerging,0.0
+53-7111,Mine Shuttle Car Operators,Handle high voltage sources and hang electrical cables.,8,not_retained,0.0

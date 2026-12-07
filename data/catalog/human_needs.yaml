@@ -1,0 +1,105 @@
+# Future Human Needs Prediction Engine (Phase 9b) - need domains and their links.
+# Classes: O observed, L literature, X assumption (ranges are sampled), H speculative hypothesis, S scenario.
+# Framework references (methods reused, not reinvented):
+#   household production / goods-time complementarity: Becker (1965) Econ J 75(299):493-517
+#   leisure Engel curves (how freed time is spent):     Aguiar, Bils, Charles & Hurst (2021) JPE 129(2):337-382
+#   nonhomothetic demand / structural change:            Comin, Lashkari & Mestieri (2021) Econometrica 89(1):311-374
+#   new work and its demand origins:                     Autor, Chin, Salomons & Seegmiller (2024) QJE 139(3):1399-1465
+# Baselines: ATUS 2025 hours by activity (civilization_parameters.yaml, O); BEA 2025 PCE by sector (Use table, O).
+
+adoption_2030:            # share of adults using AI assistants for home tasks by 2030 (scenario range)
+  class: S
+  range: [0.40, 0.80]
+  note: "Pew 2026: 66% of adults 18-29 and 61% of 30-49 have ever used an AI chatbot (civilization_parameters.yaml); regular task use is lower"
+
+budget:                   # households' total spending is fixed: money freed by AI substitution is re-spent across
+  class: X                # all sectors in 2025 PCE proportions, except a saved share; extra spending pulled by
+  saved_share: [0.0, 0.1] # more leisure/eating time is financed by proportional cuts elsewhere
+
+reallocation:             # how freed home-production hours are re-spent
+  default: proportional   # proportional to the person's current discretionary time (X)
+  leisure_engel_elasticities:   # L once filled from Aguiar et al. (2021); until then the option is unvalidated
+    class: L
+    status: unvalidated - values not yet transcribed from the paper
+    values: {}
+
+domains:
+  # atus: activity key in time_use_2025; sectors: BEA sector -> share of THAT SECTOR's 2025 PCE that serves this
+  #   domain (X mapping; the remainder of each sector stays outside the engine)
+  # time_saving: share of the domain's time an adopter saves by 2030 (H); psi: goods-time complementarity (X):
+  #   spending on the domain's goods scales with (time ratio)^psi; substitution: share of purchased domain services
+  #   an adopter replaces with AI by 2030 (H); drivers: technologies (technology_map.yaml keys or plain names)
+  household_chores:
+    atus: household
+    sectors: {"81": 0.20, "44-45": 0.05, "56": 0.30}
+    time_saving: [0.00, 0.05]
+    psi: [0.0, 0.5]
+    substitution: [0.00, 0.02]
+    drivers: [home robots, smart appliances, AI planning]
+    needs: [clean and maintained home, less drudgery]
+  shopping:
+    atus: purchasing
+    sectors: {"44-45": 0.10, "48-49": 0.10}
+    time_saving: [0.05, 0.25]
+    psi: [0.0, 0.0]
+    substitution: [0.00, 0.03]
+    drivers: [AI shopping agents, autonomous delivery, drones]
+    needs: [convenience, price discovery, trust in agents]
+  caregiving:
+    atus: care_household
+    sectors: {"62": 0.08, "61": 0.05}
+    time_saving: [0.00, 0.05]
+    psi: [0.3, 1.0]
+    substitution: [0.00, 0.03]
+    drivers: [remote monitoring, AI tutoring, care robots]
+    needs: [child and elder care, safety, companionship]
+  learning:
+    atus: education
+    sectors: {"61": 0.30, "51": 0.02}
+    time_saving: [0.00, 0.15]
+    psi: [0.3, 1.0]
+    substitution: [0.02, 0.15]
+    drivers: [AI tutors, adaptive courses]
+    needs: [reskilling, credentials, career navigation]
+  admin_communication:
+    atus: phone_mail
+    sectors: {"54": 0.25, "52": 0.03, "51": 0.05}
+    time_saving: [0.10, 0.30]
+    psi: [0.0, 0.0]
+    substitution: [0.05, 0.25]
+    drivers: [AI assistants for taxes, forms, letters, translation]
+    needs: [paperwork done, legal and financial navigation]
+  leisure_media:
+    atus: leisure
+    sectors: {"51": 0.40, "71": 0.80, "72": 0.20}
+    time_saving: [0.0, 0.0]
+    psi: [0.5, 1.0]
+    substitution: [0.0, 0.0]
+    drivers: [AI-generated media, games, immersive experiences]
+    needs: [entertainment, meaning, belonging]
+  eating:
+    atus: eating
+    sectors: {"72": 0.70, "44-45": 0.20, "31-33": 0.05}
+    time_saving: [0.0, 0.0]
+    psi: [0.3, 1.0]
+    substitution: [0.0, 0.0]
+    drivers: [delivery platforms, kitchen automation]
+    needs: [nutrition, social meals]
+  civic_social:
+    atus: civic
+    sectors: {"81": 0.10, "71": 0.10}
+    time_saving: [0.0, 0.0]
+    psi: [0.3, 1.0]
+    substitution: [0.0, 0.0]
+    drivers: [online communities]
+    needs: [community, purpose, volunteering]
+
+# Novel vs renamed vs hype (rules applied in needs/novelty.py; thresholds documented there)
+novelty_rules:
+  renamed_similarity: 0.90          # Phase 9 near-duplicate threshold (cosine)
+  min_persistence_years: 3          # evidence must span >= 3 years
+  min_independent_sources: 2
+  base_rates:                       # O*NET 20.1 (2015) emerging 'New' tasks, fate by O*NET 25.1 (2020), Phase 9 backtest (E)
+    incorporated: 0.56
+    still_emerging: 0.30
+    not_retained: 0.14

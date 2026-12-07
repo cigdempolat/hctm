@@ -26,6 +26,29 @@ def sector_intensity(use_industry: pd.DataFrame, sector_staff: pd.DataFrame, sec
     return (e.reindex(sectors) / u.reindex(sectors)).fillna(0.0)
 
 
+PUBLIC_MIX_SECTORS = ("61", "62")   # OEWS puts state/local government schools and hospitals in these sectors
+
+
+def sector_intensity_private(use_industry: pd.DataFrame, sector_staff: pd.DataFrame, sectors: list[str]) -> pd.Series:
+    """Jobs per $M of gross output, correcting the public/private mismatch in sectors 61 and 62: OEWS counts
+    state/local government school and hospital staff there, BEA gross output does not (it books them in
+    government). For those sectors, jobs = BEA compensation / OEWS mean wage / (median compensation-per-wage-bill
+    ratio of the other private sectors, which absorbs benefits). Found in Phase 9b; v3 Phase 8.1 used the
+    uncorrected sector_intensity (education intensity 27.7 vs about 5.7 corrected) [E]."""
+    base = sector_intensity(use_industry, sector_staff, sectors)
+    u = use_industry.assign(sector=use_industry["code"].map(M.bea_sector)).groupby("sector")[["compensation", "gross_output"]].sum()
+    st = sector_staff.assign(bill=sector_staff["employment"] * sector_staff["mean_wage"]).groupby("sector")[["bill", "employment"]].sum()
+    comp_jobs = u["compensation"] * 1e6 / (st["bill"] / st["employment"])
+    ratio = (comp_jobs / st["employment"]).reindex(sectors)
+    others = [s for s in sectors if s not in PUBLIC_MIX_SECTORS and s != "99"]
+    k = float(ratio[others].median())
+    out = base.copy()
+    for s in PUBLIC_MIX_SECTORS:
+        if s in out.index:
+            out[s] = comp_jobs[s] / k / u.loc[s, "gross_output"]
+    return out
+
+
 def investment_demand(par: dict, scen: str, years: np.ndarray, rng, growth: float | None = None,
                       u: tuple | None = None) -> dict[str, np.ndarray]:
     """$M per year of incremental AI investment by type (construction, equipment, software), domestic only."""

@@ -20,6 +20,9 @@ import yaml
 
 SOURCES = {
     "oews_national": "https://www.bls.gov/oes/tables.htm",
+    "oews_history": "https://www.bls.gov/oes/tables.htm",
+    "onet_history": "https://www.onetcenter.org/db_releases.html",
+    "soc_crosswalk": "https://www.bls.gov/soc/2018/crosswalks.htm",
     "oews_industry": "https://www.bls.gov/oes/tables.htm",
     "ep_occupation": "https://www.bls.gov/emp/data/occupational-data.htm",
     "ep_industry": "https://www.bls.gov/emp/data/industry-out-and-emp.htm",
@@ -52,6 +55,13 @@ def identify(p: Path) -> dict:
         names = zipfile.ZipFile(p).namelist()
         joined = " ".join(names)
         m = re.findall(r"national_M(\d{4})_dl", joined)
+        if m and int(m[0]) < 2019 and not any("nat3d" in n for n in names):
+            return {"kind": "oews_history", "years": [int(m[0])],
+                    "description": f"BLS OEWS national estimates, May {m[0]} (SOC 2010; Phase 9 backtest, not ingested)"}
+        if any(re.search(r"db_\d+_\d+_excel/", n) for n in names):
+            v = re.findall(r"db_(\d+)_(\d+)_excel", joined)
+            return {"kind": "onet_history", "years": [], "version": f"{v[0][0]}.{v[0][1]}",
+                    "description": "O*NET release (Excel) for historical backtests (Phase 9, not ingested)"}
         if m and not any("nat3d" in n for n in names):
             return {"kind": "oews_national", "years": [int(m[0])],
                     "description": f"BLS OEWS national cross-industry estimates, May {m[0]}"}
@@ -68,6 +78,9 @@ def identify(p: Path) -> dict:
             return {"kind": "ep_industry", "years": yrs,
                     "description": "BLS Employment Projections: industry output and employment, history and projection"}
         return {"kind": "unknown", "years": [], "description": f"zip: {names[:5]}"}
+    if re.match(r"soc_\d{4}_", p.name.lower()):
+        return {"kind": "soc_crosswalk", "years": [],
+                "description": "BLS SOC crosswalk / type-of-change file (Phase 9 backtest, not ingested)"}
     if p.suffix.lower() == ".xlsx":
         import openpyxl
         wb = openpyxl.load_workbook(p, read_only=True)

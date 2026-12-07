@@ -32,6 +32,8 @@ def main(argv: list[str] | None = None) -> int:
     p8.add_argument("--quick", action="store_true")
     p9 = sub.add_parser("phase9", help="emerging occupation engine")
     p9.add_argument("--quick", action="store_true")
+    p9b = sub.add_parser("phase9b", help="historical emergence backtest and Future Human Needs engine")
+    p9b.add_argument("--draws", type=int, default=500)
     sub.add_parser("provenance", help="regenerate docs/DATA_PROVENANCE.md and docs/ASSUMPTION_REGISTRY.md")
     p7 = sub.add_parser("phase7", help="historical validation, invariants, promotion decisions")
     p7.add_argument("--quick", action="store_true")
@@ -67,6 +69,13 @@ def main(argv: list[str] | None = None) -> int:
         res = run8(paths, part=args.part, quick=args.quick)
         for k, v in res.items():
             print(k, {a: b for a, b in v.items() if not hasattr(b, "to_string")})
+        return 0
+
+    if args.cmd == "phase9b":
+        from hctm.needs.run import run as run9b, write_report as write9b
+        r = run9b(paths, n=args.draws)
+        write9b(paths, r)
+        print("report: reports/phase9b/report.md; backtest outputs: reports/phase9/backtest/")
         return 0
 
     if args.cmd == "phase9":

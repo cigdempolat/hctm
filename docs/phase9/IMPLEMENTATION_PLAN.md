@@ -36,3 +36,10 @@ backend is TF-IDF + truncated SVD (LSA), behind an interface that accepts other 
 ## Acceptance
 Deterministic, tested components; every candidate traceable to O*NET task IDs/dates; index components shown;
 no probability language; historical validation marked unvalidated until the crosswalk data exist.
+
+## 9b (added 2026-12-07, per the owner's literature-review instruction)
+1. Literature review + methodology comparison (`docs/research/`) before further Phase 9–12 features. Done.
+2. Historical backtest with O*NET 20.1/25.1, SOC 2010→2018 crosswalk, OEWS 2012–2018 (`emerging/backtest.py`). Done.
+3. Future Human Needs engine (`needs/`): time use → spending → industries → jobs → occupations; novel/renamed/hype
+   classifier. Done as conditional simulation; historical validation pending downloads.
+Command: `python -m hctm phase9b [--draws N]`.

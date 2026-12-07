@@ -1,0 +1,7 @@
+kind,count,median,mean
+carved_from_residual,3,-0.112,-0.127
+merged,14,0.034,-0.055
+not_in_crosswalk,12,0.073,0.13
+renamed,82,0.019,-0.004
+split,1,-0.246,-0.246
+unchanged,646,-0.026,-0.056
