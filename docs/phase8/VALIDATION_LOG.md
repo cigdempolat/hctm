@@ -83,3 +83,18 @@ Each entry: date, step, what was run, result, decision. Negative results stay in
   means differential trends of exposed occupations are large in normal times.
 - Conclusion (negative result, kept): no robust causal evidence that AI exposure changed US occupational
   employment through May 2025. Reports must call these correlations.
+
+## 2026-12-07 — 8.1 independent economic activity formation (partial equilibrium)
+- `labor_v3/activity.py`, `data/catalog/activity_parameters.yaml`. New work now comes from (1) AI investment above
+  the Oct 2024 rate (Census data-center construction anchor $105.2B SAAR Oct 2026; equipment, software and
+  domestic shares assumed), (2) net new demand for AI-enabled products (speculative hypothesis, 0–1% of GDP by
+  2030), (3) price-driven expansion of existing industries (Phase 3 layer). Jobs via observed sector labor
+  intensity (OEWS jobs / BEA gross output) and the BEA Leontief matrix; occupations via sector staffing.
+  Displaced workers taking these jobs are transfers (flows). Self-employment is a status split, not extra jobs.
+- 2030 (mean, millions): new-activity jobs base 1.2 (investment 0.7 + products 0.5), slow 0.3, fast 3.0;
+  v2's ρ × displaced gave 3.4 (base), 4.0 (slow), 2.8 (fast).
+- Net vs BLS reference: v3 base −5.1 (80%: −8.3 to −2.4), slow −4.9, fast −4.7; v2 base −2.6, slow −1.1, fast −4.5.
+- Finding: v2's new work was largest where AI was slowest (ρ is highest in the slow scenario), which has no
+  economic mechanism. In v3, new work follows investment and demand, so slow AI means less new work too.
+- Caveat: partial equilibrium. Income recycling (lower prices and profits spent across the economy) is not here;
+  it is added in the multi-sector stock-flow model (8.3). Not promoted until 8.3 is done.

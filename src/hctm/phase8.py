@@ -165,7 +165,74 @@ def part_causal(paths: Paths, quick: bool = False) -> dict:
     return res
 
 
-PARTS = {"counterfactuals": part_counterfactuals, "causal": part_causal, "selection_bias": part_selection_bias, "calibration": part_calibration}
+def activity_inputs(paths: Paths, inp: dict) -> dict:
+    import yaml
+    from hctm.labor_v2.phase3 import SECTORS
+    from hctm.labor_v3 import activity as A
+    proc = paths.raw / "processed"
+    par = yaml.safe_load((paths.catalog / "activity_parameters.yaml").read_text(encoding="utf-8"))
+    use = pd.read_csv(proc / "bea_use_industry_2025.csv")
+    sec = pd.read_csv(proc / "oews_sector_2025.csv", dtype={"sector": str})
+    inten = A.sector_intensity(use, sec, SECTORS).to_numpy()
+    staff = inp["staff"].to_numpy()
+    share = staff / np.maximum(staff.sum(axis=0, keepdims=True), 1)
+    return {"par": par, "intensity": inten, "staff_share": share, "gdp0": float(use["value_added"].sum()), "sectors": SECTORS}
+
+
+def simulate_v3(inp: dict, ai: dict, draws: list, scen: str, seed: int = 0, year: int = 2030) -> pd.DataFrame:
+    """v3 job accounting for one scenario: displacement and price-driven expansion (Phase 3 layer) plus
+    independently formed new activity; no rho term. Returns one row per draw."""
+    from hctm.labor_v3 import activity as A
+    rng = np.random.default_rng(seed)
+    base = inp["base"]
+    staff = inp["staff"].to_numpy()
+    yi = int(np.where(YEARS == year)[0][0])
+    rows = []
+    for d in draws:
+        y = d["years"][year]
+        b = base[year].to_numpy()
+        target = b * y["demand"]
+        S_occ = np.vstack([d["years"][int(t)]["S_ai"] + d["years"][int(t)]["S_rb"] for t in YEARS])
+        S_sec = (S_occ @ staff) / np.maximum(staff.sum(axis=0), 1)
+        inv = A.investment_demand(ai["par"], scen, YEARS, rng)
+        prod = A.new_products_demand(ai["par"], scen, YEARS, ai["gdp0"], rng)
+        F = A.to_sector_demand(inv, prod, ai["par"], ai["sectors"])
+        F_inv = A.to_sector_demand(inv, np.zeros_like(prod), ai["par"], ai["sectors"])
+        _, jo_all = A.jobs_from_demand(F, inp["Ls"].to_numpy(), ai["intensity"], S_sec, YEARS, 0.015, ai["staff_share"])
+        _, jo_inv = A.jobs_from_demand(F_inv, inp["Ls"].to_numpy(), ai["intensity"], S_sec, YEARS, 0.015, ai["staff_share"])
+        displaced = np.clip(b - target, 0, None).sum()
+        expansion = np.clip(target - b, 0, None).sum()
+        inv_jobs, prod_jobs = jo_inv[yi].sum(), jo_all[yi].sum() - jo_inv[yi].sum()
+        rows.append({"displaced": displaced, "expansion_existing": expansion, "ai_investment_jobs": inv_jobs,
+                     "new_products_jobs": prod_jobs, "net_v3": expansion + inv_jobs + prod_jobs - displaced,
+                     "net_v2": y["gained"].sum() + y["new_work"] + y["self_employment"] - y["displaced"].sum(),
+                     "v2_new_work": y["new_work"], "v2_self_employment": y["self_employment"]})
+    return pd.DataFrame(rows)
+
+
+def part_activity(paths: Paths, quick: bool = False) -> dict:
+    """8.1: v3 new-work accounting vs v2 (rho x displaced)."""
+    out = _out(paths)
+    inp = load_inputs(paths)
+    ai = activity_inputs(paths, inp)
+    n = 40 if quick else 150
+    rows = []
+    for scen in M.SCENARIOS:
+        draws = run_mc(inp, n=n, scenarios=(scen,), seed=41)[scen]
+        d = simulate_v3(inp, ai, draws, scen, seed=42)
+        for col in d.columns:
+            rows.append({"scenario": scen, "component": col, "mean_m": d[col].mean() / 1e6,
+                         "p10_m": d[col].quantile(0.1) / 1e6, "p90_m": d[col].quantile(0.9) / 1e6})
+    tab = pd.DataFrame(rows)
+    tab.to_csv(out / "activity_2030.csv", index=False)
+    piv = tab.pivot_table(index="component", columns="scenario", values="mean_m")
+    res = {"net_v3_m": piv.loc["net_v3"].to_dict(), "net_v2_m": piv.loc["net_v2"].to_dict(),
+           "self_employment_share_note": "status split of the same jobs (CPS ~6% unincorporated self-employed), not added"}
+    (out / "activity.json").write_text(json.dumps(res, indent=2, default=float), encoding="utf-8")
+    return {"table": tab, **res}
+
+
+PARTS = {"counterfactuals": part_counterfactuals, "causal": part_causal, "activity": part_activity, "selection_bias": part_selection_bias, "calibration": part_calibration}
 
 
 def run(paths: Paths, part: str = "all", quick: bool = False) -> dict:

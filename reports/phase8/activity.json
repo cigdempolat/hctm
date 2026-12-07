@@ -1,0 +1,13 @@
+{
+  "net_v3_m": {
+    "base": -5.048614387423084,
+    "fast": -4.676979527473767,
+    "slow": -4.927617525613834
+  },
+  "net_v2_m": {
+    "base": -2.5729266883991686,
+    "fast": -4.496008474524982,
+    "slow": -1.051578489666484
+  },
+  "self_employment_share_note": "status split of the same jobs (CPS ~6% unincorporated self-employed), not added"
+}
