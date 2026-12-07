@@ -88,3 +88,52 @@ def test_private_intensity_corrects_public_mix():
     old = A.sector_intensity(use, staff, sectors)
     new = A.sector_intensity_private(use, staff, sectors)
     assert old["61"] == pytest.approx(50.0) and new["61"] == pytest.approx(new["54"]) and new["54"] == old["54"]
+
+
+def test_atus_categorize_and_engel_identity():
+    from hctm.needs import atus as AT
+    df = pd.DataFrame({"t010101": [500.0, 520], "t020101": [60.0, 30], "t070101": [40.0, 20], "t120303": [200.0, 250],
+                       "t120307": [30.0, 10], "t181201": [10.0, 0], "t020904": [5.0, 5], "t050101": [595.0, 605],
+                       "TUYEAR": [2003, 2003], "w": [1.0, 1.0]})
+    broad, sub = AT.categorize(df)
+    assert broad.sum(axis=1).tolist() == [1440.0, 1440.0]
+    assert broad.loc[0, "phone_mail"] == 5 and broad.loc[0, "household"] == 60 and broad.loc[0, "leisure"] == 240
+    assert sub.loc[0, "leisure_travel"] == 10 and sub.loc[0, "tv"] == 200
+    rng = np.random.default_rng(0)
+    c = pd.DataFrame({"a": rng.uniform(10, 50, 40), "b": rng.uniform(10, 50, 40), "TUYEAR": [2003, 2004] * 20,
+                      "cell_w": rng.uniform(1, 2, 40)})
+    assert AT.engel(c, ["a", "b"])["beta"].sum() == pytest.approx(1.0)
+
+
+def test_hindcast_rules_conserve_total():
+    from hctm.needs import atus as AT
+    ann = pd.DataFrame({"x": np.linspace(10, 20, 17), "y": np.linspace(30, 25, 17)}, index=range(2003, 2020))
+    h = AT.hindcast(ann, ["x", "y"], pd.Series({"x": 0.7, "y": 0.3}))
+    assert h["proportional"].sum() == pytest.approx(h["observed"].sum())
+    assert h["engel"].sum() == pytest.approx(h["observed"].sum())
+    assert AT.score(h)["trend_2003_07"] == pytest.approx(0.0, abs=1e-9)
+
+
+def test_cex_elasticity_recovers_known_slope(tmp_path):
+    from hctm.needs import cex as CX
+    tot = np.array([30000.0, 45000, 60000, 80000, 120000])
+    rows = [["Table 1101. Quintiles of income before taxes ... 2025"] + [None] * 6, ["Item", "All", 1, 2, 3, 4, 5],
+            ["People", 2.5, 1.5, 2.2, 2.6, 2.8, 3.1], ["Average annual expenditures"] + [None] * 6,
+            ["Mean", tot.mean(), *tot], ["Luxury"] + [None] * 6, ["Mean", 1, *(0.01 * tot ** 1.5 / 1000)]]
+    p = tmp_path / "cu-income-quintiles-before-taxes-2025.xlsx"
+    pd.DataFrame(rows).to_excel(p, header=False, index=False)
+    p2 = tmp_path / "cu-income-quintiles-before-taxes-2024.xlsx"
+    rows[0][0] = rows[0][0].replace("2025", "2024")
+    pd.DataFrame(rows).to_excel(p2, header=False, index=False)
+    e = CX.elasticities([p, p2])
+    assert e.loc["Luxury", "elasticity"] == pytest.approx(1.5, abs=1e-6)
+
+
+def test_network_replication_if_archive_present():
+    from pathlib import Path
+    from hctm.transitions import network as NET
+    root = Path(__file__).resolve().parents[1]
+    if not (root / "data" / "raw" / "manual" / "online_repository.zip").exists():
+        pytest.skip("del Rio-Chanona archive not downloaded")
+    r = NET.replicate(root)
+    assert r["max_abs_diff_u"] < 1e-8 and r["max_abs_diff_ltu"] < 1e-8

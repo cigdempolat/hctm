@@ -60,6 +60,36 @@ files:
   sha256: 55033fc68b4c13ec23e7f74dc6378660f6e854e75d55d6e333ae0a761d3987cd
   bytes: 16237378
   source_page: https://www.onetcenter.org/database.html
+- kind: atus_history
+  description: 'ATUS 2003-24 Activity Summary file (BLS microdata)'
+  file: atussum-0324.zip
+  sha256: bf39ac14710ab4850c88e3cfc41c6b527bdfb7828549e0f7ccbe889e1d2922a8
+  bytes: 15336247
+  source_page: https://www.bls.gov/tus/data/datafiles-0324.htm
+- kind: delriochanona
+  description: 'del Rio-Chanona et al. (2021) code and data, Zenodo 4453162 (not redistributed)'
+  file: online_repository.zip
+  sha256: c922c65e53aeeefb78dbb963278cb92b5084defc2f4eaf5d9420a710b6ca7f81
+  bytes: 242656112
+  source_page: https://zenodo.org/record/4453162
+- kind: cex_quintiles
+  description: 'CEX Table 1101, income quintiles, 2023'
+  file: cu-income-quintiles-before-taxes-2023.xlsx
+  sha256: ae0b61ad8e61b3b39466dad03d4e62fb39c13b155d9743a9adc1e15a5e791647
+  bytes: 27488
+  source_page: https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error.htm
+- kind: cex_quintiles
+  description: 'CEX Table 1101, income quintiles, 2024'
+  file: cu-income-quintiles-before-taxes-2024.xlsx
+  sha256: 05640c17c51547efd7ee9fb4c4e22e5c9062f6988d2c4b75e7013e27ad7ff6b5
+  bytes: 26381
+  source_page: https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error.htm
+- kind: cex_quintiles
+  description: 'CEX Table 1101, income quintiles, 2025'
+  file: cu-income-quintiles-before-taxes-2025.xlsx
+  sha256: 0840fc77d70ecbf348b11c86cb107c4286255f51814740f34f008cfc2c1b1796
+  bytes: 26539
+  source_page: https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error.htm
 - kind: onet_history
   description: 'O*NET 20.1 (Oct 2015), Excel: task statements, emerging tasks, occupations'
   file: db_20_1_excel.zip

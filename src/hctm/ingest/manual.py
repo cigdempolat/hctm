@@ -23,6 +23,9 @@ SOURCES = {
     "oews_history": "https://www.bls.gov/oes/tables.htm",
     "onet_history": "https://www.onetcenter.org/db_releases.html",
     "soc_crosswalk": "https://www.bls.gov/soc/2018/crosswalks.htm",
+    "cex_quintiles": "https://www.bls.gov/cex/",
+    "delriochanona": "https://zenodo.org/record/4453162",
+    "atus_history": "https://www.bls.gov/tus/",
     "oews_industry": "https://www.bls.gov/oes/tables.htm",
     "ep_occupation": "https://www.bls.gov/emp/data/occupational-data.htm",
     "ep_industry": "https://www.bls.gov/emp/data/industry-out-and-emp.htm",
@@ -51,6 +54,13 @@ def sha256(p: Path) -> str:
 
 def identify(p: Path) -> dict:
     """Return {'kind', 'description', 'years'} or kind='unknown'."""
+    nm = p.name.lower()
+    if nm.startswith("atussum"):
+        return {"kind": "atus_history", "years": [], "description": "ATUS multi-year Activity Summary file (Phase 9b)"}
+    if nm == "online_repository.zip":
+        return {"kind": "delriochanona", "years": [], "description": "del Rio-Chanona et al. 2021 archive (Phase 9b)"}
+    if nm.startswith("cu-income-quintiles"):
+        return {"kind": "cex_quintiles", "years": [], "description": "CEX income-quintile table (Phase 9b)"}
     if zipfile.is_zipfile(p) and p.suffix.lower() != ".xlsx":
         names = zipfile.ZipFile(p).namelist()
         joined = " ".join(names)

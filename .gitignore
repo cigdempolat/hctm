@@ -17,3 +17,4 @@ reports_step5.log
 .idea/
 data/raw/manual/
 data/raw/processed/
+data/raw/external/

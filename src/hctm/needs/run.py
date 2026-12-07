@@ -15,6 +15,9 @@ from hctm.labor_v2.phase3 import SECTORS, load_inputs
 from hctm.labor_v3.activity import sector_intensity, sector_intensity_private
 from hctm.needs import engine as N
 from hctm.needs import novelty as NV
+from hctm.needs import atus as AT
+from hctm.needs import cex as CX
+from hctm.transitions import network as NET
 
 ACTS = ["personal_care", "eating", "household", "purchasing", "care_household", "care_nonhousehold", "work",
         "education", "civic", "leisure", "phone_mail", "other"]
@@ -29,6 +32,58 @@ def baseline_day(cat: dict) -> pd.Series:
     """Unweighted mean of ATUS 2025 age groups 15+ (X: population weights not in the catalog)."""
     g = cat["time_use_2025"]["by_age"]
     return pd.DataFrame(g, index=ACTS).mean(axis=1)
+
+
+DISC = ["household", "purchasing", "care_household", "care_nonhousehold", "education", "eating", "civic", "leisure",
+        "phone_mail", "other"]
+
+
+def history_and_networks(paths: Paths, out: Path) -> dict:
+    """ATUS 2003-24 history, Engel curves and hindcast; CEX Engel elasticities; del Rio-Chanona replication and
+    HCTM-driven network run. Each part is skipped (and reported as missing) if its download is absent."""
+    man = paths.root / "data" / "raw" / "manual"
+    res: dict = {"missing": []}
+    z = man / "atussum-0324.zip"
+    if z.exists():
+        df = AT.load(z)
+        broad, sub = AT.categorize(df)
+        ann, anns = AT.annual(df, broad), AT.annual(df, sub)
+        e_b = AT.engel(AT.cells(df, broad, range(2003, 2008)), DISC)
+        e_s = AT.engel(AT.cells(df, sub, range(2003, 2008)), list(sub.columns))
+        e_full = AT.engel(AT.cells(df, sub, range(2003, 2025)), list(sub.columns))
+        h_b, h_s = AT.hindcast(ann, DISC, e_b["beta"]), AT.hindcast(anns, list(sub.columns), e_s["beta"])
+        (ann / 60).to_csv(out / "atus_hours_by_category_2003_2024.csv")
+        anns.to_csv(out / "atus_leisure_minutes_2003_2024.csv")
+        e_s.to_csv(out / "leisure_engel_2003_2007.csv")
+        e_full.to_csv(out / "leisure_engel_2003_2024.csv")
+        h_b.to_csv(out / "hindcast_broad.csv")
+        h_s.to_csv(out / "hindcast_leisure.csv")
+        res.update(atus_ann=ann / 60, atus_leis=anns, engel_b=e_b, engel_s=e_s, engel_full=e_full, h_b=h_b, h_s=h_s,
+                   score_b=AT.score(h_b), score_s=AT.score(h_s))
+    else:
+        res["missing"].append("ATUS 2003-24 summary file")
+    cx = sorted(man.glob("cu-income-quintiles-before-taxes-20*.xlsx"))
+    if cx:
+        el, elp = CX.elasticities(cx), CX.elasticities(cx, per_person=True)
+        el = el.join(elp["elasticity"].rename("elasticity_per_person"))
+        el.to_csv(out / "cex_engel_elasticities.csv")
+        res.update(cex=el, cex_years=len(cx))
+    else:
+        res["missing"].append("CEX income-quintile tables")
+    if (man / "online_repository.zip").exists():
+        rep = NET.replicate(paths.root)
+        sav = pd.read_csv(paths.root / "reports" / "phase8" / "tasks_occupations_2030.csv")
+        net = NET.hctm_shock(paths.root, sav)
+        o = net["occ"]
+        o["du_network_pp"] = 100 * (o["u_2030_network"] - o["u_0_network"])
+        o["du_complete_pp"] = 100 * (o["u_2030_complete"] - o["u_0_complete"])
+        o.to_csv(out / "network_unemployment_2030.csv", index=False)
+        net["mapping"].to_csv(out / "network_soc_to_census_mapping.csv", index=False)
+        res.update(net_rep={k: v for k, v in rep.items() if k.startswith(("max", "corr"))}, net=o, net_agg=net["agg"],
+                   net_map=net["mapping"])
+    else:
+        res["missing"].append("del Rio-Chanona archive")
+    return res
 
 
 def candidate_classes(cands: pd.DataFrame, rules: dict, thr: float) -> pd.DataFrame:
@@ -80,13 +135,14 @@ def run(paths: Paths, n: int = 500) -> dict:
     thr = json.load(open(paths.root / "reports" / "phase9" / "summary.json")).get("new_work_threshold", 0.295) \
         if (paths.root / "reports" / "phase9" / "summary.json").exists() else 0.295
     cls = candidate_classes(pd.read_csv(p9), cat["novelty_rules"], thr) if p9.exists() else pd.DataFrame()
+    extra = history_and_networks(paths, out)
     dom.to_csv(out / "domain_demand_2030.csv")
     sec.to_csv(out / "sector_demand_2030.csv")
     jobs.to_csv(out / "sector_jobs_2030.csv")
     hrs.to_csv(out / "time_use_change_2030_minutes.csv")
     occ.to_csv(out / "occupation_jobs_2030.csv")
     cls.to_csv(out / "phase9_candidate_classes.csv", index=False)
-    return {"domain": dom, "sector": sec, "sector_direct": sec_direct, "jobs": jobs, "hours": hrs, "occ": occ, "bt": bt, "classes": cls,
+    return {**extra, "domain": dom, "sector": sec, "sector_direct": sec_direct, "jobs": jobs, "hours": hrs, "occ": occ, "bt": bt, "classes": cls,
             "pce_total": float(pce.sum()), "n": n}
 
 
@@ -111,12 +167,105 @@ def _reading(r: dict) -> str:
             f"recreation and retail, small against {r['pce_total']/1e6:,.1f} $tn of PCE.")
 
 
+def _history_sections(r: dict) -> str:
+    parts = []
+    if "atus_ann" in r:
+        a = r["atus_ann"]
+        yrs = [y for y in (2003, 2007, 2019, 2024) if y in a.index]
+        parts.append(f"""## 3. Time use 2003-2024 and leisure Engel curves (ATUS microdata) [data]/[model]
+
+Hours per day, all persons 15+, weighted (2020 uses the pandemic weight; travel assigned to its activity):
+
+{_t(a.loc[yrs].T, '{:.2f}')}
+
+Leisure minutes per day:
+
+{_t(r['atus_leis'].loc[yrs].T, '{:.1f}')}
+
+Leisure Engel curves, 2003-2007 cells (sex x age x education x weekend x year; year fixed effects): marginal share
+beta, mean minutes, elasticity. Approximation of Aguiar et al. (2021), without their instrument (E).
+
+{_t(r['engel_s'], '{:.3f}')}
+
+**Hindcast (2003-07 -> 2015-19, no leakage).** Given the observed change in total discretionary time, how well does
+each rule predict the change in each component? RMSE, minutes per day:
+broad categories {", ".join(f"{k} {v:.2f}" for k, v in r['score_b'].items())};
+leisure sub-activities {", ".join(f"{k} {v:.2f}" for k, v in r['score_s'].items())}.
+
+{_t(r['h_s'], '{:+.1f}')}
+
+**Finding.** At the broad level no reallocation rule beats 'no change': composition moved for reasons other than
+total time (purchasing time fell {60*(a.loc[2003,'purchasing']-a.loc[2024,'purchasing']):.0f} minutes per day from 2003 to 2024 as
+e-commerce grew; personal care and sleep rose). Inside leisure, Engel and proportional rules beat 'no change' only
+slightly, the 2003-07 linear trend is best by a hair, and all miss the dominant shifts (games, computer leisure and,
+to 2019, TV up; socializing and reading down) - technology changing what people do with the same free time, not
+income-like Engel effects. Decision: the needs engine keeps
+the proportional default; Engel weights are stored (E) but not promoted; a technology-driven composition channel
+(new goods) is needed and is added to the Phase 10 plan. Plausibility check: the engine's 2030 median purchasing
+time cut ({r['hours'].loc['purchasing','median']:.1f} min/day over 5 years) is
+{r['hours'].loc['purchasing','median'] / (60*(a.loc[2024,'purchasing']-a.loc[2003,'purchasing'])/21*5):.1f}x the 2003-2024 pace
+({60*(a.loc[2024,'purchasing']-a.loc[2003,'purchasing'])/21*5:.1f} min per 5 years, the e-commerce era): same order, faster.""")
+    if "cex" in r:
+        c = r["cex"]
+        keep = ["Food at home", "Food away from home", "Shelter", "Healthcare", "Entertainment", "Fees and admissions",
+                "Education", "Reading", "Personal care products and services", "Transportation",
+                "Personal insurance and pensions", "Cash contributions"]
+        parts.append(f"""## 4. Engel elasticities from the Consumer Expenditure Survey [data]/[model]
+
+Log spending on log total expenditure across income quintiles, {r['cex_years']} survey years, year fixed effects (E;
+cross-sectional, not causal; per-person version divides by household size).
+
+{_t(c.reindex([k for k in keep if k in c.index])[['elasticity', 'se', 'budget_share', 'elasticity_per_person']], '{:.2f}')}
+
+Use: income channel for the needs engine (Phase 10, with HCTM's SFC household income by quintile). Spending on
+fees and admissions, education and eating out rises faster than income; food at home, utilities and health
+less so. All {len(c)} items are in `cex_engel_elasticities.csv`.""")
+    if "net" in r:
+        o, rep, agg, m = r["net"], r["net_rep"], r["net_agg"], r["net_map"]
+        used = m[m["used"]]
+        cov = used["employment"].sum() / m["employment"].sum()
+        top = o.sort_values("du_network_pp", ascending=False).head(8)[["label", "demand_change_pct", "du_network_pp", "du_complete_pp"]].set_index("label")
+        grp = o.groupby("classification")[["du_network_pp", "du_complete_pp"]].mean().sort_values("du_network_pp", ascending=False)
+        parts.append(f"""## 5. Occupational mobility network (del Rio-Chanona et al. 2021): replication and HCTM shock [model]
+
+Replication of their automation-shock run with their code and data: max absolute difference in per-occupation
+unemployment change {rep['max_abs_diff_u']:.1e} (long-term {rep['max_abs_diff_ltu']:.1e}); correlation {rep['corr_u']:.6f}.
+**Exact replication.**
+
+HCTM shock: v3 2030 task savings mapped to their 464 Census occupations by title similarity (matches with cosine
+>= 0.5 kept: {100*cov:.0f}% of SOC employment; the rest get the mean shock - a Census-SOC crosswalk would replace this),
+5-year sigmoid, total labor demand held constant (their assumption: a reallocation, not a level shock).
+
+- Aggregate unemployment: network {100*agg['network_agg']['u_0']:.2f}% -> {100*agg['network_agg']['u_2030']:.2f}%;
+  complete network (no mobility frictions) {100*agg['complete_agg']['u_0']:.2f}% -> {100*agg['complete_agg']['u_2030']:.2f}%.
+- Occupation demand changes range {o['demand_change_pct'].min():.1f}% to +{o['demand_change_pct'].max():.1f}%; unemployment-rate changes
+  {o['du_network_pp'].min():+.2f} to {o['du_network_pp'].max():+.2f} pp with the network, ~0 without it.
+
+Largest increases (pp):
+
+{_t(top, '{:+.2f}')}
+
+By group (mean pp):
+
+{_t(grp, '{:+.2f}')}
+
+Reading: HCTM's 2030 AI shock is small as a reallocation (a few % of demand per occupation), so aggregate
+unemployment barely moves; mobility frictions concentrate it in office, management, finance and software
+occupations, whose network neighbours are hit by the same shock. This is the occupation-level complement to
+HCTM's SFC aggregate (which carries the demand-level effect); the two are not added.""")
+    if r.get("missing"):
+        parts.append("## 6. Missing inputs\n\n" + ", ".join(r["missing"]) + " (see docs/DATA_DOWNLOADS.md).")
+    else:
+        parts.append("## 6. Missing inputs\n\nOECD AI Papers No. 59 PDF; BEA NIPA Table 2.4.5 history; Census-SOC occupation crosswalk.")
+    return "\n\n".join(parts)
+
+
 def write_report(paths: Paths, r: dict) -> None:
     bt = r["bt"]
     out = paths.root / "reports" / "phase9b" / "report.md"
     auc = bt["auc"].set_index("signal")
     dom = r["domain"][["spend_2025", "p5", "median", "p95", "median_pct"]]
-    txt = f"""# Phase 9b: historical backtest of emergence signals and Future Human Needs engine
+    txt = f"""# Phase 9b: historical backtests, Future Human Needs engine, reused published models
 
 Generated from saved outputs (`reports/phase9/backtest/`, `reports/phase9b/`). Tags: [data] observed, [model] model
 output, [assumption] assumption-driven.
@@ -190,7 +339,9 @@ which in Education is dominated by K-12 teachers while household education spend
 teacher rows overstate K-12 exposure. Every magnitude inherits the H/X ranges; none is validated against history
 (ATUS 2003-2025 and PCE-by-function history needed - see docs/DATA_DOWNLOADS.md).
 
-## 3. Novel, renamed or hype? Phase 9 candidates
+{_history_sections(r)}
+
+## 7. Novel, renamed or hype? Phase 9 candidates
 
 {_t(r['classes'].set_index('label'), '{:.3f}') if len(r['classes']) else 'no Phase 9 candidates found'}
 

@@ -152,6 +152,8 @@ data-driven network model* (J. R. Soc. Interface 18(174):20200898, 2021; arXiv 1
 - **HCTM.** **reuse** for Phase 12 and the unemployment-duration side of Phase 10: replace HCTM's aggregate
   unemployment with network-mediated, occupation-specific unemployment, feeding HCTM's task-capability shocks into
   their target-demand equation. Do not build a new transition network.
+- **Status (2026-12-07):** archive downloaded; HCTM imports their `labornet.py` unchanged and reproduces their
+  automation-shock results exactly (max difference 1.4e-13); first HCTM-driven run in `reports/phase9b/`.
 
 ## 8. Nesta — *Mapping Career Causeways: Supporting workers at risk* (Kanders, Djumalieva, Sleeman, Orlik, 2020)
 
@@ -218,7 +220,7 @@ data-driven network model* (J. R. Soc. Interface 18(174):20200898, 2021; arXiv 1
 | Paper | What HCTM reuses | Status |
 |---|---|---|
 | Becker (1965), *A Theory of the Allocation of Time*, Econ J 75(299) | household production: market goods and time are combined; spending in an activity moves with time spent in it (goods–time complementarity ψ) | functional form reused; ψ is an assumption range (X) |
-| Aguiar, Bils, Charles & Hurst (2021), *Leisure Luxuries and the Labor Supply of Young Men*, JPE 129(2) | "leisure Engel curves": how extra free time is split across leisure activities; showed recreational computing/gaming absorbed young men's freed time | interface built; elasticities not yet transcribed → unvalidated |
+| Aguiar, Bils, Charles & Hurst (2021), *Leisure Luxuries and the Labor Supply of Young Men*, JPE 129(2) | "leisure Engel curves": how extra free time is split across leisure activities; showed recreational computing/gaming absorbed young men's freed time | method approximated on ATUS 2003-24 (no instrument); hindcast shows little gain over proportional → stored, not promoted |
 | Comin, Lashkari & Mestieri (2021), *Structural Change with Long-run Income and Price Effects*, Econometrica 89(1) | nonhomothetic CES: income effects dominate long-run sectoral reallocation | planned for income channel (Phase 10); not implemented |
 | Lin (2011), *Technological Adaptation, Cities, and New Work*, REStat 93(2) | new-work measurement from new occupation titles (DOT/Census) | context for Phase 9 |
 | Dedehayir & Steinert (2016), *The hype cycle model: A review and future directions*, TFSC 108 | evidence that Gartner hype-cycle shapes are not reliably observed → HCTM does not use hype-cycle curve fitting; hype is judged by missing employment/demand evidence | adopted as a design constraint |

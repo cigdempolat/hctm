@@ -16,8 +16,10 @@ with the file name shown. Record the download date in `data/catalog/sources.yaml
 | File | Where | Used for |
 |---|---|---|
 | OECD AI Papers No. 59 PDF (AI exposure measure) | https://www.oecd.org/en/publications/the-oecd-ai-exposure-measure_f3da0f0a-en | capability-gap benchmark |
-| del Rio-Chanona et al. code + data (Zenodo 4453162) | https://zenodo.org/record/4453162 | occupational mobility network (Phases 10, 12) |
 | ILO WP140 occupation scores; ISCO-08↔SOC crosswalk | ILO Observatory; https://www.bls.gov/soc/ | exposure benchmark |
 | Census Alphabetical Index of Occupations, 2010 and 2018 | https://www.census.gov/topics/employment/industry-occupation/guidance/indexes.html | title-based new work |
-| ATUS tables 2003–2025 (annual news-release tables or ATUS summary files) | https://www.bls.gov/tus/ | needs engine validation |
+| Census 2010 occupation code list with SOC equivalents | https://www.census.gov/topics/employment/industry-occupation/guidance/code-lists.html | network model mapping |
 | BEA NIPA Table 2.4.5 (PCE by type of product), full history | https://apps.bea.gov/iTable/ | needs engine validation |
+
+Received 2026-12-07: ATUS 2003-24 summary file, CEX quintile tables 2023-25, del Rio-Chanona archive (all in
+`manual_sources.yaml` with checksums).

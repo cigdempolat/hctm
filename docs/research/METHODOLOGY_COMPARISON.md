@@ -25,7 +25,7 @@ literature evidence; where this review's search was limited, the claim is downgr
 | Need in HCTM | Decision | Source reused | Phase |
 |---|---|---|---|
 | Occupation similarity for transitions | **reuse** combined similarity (0.25 × essential skills, optional skills, work activities, work context), thresholds viable ≥ 0.30 / highly viable ≥ 0.40, job-zone gap ≤ 1, earnings ≥ 75%, crowd-validated feasibility model | Nesta MCC (MIT) | 11–12 |
-| Career transition network and unemployment dynamics | **reuse** the occupational mobility network and mean-field labor-market model; feed HCTM task-capability shocks as target-demand changes | del Rio-Chanona et al. (Zenodo) | 10, 12 |
+| Career transition network and unemployment dynamics | **reuse** the occupational mobility network and mean-field labor-market model; feed HCTM task-capability shocks as target-demand changes — done: exact replication + first HCTM run | del Rio-Chanona et al. (Zenodo) | 9b (done), 10, 12 |
 | Training time and cost of a transition | **adapt** possible/acceptable distinction, 6/12/36-month training bands, per-person cost | OECD 2019; STI paper 61 | 12 |
 | Reinstatement / new tasks parameter ρ | **replicate** the displacement/reinstatement decomposition on BEA industry data to 2025; turn ρ from H to E | Acemoglu–Restrepo 2019 | 10 (first task) |
 | New-work measurement | **adopt** the title-based definition (new CAI titles) as the primary series; keep O*NET emerging tasks as a secondary, unvalidated signal | Autor et al. 2024; Lin 2011 | 13 |
@@ -41,7 +41,12 @@ literature evidence; where this review's search was limited, the claim is downgr
 2. **Scale vs MGI.** HCTM employment-weighted saving by 2030: 3.9% of hours (task-capability layer, Phase 8)
    vs MGI's 21% of hours by 2035 (base adoption). Not reconciled: horizon, adoption definition and MGI's
    proprietary scenario differ. Phase 14 will align horizons before any conclusion.
-3. **Emergence signals vs history** (Phase 9b). O*NET 20.1 emerging-task text does not anticipate the 2018 SOC
+3. **del Rio-Chanona replication.** Their published automation-shock results reproduced exactly with their code
+   (max difference 1.4e-13). Driven by HCTM's 2030 shock, network frictions move occupation unemployment by
+   -0.4 to +0.5 pp while the aggregate barely moves (reallocation-only shock).
+4. **Leisure Engel curves (Aguiar et al. method) on ATUS.** Out-of-sample 2003-07 -> 2015-19: little or no gain
+   over proportional or no-change rules; technology-driven composition shifts dominate.
+5. **Emergence signals vs history** (Phase 9b). O*NET 20.1 emerging-task text does not anticipate the 2018 SOC
    restructuring (AUC ≈ 0.5); simple baselines do better (CV AUC 0.79). Consistent with Autor et al.'s choice of
    title lists over task text.
 
@@ -79,9 +84,8 @@ papers), not exhaustive, so nothing is classified original.
 ## 6. Gaps and downloads needed
 
 - OECD AI Papers No. 59 PDF (formula, occupation scores).
-- del Rio-Chanona Zenodo archive (record 4453162).
+- Census 2010 occupation code list with SOC equivalents (replaces title matching for the network model).
 - ILO WP140 occupation-level scores (if published) and an ISCO-08 ↔ SOC 2018 crosswalk.
 - Census Alphabetical Index title lists (2010, 2018 editions) for title-based new work.
-- ATUS multi-year summary tables (2003–2025) and BEA PCE by function (NIPA Table 2.4.5) history: to validate the
-  needs engine on past technology shocks (smartphones, streaming, e-commerce).
-- Aguiar et al. (2021) leisure Engel elasticities (transcribe from the paper's tables).
+- BEA PCE by type of product (NIPA Table 2.4.5) history: to test the goods-time complementarity channel against
+  ATUS 2003-24 (now on hand).

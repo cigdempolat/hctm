@@ -1,4 +1,4 @@
-# Phase 9b: historical backtest of emergence signals and Future Human Needs engine
+# Phase 9b: historical backtests, Future Human Needs engine, reused published models
 
 Generated from saved outputs (`reports/phase9/backtest/`, `reports/phase9b/`). Tags: [data] observed, [model] model
 output, [assumption] assumption-driven.
@@ -143,7 +143,172 @@ which in Education is dominated by K-12 teachers while household education spend
 teacher rows overstate K-12 exposure. Every magnitude inherits the H/X ranges; none is validated against history
 (ATUS 2003-2025 and PCE-by-function history needed - see docs/DATA_DOWNLOADS.md).
 
-## 3. Novel, renamed or hype? Phase 9 candidates
+## 3. Time use 2003-2024 and leisure Engel curves (ATUS microdata) [data]/[model]
+
+Hours per day, all persons 15+, weighted (2020 uses the pandemic weight; travel assigned to its activity):
+
+| | 2003 | 2007 | 2019 | 2024 |
+|---|---|---|---|---|
+| care_household | 0.56 | 0.53 | 0.49 | 0.51 |
+| care_nonhousehold | 0.28 | 0.20 | 0.19 | 0.17 |
+| civic | 0.32 | 0.35 | 0.30 | 0.30 |
+| eating | 1.21 | 1.24 | 1.18 | 1.24 |
+| education | 0.47 | 0.43 | 0.46 | 0.42 |
+| household | 1.83 | 1.84 | 1.78 | 2.01 |
+| leisure | 5.11 | 5.11 | 5.19 | 5.07 |
+| other | 0.19 | 0.20 | 0.28 | 0.21 |
+| personal_care | 9.34 | 9.33 | 9.62 | 9.80 |
+| phone_mail | 0.19 | 0.19 | 0.16 | 0.18 |
+| purchasing | 0.82 | 0.78 | 0.75 | 0.68 |
+| work | 3.69 | 3.81 | 3.61 | 3.43 |
+
+Leisure minutes per day:
+
+| | 2003 | 2007 | 2019 | 2024 |
+|---|---|---|---|---|
+| computer_leisure | 7.8 | 8.4 | 10.3 | 12.1 |
+| events | 5.9 | 5.6 | 4.6 | 3.3 |
+| games | 9.8 | 11.3 | 15.4 | 22.0 |
+| leisure_travel | 13.7 | 14.4 | 12.9 | 10.0 |
+| other_leisure | 6.5 | 6.4 | 6.0 | 6.4 |
+| reading | 21.9 | 21.1 | 16.2 | 16.8 |
+| relaxing | 19.9 | 17.5 | 18.8 | 21.9 |
+| socializing | 46.7 | 43.6 | 38.2 | 35.1 |
+| sports | 19.7 | 20.8 | 20.1 | 20.4 |
+| tv | 154.8 | 157.4 | 168.8 | 156.0 |
+
+Leisure Engel curves, 2003-2007 cells (sex x age x education x weekend x year; year fixed effects): marginal share
+beta, mean minutes, elasticity. Approximation of Aguiar et al. (2021), without their instrument (E).
+
+| | beta | mean_minutes | elasticity |
+|---|---|---|---|
+| computer_leisure | 0.003 | 8.570 | 0.112 |
+| events | 0.013 | 5.740 | 0.695 |
+| games | 0.049 | 10.739 | 1.394 |
+| leisure_travel | 0.028 | 14.238 | 0.600 |
+| other_leisure | 0.026 | 6.657 | 1.188 |
+| reading | 0.100 | 22.058 | 1.396 |
+| relaxing | 0.108 | 18.669 | 1.786 |
+| socializing | 0.101 | 45.115 | 0.687 |
+| sports | 0.039 | 19.661 | 0.612 |
+| tv | 0.533 | 156.022 | 1.051 |
+
+**Hindcast (2003-07 -> 2015-19, no leakage).** Given the observed change in total discretionary time, how well does
+each rule predict the change in each component? RMSE, minutes per day:
+broad categories none 2.70, proportional 3.12, engel 3.34, trend_2003_07 6.76;
+leisure sub-activities none 4.65, proportional 4.23, engel 4.17, trend_2003_07 4.09.
+
+| | observed | none | proportional | engel | trend_2003_07 |
+|---|---|---|---|---|---|
+| computer_leisure | +2.2 | +0.0 | +0.1 | +0.0 | +0.3 |
+| events | -0.8 | +0.0 | +0.1 | +0.1 | -1.8 |
+| games | +4.7 | +0.0 | +0.2 | +0.2 | +4.0 |
+| leisure_travel | -1.7 | +0.0 | +0.2 | +0.1 | +2.8 |
+| other_leisure | -0.2 | +0.0 | +0.1 | +0.1 | -0.1 |
+| reading | -5.0 | +0.0 | +0.4 | +0.5 | -3.2 |
+| relaxing | +0.5 | +0.0 | +0.3 | +0.5 | -5.2 |
+| socializing | -6.0 | +0.0 | +0.7 | +0.5 | -7.4 |
+| sports | -0.1 | +0.0 | +0.3 | +0.2 | +2.1 |
+| tv | +11.2 | +0.0 | +2.5 | +2.6 | +1.2 |
+
+**Finding.** At the broad level no reallocation rule beats 'no change': composition moved for reasons other than
+total time (purchasing time fell 8 minutes per day from 2003 to 2024 as
+e-commerce grew; personal care and sleep rose). Inside leisure, Engel and proportional rules beat 'no change' only
+slightly and miss the dominant shifts: games, computer leisure and TV up; socializing and reading down - technology
+changing what people do with the same free time, not income-like Engel effects. Decision: the needs engine keeps
+the proportional default; Engel weights are stored (E) but not promoted; a technology-driven composition channel
+(new goods) is needed and is added to the Phase 10 plan. Plausibility check: the engine's 2030 median purchasing
+time cut (-3.1 min/day over 5 years) is
+1.6x the 2003-2024 pace
+(-2.0 min per 5 years, the e-commerce era): same order, faster.
+
+## 4. Engel elasticities from the Consumer Expenditure Survey [data]/[model]
+
+Log spending on log total expenditure across income quintiles, 3 survey years, year fixed effects (E;
+cross-sectional, not causal; per-person version divides by household size).
+
+| | elasticity | se | budget_share | elasticity_per_person |
+|---|---|---|---|---|
+| Food at home | 0.64 | 0.02 | 0.08 | 0.34 |
+| Food away from home | 1.09 | 0.03 | 0.05 | 1.13 |
+| Shelter | 0.75 | 0.02 | 0.21 | 0.58 |
+| Healthcare | 0.67 | 0.02 | 0.08 | 0.39 |
+| Entertainment | 1.18 | 0.04 | 0.05 | 1.36 |
+| Fees and admissions | 1.82 | 0.03 | 0.01 | 2.47 |
+| Education | 1.32 | 0.24 | 0.02 | 1.94 |
+| Reading | 1.12 | 0.10 | 0.00 | 1.20 |
+| Personal care products and services | 0.99 | 0.03 | 0.01 | 0.95 |
+| Transportation | 1.08 | 0.04 | 0.17 | 1.09 |
+| Personal insurance and pensions | 2.44 | 0.16 | 0.12 | 3.30 |
+| Cash contributions | 1.15 | 0.07 | 0.03 | 1.30 |
+
+Use: income channel for the needs engine (Phase 10, with HCTM's SFC household income by quintile). Spending on
+fees and admissions, education and eating out rises faster than income; food at home, utilities and health
+less so. All 101 items are in `cex_engel_elasticities.csv`.
+
+## 5. Occupational mobility network (del Rio-Chanona et al. 2021): replication and HCTM shock [model]
+
+Replication of their automation-shock run with their code and data: max absolute difference in per-occupation
+unemployment change 1.4e-13 (long-term 4.8e-13); correlation 1.000000.
+**Exact replication.**
+
+HCTM shock: v3 2030 task savings mapped to their 464 Census occupations by title similarity (matches with cosine
+>= 0.5 kept: 81% of SOC employment; the rest get the mean shock - a Census-SOC crosswalk would replace this),
+5-year sigmoid, total labor demand held constant (their assumption: a reallocation, not a level shock).
+
+- Aggregate unemployment: network 5.26% -> 5.30%;
+  complete network (no mobility frictions) 4.11% -> 4.11%.
+- Occupation demand changes range -3.4% to +4.5%; unemployment-rate changes
+  -0.39 to +0.48 pp with the network, ~0 without it.
+
+Largest increases (pp):
+
+| | demand_change_pct | du_network_pp | du_complete_pp |
+|---|---|---|---|
+| accountants and auditors | -3.28 | +0.48 | +0.01 |
+| secretaries and administrative assistants | -2.96 | +0.48 | +0.00 |
+| miscellaneous managers, including funeral service managers and postmasters and mail superintendents | -2.11 | +0.43 | +0.00 |
+| financial managers | -2.94 | +0.39 | +0.00 |
+| bookkeeping, accounting, and auditing clerks | -3.30 | +0.38 | +0.01 |
+| chief executives and legislators | -1.31 | +0.34 | +0.00 |
+| first-line supervisors of office and administrative support workers | -2.72 | +0.33 | +0.00 |
+| software developers, applications and systems software | -3.09 | +0.32 | +0.00 |
+
+By group (mean pp):
+
+| | du_network_pp | du_complete_pp |
+|---|---|---|
+| Computer, engineering, and science | +0.18 | +0.00 |
+| Management, business, and financial | +0.17 | +0.00 |
+| Sales and related | +0.13 | +0.00 |
+| Legal | +0.10 | +0.00 |
+| Office and administrative support | +0.10 | +0.00 |
+| Education, training and library | +0.09 | -0.00 |
+| Architecture and engineering | +0.09 | +0.00 |
+| Community and social service | +0.07 | +0.00 |
+| Arts, design, entertainment, sports and media | +0.06 | +0.00 |
+| Life, physical and social science | +0.04 | +0.00 |
+| Healthcare practitioners and technical  | +0.00 | -0.00 |
+| Healthcare support | -0.02 | -0.00 |
+| Protective service | -0.07 | -0.00 |
+| Personal care and service  | -0.07 | -0.00 |
+| Farming, fishing and forestry | -0.11 | -0.00 |
+| Installation, maintenance and repair | -0.13 | -0.00 |
+| Production | -0.15 | -0.00 |
+| Transportation and material moving | -0.15 | -0.00 |
+| Food preparation and serving | -0.17 | -0.00 |
+| Construction and extraction | -0.19 | -0.00 |
+
+Reading: HCTM's 2030 AI shock is small as a reallocation (a few % of demand per occupation), so aggregate
+unemployment barely moves; mobility frictions concentrate it in office, management, finance and software
+occupations, whose network neighbours are hit by the same shock. This is the occupation-level complement to
+HCTM's SFC aggregate (which carries the demand-level effect); the two are not added.
+
+## 6. Missing inputs
+
+OECD AI Papers No. 59 PDF; BEA NIPA Table 2.4.5 history; Census-SOC occupation crosswalk.
+
+## 7. Novel, renamed or hype? Phase 9 candidates
 
 | | index | class | reason |
 |---|---|---|---|

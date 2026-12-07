@@ -39,3 +39,20 @@
   jobs; Phase 8 reports are left unchanged here and the fix is flagged for a Phase 8 follow-up.**
 - Novelty classifier applied to Phase 9 candidates: 15 unresolved, 2 renamed, 0 novel, 0 hype (no attention
   data ingested yet).
+
+## 2026-12-07 — Phase 9b, second pass (owner downloads: ATUS 2003-24, CEX 2023-25, del Rio-Chanona archive)
+- ATUS microdata (`needs/atus.py`): hours by category and leisure minutes 2003-2024. Purchasing time fell from 0.82 to
+  0.68 h/day; games 9.8 -> 22.0 and computer leisure 7.8 -> 12.1 min/day; socializing 46.7 -> 35.1, reading
+  21.9 -> 16.8.
+- Leisure Engel curves estimated on 2003-07 cells (approximation of Aguiar et al. 2021, no instrument).
+- **Hindcast 2003-07 -> 2015-19 (negative finding kept):** RMSE (min/day). Broad categories: none 2.70,
+  proportional 3.12, Engel 3.34, trend 6.76 - no rule beats "no change". Leisure: none 4.65, proportional 4.23,
+  Engel 4.17, trend 4.09 - small gains; all miss technology-driven shifts (games, computer, TV). Decision:
+  proportional stays default; Engel stored, not promoted; a new-goods composition channel added to Phase 10.
+- CEX Engel elasticities (`needs/cex.py`, 101 items, 3 years, year FE): e.g. fees and admissions 1.82, education
+  1.32, food away 1.09, food at home 0.64, healthcare 0.67. Cross-sectional, not causal (E). For Phase 10.
+- del Rio-Chanona et al. (`transitions/network.py`, their code imported unchanged, not redistributed):
+  **exact replication** of their automation-shock run (max abs diff 1.4e-13). HCTM 2030 shock (task savings,
+  title-mapped, 81% of employment matched at cosine >= 0.5): aggregate unemployment 5.26% -> 5.30% with the
+  network; occupation changes -0.39 to +0.48 pp (office, management, finance, software up; construction, food,
+  transport down); ~0 with a complete network. Reallocation-only by construction (total demand constant).
