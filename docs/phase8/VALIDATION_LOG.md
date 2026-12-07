@@ -55,3 +55,15 @@ Each entry: date, step, what was run, result, decision. Negative results stay in
   real failure rates are higher than the 4.5% stalled incidence measured here.
 - Decision: the v2 gen-AI diffusion prior (ceiling-relative D) is not directly comparable (this analysis uses
   absolute shares). It stays; the censoring-aware absolute-share prior is added as a structural alternative in 8.10.
+
+## 2026-12-07 — 8.4 forecast calibration
+- `validation/calibration.py`; 5 models x 2 horizons x origins 1960–2013, calibration sets hold only forecasts
+  whose target year is ≤ the test origin (nested; test checks it).
+- Raw 80% intervals under-cover: 49–72%. Pooled split conformal brings coverage to 78–93% and improves the
+  interval score in 9 of 10 model-horizon pairs. CRPS improves for linear_5y and hierarchical (10 y) but
+  slightly worsens for v1_bayes; MAE unchanged (point forecasts not altered).
+- Family-aware (Mondrian) conformal beats pooled in only 4 of 10 pairs: families are too small. Not promoted.
+- Residual bootstrap: better CRPS for last_value but under-covers (60–63%); not promoted.
+- Best by interval score: 5 y linear_5y + conformal (coverage 84%, CRPS 4.04); 10 y linear_5y + scaled conformal
+  (87%, CRPS 5.78).
+- Decision: promote pooled, horizon-specific split conformal as the interval layer for adoption forecasts.

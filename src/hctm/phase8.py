@@ -96,7 +96,28 @@ def part_selection_bias(paths: Paths, quick: bool = False) -> dict:
     return res
 
 
-PARTS = {"counterfactuals": part_counterfactuals, "selection_bias": part_selection_bias}
+def part_calibration(paths: Paths, quick: bool = False) -> dict:
+    """8.4: nested rolling-origin calibration of adoption forecasts (conformal, family-aware, scaled, bootstrap)."""
+    from hctm.validation import calibration as CAL
+    out = _out(paths)
+    fc = pd.read_csv(paths.root / "reports" / "phase7" / "rolling_origin_all.csv")
+    ev = CAL.evaluate(fc)
+    ev.to_csv(out / "calibration_forecasts.csv", index=False)
+    naive = fc[fc["model"] == "last_value"][["horizon", "origin", "technology", "median"]]
+    sc = CAL.score(ev, naive)
+    sc.to_csv(out / "calibration_scores.csv", index=False)
+    leak = int((ev["n_cal"] <= 0).sum())
+    best = {int(h): g.sort_values("interval_score").iloc[0][["model", "method", "coverage_80", "interval_score", "CRPS"]].to_dict()
+            for h, g in sc.groupby("horizon")}
+    gain = sc.pivot_table(index=["model", "horizon"], columns="method", values="interval_score")
+    res = {"best_by_horizon": best, "conformal_beats_raw_interval_score": int((gain["conformal"] < gain["raw"]).sum()),
+           "pairs": int(len(gain)), "family_beats_pooled": int((gain["conformal_fam"] < gain["conformal"]).sum()),
+           "empty_calibration_sets": leak}
+    (out / "calibration.json").write_text(json.dumps(res, indent=2, default=float), encoding="utf-8")
+    return res
+
+
+PARTS = {"counterfactuals": part_counterfactuals, "selection_bias": part_selection_bias, "calibration": part_calibration}
 
 
 def run(paths: Paths, part: str = "all", quick: bool = False) -> dict:
