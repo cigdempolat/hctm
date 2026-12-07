@@ -1,0 +1,36 @@
+{
+  "partial_curve": {
+    "n": 24,
+    "median_abs_error_years": 2.9978086350093918,
+    "naive_median_abs_error_years": 2.1367691632564174,
+    "coverage_80": 0.625,
+    "by_level": {
+      "50": {
+        "median_abs_error_years": 2.2882015479104894,
+        "naive_median_abs_error_years": 1.6894534984011216,
+        "coverage_80": 0.5833333333333334
+      },
+      "75": {
+        "median_abs_error_years": 4.224163528558961,
+        "naive_median_abs_error_years": 2.565025489239588,
+        "coverage_80": 0.6666666666666666
+      }
+    }
+  },
+  "speed_trend": {
+    "split": 1980,
+    "n_train": 17,
+    "n_test": 7,
+    "median_abs_pct_error": 26.224690961877208,
+    "coverage_90": 1.0
+  },
+  "metr": {
+    "split": "2025-07-01",
+    "n_train": 12,
+    "n_test": 8,
+    "train_doubling_months": 4.4735207246354,
+    "mean_error_doublings": 0.5423747364312046,
+    "within_1_doubling": 0.875,
+    "residual_sd": 0.8558266864541508
+  }
+}

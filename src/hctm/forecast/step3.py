@@ -15,7 +15,8 @@ import yaml  # noqa: E402
 
 from hctm.config import Paths  # noqa: E402
 from hctm.forecast import clocks as C  # noqa: E402
-from hctm.forecast.metr import run_metr  # noqa: E402
+from hctm.forecast.metr import horizons_with_external  # noqa: E402
+from hctm.timeaxis import T0, end_of_year  # noqa: E402
 
 SCEN_COLORS = {"slow": "#8c8c8c", "base": "#1f77b4", "fast": "#d62728", "all": "#000000"}
 
@@ -30,16 +31,20 @@ def run(paths: Paths, out_dir: Path | None = None, n: int = 20000, n_boot_metr: 
     params = yaml.safe_load((paths.catalog / "clock_parameters.yaml").read_text(encoding="utf-8"))
 
     # ---- Intelligence clock: our own reproduction of METR time horizons
-    h, full, recent = run_metr(paths.raw / "metr_runs_th11.jsonl", paths.raw / "metr_release_dates.yaml", n_boot=n_boot_metr)
+    h, full, recent = horizons_with_external(paths.raw / "metr_runs_th11.jsonl", paths.raw / "metr_release_dates.yaml",
+                                             params["intelligence"].get("external_measurements", []), n_boot=n_boot_metr)
     h.drop(columns="boot").to_csv(out_dir / "metr_horizons.csv", index=False)
-    trend_public = {k: v for k, v in recent.items() if k != "doubling_months_samples"}
     (out_dir / "metr_trend.json").write_text(json.dumps(
-        {"since_2024": trend_public, "all_models": {k: v for k, v in full.items() if k != "doubling_months_samples"},
+        {"since_2024": {k: v for k, v in recent.items() if k != "doubling_months_samples"}, "all_models": {k: v for k, v in full.items() if k != "doubling_months_samples"},
          "metr_published_nov_2026": params["intelligence"]["metr_published"]}, indent=2), encoding="utf-8")
 
-    # ---- Step 2 prior on diffusion time
+    # ---- Prior on diffusion time: Phase 2 hierarchical model if available (v2), else Step 2 trend (v1)
     s2 = paths.root / "reports" / "step2" / "results.json"
-    if s2.exists():
+    p2 = paths.root / "reports" / "phase2" / "adoption_prior.json"
+    if p2.exists():
+        pr = json.loads(p2.read_text(encoding="utf-8"))
+        D_med, D_pi = pr["D_median"], pr["D_pi90"]
+    elif s2.exists():
         st = json.loads(s2.read_text(encoding="utf-8"))["speed_trend"]
         D_med, D_pi = st["predicted_diffusion_years"], st["predicted_diffusion_years_pi90"]
     else:
@@ -50,14 +55,16 @@ def run(paths: Paths, out_dir: Path | None = None, n: int = 20000, n_boot_metr: 
     scen = C.draw_scenarios(cfg, rng)
     t = C._grid(cfg)
 
-    # Start from METR's latest measured frontier level on its combined suite, and use METR's published
-    # doubling time for that same suite; our TH1.1 reproduction above is the cross-check.
+    # Level and growth from ONE suite (TH1.1): our reproduction plus same-suite external points.
+    # Start-level uncertainty = residual scatter of models around the trend (audit M3).
     pi = params["intelligence"]
-    pub, anchor = pi["metr_published"], pi["anchor"]
-    sd = np.log(pub["ci95"][1] / pub["ci95"][0]) / (2 * 1.96)
-    dbl = np.exp(rng.normal(np.log(pub["doubling_months"]), sd, 5000))
-    log2_h0 = np.log2(anchor["horizon_hours_50pct"] * 60) + (cfg.t0 - anchor["year"]) * 12 / pub["doubling_months"]
-    intel = C.intelligence(cfg, rng, scen, log2_h0, dbl, pi)
+    d_fit = h.dropna(subset=["release"])
+    d_fit = d_fit[d_fit["release"] >= pd.Timestamp("2024-01-01")]
+    tt = (d_fit["release"] - pd.Timestamp("2020-01-01")).dt.days.to_numpy() / 365.25
+    resid = np.log2(d_fit["horizon_min"].to_numpy()) - (recent["intercept_log2_min_at_2020"] + recent["slope_doublings_per_year"] * tt)
+    level_sd = float(np.std(resid, ddof=2))
+    log2_h0 = recent["intercept_log2_min_at_2020"] + recent["slope_doublings_per_year"] * (cfg.t0 - 2020)
+    intel = C.intelligence(cfg, rng, scen, log2_h0, recent["doubling_months_samples"], pi, level_sd=level_sd)
     econ = C.economic(cfg, rng, scen, params["economic"])
     stock, humanoid = C.physical(cfg, rng, scen, params["physical"])
     snap = pd.read_csv(paths.root / params["societal"]["snapshot"])
@@ -84,21 +91,27 @@ def run(paths: Paths, out_dir: Path | None = None, n: int = 20000, n_boot_metr: 
     # ---- the mismatch between clocks (per draw)
     y_intel = C.first_crossing(t, intel, np.log2(ms["work_week"] * 60))
     y_soc = C.first_crossing(t, soc["depth"]["paths"], params["societal"]["milestones"]["work_hours_assisted_pct"])
-    gap = np.where(np.isnan(y_soc), 2035.5, y_soc) - y_intel
-    gap_q = np.nanquantile(gap, [0.1, 0.5, 0.9])
+    both = ~np.isnan(y_soc) & ~np.isnan(y_intel)
+    gap = y_soc[both] - y_intel[both]
+    gap_q = np.quantile(gap, [0.1, 0.5, 0.9]) if both.any() else np.array([np.nan] * 3)
+    societal_unreached_share = float(np.mean(np.isnan(y_soc)))
 
     # ---- fans for 2030 snapshot
-    i2030 = np.argmin(np.abs(t - 2030.92))
+    i2030 = np.argmin(np.abs(t - end_of_year(2030)))
     snap2030 = {
         "agent_horizon_hours_dec2030": np.quantile(2 ** intel[:, i2030] / 60, [0.1, 0.5, 0.9]).tolist(),
-        "prob_horizon_dec2030": {k: float(np.mean(2 ** intel[:, i2030] / 60 >= v)) for k, v in ms.items()},
+        "prob_horizon_dec2030_by_scenario": {sc: {k: float(np.mean(2 ** intel[scen == sc, i2030] / 60 >= v)) for k, v in ms.items()}
+                                             for sc in C.SCENARIOS},
         "cost_drop_x_dec2030": np.quantile(10 ** econ[:, i2030], [0.1, 0.5, 0.9]).tolist(),
         "robot_stock_2030": np.quantile(stock[2030], [0.1, 0.5, 0.9]).tolist(),
         "adults_using_genai_pct_2030": np.quantile(soc["breadth"]["paths"][:, i2030], [0.1, 0.5, 0.9]).tolist(),
         "work_hours_assisted_pct_2030": np.quantile(soc["depth"]["paths"][:, i2030], [0.1, 0.5, 0.9]).tolist(),
     }
-    results = {"metr_trend_since_2024": trend_public, "dec2030": snap2030,
-               "clock_gap_years_p10_p50_p90": gap_q.tolist(),
+    trend_public = {k: v for k, v in recent.items() if k != "doubling_months_samples"}
+    results = {"metr_trend_since_2024": trend_public, "start_level_hours_dec2026": float(2 ** log2_h0 / 60),
+               "start_level_sd_doublings": level_sd, "dec2030": snap2030,
+               "clock_gap_years_p10_p50_p90_among_reached": gap_q.tolist(),
+               "share_paths_societal_milestone_not_reached_by_2035": societal_unreached_share,
                "posterior_ess": {k: v["ess"] for k, v in soc.items()}, "n_draws": n,
                "diffusion_prior_from_step2": {"median": D_med, "pi90": D_pi}}
     (out_dir / "results.json").write_text(json.dumps(results, indent=2), encoding="utf-8")
@@ -176,7 +189,7 @@ def charts(out_dir, h, trend, params, t, intel, econ, stock, soc, snap, scen, mi
     plt.close(fig)
 
     # Milestone timeline
-    m = milestones[milestones["scenario"] == "all"].reset_index(drop=True)
+    m = milestones[milestones["scenario"] == "base"].reset_index(drop=True)
     fig, ax = plt.subplots(figsize=(10, 0.6 * len(m) + 1.5))
     for i, r in m.iterrows():
         lo = r["p10"] if pd.notna(r["p10"]) else 2035.5
@@ -190,41 +203,60 @@ def charts(out_dir, h, trend, params, t, intel, econ, stock, soc, snap, scen, mi
     ax.axvline(2030.99, color="k", ls=":", lw=0.8)
     ax.set_xlim(2026.5, 2037)
     ax.invert_yaxis()
-    ax.set_title("When each clock hits its milestone\n(dot = median, bar = 80% range, bar to the edge = not reached by 2035)", fontsize=10)
+    ax.set_title("Base scenario: when each clock hits its milestone\n(dot = median, bar = 80% range, bar to the edge = not reached by 2035)", fontsize=10)
     fig.tight_layout()
     fig.savefig(out_dir / "milestones.png", dpi=150)
     plt.close(fig)
 
 
+def _phase2_section(out_dir) -> list[str]:
+    f = out_dir.parent / "phase2" / "capability_forecast.csv"
+    if not f.exists():
+        return []
+    fc = pd.read_csv(f)
+    rows = [f"| {int(r.t)} | {r.prob_work_week:.0%} | {r.prob_work_month:.0%} | {r.prob_work_year:.0%} |"
+            for r in fc.itertuples() if int(r.t) in (2027, 2028, 2030)]
+    return ["## Data-driven alternative (Phase 2 ensemble, no scenario assumptions)", "",
+            "Five growth models weighted by rolling-origin skill (see `reports/phase2/report.md`). Unlike the scenario",
+            "paths above, this includes models in which growth saturates.", "",
+            "| End of | P(≥ work-week) | P(≥ work-month) | P(≥ work-year) |", "|---|---|---|---|", *rows, ""]
+
+
 def report(out_dir, h, recent, full, params, milestones, results):
     pub = params["intelligence"]["metr_published"]
     lo, hi = recent["doubling_months_ci90"]
-    m = milestones[milestones["scenario"] == "all"].copy()
+    m = milestones[milestones["scenario"] == "base"].copy()
     table = pd.DataFrame({
         "Milestone": m["milestone"],
         "Median year": m["median"].map(_fmt_year),
         "80% range": [f"{_fmt_year(a)} – {_fmt_year(b)}" for a, b in zip(m["p10"], m["p90"])],
         "Chance by end-2030": m["prob_by_2030"].map("{:.0%}".format),
     })
-    by_s = milestones[milestones["scenario"] != "all"].pivot(index="milestone", columns="scenario", values="prob_by_2030")
+    by_s = milestones[milestones["scenario"].isin(C.SCENARIOS)].pivot(index="milestone", columns="scenario", values="prob_by_2030")
     by_s = by_s[["slow", "base", "fast"]].map("{:.0%}".format)
     d = results["dec2030"]
-    g = results["clock_gap_years_p10_p50_p90"]
+    g = results["clock_gap_years_p10_p50_p90_among_reached"]
+    ext = params["intelligence"].get("external_measurements", [])
+    ph = d["prob_horizon_dec2030_by_scenario"]
     lines = [
-        "# Step 3: The four clocks — AI and robotics forecasting",
+        "# Step 3: The four clocks — AI and robotics forecasting (v2)",
         "",
-        "## Intelligence clock: reproducing METR's time horizons",
+        "All probabilities below are **conditional on a scenario**. Scenario weights are assumptions, so no",
+        "unconditional probability is reported (audit C3).",
         "",
-        f"From METR's public run-level data (Time Horizon 1.1, {int(h['n_runs'].sum()):,} runs, {len(h)} models), "
-        f"the 50% time horizon doubles every **{recent['doubling_months']:.1f} months** for models since 2024 "
-        f"(90% CI {lo:.1f}–{hi:.1f}); {full['doubling_months']:.1f} months across all models since GPT-4. "
-        f"METR's own November 2026 estimate on its harder combined suite is {pub['doubling_months']} months "
-        f"(95% CI {pub['ci95'][0]}–{pub['ci95'][1]}), so our reproduction agrees.",
+        "## Intelligence clock: one measurement suite (TH1.1)",
         "",
-        f"The projection starts from METR's latest measured frontier level ({params['intelligence']['anchor']['model']}: "
-        f"about {params['intelligence']['anchor']['horizon_hours_50pct']} hours at 50% success) and uses METR's published "
-        "doubling time for that suite, with each scenario bending the trend (slow: doubling time grows 50–200% a year; "
-        "base: roughly steady; fast: shrinks 10–40% a year).",
+        f"Our reproduction of METR's public run data ({int(h['n_runs'].sum()):,} runs) plus "
+        + (f"{len(ext)} same-suite published measurement(s) ({', '.join(e['model'] for e in ext)}) " if ext else "")
+        + f"gives a 50% horizon doubling every **{recent['doubling_months']:.1f} months** since 2024 "
+        f"(90% CI {lo:.1f}–{hi:.1f}). For comparison only: METR's combined TH1.1+TH2 estimate is "
+        f"{pub['doubling_months']} months (95% CI {pub['ci95'][0]}–{pub['ci95'][1]}); it is not mixed into the projection.",
+        "",
+        f"Starting level (trend value at December 2026): **{results['start_level_hours_dec2026']:.0f} hours**, with "
+        f"{results['start_level_sd_doublings']:.2f} doublings of model-to-model scatter as its uncertainty. "
+        "Scenarios then bend the trend (slow: doubling time grows 50–200% a year; base: roughly steady; fast: shrinks 10–40% a year).",
+        "",
+        "Caution: TH1.1 becomes unreliable above about 16 hours (METR), so horizons beyond that are extrapolations of the metric.",
         "",
         "![METR horizons](metr_horizons.png)",
         "",
@@ -232,18 +264,18 @@ def report(out_dir, h, recent, full, params, milestones, results):
         "",
         "![Four clocks](four_clocks.png)",
         "",
-        "### What December 2030 looks like (median, 80% range)",
+        "### December 2030, by scenario",
         "",
-        "- AI agents (50% success) handle tasks of: "
-        + ", ".join(f"a {k.replace('_', '-')} with {v:.0%} chance" for k, v in d["prob_horizon_dec2030"].items())
-        + ". Pure trend extrapolation gives absurd hour counts by 2030, so we report chances of crossing human-scale"
-        " milestones instead; METR's task suites also top out around 200 hours.",
-        f"- Today's AI capability costs **{d['cost_drop_x_dec2030'][1]:,.0f}× less** ({d['cost_drop_x_dec2030'][0]:,.0f}–{d['cost_drop_x_dec2030'][2]:,.0f}×)",
-        f"- **{d['robot_stock_2030'][1] / 1e6:.1f}M** industrial robots in operation ({d['robot_stock_2030'][0] / 1e6:.1f}–{d['robot_stock_2030'][2] / 1e6:.1f}M)",
-        f"- **{d['adults_using_genai_pct_2030'][1]:.0f}%** of US adults 18–64 use gen AI ({d['adults_using_genai_pct_2030'][0]:.0f}–{d['adults_using_genai_pct_2030'][2]:.0f}%)",
-        f"- **{d['work_hours_assisted_pct_2030'][1]:.0f}%** of US work hours are AI-assisted ({d['work_hours_assisted_pct_2030'][0]:.0f}–{d['work_hours_assisted_pct_2030'][2]:.0f}%)",
+        "| Milestone task length (50% success) | slow | base | fast |",
+        "|---|---|---|---|",
+        *[f"| {k.replace('_', '-')} | {ph['slow'][k]:.0%} | {ph['base'][k]:.0%} | {ph['fast'][k]:.0%} |" for k in ph["base"]],
         "",
-        "## Milestones",
+        f"- Today's AI capability costs {d['cost_drop_x_dec2030'][1]:,.0f}× less (80% range {d['cost_drop_x_dec2030'][0]:,.0f}–{d['cost_drop_x_dec2030'][2]:,.0f}×, pooled over scenarios)",
+        f"- {d['robot_stock_2030'][1] / 1e6:.1f}M industrial robots in operation ({d['robot_stock_2030'][0] / 1e6:.1f}–{d['robot_stock_2030'][2] / 1e6:.1f}M)",
+        f"- {d['adults_using_genai_pct_2030'][1]:.0f}% of US adults 18–64 use gen AI ({d['adults_using_genai_pct_2030'][0]:.0f}–{d['adults_using_genai_pct_2030'][2]:.0f}%)",
+        f"- {d['work_hours_assisted_pct_2030'][1]:.0f}% of US work hours are AI-assisted ({d['work_hours_assisted_pct_2030'][0]:.0f}–{d['work_hours_assisted_pct_2030'][2]:.0f}%)",
+        "",
+        "## Milestones (base scenario)",
         "",
         "![Milestones](milestones.png)",
         "",
@@ -255,15 +287,15 @@ def report(out_dir, h, recent, full, params, milestones, results):
         "",
         "## The mismatch",
         "",
-        f"Years between AI handling a work-week task and 25% of US work hours being AI-assisted: "
-        f"median **{g[1]:.1f} years** (80% range {g[0]:.1f}–{g[2]:.1f}; where 25% isn't reached by 2035 the gap is"
-        " counted to mid-2035, so these are lower bounds). That gap — capability far ahead of "
-        "organizational use — is where the disruption and the opportunity sit.",
+        f"In {results['share_paths_societal_milestone_not_reached_by_2035']:.0%} of paths, 25% of US work hours are not "
+        "AI-assisted by 2035 (censored). Where both milestones are reached, the gap between AI handling a work-week task "
+        f"and that level of use is {g[1]:.1f} years (80% range {g[0]:.1f}–{g[2]:.1f}).",
         "",
+        *_phase2_section(out_dir),
         "## Caveats",
         "",
         "- METR's horizon measures mostly software and research tasks; it is not general intelligence.",
-        "- The economic, physical and scenario ranges are priors from published estimates (see `data/catalog/clock_parameters.yaml`).",
+        "- Parameter classes (observed, estimated, literature, assumption, scenario) are in `docs/parameter_registry.csv`.",
         "- Societal curves are fitted to 9 quarters of survey data with a historical prior from Step 2.",
         f"- Monte Carlo draws: {results['n_draws']:,}; effective posterior samples: "
         + ", ".join(f"{k} {v:,.0f}" for k, v in results["posterior_ess"].items()) + ".",

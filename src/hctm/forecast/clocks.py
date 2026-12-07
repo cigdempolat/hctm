@@ -48,7 +48,7 @@ def draw_scenarios(cfg: MCConfig, rng) -> np.ndarray:
 
 
 # ---------------------------------------------------------------- intelligence
-def intelligence(cfg: MCConfig, rng, scen, log2_h0_min: float, doubling_samples, params) -> np.ndarray:
+def intelligence(cfg: MCConfig, rng, scen, log2_h0_min: float, doubling_samples, params, level_sd: float = 0.5) -> np.ndarray:
     """log2 horizon (minutes) paths. Doubling time d(t) = d0 * m^(t - t0)."""
     t = _grid(cfg)
     tau = t - cfg.t0
@@ -59,7 +59,7 @@ def intelligence(cfg: MCConfig, rng, scen, log2_h0_min: float, doubling_samples,
         lo, hi = drift[s]
         k = scen == s
         m[k] = np.exp(rng.uniform(np.log(lo), np.log(hi), k.sum()))
-    start = log2_h0_min + rng.normal(0, 0.5, cfg.n)  # half a doubling of uncertainty in today's level
+    start = log2_h0_min + rng.normal(0, level_sd, cfg.n)  # uncertainty in today's level, in doublings
     lnm = np.log(m)[:, None]
     with np.errstate(divide="ignore", invalid="ignore"):
         integral = np.where(np.abs(lnm) < 1e-9, tau[None, :], (1 - np.exp(-lnm * tau[None, :])) / lnm)
@@ -153,10 +153,17 @@ def fan(t: np.ndarray, paths: np.ndarray, qs=(0.1, 0.5, 0.9)) -> pd.DataFrame:
     return pd.DataFrame({"t": t} | {f"p{int(x * 100)}": q[i] for i, x in enumerate(qs)})
 
 
+MIXTURE = "mixture_assumed_weights"
+
+
 def milestone_summary(name: str, years: np.ndarray, scen: np.ndarray, by: float = 2030.999) -> list[dict]:
+    """Milestone timing per scenario. Paths that never reach the milestone by the end of the grid are
+    right-censored: they count as 'later than the horizon' in quantiles (audit M7). Probabilities are
+    conditional on each scenario; the mixture row uses the assumed scenario weights and is
+    illustrative only (audit C3)."""
     rows = []
-    for s in ("all",) + SCENARIOS:
-        y = years if s == "all" else years[scen == s]
+    for s in SCENARIOS + (MIXTURE,):
+        y = years if s == MIXTURE else years[scen == s]
         reached = ~np.isnan(y)
         # unreached paths count as "later than 2035" so the median isn't biased toward early years
         ys = np.sort(np.where(reached, y, np.inf))
@@ -164,5 +171,6 @@ def milestone_summary(name: str, years: np.ndarray, scen: np.ndarray, by: float 
         q = [np.nan if np.isinf(v) else float(v) for v in q]
         rows.append({"milestone": name, "scenario": s, "p10": q[0], "median": q[1], "p90": q[2],
                      "prob_by_2030": float(np.mean(np.nan_to_num(y, nan=9e9) <= by)),
-                     "prob_by_2035": float(np.mean(reached))})
+                     "prob_by_2035": float(np.mean(reached)),
+                     **{f"prob_by_{yr}": float(np.mean(np.nan_to_num(y, nan=9e9) <= yr + 0.999)) for yr in range(2027, 2036)}})
     return rows

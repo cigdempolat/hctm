@@ -94,7 +94,7 @@ sources:
     title: METR Time Horizon 1.1 run-level results (task, model, success, human minutes)
     kind: url
     format: jsonl
-    url: https://raw.githubusercontent.com/METR/eval-analysis-public/main/reports/time-horizon-1-1/data/raw/runs.jsonl
+    url: https://raw.githubusercontent.com/METR/eval-analysis-public/52cb829/reports/time-horizon-1-1/data/raw/runs.jsonl
     dimension: technology
     license: see https://github.com/METR/eval-analysis-public
 
@@ -102,7 +102,7 @@ sources:
     title: METR model release dates
     kind: url
     format: yaml
-    url: https://raw.githubusercontent.com/METR/eval-analysis-public/main/data/external/release_dates.yaml
+    url: https://raw.githubusercontent.com/METR/eval-analysis-public/52cb829/data/external/release_dates.yaml
     dimension: technology
     license: see https://github.com/METR/eval-analysis-public
 
@@ -120,7 +120,7 @@ sources:
     title: AI exposure and automation labels for 19,265 O*NET tasks (Eloundou, Manning, Mishkin and Rock 2023)
     kind: url
     format: tsv
-    url: https://raw.githubusercontent.com/openai/GPTs-are-GPTs/main/data/full_labelset.tsv
+    url: https://raw.githubusercontent.com/openai/GPTs-are-GPTs/0471612/data/full_labelset.tsv
     dimension: employment
     license: MIT (openai/GPTs-are-GPTs); O*NET content CC-BY 4.0
 
@@ -128,6 +128,6 @@ sources:
     title: BLS Occupational Employment and Wage Statistics, national, May 2021
     kind: url
     format: csv
-    url: https://raw.githubusercontent.com/openai/GPTs-are-GPTs/main/data/national_May2021_dl.csv
+    url: https://raw.githubusercontent.com/openai/GPTs-are-GPTs/0471612/data/national_May2021_dl.csv
     dimension: employment
     license: US government work (public domain), mirrored in openai/GPTs-are-GPTs

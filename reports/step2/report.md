@@ -1,12 +1,12 @@
 # Step 2: Adoption curves and economic impact
 
-Technologies in the data: 44; with a usable S-curve fit: 37; reliable household fits used for comparison: 24.
+Technologies in the data: 41; with a usable S-curve fit: 34; reliable household fits used for comparison: 22.
 
 ## Do newer technologies spread faster?
 
-Each decade later a technology takes off, its 10%→90% diffusion time changes by **-13.5%** (90% CI -16.5% to -10.0%), across 24 technologies (R² 0.63).
+Each decade later a technology takes off, its 10%→90% diffusion time changes by **-14.5%** (90% CI -17.3% to -11.4%), across 22 technologies (R² 0.68).
 
-Projected onto a technology taking off in 2023 (generative AI), the trend implies **9.8 years** from 10% to 90% adoption (90% range 5.1–18.3 years). This is a historical prior for Step 3, not a forecast.
+Projected onto a technology taking off in 2023 (generative AI), the trend implies **9.0 years** from 10% to 90% adoption (90% range 4.7–16.6 years). This is a historical prior for Step 3, not a forecast.
 
 ![Diffusion speed](diffusion_speed.png)
 
@@ -17,7 +17,6 @@ Projected onto a technology taking off in 2023 (generative AI), the trend implie
 | Stove                  | appliances      |  1910 |              52.7 |      1937 | 0.987 |
 | Radio                  | media           |  1921 |              20.7 |      1931 | 0.979 |
 | Central heating        | electrification |  1922 |              40.8 |      1950 | 0.98  |
-| Refrigerator           | appliances      |  1927 |              24.1 |      1937 | 0.983 |
 | Household refrigerator | appliances      |  1929 |              25.3 |      1942 | 0.995 |
 | Washing machine        | appliances      |  1931 |              57   |      1965 | 0.966 |
 | Water Heater           | appliances      |  1936 |              49.5 |       nan | 0.97  |
@@ -29,7 +28,6 @@ Projected onto a technology taking off in 2023 (generative AI), the trend implie
 | Colour TV              | media           |  1964 |              16.9 |      1973 | 0.995 |
 | Cable TV               | media           |  1969 |              21   |      1985 | 0.991 |
 | Microwave              | appliances      |  1979 |              10.9 |      1985 | 0.993 |
-| Computer               | computing       |  1985 |              27.4 |      2000 | 0.988 |
 | Microcomputer          | computing       |  1985 |              23.9 |      2000 | 0.994 |
 | Internet               | internet        |  1992 |              18.3 |      2001 | 0.984 |
 | Cellular phone         | mobile          |  1993 |              17.2 |      2001 | 0.987 |

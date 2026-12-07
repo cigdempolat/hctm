@@ -16,8 +16,9 @@ from hctm.config import Paths  # noqa: E402
 from hctm.forecast.clocks import DEFAULT_WEIGHTS, SCENARIOS  # noqa: E402
 from hctm.labor import employment as E  # noqa: E402
 from hctm.labor import tasks as T  # noqa: E402
+from hctm.timeaxis import end_of_year, quarter_mid  # noqa: E402
 
-T_OBS = 2026.4  # mid-2026: latest measured share of US work hours saved by gen AI
+# (T_OBS removed: observation dates are read from the survey data, audit M5)
 OBS_NOISE_PP = 0.15  # survey noise on the hours-saved share, percentage points
 INTENSITY = {"slow": (0.0, 0.3), "base": (0.0, 0.6), "fast": (0.3, 1.0)}
 DIFFUSION_MULT = {"slow": 1.25, "base": 1.0, "fast": 0.8}  # nudges the prior; the survey data decide
@@ -25,7 +26,7 @@ DIFFUSION_MULT = {"slow": 1.25, "base": 1.0, "fast": 0.8}  # nudges the prior; t
 # easier, or backlash/regulation slows it). Multiplier on the adoption speed from 2027 on.
 ACCEL = {"slow": (0.6, 0.9), "base": (0.9, 1.2), "fast": (1.3, 2.0)}
 T_BREAK = 2027.0
-YEARS = np.round(np.arange(2024.5, 2035.01, 0.25), 2)
+YEARS = np.round(np.arange(2024.5, 2036.0, 1 / 12), 4)
 SCEN_COLORS = {"slow": "#8c8c8c", "base": "#1f77b4", "fast": "#d62728"}
 
 
@@ -35,8 +36,13 @@ def _inputs(paths: Paths):
     occ = T.occupation_exposure(tasks, oews)
     snap = pd.read_csv(paths.root / "data" / "snapshots" / "fred_genai_adoption.csv")
     s2 = paths.root / "reports" / "step2" / "results.json"
-    st = json.loads(s2.read_text())["speed_trend"] if s2.exists() else {"predicted_diffusion_years": 9.8,
-                                                                          "predicted_diffusion_years_pi90": [5.1, 18.3]}
+    p2 = paths.root / "reports" / "phase2" / "adoption_prior.json"
+    if p2.exists():  # v2: hierarchical Bayesian prior (Phase 2)
+        pr = json.loads(p2.read_text())
+        st = {"predicted_diffusion_years": pr["D_median"], "predicted_diffusion_years_pi90": pr["D_pi90"]}
+    else:
+        st = json.loads(s2.read_text())["speed_trend"] if s2.exists() else {"predicted_diffusion_years": 9.8,
+                                                                              "predicted_diffusion_years_pi90": [5.1, 18.3]}
     m3 = paths.root / "reports" / "step3" / "milestones.csv"
     if m3.exists():
         ms = pd.read_csv(m3)
@@ -53,7 +59,7 @@ def simulate(tasks, occ, snap, st, ww, n: int = 2000, seed: int = 7, econ: E.Eco
     emp = occ["employment"].to_numpy(float)
     groups = occ["major_group"].to_numpy()
     o_df = snap.dropna(subset=["time_saved_pct"])
-    t_obs = (pd.to_datetime(o_df["date"]).dt.year + (pd.to_datetime(o_df["date"]).dt.month - 1) / 12 + 1.5 / 12).to_numpy()
+    t_obs = quarter_mid(o_df["date"]).to_numpy()
     y_obs = o_df["time_saved_pct"].to_numpy() / 100
     obs = float(y_obs[-4:].mean())
     p = np.array([DEFAULT_WEIGHTS[s] for s in SCENARIOS])
@@ -71,7 +77,7 @@ def simulate(tasks, occ, snap, st, ww, n: int = 2000, seed: int = 7, econ: E.Eco
     ratio35 = np.empty((n, len(socs)), dtype=np.float32)
     agg = np.empty((n, len(YEARS)))
     rows = []
-    i30, i35 = np.argmin(np.abs(YEARS - 2030.75)), np.argmin(np.abs(YEARS - 2035.0))
+    i30, i35 = np.argmin(np.abs(YEARS - end_of_year(2030))), np.argmin(np.abs(YEARS - end_of_year(2035)))
     for i in range(n):
         s = scen[i]
         u = rng.uniform(*INTENSITY[s])
@@ -121,7 +127,7 @@ def summarize(occ: pd.DataFrame, sim: dict) -> tuple[pd.DataFrame, pd.DataFrame,
     o["jobs_change_pct_2030_median"] = (np.median(r, axis=0) - 1) * 100
     o["jobs_change_pct_2030_p10"] = (np.quantile(r, 0.1, axis=0) - 1) * 100
     o["jobs_change_pct_2030_p90"] = (np.quantile(r, 0.9, axis=0) - 1) * 100
-    i30 = np.argmin(np.abs(YEARS - 2030.75))
+    i30 = np.argmin(np.abs(YEARS - end_of_year(2030)))
     o["hours_saved_pct_2030_median"] = np.median(sim["sav"][:, i30, :], axis=0) * 100
     for s in SCENARIOS:
         k = sim["scen"] == s
@@ -142,9 +148,12 @@ def summarize(occ: pd.DataFrame, sim: dict) -> tuple[pd.DataFrame, pd.DataFrame,
                       "jobs_change_pct_2030": np.average(g["jobs_change_pct_2030_median"], weights=w)})
     q = pd.DataFrame(qrows)
     d = sim["draws"]
-    agg = d.groupby("scenario")[["saving_2030", "displaced_2030", "gained_existing_2030", "new_work_2030", "net_2030"]].median()
-    agg.loc["all"] = d[["saving_2030", "displaced_2030", "gained_existing_2030", "new_work_2030", "net_2030"]].median()
-    return o, q, agg.reindex(["slow", "base", "fast", "all"])
+    # Means of the joint draws, so components add up: net = gained + new work - displaced (audit M6).
+    cols = ["saving_2030", "displaced_2030", "gained_existing_2030", "new_work_2030", "net_2030"]
+    agg = d.groupby("scenario")[cols].mean()
+    agg["net_2030_p10"] = d.groupby("scenario")["net_2030"].quantile(0.1)
+    agg["net_2030_p90"] = d.groupby("scenario")["net_2030"].quantile(0.9)
+    return o, q, agg.reindex(["slow", "base", "fast"])
 
 
 def run(paths: Paths, out_dir: Path | None = None, n: int = 2000) -> dict:
@@ -189,7 +198,7 @@ def charts(out_dir, o, q, sim, snap):
         ax.fill_between(YEARS, qq[0], qq[2], color=SCEN_COLORS[s], alpha=0.12)
         ax.plot(YEARS, qq[1], color=SCEN_COLORS[s], label=s)
     obs = snap.dropna(subset=["time_saved_pct"])
-    tt = pd.to_datetime(obs["date"]).dt.year + (pd.to_datetime(obs["date"]).dt.month - 1) / 12 + 1.5 / 12
+    tt = quarter_mid(obs["date"])
     ax.scatter(tt, obs["time_saved_pct"], color="k", s=14, zorder=5, label="measured (Bick, Blandin & Deming via FRED)")
     ax.set_ylabel("% of all US work hours saved by AI")
     ax.set_title("Hours saved by AI across the US economy: calibrated to survey data")
@@ -238,7 +247,7 @@ def charts(out_dir, o, q, sim, snap):
 
 
 def report(out_dir, o, q, agg, res, ds):
-    a = agg.loc["all"]
+    a = agg.loc["base"]
     b = agg.loc["base"]
     top_loss = o[o["employment"] > 100_000].nsmallest(10, "jobs_change_pct_2030_median")
     top_gain = o[(o["employment"] > 100_000) & (o["jobs_change_pct_2030_median"] > 0.5)].nlargest(10, "jobs_change_pct_2030_median")
@@ -255,7 +264,7 @@ def report(out_dir, o, q, agg, res, ds):
         d.columns = ["Occupation", "Workers (2021)", "Tasks exposed", "Hours saved 2030 %", "Jobs 2030 %", "p10", "p90"]
         return d.to_markdown(index=False)
 
-    sc = agg[["saving_2030", "displaced_2030", "gained_existing_2030", "new_work_2030", "net_2030"]].copy()
+    sc = agg[["saving_2030", "displaced_2030", "gained_existing_2030", "new_work_2030", "net_2030"]].copy()  # means
     sc["saving_2030"] = (sc["saving_2030"] * 100).round(1)
     for c in sc.columns[1:]:
         sc[c] = (sc[c] / 1e6).round(1)
@@ -280,13 +289,15 @@ def report(out_dir, o, q, agg, res, ds):
         "",
         "![Hours saved](hours_saved.png)",
         "",
-        "## Economy-wide by end-2030 (median of 2,000 simulations, relative to a no-AI world at 2021 employment)",
+        "## Economy-wide by end-2030 (mean of 2,000 joint simulations per scenario, relative to a no-AI world at 2021 employment)",
         "",
         sc.to_markdown(),
         "",
-        f"Overall: about **{a['displaced_2030'] / 1e6:.1f}M jobs displaced**, {a['gained_existing_2030'] / 1e6:.1f}M added back "
-        f"in the same occupations by higher demand, {a['new_work_2030'] / 1e6:.1f}M in new kinds of work, "
-        f"net **{a['net_2030'] / 1e6:+.1f}M**. In the base scenario net is {b['net_2030'] / 1e6:+.1f}M.",
+        f"Base scenario (means of joint draws, so the parts add up): **{a['displaced_2030'] / 1e6:.1f}M jobs displaced**, "
+        f"{a['gained_existing_2030'] / 1e6:.1f}M added back in the same occupations by higher demand, "
+        f"{a['new_work_2030'] / 1e6:.1f}M in new kinds of work, net **{a['net_2030'] / 1e6:+.1f}M** "
+        f"(80% range {a['net_2030_p10'] / 1e6:+.1f}M to {a['net_2030_p90'] / 1e6:+.1f}M). Scenarios are reported separately; "
+        "no cross-scenario average is given because scenario weights are assumptions.",
         "",
         "## Biggest expected losses (occupations with 100k+ workers)",
         "",

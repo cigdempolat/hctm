@@ -95,7 +95,7 @@ def fit_all(df: pd.DataFrame, tech_map: dict, value_col: str) -> pd.DataFrame:
     rows = []
     for tech, g in df.groupby("Entity"):
         meta = tech_map.get(tech, {}) or {}
-        if meta.get("scope") == "exclude":
+        if meta.get("scope") in ("exclude", "duplicate"):
             continue
         g = g.sort_values("Year")
         f = fit_logistic(g["Year"].values, g[value_col].values, tech)

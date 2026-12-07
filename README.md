@@ -11,7 +11,15 @@ robotics developments, and simulates possible futures for 2026–2035: jobs, inc
 Everything here is a set of **scenario estimates with uncertainty ranges**, not predictions. Each
 step's assumptions are listed in its report and in `data/catalog/*.yaml`.
 
-## Key findings
+## v2 status (branch `v2-dev`)
+
+v1 is preserved as tag `v1.0`. v2 is a methodology upgrade following an audit
+([docs/audit/AUDIT_v1.md](docs/audit/AUDIT_v1.md)): integrity fixes, a validated growth-model ensemble for AI capability,
+a hierarchical Bayesian adoption model, leakage-free backtests and scenario-conditional reporting
+([reports/phase2/report.md](reports/phase2/report.md)). Parameter provenance: [docs/parameter_registry.csv](docs/parameter_registry.csv).
+The key findings table below is v1 and is being revised as v2 phases complete.
+
+## Key findings (v1)
 
 | Question | Finding | Report |
 |---|---|---|

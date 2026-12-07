@@ -1,0 +1,35 @@
+parameter,value,unit,class,source_or_reason,used_in,status
+metr_runs_th11,run-level file (commit 52cb829),runs,O,https://github.com/METR/eval-analysis-public,forecast/metr.py; phase2,pinned
+mythos_preview_h50,1044.8 (95% CI 510-3300),minutes,L,METR data file via fourweekmba.com and the-decoder.com (release 2026-04-07),forecast/metr.py horizons_with_external,re-verify against METR file when accessible
+metr_combined_doubling,3.61 (95% CI 2.08-4.94),months,L,https://metr.org/blog/2026-11-20-q4-2026-capability-update/,comparison only,verified
+capability_ensemble_weights,see reports/phase2/results.json,-,E,rolling-origin CRPS (exp(-CRPS) weights),phase2,estimated
+ensemble_weight_temperature,1.0,doublings,X,softmax temperature for CRPS weights,forecast/growth.py,assumption
+scenario_weights,0.25/0.50/0.25,-,X,assumed; used only for labelled mixture rows,forecast/clocks.py,no unconditional headline use
+doubling_time_drift,slow 1.5-3.0; base 0.95-1.15; fast 0.6-0.9,multiplier per year,S,scenario definition,forecast/clocks.py intelligence,scenario
+supervision_review_share,0.2,share of task length,X,assumed human review time,forecast/capability.py,assumption
+cost_decline_median,13,x per year,L,https://epoch.ai/publications/the-plunging-price-of-thought,forecast/clocks.py economic,verified
+cost_decline_range,4.7-75,x per year,L,same,forecast/clocks.py economic,lower bound only used (audit M2)
+rate_halving_years,2,years,L,same,forecast/clocks.py economic,applied economy-wide (audit M2)
+ifr_installations_2025,603307,units,O,https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf,forecast/clocks.py physical,verified
+ifr_stock_2025,5079078,units,O,same,forecast/clocks.py physical,verified (yaml rounds to 5080000)
+ifr_forecast_2029,806000,units,L,same (IFR forecast),forecast/clocks.py physical,forecast used as growth prior
+robot_service_life,12-16,years,X,assumed,forecast/clocks.py physical,assumption
+humanoid_inflection,mode 2032; low 2029; high 2036,year,L+X,mode: Interact Analysis via automation.com; spread assumed,forecast/clocks.py physical,spread is assumption
+genai_adoption_series,FRED RPS series,%,O,https://fred.stlouisfed.org/series/RPSGENAIUSAGESHAREALL,data/snapshots,hand-transcribed (audit M9)
+genai_time_saved_series,FRED RPSGENAITSALL,% of work hours,O,https://fred.stlouisfed.org/series/RPSGENAITSALL,labor/step4.py calibration,hand-transcribed (audit M9)
+new_tech_diffusion_prior,see reports/phase2/adoption_prior.json,years,E,hierarchical Bayesian model (new-family posterior predictive),Steps 3 and 4,estimated
+gen_ai_adoption_midpoint,2027,year,X,assumed midpoint for the new-technology prior,phase2.py,assumption
+task_exposure_labels,gpt4_exposure (2023),E0/E1/E2,E,Eloundou et al. 2023 (openai/GPTs-are-GPTs commit 0471612),labor/tasks.py,outdated (audit H4)
+task_weights,core 2 / supplemental 1,-,X,assumed,labor/tasks.py,to replace with O*NET ratings (audit H5)
+saving_floor_exposed,0.5,share of task time,X,E1 definition applied to all exposed tasks,labor/tasks.py,audit H6
+oews_employment_wages,May 2021,workers / $,O,BLS OEWS via openai/GPTs-are-GPTs,labor,outdated (audit H4)
+demand_elasticity_by_group,0.1-2.0,-,X,assumed ranges,labor/employment.py,uncited (audit H7)
+labor_share_cost,0.4-0.7,share,X,assumed,labor/employment.py,uncited
+pass_through,0.5-1.0,share,X,assumed,labor/employment.py,uncited
+reinstatement_ratio,slow 0.5-1.0; base 0.3-0.8; fast 0.15-0.6,share of displaced,S,scenario definition,labor/employment.py,scenario
+adoption_intensity_accel,see labor/step4.py INTENSITY and ACCEL,-,S,scenario definition,labor/step4.py,scenario
+labor_share_income,0.528,share,O,https://www.bls.gov/opub/ted/2026/labor-share-at-its-lowest-level-52-8-percent-in-second-quarter-2026.htm,society/model.py,verified
+displaced_earnings_loss,0.15-0.25,share,L,https://research.upjohn.org/up_workingpapers/11,society/model.py,verified (25% high-tenure)
+wealth_shares,2.5/30.5/34.5/32.5,%,L+X,Fed DFA (ends); middle approximate,society/model.py,re-verify (audit M9)
+cpi_basket,shelter 35 food 13.7 energy 6.3 medical 8.4 goods 19.2 services 17.4,%,L+X,BLS CPI relative importance (approx.),society/model.py,re-verify (audit M9)
+basket_shift_by_quintile,see society_parameters.yaml,pp,X,assumed,society/model.py,assumption

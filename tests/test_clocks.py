@@ -64,6 +64,6 @@ def test_adoption_posterior_recovers_logistic():
 def test_milestone_summary_counts_unreached_as_late():
     years = np.array([2028.0] * 3 + [np.nan] * 7)
     scen = np.array(["base"] * 10)
-    row = C.milestone_summary("x", years, scen)[0]
+    row = [r for r in C.milestone_summary("x", years, scen) if r["scenario"] == "base"][0]
     assert np.isnan(row["median"])  # most paths never reach it
     assert row["prob_by_2030"] == pytest.approx(0.3)

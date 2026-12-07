@@ -65,6 +65,10 @@ def fetch_all(sources: list[dict[str, Any]], paths: Paths, force: bool = False) 
         if r["status"] in {"downloaded", "cached", "present"}:
             p = Path(r["path"])
             entry = manifest.get(s["id"], {})
+            if r["status"] == "cached" and "sha256" in entry and entry["sha256"] != _sha256(p):
+                r["status"] = "checksum_mismatch"  # local file changed since it was recorded (audit L1)
+                results.append(r)
+                continue
             if r["status"] == "downloaded" or "sha256" not in entry:
                 entry = {
                     "url": s.get("resolved_url"),

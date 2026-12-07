@@ -20,6 +20,8 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("build", help="build the DuckDB warehouse")
     sub.add_parser("summary", help="print what is in the warehouse")
     sub.add_parser("backtest", help="historical backtests")
+    p2 = sub.add_parser("phase2", help="v2 forecasting corrections: growth ensemble, hierarchical adoption, validation")
+    p2.add_argument("--quick", action="store_true", help="fewer samples and origins (for testing)")
     sub.add_parser("run-all", help="fetch, build and run every step and the backtests")
     a = sub.add_parser("analyze", help="run an analysis step")
     a.add_argument("step", choices=["adoption", "clocks", "jobs", "society"],
@@ -27,6 +29,16 @@ def main(argv: list[str] | None = None) -> int:
     a.add_argument("--runs", type=int, default=30, help="Monte Carlo runs (society)")
     args = p.parse_args(argv)
     paths = get_paths()
+
+    if args.cmd == "phase2":
+        from hctm.phase2 import run as runp2
+        res = runp2(paths, quick=args.quick)
+        pr = res["adoption_prior"]
+        print(f"new-technology diffusion prior: {pr['D_median']:.1f} yrs (90% {pr['D_pi90'][0]:.1f}-{pr['D_pi90'][1]:.1f})")
+        for s in res["capability_scores"]:
+            print(f"capability {s['model']:12} CRPS {s['CRPS_doublings']:.2f}  80% coverage {s['coverage_80']:.0%}")
+        print("report: reports/phase2/report.md")
+        return 0
 
     if args.cmd == "backtest":
         from hctm.backtest import run as runb
@@ -42,7 +54,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     if args.cmd == "run-all":
-        steps = [["fetch"], ["build"], ["analyze", "adoption"], ["analyze", "clocks"], ["analyze", "jobs"],
+        steps = [["fetch"], ["build"], ["analyze", "adoption"], ["phase2"], ["analyze", "clocks"], ["analyze", "jobs"],
                  ["analyze", "society"], ["backtest"]]
         for s in steps:
             print(f"\n=== hctm {' '.join(s)} ===")
@@ -68,7 +80,8 @@ def main(argv: list[str] | None = None) -> int:
               f"{res['employment_weighted_exposed_share']:.0%} of tasks exposed (employment-weighted)")
         for s, v in res["aggregate_2030"].items():
             print(f"{s:5} hours saved {v['saving_2030'] * 100:5.1f}%  displaced {v['displaced_2030'] / 1e6:5.1f}M  "
-                  f"new work {v['new_work_2030'] / 1e6:4.1f}M  net {v['net_2030'] / 1e6:+5.1f}M")
+                  f"new work {v['new_work_2030'] / 1e6:4.1f}M  net {v['net_2030'] / 1e6:+5.1f}M "
+                  f"(80% {v['net_2030_p10'] / 1e6:+.1f} to {v['net_2030_p90'] / 1e6:+.1f})")
         print("report: reports/step4/report.md")
         return 0
 
@@ -80,11 +93,13 @@ def main(argv: list[str] | None = None) -> int:
               f"(90% CI {t['doubling_months_ci90'][0]:.1f}-{t['doubling_months_ci90'][1]:.1f})")
         for k, v in res["dec2030"].items():
             if isinstance(v, dict):
-                print(k, {a: f"{b:.0%}" for a, b in v.items()})
+                for sc, probs in v.items():
+                    print(f"{k} [{sc}]", {a: f"{b:.0%}" for a, b in probs.items()})
                 continue
             print(f"{k:35} p10 {v[0]:>12,.1f}  median {v[1]:>12,.1f}  p90 {v[2]:>12,.1f}")
-        g = res["clock_gap_years_p10_p50_p90"]
-        print(f"capability-to-use gap: median {g[1]:.1f} yrs (80% {g[0]:.1f}-{g[2]:.1f})")
+        g = res["clock_gap_years_p10_p50_p90_among_reached"]
+        print(f"start level Dec 2026: {res['start_level_hours_dec2026']:.0f} h; societal 25% milestone unreached by 2035 in "
+              f"{res['share_paths_societal_milestone_not_reached_by_2035']:.0%} of paths; gap where reached {g[1]:.1f} yrs")
         print("report: reports/step3/report.md")
         return 0
 
@@ -107,7 +122,7 @@ def main(argv: list[str] | None = None) -> int:
         for r in results:
             extra = r.get("error") or r.get("note") or ""
             print(f"{r['status']:15} {r['id']:30} {extra}")
-        return 1 if any(r["status"] == "error" for r in results) else 0
+        return 1 if any(r["status"] in ("error", "checksum_mismatch") for r in results) else 0
 
     if args.cmd == "build":
         for table, n in build(paths).items():

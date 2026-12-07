@@ -1,0 +1,25 @@
+{
+  "D_median": 12.195734883894449,
+  "D_pi90": [
+    4.504750152190664,
+    36.67439749037771
+  ],
+  "D_p10_p90": [
+    5.691275662967263,
+    27.64245166623007
+  ],
+  "internet_family": {
+    "median": 11.525455894739682,
+    "pi90": [
+      4.310612179201122,
+      29.404452301016626
+    ]
+  },
+  "t0_assumed": 2027.0,
+  "source": "hierarchical Bayesian model, new-family posterior predictive",
+  "diagnostics": {
+    "max_rhat": 1.006865180735556,
+    "min_ess_bulk": 148.3193366529442,
+    "divergences": 14
+  }
+}

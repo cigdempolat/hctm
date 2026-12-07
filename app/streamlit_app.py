@@ -40,7 +40,7 @@ st.title("Human Civilization Transition Model")
 st.caption("Learning from past technology revolutions to explore AI and robotics futures, 2027–2035. "
            "Scenario estimates, not predictions.")
 
-tabs = st.tabs(["Overview", "History", "AI capability", "Jobs", "Households & policy", "Backtests", "Simulator"])
+tabs = st.tabs(["Overview", "History", "AI capability", "Jobs", "Households & policy", "Backtests", "Simulator", "v2 validation"])
 
 # ------------------------------------------------------------------ Overview
 with tabs[0]:
@@ -52,12 +52,13 @@ with tabs[0]:
         c[1].metric("Today's AI cost by end-2030", f"{s3['dec2030']['cost_drop_x_dec2030'][1]:,.0f}x cheaper")
         c[2].metric("US work hours AI-assisted, 2030", f"{s3['dec2030']['work_hours_assisted_pct_2030'][1]:.0f}%")
     if s4:
-        a = s4["aggregate_2030"]["all"]
-        c[3].metric("Net jobs vs no-AI world, 2030", f"{a['net_2030'] / 1e6:+.1f}M")
+        a = s4["aggregate_2030"]["base"]
+        c[3].metric("Net jobs vs no-AI world, 2030 (base)", f"{a['net_2030'] / 1e6:+.1f}M")
     ms = csv("step3/milestones.csv")
     if ms is not None:
         st.subheader("When each clock hits its milestone")
-        scen = st.radio("Scenario", ["all", "slow", "base", "fast"], horizontal=True, key="ms_scen")
+        scen = st.radio("Scenario (probabilities are conditional on the scenario)", ["slow", "base", "fast"],
+                        index=1, horizontal=True, key="ms_scen")
         d = ms[ms["scenario"] == scen].copy()
         d["median"] = d["median"].map(lambda v: "after 2035" if pd.isna(v) else f"{v:.1f}")
         d["chance by 2030"] = (d["prob_by_2030"] * 100).round(0).astype(int).astype(str) + "%"
@@ -218,3 +219,26 @@ with tabs[6]:
     st.metric("Employment change", f"{(employment_ratio(s, e, ls, pt) - 1) * 100:+.1f}%")
     if s > 0 and pt > 0:
         st.caption(f"Break-even elasticity: {breakeven_elasticity(s, ls, pt):.2f}. Above it, cheaper output adds jobs.")
+
+# ------------------------------------------------------------------ v2 validation
+with tabs[7]:
+    fc, cs, ad = csv("phase2/capability_forecast.csv"), csv("phase2/capability_rolling_origin.csv"), csv("phase2/adoption_scores.csv")
+    if fc is None:
+        missing("Phase 2 validation")
+    else:
+        st.markdown("**AI capability: 5-model ensemble** (weights from rolling-origin skill; no scenario assumptions).")
+        d = fc.copy()
+        d["year"] = d["t"].round().astype(int)
+        long = d.melt(id_vars="year", value_vars=["prob_work_week", "prob_work_month", "prob_work_year"],
+                      var_name="milestone", value_name="probability")
+        st.altair_chart(alt.Chart(long).mark_line(point=True).encode(
+            x="year:O", y=alt.Y("probability:Q", scale=alt.Scale(domain=[0, 1])), color="milestone:N",
+            tooltip=["year", "milestone", alt.Tooltip("probability:Q", format=".0%")]).properties(height=300), width="stretch")
+        if cs is not None:
+            g = cs.groupby("model").agg(CRPS=("crps", "mean"), coverage_80=("covered_80", "mean")).reset_index()
+            st.dataframe(g.round(2), hide_index=True, width="stretch")
+        if (R / "phase2/capability_ensemble.png").exists():
+            st.image(str(R / "phase2/capability_ensemble.png"))
+        if ad is not None:
+            st.markdown("**Technology adoption forecasts, rolling origin** (MASE < 1 beats 'share stays the same').")
+            st.dataframe(ad.round(2), hide_index=True, width="stretch")

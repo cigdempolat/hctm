@@ -1,0 +1,225 @@
+{
+  "capability_scores": [
+    {
+      "model": "ensemble",
+      "n": 41,
+      "CRPS_doublings": 0.4812107531566238,
+      "MAE_doublings": 0.7521227792323,
+      "coverage_80": 0.8536585365853658
+    },
+    {
+      "model": "exponential",
+      "n": 41,
+      "CRPS_doublings": 0.8842663500553151,
+      "MAE_doublings": 1.235354831322062,
+      "coverage_80": 0.3170731707317073
+    },
+    {
+      "model": "gompertz",
+      "n": 41,
+      "CRPS_doublings": 0.6992865292617028,
+      "MAE_doublings": 0.8645054262689763,
+      "coverage_80": 0.4878048780487805
+    },
+    {
+      "model": "logistic",
+      "n": 41,
+      "CRPS_doublings": 0.7222011382104134,
+      "MAE_doublings": 0.976939773221922,
+      "coverage_80": 0.4878048780487805
+    },
+    {
+      "model": "piecewise",
+      "n": 41,
+      "CRPS_doublings": 0.3886611024028328,
+      "MAE_doublings": 0.519833604504474,
+      "coverage_80": 0.5609756097560976
+    },
+    {
+      "model": "random_walk",
+      "n": 41,
+      "CRPS_doublings": 0.52921178880321,
+      "MAE_doublings": 0.7768948538213665,
+      "coverage_80": 0.7317073170731707
+    }
+  ],
+  "capability_weights": {
+    "exponential": 0.15511376736598498,
+    "gompertz": 0.1866319790892075,
+    "logistic": 0.18240400644111815,
+    "piecewise": 0.2546179224902572,
+    "random_walk": 0.22123232461343217
+  },
+  "adoption_prior": {
+    "D_median": 12.195734883894449,
+    "D_pi90": [
+      4.504750152190664,
+      36.67439749037771
+    ],
+    "D_p10_p90": [
+      5.691275662967263,
+      27.64245166623007
+    ],
+    "internet_family": {
+      "median": 11.525455894739682,
+      "pi90": [
+        4.310612179201122,
+        29.404452301016626
+      ]
+    },
+    "t0_assumed": 2027.0,
+    "source": "hierarchical Bayesian model, new-family posterior predictive",
+    "diagnostics": {
+      "max_rhat": 1.006865180735556,
+      "min_ess_bulk": 148.3193366529442,
+      "divergences": 14
+    }
+  },
+  "adoption_scores": [
+    {
+      "model": "linear_5y",
+      "horizon": 5,
+      "n": 50,
+      "MAE_pp": 3.7652997900361185,
+      "MASE_vs_last_value": 0.7518352700336941,
+      "CRPS_pp": 3.208872592022619,
+      "coverage_80": 0.68
+    },
+    {
+      "model": "v1_bayes",
+      "horizon": 5,
+      "n": 50,
+      "MAE_pp": 4.488626917672069,
+      "MASE_vs_last_value": 0.8962654287604856,
+      "CRPS_pp": 3.510758479782733,
+      "coverage_80": 0.7
+    },
+    {
+      "model": "last_value",
+      "horizon": 5,
+      "n": 50,
+      "MAE_pp": 5.008144656298677,
+      "MASE_vs_last_value": 1.0,
+      "CRPS_pp": 4.105741636993731,
+      "coverage_80": 0.7
+    },
+    {
+      "model": "hierarchical",
+      "horizon": 5,
+      "n": 50,
+      "MAE_pp": 5.5183530409478285,
+      "MASE_vs_last_value": 1.101875728371278,
+      "CRPS_pp": 4.327795981251857,
+      "coverage_80": 0.68
+    },
+    {
+      "model": "logistic_fit",
+      "horizon": 5,
+      "n": 50,
+      "MAE_pp": 5.710594045278982,
+      "MASE_vs_last_value": 1.1402614016144368,
+      "CRPS_pp": 4.600606413794904,
+      "coverage_80": 0.72
+    },
+    {
+      "model": "v1_bayes",
+      "horizon": 10,
+      "n": 43,
+      "MAE_pp": 6.2620549819331845,
+      "MASE_vs_last_value": 0.7283903206725999,
+      "CRPS_pp": 5.119105594075288,
+      "coverage_80": 0.5581395348837209
+    },
+    {
+      "model": "linear_5y",
+      "horizon": 10,
+      "n": 43,
+      "MAE_pp": 7.133991056440731,
+      "MASE_vs_last_value": 0.8298122658246198,
+      "CRPS_pp": 5.852077602300569,
+      "coverage_80": 0.5813953488372093
+    },
+    {
+      "model": "hierarchical",
+      "horizon": 10,
+      "n": 43,
+      "MAE_pp": 7.682058117667624,
+      "MASE_vs_last_value": 0.893562383578122,
+      "CRPS_pp": 6.328688681339885,
+      "coverage_80": 0.627906976744186
+    },
+    {
+      "model": "logistic_fit",
+      "horizon": 10,
+      "n": 43,
+      "MAE_pp": 8.550757411831007,
+      "MASE_vs_last_value": 0.9946078325991379,
+      "CRPS_pp": 6.9704743098954625,
+      "coverage_80": 0.6744186046511628
+    },
+    {
+      "model": "last_value",
+      "horizon": 10,
+      "n": 43,
+      "MAE_pp": 8.597114492338072,
+      "MASE_vs_last_value": 1.0,
+      "CRPS_pp": 7.306207109695479,
+      "coverage_80": 0.627906976744186
+    }
+  ],
+  "recalibration": {
+    "hierarchical": {
+      "before": 0.6929824561403509,
+      "multipliers": [
+        1.25,
+        1.5
+      ],
+      "after_heldout": 0.7807017543859649,
+      "multiplier_all": 1.5
+    },
+    "v1_bayes": {
+      "before": 0.6578947368421053,
+      "multipliers": [
+        1.25,
+        1.7000000000000002
+      ],
+      "after_heldout": 0.7631578947368421,
+      "multiplier_all": 1.6
+    },
+    "logistic_fit": {
+      "before": 0.6989247311827957,
+      "multipliers": [
+        2.3,
+        1.6
+      ],
+      "after_heldout": 0.8064516129032258,
+      "multiplier_all": 1.7000000000000002
+    },
+    "last_value": {
+      "before": 0.5526315789473685,
+      "multipliers": [
+        2.7,
+        3.0500000000000003
+      ],
+      "after_heldout": 0.7719298245614035,
+      "multiplier_all": 3.0500000000000003
+    },
+    "linear_5y": {
+      "before": 0.5526315789473685,
+      "multipliers": [
+        3.9000000000000004,
+        3.4000000000000004
+      ],
+      "after_heldout": 0.7807017543859649,
+      "multiplier_all": 3.45
+    }
+  },
+  "lofo": {
+    "n": 22,
+    "hb_mae_years": 11.50264867983921,
+    "v1_mae_years": 10.699848936404866,
+    "hb_cov80": 0.9545454545454546,
+    "v1_cov90": 0.7272727272727273,
+    "hb_mean_crps": 8.285333029318249
+  }
+}

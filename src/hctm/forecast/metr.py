@@ -116,3 +116,25 @@ def run_metr(runs_path: Path, dates_path: Path, n_boot: int = 200) -> tuple[pd.D
     full = doubling_trend(h)
     recent = doubling_trend(h, since="2024-01-01")
     return h, full, recent
+
+
+def horizons_with_external(runs_path: Path, dates_path: Path, external: list, n_boot: int = 200, seed: int = 3):
+    """Our reproduction of TH1.1 horizons plus same-suite published measurements (audit C1/C2).
+    Returns (h, full_trend, recent_trend)."""
+    h, full, recent = run_metr(runs_path, dates_path, n_boot=n_boot)
+    h["source"] = "reproduced from METR runs"
+    rng = np.random.default_rng(seed)
+    rows = []
+    for e in external or []:
+        lo, hi = (x * 60 for x in e["ci95_hours"])
+        sd = np.log(hi / lo) / (2 * 1.96)
+        boot = np.exp(rng.normal(np.log(e["horizon_min"]), sd, n_boot)).tolist()
+        rows.append({"model": e["model"], "horizon_min": float(e["horizon_min"]),
+                     "horizon_p10": float(np.quantile(boot, 0.1)), "horizon_p90": float(np.quantile(boot, 0.9)),
+                     "n_runs": 0, "success_rate": np.nan, "boot": boot,
+                     "release": pd.Timestamp(str(e["release"])), "source": "external (published)"})
+    if rows:
+        h = pd.concat([h, pd.DataFrame(rows)], ignore_index=True)
+        recent = doubling_trend(h, since="2024-01-01")
+        full = doubling_trend(h)
+    return h, full, recent

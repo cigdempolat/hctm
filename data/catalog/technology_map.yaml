@@ -4,6 +4,8 @@
 #        feature   = share of new products (cars, plants) with the feature
 #        firm      = share of firms/institutions/infrastructure
 #        exclude   = not comparable (different geography or definition)
+#        duplicate = near-duplicate of another series (kept series named in `duplicate_of`); excluded
+#                    so one technology is not counted twice (audit H2)
 
 technologies:
   Electric power:            {group: electrification, revolution: industrial_2, scope: household}
@@ -12,11 +14,11 @@ technologies:
   Central heating:           {group: electrification, revolution: industrial_2, scope: household}
   Stove:                     {group: appliances, revolution: industrial_2, scope: household}
   Electric Range:            {group: appliances, revolution: industrial_2, scope: household}
-  Refrigerator:              {group: appliances, revolution: industrial_2, scope: household}
+  Refrigerator:              {group: appliances, revolution: industrial_2, scope: duplicate, duplicate_of: Household refrigerator}
   Household refrigerator:    {group: appliances, revolution: industrial_2, scope: household}
   Vacuum:                    {group: appliances, revolution: industrial_2, scope: household}
   Washing machine:           {group: appliances, revolution: industrial_2, scope: household}
-  Washer:                    {group: appliances, revolution: industrial_2, scope: household}
+  Washer:                    {group: appliances, revolution: industrial_2, scope: duplicate, duplicate_of: Washing machine}
   Iron:                      {group: appliances, revolution: industrial_2, scope: household}
   Water Heater:              {group: appliances, revolution: industrial_2, scope: household}
   Dishwasher:                {group: appliances, revolution: industrial_2, scope: household}
@@ -37,7 +39,7 @@ technologies:
   Radial tires:              {group: transport, revolution: automobile, scope: feature}
   Electronic ignition:       {group: transport, revolution: automobile, scope: feature}
   Microcomputer:             {group: computing, revolution: computer, scope: household}
-  Computer:                  {group: computing, revolution: computer, scope: household}
+  Computer:                  {group: computing, revolution: computer, scope: duplicate, duplicate_of: Microcomputer}
   Internet:                  {group: internet, revolution: internet, scope: household}
   Podcasting:                {group: internet, revolution: internet, scope: household}
   Ebook reader:              {group: internet, revolution: internet, scope: household}

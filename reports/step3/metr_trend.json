@@ -1,31 +1,31 @@
 {
   "since_2024": {
-    "n_models": 18,
+    "n_models": 19,
     "since": "2024-01-01",
-    "doubling_months": 3.420386210423044,
+    "doubling_months": 3.3697832207730656,
     "doubling_months_ci90": [
-      3.053126422794672,
-      3.782801037859951
+      3.0367211858863383,
+      3.76473190191423
     ],
-    "intercept_log2_min_at_2020": -12.414797386162373,
-    "slope_doublings_per_year": 3.5083757393922492,
-    "latest_model": "GPT-5.3-Codex",
-    "latest_horizon_min": 350.2804162270546,
-    "latest_release": "2026-02-05"
+    "intercept_log2_min_at_2020": -12.669724598408134,
+    "slope_doublings_per_year": 3.5610599299165204,
+    "latest_model": "Claude Mythos Preview (early)",
+    "latest_horizon_min": 1044.8,
+    "latest_release": "2026-04-07"
   },
   "all_models": {
-    "n_models": 20,
+    "n_models": 21,
     "since": null,
-    "doubling_months": 4.048604214141985,
+    "doubling_months": 3.9542058879175546,
     "doubling_months_ci90": [
-      3.2746020071529873,
-      4.80660582350766
+      3.2612545135315836,
+      4.717795625577779
     ],
-    "intercept_log2_min_at_2020": -9.444067018191141,
-    "slope_doublings_per_year": 2.963984466074351,
-    "latest_model": "Claude Opus 4.6",
-    "latest_horizon_min": 721.7836721300745,
-    "latest_release": "2026-02-05"
+    "intercept_log2_min_at_2020": -9.76427892427639,
+    "slope_doublings_per_year": 3.03474334421157,
+    "latest_model": "Claude Mythos Preview (early)",
+    "latest_horizon_min": 1044.8,
+    "latest_release": "2026-04-07"
   },
   "metr_published_nov_2026": {
     "doubling_months": 3.61,

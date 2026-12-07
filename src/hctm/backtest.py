@@ -25,6 +25,7 @@ import yaml  # noqa: E402
 from hctm.analysis.adoption import crossing_year, fit_all, reliable, speed_trend  # noqa: E402
 from hctm.config import Paths  # noqa: E402
 from hctm.forecast.clocks import _logistic, fit_adoption_posterior  # noqa: E402
+from hctm.validation import metrics as M  # noqa: E402
 
 CUTOFF = 25.0
 
@@ -36,23 +37,24 @@ def _weighted_quantile(x, w, q):
     return np.interp(q, c, x)
 
 
-def predict_crossings(years, share, info_year, prior_D, prior_pi, levels=(50, 75), rng=None, k_floor=51.0):
-    """Bayesian logistic fit on data up to info_year; return median and 80% interval of each crossing year.
-    k_floor: lowest ceiling allowed, learned from earlier technologies' ceilings."""
+def predict_crossings(years, share, info_year, prior_D, prior_pi, levels=(50, 75), rng=None, k_floor=51.0,
+                      n_samples: int = 2000):
+    """Bayesian logistic fit on data up to info_year. Returns, per level, the 10/50/90% quantiles of the
+    crossing year and posterior samples (never-reached draws are set to +inf)."""
     rng = rng or np.random.default_rng(0)
     m = years <= info_year
     t, y = years[m], share[m]
     post = fit_adoption_posterior(t, y, rng, 100_000, (max(y.max(), k_floor), 100), (info_year - 5, info_year + 40),
                                   prior_D, prior_pi, noise_sd=3.0)
-    K, t50, D, w = (post[c].to_numpy() for c in ("K", "t50", "D", "w"))
+    idx = rng.choice(len(post), n_samples, p=post["w"].to_numpy())
+    K, t50, D = (post[c].to_numpy()[idx] for c in ("K", "t50", "D"))
     out = {}
     for lv in levels:
         ok = K > lv
         r = np.log(81) / D
-        ratio = np.where(ok, K / lv - 1, 1.0)
-        yr = np.where(ok, t50 - np.log(ratio) / r, np.inf)
-        yr = np.minimum(yr, info_year + 100)
-        out[lv] = [float(_weighted_quantile(yr, w, q)) for q in (0.1, 0.5, 0.9)]
+        yr = np.where(ok, t50 - np.log(np.where(ok, K / lv - 1, 1.0)) / r, np.inf)
+        q = np.quantile(np.where(np.isfinite(yr), yr, info_year + 200), [0.1, 0.5, 0.9])
+        out[lv] = {"q": [float(v) for v in q], "samples": yr}
     return out
 
 
@@ -65,53 +67,84 @@ def naive_crossing(years, share, info_year, level):
     return float((level - a) / b) if b > 0 else np.inf
 
 
-def partial_curve_backtest(adoption: pd.DataFrame, value_col: str, fits: pd.DataFrame) -> pd.DataFrame:
-    rel = reliable(fits)
+def fits_as_of(adoption: pd.DataFrame, value_col: str, tech_map: dict, year: float) -> pd.DataFrame:
+    """Refit every technology using only data up to `year` (no look-ahead; audit C4)."""
+    a = adoption[adoption["Year"] <= year]
+    f = fit_all(a, tech_map, value_col)
+    return f
+
+
+def reliable_as_of(fits_then: pd.DataFrame, year: float) -> pd.DataFrame:
+    """Earlier technologies usable as a prior at `year`: good fits whose S-curve was identifiable then."""
+    r = reliable(fits_then)
+    return r[(r["max_share"] >= 50) & (r["t10"] < year - 5)]
+
+
+def partial_curve_backtest(adoption: pd.DataFrame, value_col: str, tech_map: dict,
+                           cutoff: float = CUTOFF, levels=(50, 75)) -> pd.DataFrame:
+    """For every household technology whose data cross `cutoff`, forecast the later crossings using only
+    information available in that year. Crossings not reached by the end of the data are recorded as
+    censored rather than dropped (audit C4)."""
     rows = []
-    for tech in rel["technology"]:
-        g = adoption[adoption["Entity"] == tech].sort_values("Year")
+    cache: dict[float, pd.DataFrame] = {}
+    for tech, g in adoption.groupby("Entity"):
+        meta = tech_map.get(tech, {}) or {}
+        if meta.get("scope") != "household":
+            continue
+        g = g.sort_values("Year")
         yrs, sh = g["Year"].to_numpy(float), g[value_col].to_numpy(float)
-        info = crossing_year(yrs, sh, CUTOFF)
-        if info is None or sh.max() < 75:
+        info = crossing_year(yrs, sh, cutoff)
+        if info is None:
             continue
         info_year = float(np.ceil(info))
         if (yrs <= info_year).sum() < 3:
             continue
-        # prior only from technologies that had already taken off (t10 at least 5 years earlier)
-        earlier = rel[(rel["technology"] != tech) & (rel["t10"] < info_year - 5)]
+        if info_year not in cache:
+            cache[info_year] = fits_as_of(adoption, value_col, tech_map, info_year)
+        earlier = reliable_as_of(cache[info_year], info_year)
+        earlier = earlier[earlier["technology"] != tech]
         if len(earlier) < 4:
             continue
         tr = speed_trend(earlier, n_boot=300, predict_t10=info_year - 5)
-        k_floor = float(np.quantile(earlier["K"], 0.2))  # 80% of earlier technologies reached at least this
+        saturated = earlier[earlier["t90"] <= info_year]
+        k_floor = float(np.quantile(saturated["K"], 0.2)) if len(saturated) >= 3 else 51.0
         pred = predict_crossings(yrs, sh, info_year, tr["predicted_diffusion_years"], tr["predicted_diffusion_years_pi90"],
-                                 k_floor=k_floor)
-        for lv in (50, 75):
+                                 levels=levels, k_floor=k_floor)
+        for lv in levels:
             actual = crossing_year(yrs, sh, lv)
-            if actual is None:
-                continue
-            lo, med, hi = pred[lv]
-            rows.append({"technology": tech, "info_year": info_year, "level": lv, "actual": actual,
+            lo, med, hi = pred[lv]["q"]
+            censored = actual is None
+            samples = np.where(np.isfinite(pred[lv]["samples"]), pred[lv]["samples"], info_year + 200)
+            naive = naive_crossing(yrs, sh, info_year, lv)
+            rows.append({"technology": tech, "family": meta.get("group"), "info_year": info_year, "level": lv,
+                         "actual": np.nan if censored else actual, "censored": censored, "last_data_year": yrs.max(),
                          "pred_median": med, "pred_p10": lo, "pred_p90": hi,
-                         "error_years": med - actual, "covered_80": lo <= actual <= hi,
-                         "naive": naive_crossing(yrs, sh, info_year, lv),
-                         "naive_error_years": naive_crossing(yrs, sh, info_year, lv) - actual,
+                         "error_years": np.nan if censored else med - actual,
+                         "covered_80": np.nan if censored else float(lo <= actual <= hi),
+                         "crps": np.nan if censored else M.crps_sample(samples, actual),
+                         "pit": np.nan if censored else M.pit(samples, actual),
+                         "censored_consistent": float(med > yrs.max()) if censored else np.nan,
+                         "naive": naive, "naive_error_years": np.nan if censored else naive - actual,
                          "n_prior_technologies": len(earlier), "k_floor": k_floor})
     return pd.DataFrame(rows)
 
 
-def speed_trend_backtest(fits: pd.DataFrame, split: int = 1980) -> dict:
-    rel = reliable(fits)
-    train, test = rel[rel["t10"] < split], rel[rel["t10"] >= split]
+def speed_trend_backtest(adoption: pd.DataFrame, value_col: str, tech_map: dict, fits_full: pd.DataFrame,
+                         split: int = 1980) -> dict:
+    """Train on technologies as they looked in `split` (truncated data); test on later technologies."""
+    then = reliable_as_of(fits_as_of(adoption, value_col, tech_map, split), split)
+    rel_full = reliable(fits_full)
+    test = rel_full[rel_full["t10"] >= split]
     preds = []
     for _, r in test.iterrows():
-        tr = speed_trend(train, n_boot=500, predict_t10=float(r["t10"]))
+        tr = speed_trend(then, n_boot=500, predict_t10=float(r["t10"]))
         lo, hi = tr["predicted_diffusion_years_pi90"]
         preds.append({"technology": r["technology"], "t10": r["t10"], "actual_years": r["diffusion_years"],
                       "predicted_years": tr["predicted_diffusion_years"], "pi90_lo": lo, "pi90_hi": hi,
                       "covered_90": lo <= r["diffusion_years"] <= hi})
     p = pd.DataFrame(preds)
     p["log_error"] = np.log(p["predicted_years"] / p["actual_years"])
-    return {"split": split, "n_train": int(len(train)), "n_test": int(len(test)), "table": p,
+    return {"split": split, "n_train": int(len(then)), "n_test": int(len(test)), "table": p,
             "median_abs_pct_error": float(np.median(np.abs(np.exp(p["log_error"]) - 1)) * 100),
             "coverage_90": float(p["covered_90"].mean())}
 
@@ -146,19 +179,26 @@ def run(paths: Paths, out_dir: Path | None = None) -> dict:
     tm = yaml.safe_load((paths.catalog / "technology_map.yaml").read_text(encoding="utf-8"))["technologies"]
     fits = fit_all(adoption, tm, value_col)
 
-    pc = partial_curve_backtest(adoption, value_col, fits)
+    pc = partial_curve_backtest(adoption, value_col, tm)
     pc.to_csv(out_dir / "partial_curve.csv", index=False)
-    st = speed_trend_backtest(fits)
+    st = speed_trend_backtest(adoption, value_col, tm, fits)
     st["table"].to_csv(out_dir / "speed_trend.csv", index=False)
+    ev = pc[~pc["censored"]]
     res = {
         "partial_curve": {
-            "n": int(len(pc)),
-            "median_abs_error_years": float(pc["error_years"].abs().median()),
-            "naive_median_abs_error_years": float(pc["naive_error_years"].replace(np.inf, np.nan).abs().median()),
-            "coverage_80": float(pc["covered_80"].mean()),
-            "by_level": {int(lv): {"median_abs_error_years": float(g["error_years"].abs().median()),
-                                   "naive_median_abs_error_years": float(g["naive_error_years"].replace(np.inf, np.nan).abs().median()),
-                                   "coverage_80": float(g["covered_80"].mean())} for lv, g in pc.groupby("level")},
+            "n": int(len(ev)), "n_censored": int(pc["censored"].sum()),
+            "median_abs_error_years": float(ev["error_years"].abs().median()),
+            "mae_years": M.mae(ev["pred_median"], ev["actual"]),
+            "naive_mae_years": M.mae(ev["naive"].replace(np.inf, np.nan), ev["actual"]),
+            "mase_vs_naive": M.mase(ev["pred_median"], ev["actual"], ev["naive"].replace(np.inf, np.nan)),
+            "naive_median_abs_error_years": float(ev["naive_error_years"].replace(np.inf, np.nan).abs().median()),
+            "mean_crps_years": float(ev["crps"].mean()),
+            "coverage_80": float(ev["covered_80"].mean()),
+            "censored_consistent_share": float(pc.loc[pc["censored"], "censored_consistent"].mean()) if pc["censored"].any() else None,
+            "by_level": {int(lv): {"n": int(len(g)), "mae_years": M.mae(g["pred_median"], g["actual"]),
+                                   "naive_mae_years": M.mae(g["naive"].replace(np.inf, np.nan), g["actual"]),
+                                   "coverage_80": float(g["covered_80"].mean()), "mean_crps": float(g["crps"].mean())}
+                         for lv, g in ev.groupby("level")},
         },
         "speed_trend": {k: v for k, v in st.items() if k != "table"},
     }
@@ -169,27 +209,28 @@ def run(paths: Paths, out_dir: Path | None = None) -> dict:
         mb["table"].to_csv(out_dir / "metr.csv", index=False)
         res["metr"] = {k: v for k, v in mb.items() if k != "table"}
     (out_dir / "results.json").write_text(json.dumps(res, indent=2), encoding="utf-8")
-    chart(out_dir, adoption, value_col, fits)
+    chart(out_dir, adoption, value_col, tm)
     report(out_dir, pc, st, res)
     return res
 
 
-def chart(out_dir, adoption, value_col, fits):
-    rel = reliable(fits)
+def chart(out_dir, adoption, value_col, tm):
     def has_cross(t):
         g = adoption[adoption["Entity"] == t]
         return crossing_year(g["Year"].to_numpy(float), g[value_col].to_numpy(float), CUTOFF) is not None
     picks = [t for t in ["Internet", "Cellular phone", "Colour TV", "Microcomputer", "Household refrigerator"]
-             if t in set(rel["technology"]) and has_cross(t)][:4]
+             if has_cross(t)][:4]
     fig, axes = plt.subplots(1, len(picks), figsize=(4 * len(picks), 3.8), sharey=True)
     for ax, tech in zip(np.atleast_1d(axes), picks):
         g = adoption[adoption["Entity"] == tech].sort_values("Year")
         yrs, sh = g["Year"].to_numpy(float), g[value_col].to_numpy(float)
         info = float(np.ceil(crossing_year(yrs, sh, CUTOFF)))
-        earlier = rel[(rel["technology"] != tech) & (rel["t10"] < info - 5)]
+        earlier = reliable_as_of(fits_as_of(adoption, value_col, tm, info), info)  # no look-ahead
+        earlier = earlier[earlier["technology"] != tech]
         tr = speed_trend(earlier, n_boot=300, predict_t10=info - 5)
         m = yrs <= info
-        kf = float(np.quantile(earlier["K"], 0.2))
+        sat = earlier[earlier["t90"] <= info]
+        kf = float(np.quantile(sat["K"], 0.2)) if len(sat) >= 3 else 51.0
         post = fit_adoption_posterior(yrs[m], sh[m], np.random.default_rng(0), 100_000, (max(sh[m].max(), kf), 100),
                                       (info - 5, info + 40), tr["predicted_diffusion_years"],
                                       tr["predicted_diffusion_years_pi90"], 3.0)
@@ -222,22 +263,24 @@ def report(out_dir, pc, st, res):
         "",
         "## 1. Forecasting a technology once it reaches 25% of households",
         "",
-        f"For {p['n']} forecasts (each technology, predicting when it hits 50% and 75%), using only data and earlier "
-        f"technologies available at the time: median error **{p['median_abs_error_years']:.1f} years**; the actual year "
-        f"fell inside the 80% range **{p['coverage_80']:.0%}** of the time (well calibrated would be 80%). "
-        f"A naive straight-line extrapolation missed by {p['naive_median_abs_error_years']:.1f} years.",
+        "Leakage-free (v2): earlier technologies are refitted on data available in the forecast year, and targets are",
+        "every household technology that crossed 25%, whether or not it later reached 50% or 75%.",
         "",
-        "By target: " + "; ".join(f"{lv}% of households — model {v['median_abs_error_years']:.1f} yrs off "
-                                  f"(naive {v['naive_median_abs_error_years']:.1f}), 80% range hit {v['coverage_80']:.0%}"
-                                  for lv, v in p["by_level"].items()) + ".",
+        f"{p['n']} scored forecasts ({p['n_censored']} censored: not reached by the end of the data). Mean absolute error "
+        f"**{p['mae_years']:.1f} years** vs a straight-line baseline's {p['naive_mae_years']:.1f} (MASE {p['mase_vs_naive']:.2f}; "
+        f"below 1 beats the baseline). CRPS {p['mean_crps_years']:.1f} years. The actual year fell inside the 80% range "
+        f"**{p['coverage_80']:.0%}** of the time (80% = well calibrated).",
+        "",
+        "By target: " + "; ".join(f"{lv}% of households — MAE {v['mae_years']:.1f} yrs (naive {v['naive_mae_years']:.1f}), "
+                                  f"80% coverage {v['coverage_80']:.0%}, n={v['n']}" for lv, v in p["by_level"].items()) + ".",
         "",
         "![Backtest curves](backtest_curves.png)",
         "",
-        show[["technology", "info_year", "level", "actual", "pred_median", "pred_p10", "pred_p90", "covered_80", "naive"]].to_markdown(index=False),
+        show[["technology", "info_year", "level", "censored", "actual", "pred_median", "pred_p10", "pred_p90", "covered_80", "naive"]].to_markdown(index=False),
         "",
         "## 2. Does the 'faster every decade' trend hold out of sample?",
         "",
-        f"Trained on {s['n_train']} technologies that took off before {s['split']}, it predicted the 10%→90% diffusion time "
+        f"Trained on {s['n_train']} technologies as they looked in {s['split']} (data truncated at that year), it predicted the 10%→90% diffusion time "
         f"of {s['n_test']} later ones with a median error of **{s['median_abs_pct_error']:.0f}%**; "
         f"{s['coverage_90']:.0%} fell inside the 90% range.",
         "",

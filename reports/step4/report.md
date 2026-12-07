@@ -10,31 +10,30 @@
 
 ![Hours saved](hours_saved.png)
 
-## Economy-wide by end-2030 (median of 2,000 simulations, relative to a no-AI world at 2021 employment)
+## Economy-wide by end-2030 (mean of 2,000 joint simulations per scenario, relative to a no-AI world at 2021 employment)
 
 | scenario   |   Hours saved % |   Jobs displaced (M) |   Jobs gained in same occupations (M) |   New work (M) |   Net (M) |
 |:-----------|----------------:|---------------------:|--------------------------------------:|---------------:|----------:|
-| slow       |             6.6 |                  6.9 |                                     0 |            5.1 |      -1.8 |
-| base       |             7.9 |                  8.4 |                                     0 |            4.6 |      -3.7 |
-| fast       |            11.1 |                 11.9 |                                     0 |            4.4 |      -7.3 |
-| all        |             8   |                  8.5 |                                     0 |            4.7 |      -3.8 |
+| slow       |             5.5 |                  5.8 |                                     0 |            4.3 |      -1.5 |
+| base       |             6.1 |                  6.4 |                                     0 |            3.6 |      -2.9 |
+| fast       |             7.6 |                  8   |                                     0 |            3   |      -5   |
 
-Overall: about **8.5M jobs displaced**, 0.0M added back in the same occupations by higher demand, 4.7M in new kinds of work, net **-3.8M**. In the base scenario net is -3.7M.
+Base scenario (means of joint draws, so the parts add up): **6.4M jobs displaced**, 0.0M added back in the same occupations by higher demand, 3.6M in new kinds of work, net **-2.9M** (80% range -4.3M to -1.6M). Scenarios are reported separately; no cross-scenario average is given because scenario weights are assumptions.
 
 ## Biggest expected losses (occupations with 100k+ workers)
 
 | Occupation                                        | Workers (2021)   | Tasks exposed   |   Hours saved 2030 % |   Jobs 2030 % |   p10 |   p90 |
 |:--------------------------------------------------|:-----------------|:----------------|---------------------:|--------------:|------:|------:|
-| Insurance Claims and Policy Processing Clerks     | 218k             | 100%            |                 15.8 |         -14.4 | -22.6 | -10.4 |
-| Order Clerks                                      | 134k             | 100%            |                 15.9 |         -14.4 | -23.1 | -10.4 |
-| Payroll and Timekeeping Clerks                    | 149k             | 100%            |                 15.8 |         -14.4 | -22.8 | -10.4 |
-| Bookkeeping, Accounting, and Auditing Clerks      | 1509k            | 100%            |                 15.8 |         -14.3 | -22.8 | -10.3 |
-| Legal Secretaries and Administrative Assistants   | 155k             | 100%            |                 15.5 |         -14.1 | -22.1 | -10.2 |
-| Loan Interviewers and Clerks                      | 239k             | 100%            |                 15.2 |         -13.8 | -21.5 | -10.2 |
-| Medical Secretaries and Administrative Assistants | 657k             | 100%            |                 15.2 |         -13.8 | -21.4 | -10.1 |
-| Bill and Account Collectors                       | 213k             | 100%            |                 15.2 |         -13.7 | -21.4 | -10.1 |
-| Dispatchers, Except Police, Fire, and Ambulance   | 194k             | 100%            |                 15   |         -13.7 | -21.1 | -10   |
-| Customer Service Representatives                  | 2787k            | 100%            |                 15   |         -13.6 | -21.1 | -10   |
+| Order Clerks                                      | 134k             | 100%            |                 11.9 |         -10.8 | -15.1 |  -8.5 |
+| Bookkeeping, Accounting, and Auditing Clerks      | 1509k            | 100%            |                 11.9 |         -10.7 | -14.9 |  -8.5 |
+| Insurance Claims and Policy Processing Clerks     | 218k             | 100%            |                 11.9 |         -10.7 | -14.9 |  -8.5 |
+| Payroll and Timekeeping Clerks                    | 149k             | 100%            |                 11.9 |         -10.7 | -14.8 |  -8.5 |
+| Legal Secretaries and Administrative Assistants   | 155k             | 100%            |                 11.7 |         -10.6 | -14.6 |  -8.3 |
+| Loan Interviewers and Clerks                      | 239k             | 100%            |                 11.5 |         -10.5 | -14.1 |  -8.4 |
+| Bill and Account Collectors                       | 213k             | 100%            |                 11.4 |         -10.4 | -14   |  -8.3 |
+| Medical Secretaries and Administrative Assistants | 657k             | 100%            |                 11.5 |         -10.4 | -14   |  -8.3 |
+| Dispatchers, Except Police, Fire, and Ambulance   | 194k             | 100%            |                 11.3 |         -10.3 | -13.8 |  -8.3 |
+| Customer Service Representatives                  | 2787k            | 100%            |                 11.4 |         -10.3 | -13.8 |  -8.3 |
 
 ## Occupations where cheaper output raises demand enough to add jobs
 
@@ -47,11 +46,11 @@ None among large occupations in the median case; job growth comes from new kinds
 | Cooks, Fast Food                                              | 768k             | 0%              |                  0   |           0   |   0   |   0   |
 | Maids and Housekeeping Cleaners                               | 723k             | 0%              |                  0   |           0   |   0   |   0   |
 | Janitors and Cleaners, Except Maids and Housekeeping Cleaners | 2037k            | 0%              |                  0   |           0   |   0   |   0   |
-| Laborers and Freight, Stock, and Material Movers, Hand        | 2729k            | 4%              |                  0.7 |          -0.6 |  -0.9 |  -0.4 |
-| Landscaping and Groundskeeping Workers                        | 892k             | 5%              |                  0.6 |          -0.5 |  -0.8 |  -0.4 |
-| Food Preparation Workers                                      | 783k             | 6%              |                  0.8 |          -0.7 |  -1   |  -0.5 |
-| Industrial Truck and Tractor Operators                        | 758k             | 6%              |                  0.8 |          -0.7 |  -1   |  -0.5 |
-| Packers and Packagers, Hand                                   | 585k             | 10%             |                  1.6 |          -1.3 |  -2.1 |  -0.9 |
+| Laborers and Freight, Stock, and Material Movers, Hand        | 2729k            | 4%              |                  0.5 |          -0.4 |  -0.6 |  -0.3 |
+| Landscaping and Groundskeeping Workers                        | 892k             | 5%              |                  0.5 |          -0.4 |  -0.5 |  -0.3 |
+| Food Preparation Workers                                      | 783k             | 6%              |                  0.6 |          -0.5 |  -0.7 |  -0.4 |
+| Industrial Truck and Tractor Operators                        | 758k             | 6%              |                  0.6 |          -0.5 |  -0.7 |  -0.4 |
+| Packers and Packagers, Hand                                   | 585k             | 10%             |                  1.2 |          -1   |  -1.4 |  -0.8 |
 
 ![Movers](occupation_movers.png)
 
@@ -59,11 +58,11 @@ None among large occupations in the median case; job growth comes from new kinds
 
 |   wage_quintile |   employment_m | median_wage_range   |   avg_exposed_share |   hours_saved_pct_2030 |   jobs_change_pct_2030 |
 |----------------:|---------------:|:--------------------|--------------------:|-----------------------:|-----------------------:|
-|               1 |          25.39 | $24,180-$30,000     |                0.27 |                   4.04 |                  -3.34 |
-|               2 |          26.02 | $30,010-$37,770     |                0.46 |                   6.83 |                  -6    |
-|               3 |          26.76 | $37,770-$49,720     |                0.48 |                   7.12 |                  -6.14 |
-|               4 |          25.74 | $49,770-$77,250     |                0.72 |                  10.28 |                  -8.23 |
-|               5 |          26.02 | $77,250-$202,180    |                0.85 |                  11.78 |                  -9.01 |
+|               1 |          25.39 | $24,180-$30,000     |                0.27 |                   3.06 |                  -2.52 |
+|               2 |          26.02 | $30,010-$37,770     |                0.46 |                   5.16 |                  -4.53 |
+|               3 |          26.76 | $37,770-$49,720     |                0.48 |                   5.37 |                  -4.62 |
+|               4 |          25.74 | $49,770-$77,250     |                0.72 |                   7.79 |                  -6.21 |
+|               5 |          26.02 | $77,250-$202,180    |                0.85 |                   8.93 |                  -6.78 |
 
 ![Wage quintiles](wage_quintiles.png)
 

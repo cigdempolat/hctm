@@ -10,21 +10,21 @@ Income changes are the AI effect only, against 2026 levels (no other economic gr
 
 | Policy                 |   Lowest 20% |   Middle 20% |   Top 20% | Lose >5%   | Unemployed (AI)   |   Gini | Labor share   |
 |:-----------------------|-------------:|-------------:|----------:|:-----------|:------------------|-------:|:--------------|
-| Status quo             |         -0.6 |          0.6 |       1.4 | 8%         | 2.7%              |  0.502 | 51.3%         |
-| AI dividend (UBI)      |          1.7 |          1   |       1.4 | 8%         | 2.7%              |  0.498 | 51.6%         |
-| Shorter work week      |         -0.5 |          0.2 |       0.6 | 4%         | 1.4%              |  0.496 | 52.1%         |
-| Citizen ownership fund |         -0.2 |          0.5 |       1.2 | 8%         | 2.7%              |  0.5   | 51.6%         |
-| Retraining             |         -0.8 |          0.4 |       1.2 | 7%         | 2.0%              |  0.499 | 51.7%         |
+| Status quo             |         -0.4 |          0.6 |       1.2 | 6%         | 1.9%              |  0.499 | 51.8%         |
+| AI dividend (UBI)      |          1.3 |          0.9 |       1.2 | 6%         | 1.9%              |  0.496 | 52.0%         |
+| Shorter work week      |         -0.4 |          0.1 |       0.5 | 3%         | 0.9%              |  0.495 | 52.4%         |
+| Citizen ownership fund |         -0.1 |          0.5 |       1   | 6%         | 1.9%              |  0.498 | 52.0%         |
+| Retraining             |         -0.6 |          0.4 |       1   | 6%         | 1.4%              |  0.497 | 52.0%         |
 
 ## By 2035 (base scenario)
 
 | Policy                 |   Lowest 20% |   Middle 20% |   Top 20% | Lose >5%   | Unemployed (AI)   |   Gini | Labor share   |
 |:-----------------------|-------------:|-------------:|----------:|:-----------|:------------------|-------:|:--------------|
-| Status quo             |         -1.2 |          0.6 |       2.5 | 14%        | 2.3%              |  0.509 | 50.6%         |
-| AI dividend (UBI)      |          3.1 |          1.9 |       2.4 | 14%        | 2.3%              |  0.5   | 51.2%         |
-| Shorter work week      |         -1   |          0.3 |       1.1 | 8%         | 1.2%              |  0.5   | 51.8%         |
-| Citizen ownership fund |          0.2 |          0.9 |       2.1 | 14%        | 2.3%              |  0.504 | 51.2%         |
-| Retraining             |         -1.4 |          0.4 |       2.2 | 12%        | 1.5%              |  0.505 | 51.1%         |
+| Status quo             |         -0.7 |          1   |       2.2 | 11%        | 2.1%              |  0.504 | 51.2%         |
+| AI dividend (UBI)      |          2.6 |          1.7 |       2.1 | 11%        | 2.1%              |  0.498 | 51.6%         |
+| Shorter work week      |         -0.7 |          0.2 |       0.9 | 6%         | 1.0%              |  0.498 | 52.0%         |
+| Citizen ownership fund |          0.4 |          1.1 |       1.9 | 11%        | 2.1%              |  0.501 | 51.6%         |
+| Retraining             |         -0.9 |          0.8 |       2   | 9%         | 1.6%              |  0.501 | 51.5%         |
 
 ![Income by quintile](income_by_quintile.png)
 
@@ -32,15 +32,15 @@ Income changes are the AI effect only, against 2026 levels (no other economic gr
 
 | Policy                 |   Lowest 20% |   Middle 20% |   Top 20% | Lose >5%   | Unemployed (AI)   |   Gini | Labor share   |
 |:-----------------------|-------------:|-------------:|----------:|:-----------|:------------------|-------:|:--------------|
-| Status quo             |         -2.6 |         -0.8 |       3.2 | 21%        | 5.2%              |  0.523 | 48.8%         |
-| AI dividend (UBI)      |          3.8 |          2.1 |       3   | 21%        | 5.2%              |  0.509 | 49.7%         |
-| Shorter work week      |         -2.1 |         -0.1 |       1.4 | 12%        | 2.7%              |  0.508 | 50.9%         |
-| Citizen ownership fund |         -0.6 |          0.3 |       2.4 | 22%        | 5.2%              |  0.516 | 49.7%         |
-| Retraining             |         -3.1 |         -1.2 |       2.6 | 18%        | 2.9%              |  0.515 | 49.9%         |
+| Status quo             |         -1.7 |          0.1 |       2.5 | 15%        | 4.1%              |  0.514 | 50.1%         |
+| AI dividend (UBI)      |          2.7 |          1.8 |       2.4 | 15%        | 4.1%              |  0.504 | 50.7%         |
+| Shorter work week      |         -1.6 |         -0.1 |       0.8 | 8%         | 2.0%              |  0.502 | 51.5%         |
+| Citizen ownership fund |         -0.2 |          0.5 |       2.1 | 16%        | 4.1%              |  0.509 | 50.7%         |
+| Retraining             |         -2   |         -0.2 |       2.1 | 13%        | 2.9%              |  0.508 | 50.7%         |
 
 ## Value migration (base scenario, 2035 vs 2026)
 
-shelter +12.4%, food -9.2%, energy +10.1%, medical -4.5%, goods -9.2%, services -7.2%.
+shelter +9.2%, food -8.5%, energy +10.1%, medical -3.0%, goods -8.5%, services -4.8%.
 
 ![Value migration](value_migration.png)
 

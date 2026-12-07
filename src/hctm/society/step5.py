@@ -17,7 +17,8 @@ from hctm.config import Paths  # noqa: E402
 from hctm.forecast.clocks import SCENARIOS  # noqa: E402
 from hctm.labor import step4  # noqa: E402
 from hctm.labor.employment import DEFAULT_ELASTICITY, ELASTICITY  # noqa: E402
-from hctm.society.model import CATS, POLICIES, Economy, gini, make_population, run_one  # noqa: E402
+from hctm.timeaxis import end_of_year  # noqa: E402
+from hctm.society.model import CATS, FUND_RETURN, POLICIES, Economy, gini, make_population, run_one  # noqa: E402
 
 YEARS = np.arange(2026, 2036)
 POLICY_LABEL = {"status_quo": "Status quo", "ubi": "AI dividend (UBI)", "shorter_week": "Shorter work week",
@@ -27,7 +28,7 @@ POLICY_LABEL = {"status_quo": "Status quo", "ubi": "AI dividend (UBI)", "shorter
 def ai_saving_paths(paths: Paths, n: int = 600) -> tuple[pd.DataFrame, dict]:
     tasks, occ, snap, st, ww = step4._inputs(paths)
     sim = step4.simulate(tasks, occ, snap, st, ww, n=n, seed=11)
-    idx = [int(np.argmin(np.abs(step4.YEARS - (y + 0.75)))) for y in YEARS]
+    idx = [int(np.argmin(np.abs(step4.YEARS - end_of_year(int(y))))) for y in YEARS]
     out = {}
     for s in SCENARIOS:
         k = sim["scen"] == s
@@ -51,7 +52,7 @@ def run(paths: Paths, out_dir: Path | None = None, runs: int = 40, households: i
         pop = make_population(econ, households, rng)
         draw = {"pass_through": rng.uniform(0.5, 1.0), "labor_share_cost": rng.uniform(0.4, 0.7),
                 "elasticity": np.array([rng.uniform(*ELASTICITY.get(g, DEFAULT_ELASTICITY)) for g in occ["major_group"]])}
-        g0 = gini(pop.wage0 + 0.05 * pop.wealth0)
+        g0 = gini(pop.wage0 + FUND_RETURN * pop.wealth0)
         for s in SCENARIOS:
             for pol in POLICIES:
                 res = run_one(econ, pop, s, pol, np.random.default_rng(5000 + r), draw)

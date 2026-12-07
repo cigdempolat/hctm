@@ -8,12 +8,20 @@ intelligence:
     ci95: [2.08, 4.94]
     suite: TH1.1 + TH2 combined
     source: https://metr.org/blog/2026-11-20-q4-2026-capability-update/
-  # Starting level: the most capable model METR evaluated on the combined suite (early evaluation).
-  anchor:
-    model: Claude Mythos (early evaluation)
-    horizon_hours_50pct: 17
-    year: 2026.89
-    source: https://cryptobriefing.com/metr-ai-time-horizon-report-judgment-tasks/
+  # External measurements on the SAME suite (TH1.1) that are not in METR's public run file.
+  # Used as extra points in our own trend fit (audit C1/C2). Class: L (published measurement).
+  external_measurements:
+    - model: Claude Mythos Preview (early)
+      release: 2026-04-07          # METR data file date; evaluated March 2026
+      horizon_min: 1044.8          # 50% horizon, about 17.4 h
+      ci95_hours: [8.5, 55]        # METR: above 16 h the TH1.1 suite is unreliable
+      suite: TH1.1
+      sources:
+        - https://fourweekmba.com/ai-metr-tested-ai-at-17-hours-viral-240-hour-mark-is-estimated/
+        - https://the-decoder.com/metr-says-it-can-barely-measure-claude-mythos-palo-alto-networks-warns-of-autonomous-ai-attackers/
+  # metr_published above (combined TH1.1+TH2 suite) is reported for comparison only and is NOT
+  # mixed into the projection, which uses one suite throughout (TH1.1).
+  supervision_review_share: 0.2   # X: human review time as a share of task length (Phase 2 supervision metric)
   milestones_hours: {work_day: 8, work_week: 40, work_month: 167, work_year: 2000}
   # How the doubling time might change per year under each scenario (multiplier per year).
   doubling_time_drift_per_year:
