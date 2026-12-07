@@ -68,10 +68,22 @@ def identify(p: Path) -> dict:
             yrs = sorted({int(y) for c in t for y in re.findall(r"(20\d\d)", str(c))})
             return {"kind": "ep_occupation", "years": yrs,
                     "description": "BLS Employment Projections: occupational projections and worker characteristics (Tables 1.1-1.12)"}
+        if any("The Use of Commodities by Industries" in str(x) for x in first):
+            yrs = [int(y) for x in first for y in re.findall(r"(20\d\d)", str(x))]
+            return {"kind": "bea_use", "years": yrs[:1],
+                    "description": "BEA Use of Commodities by Industries, before redefinitions, producers' prices, summary"}
         return {"kind": "unknown", "years": [], "description": f"workbook sheets {titles[:5]}"}
     if p.suffix.lower() == ".csv":
         with open(p, encoding="utf-8-sig", errors="replace") as f:
             head = "".join(f.readline() for _ in range(3))
+        if "The Make of Commodities by Industries" in head:
+            yrs = [int(y) for y in re.findall(r"(20\d\d)", head)]
+            return {"kind": "bea_make", "years": yrs[:1],
+                    "description": "BEA Make of Commodities by Industries, before redefinitions, summary"}
+        if "The Use of Commodities by Industries" in head:
+            yrs = [int(y) for y in re.findall(r"(20\d\d)", head)]
+            return {"kind": "bea_use", "years": yrs[:1],
+                    "description": "BEA Use of Commodities by Industries, before redefinitions, producers' prices, summary"}
         if "Total Requirements" in head:
             yrs = [int(y) for y in re.findall(r"(20\d\d)", head)]
             return {"kind": "bea_total_requirements", "years": yrs[:1],
@@ -179,6 +191,57 @@ def bea_total_requirements(p: Path) -> pd.DataFrame:
     return m
 
 
+def _num(x) -> float:
+    try:
+        return float(str(x).replace(",", ""))
+    except ValueError:
+        return 0.0  # BEA "---" / "..." = zero or suppressed
+
+
+def _bea_grid(p: Path) -> list[list]:
+    if p.suffix.lower() == ".xlsx":
+        return pd.read_excel(p, header=None, dtype=str).fillna("").values.tolist()
+    return list(csv.reader(open(p, encoding="utf-8-sig", errors="replace")))
+
+
+def bea_use_tables(p: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Returns (industry table: compensation, taxes, gos, value_added, gross_output, intermediate per industry;
+    final-use table per commodity: pce, investment, exports, imports, government, total_final, commodity_output).
+    Units: millions of dollars."""
+    g = _bea_grid(p)
+    hi = next(i for i, r in enumerate(g) if len(r) > 3 and str(r[1]).strip() == "Commodities/Industries")
+    codes, names = [str(c).strip() for c in g[hi]], [str(c).strip() for c in g[hi + 1]]
+    ind_cols = [j for j in range(2, len(codes)) if codes[j] and not codes[j].startswith(("F0", "F1", "T0"))]
+    rows = {str(r[0]).strip() or str(r[1]).strip(): r for r in g[hi + 2:] if len(r) > 3}
+    ind = pd.DataFrame({"code": [codes[j] for j in ind_cols], "name": [names[j] for j in ind_cols]})
+    for key, col in [("V001", "compensation"), ("V002", "taxes"), ("V003", "gos"), ("Total Value Added", "value_added"),
+                     ("Total Industry Output", "gross_output"), ("Total Intermediate", "intermediate")]:
+        ind[col] = [_num(rows[key][j]) for j in ind_cols]
+    col = {names[j] if not codes[j] else codes[j]: j for j in range(2, len(codes))}
+    com = [k for k in rows if k in set(codes[j] for j in ind_cols) | {"Used", "Other"}]
+
+    def s(prefixes):
+        js = [j for j in range(2, len(codes)) if codes[j].startswith(prefixes)]
+        return [sum(_num(rows[c][j]) for j in js) for c in com]
+    fin = pd.DataFrame({"code": com, "pce": s(("F010",)), "investment": s(("F02", "F030")), "exports": s(("F040",)),
+                        "imports": s(("F050",)), "government": s(("F06", "F07", "F10")),
+                        "total_final": [_num(rows[c][col["Total Final Uses (GDP)"]]) for c in com],
+                        "commodity_output": [_num(rows[c][col["Total Commodity Output"]]) for c in com]})
+    return ind, fin
+
+
+def bea_make_table(p: Path) -> pd.DataFrame:
+    """Industry x commodity make matrix (millions of dollars)."""
+    g = _bea_grid(p)
+    hi = next(i for i, r in enumerate(g) if len(r) > 3 and str(r[1]).strip() == "Industries/Commodities")
+    codes = [str(c).strip() for c in g[hi]]
+    js = [j for j in range(2, len(codes)) if codes[j] and codes[j] not in ("T007", "T008")]
+    ind_codes = set(codes[j] for j in js)
+    data = [r for r in g[hi + 2:] if len(r) > 3 and str(r[0]).strip() in ind_codes]
+    return pd.DataFrame([[_num(r[j]) for j in js] for r in data], index=[str(r[0]).strip() for r in data],
+                        columns=[codes[j] for j in js])
+
+
 def process(root: Path) -> dict:
     manual = root / "data" / "raw" / "manual"
     out = root / "data" / "raw" / "processed"
@@ -217,6 +280,17 @@ def process(root: Path) -> dict:
         p, info = found["bea_total_requirements"][0]
         bea_total_requirements(p).to_csv(out / f"bea_total_requirements_{info['years'][0]}.csv")
         written.append(f"bea_total_requirements_{info['years'][0]}.csv")
+    if "bea_use" in found:
+        p, info = found["bea_use"][0]
+        ind, fin = bea_use_tables(p)
+        y = info["years"][0]
+        ind.to_csv(out / f"bea_use_industry_{y}.csv", index=False)
+        fin.to_csv(out / f"bea_use_final_{y}.csv", index=False)
+        written += [f"bea_use_industry_{y}.csv", f"bea_use_final_{y}.csv"]
+    if "bea_make" in found:
+        p, info = found["bea_make"][0]
+        bea_make_table(p).to_csv(out / f"bea_make_{info['years'][0]}.csv")
+        written.append(f"bea_make_{info['years'][0]}.csv")
     if "ep_industry" in found:
         p = found["ep_industry"][0][0]
         z = zipfile.ZipFile(p)
@@ -230,6 +304,6 @@ def process(root: Path) -> dict:
         {"files": reg, "oews_years": years, "oews_missing_years": gaps,
          "notes": ["OEWS 2021-2025 national totals are rebuilt from the industry packages (private + all government); "
                    "medians for those years are approximations (median_is_approx).",
-                   "BEA file is Total Requirements only; Use and Make tables are not present."]},
+                   "BEA: Total Requirements, Use and Make tables (summary, before redefinitions) when present."]},
         sort_keys=False, allow_unicode=True), encoding="utf-8")
     return {"registry": reg, "written": written, "oews_missing_years": gaps}

@@ -1,4 +1,12 @@
 files:
+- kind: bea_make
+  years:
+  - 2025
+  description: BEA Make of Commodities by Industries, before redefinitions, summary
+  file: Table (1).csv
+  sha256: 64e71fe0602aa482c6b963c9d86b47f1b802efd5a90ebc769020d775424999c8
+  bytes: 27615
+  source_page: null
 - kind: bea_total_requirements
   years:
   - 2025
@@ -8,6 +16,15 @@ files:
   sha256: 9e81e511d56289ecb0765eb05c8512e0134b72a42065f5c2f91dd40162f1d7f1
   bytes: 56676
   source_page: https://www.bea.gov/industry/input-output-accounts-data
+- kind: bea_use
+  years:
+  - 2025
+  description: BEA Use of Commodities by Industries, before redefinitions, producers'
+    prices, summary
+  file: Table.xlsx
+  sha256: 54765e1b970eb6dbf71ccc9ec6bf9f6ee6b33658f254dd0487379221387b37df
+  bytes: 43834
+  source_page: null
 - kind: ep_industry
   years:
   - 2035
@@ -114,4 +131,5 @@ oews_missing_years: []
 notes:
 - OEWS 2021-2025 national totals are rebuilt from the industry packages (private +
   all government); medians for those years are approximations (median_is_approx).
-- BEA file is Total Requirements only; Use and Make tables are not present.
+- 'BEA: Total Requirements, Use and Make tables (summary, before redefinitions) when
+  present.'

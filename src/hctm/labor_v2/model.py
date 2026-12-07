@@ -48,7 +48,8 @@ class Params:
     robot_reach: tuple = (0.2, 0.5)                      # share of a physical task robots can take over [X]
     robot_center: dict = field(default_factory=lambda: {"slow": 2034.0, "base": 2032.3, "fast": 2030.8})  # [S, mode L]
     robot_D: tuple = (8.0, 15.0)                         # robot adoption 10->90% years [X]
-    labor_share: tuple = (0.2, 0.4)                      # labor compensation / gross output [X, ~0.3 US average; BEA Use table pending]
+    labor_share: tuple = (0.2, 0.4)                      # compensation / gross output [X]; only used without the BEA Use table
+    labor_share_scale: tuple = (0.9, 1.1)                # uncertainty on BEA-observed sector labor shares [X]
     pass_through: tuple = (0.5, 1.0)                     # [X]
     elasticity: tuple = (0.3, 1.5)                       # sector price elasticity of demand [X]
     wage_eta: tuple = (0.1, 0.4)                         # wage response to labor demand gap [X]
@@ -113,26 +114,46 @@ def bea_sector(code: str) -> str:
     return "other"
 
 
-def sector_leontief(L: pd.DataFrame) -> pd.DataFrame:
-    """Aggregate the 71x71 BEA total-requirements matrix to OEWS sectors: sum over rows in a group, mean over
-    columns in a group (approximation: equal output weights within a group until BEA output data is added)."""
+def sector_leontief(L: pd.DataFrame, final_demand: pd.Series | None = None) -> pd.DataFrame:
+    """Aggregate the 71x71 BEA total-requirements matrix to OEWS sectors: sum over rows in a group; columns in a group
+    are averaged with final-demand weights when given (so x_sector = L_sector @ f_sector holds exactly), else equally."""
     sec = pd.Series([bea_sector(c) for c in L.index], index=L.index)
     rows = L.groupby(sec.values).sum()
-    return rows.T.groupby(pd.Series([bea_sector(c) for c in rows.columns]).values).mean().T
+    csec = pd.Series([bea_sector(c) for c in rows.columns], index=rows.columns)
+    if final_demand is None:
+        return rows.T.groupby(csec.values).mean().T
+    f = final_demand.reindex(rows.columns).fillna(0.0).clip(lower=0)
+    num = (rows * f).T.groupby(csec.values).sum().T
+    den = f.groupby(csec.values).sum()
+    return num / den.replace(0, np.nan)
+
+
+def industry_final_demand(use_final: pd.DataFrame, make: pd.DataFrame) -> pd.Series:
+    """Final demand by industry = market shares (Make / commodity output) x final demand by commodity (BEA)."""
+    f = use_final.set_index("code")["total_final"]
+    share = make / make.sum(axis=0).replace(0, np.nan)
+    return share.fillna(0.0).reindex(columns=f.index, fill_value=0.0) @ f
 
 
 def industry_response(S_occ: np.ndarray, staff: np.ndarray, wagebill: np.ndarray, Ls: np.ndarray,
-                      labor_share: float, pass_through: float, elasticity: float) -> tuple[np.ndarray, np.ndarray]:
+                      labor_share, pass_through: float, elasticity: float, f: np.ndarray | None = None
+                      ) -> tuple[np.ndarray, np.ndarray]:
     """Sector price and output change for occupation hours-saved shares S_occ.
-    staff: (n_occ, n_sec) employment; wagebill: (n_occ, n_sec) wage bill.
-    Returns (dp_sector, dx_sector) as proportional changes."""
+    staff: (n_occ, n_sec) employment; wagebill: (n_occ, n_sec) wage bill; labor_share: scalar or per-sector
+    compensation / gross output; f: sector final demand (BEA). Returns (dp, dx) as proportional changes.
+      direct_j = -labor_share_j x (wage-bill-weighted hours saved in j)
+      dp_j     = pass_through x sum_i L_ij direct_i          (cost push through supply chains)
+      df_j     = -elasticity x dp_j                          (final demand response)
+      dx_i     = sum_j L_ij f_j df_j / sum_j L_ij f_j        (Leontief output response)"""
     wb_sec = wagebill.sum(axis=0)
-    direct = -labor_share * (S_occ @ wagebill) / np.maximum(wb_sec, 1)        # unit cost change from own labor
-    dp = pass_through * (Ls.T @ direct)                                        # pushed through supply chains
-    df = -elasticity * dp                                                      # final demand response
-    Ln = Ls / Ls.sum(axis=1, keepdims=True)                                    # row-normalized cross-sector link
-    dx = Ln @ df
-    return dp, dx
+    direct = -np.asarray(labor_share) * (S_occ @ wagebill) / np.maximum(wb_sec, 1)
+    dp = pass_through * (Ls.T @ direct)
+    df = -elasticity * dp
+    if f is None:
+        Ln = Ls / Ls.sum(axis=1, keepdims=True)
+        return dp, Ln @ df
+    x = Ls @ f
+    return dp, (Ls @ (f * df)) / np.maximum(x, 1e-9)
 
 
 # ------------------------------------------------------------------ adoption
@@ -155,7 +176,8 @@ def fit_adoption(t_obs, y_obs, potential_at_obs, D_med, D_pi90, rng, n_prior=200
 
 # ------------------------------------------------------------------ one Monte Carlo draw
 def simulate_draw(rng, scen: str, P: Params, shares: pd.DataFrame, base: pd.DataFrame, staff: np.ndarray,
-                  wagebill: np.ndarray, Ls: np.ndarray, years: np.ndarray, ww_cdf: tuple, obs: tuple, prior: dict) -> dict:
+                  wagebill: np.ndarray, Ls: np.ndarray, years: np.ndarray, ww_cdf: tuple, obs: tuple, prior: dict,
+                  sector_ls: np.ndarray | None = None, f_sec: np.ndarray | None = None) -> dict:
     socs = base.index
     sh = shares.reindex(socs).fillna(0.0)
     e1, e2, rb = sh["e1"].to_numpy(), sh["e2"].to_numpy(), sh["robot"].to_numpy()
@@ -182,14 +204,15 @@ def simulate_draw(rng, scen: str, P: Params, shares: pd.DataFrame, base: pd.Data
     S_ai = adopt_ai[:, None] * s_ai * (e1[None, :] + e2[None, :] * feas_e2[:, None])     # (ny, n_occ)
     S_rb = adopt_rb[:, None] * reach * rb[None, :]
     S = np.clip(S_ai + S_rb, 0, 0.95)  # channels are disjoint task sets, so they add
-    ls, pt, el = rng.uniform(*P.labor_share), rng.uniform(*P.pass_through), rng.uniform(*P.elasticity)
+    ls = sector_ls * rng.uniform(*P.labor_share_scale) if sector_ls is not None else rng.uniform(*P.labor_share)
+    pt, el = rng.uniform(*P.pass_through), rng.uniform(*P.elasticity)
     eta = rng.uniform(*P.wage_eta)
     rho = rng.uniform(*P.new_work[scen])
     se = rng.uniform(*P.self_employment)
     staff_share = staff / np.maximum(staff.sum(axis=1, keepdims=True), 1)
     out = {}
     for yi, y in enumerate(years):
-        dp, dx = industry_response(S[yi], staff, wagebill, Ls, ls, pt, el)
+        dp, dx = industry_response(S[yi], staff, wagebill, Ls, ls, pt, el, f=f_sec)
         demand = (staff_share @ (1 + dx)) * (1 - S[yi])          # labor demand vs baseline, per occupation
         b = base[int(y)].to_numpy()
         target = b * demand
@@ -202,5 +225,5 @@ def simulate_draw(rng, scen: str, P: Params, shares: pd.DataFrame, base: pd.Data
                        "new_work": new_work, "self_employment": self_emp, "wage_change": wage_change, "dp": dp, "dx": dx,
                        "baseline_total": b.sum()}
     return {"years": out, "params": {"scenario": scen, "s_ai": s_ai, "robot_reach": reach, "ww_year": ww_year, "t50": t50,
-                                     "D": D, "accel": acc, "labor_share": ls, "pass_through": pt, "elasticity": el,
+                                     "D": D, "accel": acc, "labor_share": float(np.mean(ls)), "pass_through": pt, "elasticity": el,
                                      "wage_eta": eta, "new_work": rho, "self_employment": se}}

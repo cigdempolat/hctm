@@ -43,7 +43,19 @@ def load_inputs(paths: Paths, exposure_col: str = "gpt4_exposure", gamma: float 
         staff.loc[missing] = np.outer(base.loc[missing, "employment"], avg)
         wage.loc[missing] = staff.loc[missing] * base.loc[missing, "mean_wage"].fillna(50000).to_numpy()[:, None]
     L = pd.read_csv(proc / "bea_total_requirements_2025.csv", index_col=0)
-    Ls = M.sector_leontief(L).reindex(index=SECTORS, columns=SECTORS).fillna(0.0)
+    sector_ls = f_sec = None
+    if (proc / "bea_use_industry_2025.csv").exists() and (proc / "bea_make_2025.csv").exists():
+        use = pd.read_csv(proc / "bea_use_industry_2025.csv")
+        f_ind = M.industry_final_demand(pd.read_csv(proc / "bea_use_final_2025.csv"),
+                                        pd.read_csv(proc / "bea_make_2025.csv", index_col=0))
+        Ls = M.sector_leontief(L, f_ind).reindex(index=SECTORS, columns=SECTORS).fillna(0.0)
+        use["sector"] = use["code"].map(M.bea_sector)
+        g = use.groupby("sector")[["compensation", "gross_output"]].sum()
+        sector_ls = (g["compensation"] / g["gross_output"]).reindex(SECTORS).fillna(
+            g["compensation"].sum() / g["gross_output"].sum()).to_numpy()
+        f_sec = f_ind.groupby(f_ind.index.map(M.bea_sector)).sum().reindex(SECTORS).fillna(0.0).clip(lower=1.0).to_numpy()
+    else:
+        Ls = M.sector_leontief(L).reindex(index=SECTORS, columns=SECTORS).fillna(0.0)
     for s in SECTORS:  # sectors without a BEA counterpart: identity
         if Ls.loc[s, s] == 0:
             Ls.loc[s, s] = 1.0
@@ -53,6 +65,7 @@ def load_inputs(paths: Paths, exposure_col: str = "gpt4_exposure", gamma: float 
     snap = pd.read_csv(paths.root / "data" / "snapshots" / "fred_genai_adoption.csv").dropna(subset=["time_saved_pct"])
     obs = (quarter_mid(snap["date"]).to_numpy(), snap["time_saved_pct"].to_numpy() / 100)
     return {"tasks": tasks, "shares": shares, "base": base, "staff": staff, "wage": wage, "Ls": Ls, "ww": ww,
+            "sector_ls": sector_ls, "f_sec": f_sec,
             "prior": prior, "obs": obs, "ep": ep}
 
 
@@ -62,7 +75,8 @@ def run_mc(inp: dict, n: int = 400, seed: int = 11, P: M.Params | None = None, s
     out = {}
     for s in scenarios:
         out[s] = [M.simulate_draw(rng, s, P, inp["shares"], inp["base"], inp["staff"].to_numpy(), inp["wage"].to_numpy(),
-                                  inp["Ls"].to_numpy(), YEARS, inp["ww"], inp["obs"], inp["prior"]) for _ in range(n)]
+                                  inp["Ls"].to_numpy(), YEARS, inp["ww"], inp["obs"], inp["prior"],
+                                  inp.get("sector_ls"), inp.get("f_sec")) for _ in range(n)]
     return out
 
 
@@ -149,7 +163,7 @@ def run(paths: Paths, out_dir: Path | None = None, n: int = 400, quick: bool = F
     sens = []
     for label, kw in [("GPT-4 labels, gamma 0.5 (main)", {}), ("human labels", {"exposure_col": "human_exposure_agg"}),
                       ("gamma 0 (no frequency weight)", {"gamma": 0.0}), ("gamma 1", {"gamma": 1.0}),
-                      ("labor share 0.35-0.65 (pre-fix range)", {"P": M.Params(labor_share=(0.35, 0.65))}),
+                      ("BEA labor shares x0.8-1.2", {"P": M.Params(labor_share_scale=(0.8, 1.2))}),
                       ("elasticity 1.0-2.0", {"P": M.Params(elasticity=(1.0, 2.0))})]:
         P = kw.pop("P", None)
         i2 = inp if not kw else load_inputs(paths, **kw)
@@ -286,8 +300,8 @@ def report(out, res, agg, occ, sectors, sens, ev, v1agg):
     lines += ["## Limits", "",
               "- O*NET has no task durations; frequency × importance × relevance stands in for time share.",
               "- Physical tasks are found with a keyword rule (transparent but crude); robot reach and timing are assumptions.",
-              "- Sector labor shares (now 0.2–0.4 of gross output), demand elasticities and final-demand weights are provisional until the BEA "
-              "Use and Make tables are added. The sensitivity table shows net jobs move by about 1M with this choice — the largest open input.",
+              "- Sector labor shares and final demand are observed (BEA 2025 Use and Make tables); pass-through and demand "
+              "elasticities remain assumptions (see sensitivity).",
               "- Exposure labels are from 2023; human and GPT-4 label versions are compared in the sensitivity table.",
               "- Mobility is aggregate (new work and new businesses absorb displaced workers); destinations by occupation come in Phase 4."]
     (out / "report.md").write_text("\n".join(lines), encoding="utf-8")

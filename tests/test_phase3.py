@@ -53,3 +53,21 @@ def test_industry_response_signs():
 def test_bea_sector_mapping():
     assert M.bea_sector("111CA") == "11" and M.bea_sector("3361MV") == "31-33" and M.bea_sector("GSLE") == "99"
     assert M.bea_sector("5415") == "54" and M.bea_sector("HS") == "53"
+
+
+def test_sector_leontief_preserves_output_identity():
+    codes = ["111CA", "113FF", "211", "54"]
+    L = pd.DataFrame(np.array([[1.3, 0.1, 0.0, 0.05], [0.2, 1.1, 0.0, 0.0], [0.1, 0.0, 1.2, 0.1], [0.1, 0.1, 0.1, 1.2]]),
+                     index=codes, columns=codes)
+    f = pd.Series([10.0, 5.0, 8.0, 20.0], index=codes)
+    Ls = M.sector_leontief(L, f)
+    x = (L @ f).groupby([M.bea_sector(c) for c in codes]).sum()
+    fs = f.groupby([M.bea_sector(c) for c in codes]).sum()
+    assert np.allclose((Ls @ fs).reindex(x.index), x)
+
+
+def test_industry_final_demand_conserves_total():
+    make = pd.DataFrame([[90.0, 0.0], [10.0, 50.0]], index=["A", "B"], columns=["A", "B"])
+    fin = pd.DataFrame({"code": ["A", "B"], "total_final": [40.0, 30.0]})
+    f = M.industry_final_demand(fin, make)
+    assert f.sum() == pytest.approx(70.0) and f["A"] == pytest.approx(36.0)

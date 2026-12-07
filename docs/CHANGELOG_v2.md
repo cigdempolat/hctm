@@ -22,3 +22,16 @@ analysis/adoption_eval.py, validation/metrics.py, phase2.py.
 
 ## Open (later phases)
 C5, H1 (partly addressed by the hierarchical model), H3, H4–H10, M1, M2, M4, M8, M9 (re-verification), L2–L4.
+
+## Phase 3 update: BEA Use and Make tables
+- `hctm manual` recognizes the BEA Use (xlsx/csv) and Make (csv) summary tables.
+- Sector labor shares (compensation / gross output) and final demand by industry are now observed (BEA 2025);
+  the assumed 0.2-0.4 labor share is only a fallback. Base 2030 net jobs: -2.4M (80% -4.1 to -0.8).
+
+## Phase 4: stock-flow consistent economy (fixes C5)
+- `src/hctm/economy/sfc.py`: households by pay fifth, firms, government, citizen fund, rest of world; every flow has
+  a payer and a receiver; flow and stock identities asserted every year (max error ~1e-9 of GDP).
+- Calibrated to BEA 2025 (GDP $30.9T, shares of compensation, surplus, taxes, consumption, investment, government).
+- No-AI run solves government spending so employment follows the BLS projection; AI runs keep that path.
+- Policies funded inside the model (levy on profits above the 2025 share); the citizen fund pays only what it earns.
+- `hctm phase4`; report in `reports/phase4/`; tests in `tests/test_phase4.py`.

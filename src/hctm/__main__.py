@@ -23,6 +23,8 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("manual", help="identify and standardize files in data/raw/manual/")
     p3 = sub.add_parser("phase3", help="v2 labor market model (needs `hctm manual` and `hctm phase2` first)")
     p3.add_argument("--quick", action="store_true")
+    p4 = sub.add_parser("phase4", help="v2 stock-flow consistent economy (needs phase3 inputs)")
+    p4.add_argument("--quick", action="store_true")
     p2 = sub.add_parser("phase2", help="v2 forecasting corrections: growth ensemble, hierarchical adoption, validation")
     p2.add_argument("--quick", action="store_true", help="fewer samples and origins (for testing)")
     sub.add_parser("run-all", help="fetch, build and run every step and the backtests")
@@ -43,6 +45,17 @@ def main(argv: list[str] | None = None) -> int:
         e = res["early_evidence"]
         print(f"early evidence slope {e['slope'] * 100:+.1f} (95% CI {e['slope_ci95'][0] * 100:+.1f} to {e['slope_ci95'][1] * 100:+.1f})")
         print("report: reports/phase3/report.md")
+        return 0
+
+    if args.cmd == "phase4":
+        from hctm.economy.phase4 import run as run4
+        df = run4(paths, quick=args.quick)["results"]
+        d = df[(df["year"] == 2030) & (df["policy"] == "status_quo")]
+        for _, r in d.iterrows():
+            print(f"{r.scenario:5} 2030: real GDP {r.real_gdp_pct:+.1f}%  jobs {r.employment_pct:+.1f}%  "
+                  f"unemployment {r.unemployment_rate:.1f}%  labor share {r.labor_share:.1f}%")
+        print(f"max accounting identity error: {df['max_identity_error'].max():.1e} of GDP")
+        print("report: reports/phase4/report.md")
         return 0
 
     if args.cmd == "manual":
@@ -83,7 +96,7 @@ def main(argv: list[str] | None = None) -> int:
                  ["analyze", "society"], ["backtest"]]
         if (paths.raw / "manual").exists():
             steps.insert(1, ["manual"])
-            steps.append(["phase3"])
+            steps += [["phase3"], ["phase4"]]
         for s in steps:
             print(f"\n=== hctm {' '.join(s)} ===")
             rc = main(s)
