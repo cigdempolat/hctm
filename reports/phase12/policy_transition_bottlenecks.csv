@@ -1,0 +1,188 @@
+soc,occupation,emp_2025,ai_saved_median_pct,viable,desirable,safe_and_desirable
+43-4051,Customer Service Representatives,2595750.0,9.512963450964282,39,39,0
+43-6014,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",1706790.0,9.343517400857792,37,36,0
+43-3031,"Bookkeeping, Accounting, and Auditing Clerks",1373680.0,9.200590934838207,60,52,0
+41-3091,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",1256010.0,9.31757579035539,30,9,0
+43-3021,Billing and Posting Clerks,404060.0,9.121217354414254,34,32,0
+43-5061,"Production, Planning, and Expediting Clerks",390160.0,8.285740033706638,5,5,0
+43-4081,"Hotel, Motel, and Resort Desk Clerks",261420.0,8.522161994643024,26,26,0
+43-9041,Insurance Claims and Policy Processing Clerks,214250.0,9.512963450964282,43,38,0
+29-2072,Medical Records Specialists,194720.0,9.146644376065135,43,40,0
+43-9021,Data Entry Keyers,127080.0,9.42153245338894,32,32,0
+43-4181,Reservation and Transportation Ticket Agents and Travel Clerks,118720.0,8.76135130594817,9,9,0
+43-5011,Cargo and Freight Agents,97680.0,9.142802321877154,1,1,0
+43-4151,Order Clerks,75200.0,9.512963450964282,11,11,0
+43-4071,File Clerks,73450.0,8.84268963168784,26,26,0
+17-3022,Civil Engineering Technologists and Technicians,68520.0,9.260016337106206,7,7,0
+17-3031,Surveying and Mapping Technicians,58010.0,8.791951948243232,3,3,0
+27-4021,Photographers,51770.0,8.696426572529868,2,2,0
+23-2093,"Title Examiners, Abstractors, and Searchers",48570.0,8.654571877314659,37,30,0
+27-4032,Film and Video Editors,25610.0,8.72185810842742,10,9,0
+27-4031,"Camera Operators, Television, Video, and Film",21550.0,8.292585158378632,0,0,0
+27-3011,Broadcast Announcers and Radio Disc Jockeys,21240.0,8.868100723487045,6,6,0
+43-4041,"Credit Authorizers, Checkers, and Clerks",12030.0,9.02194989103789,38,35,0
+13-1032,"Insurance Appraisers, Auto Damage",11560.0,9.146644376064446,0,0,0
+25-4011,Archivists,7970.0,8.86948187346597,31,31,0
+43-4021,Correspondence Clerks,4290.0,9.32513981211264,43,41,0
+19-3093,Historians,3450.0,8.18170530513539,29,29,0
+51-6092,Fabric and Apparel Patternmakers,2950.0,8.725168268013693,6,6,0
+41-4012,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",1238190.0,9.14664437606547,12,11,1
+43-6011,Executive Secretaries and Executive Administrative Assistants,459910.0,8.792002678958832,62,30,1
+41-4011,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",284770.0,8.473276368381288,19,9,1
+27-1024,Graphic Designers,197830.0,8.074156939670868,37,36,1
+41-9022,Real Estate Sales Agents,193380.0,8.64847228153907,8,6,1
+43-4031,"Court, Municipal, and License Clerks",179740.0,9.124777985931068,42,41,1
+43-3011,Bill and Account Collectors,158830.0,9.260016337106206,43,38,1
+43-6012,Legal Secretaries and Administrative Assistants,156290.0,9.200590934838207,44,37,1
+43-3051,Payroll and Timekeeping Clerks,153140.0,9.412144164194213,49,39,1
+43-4161,"Human Resources Assistants, Except Payroll and Timekeeping",90220.0,9.051114815329333,53,52,1
+43-3061,Procurement Clerks,55810.0,9.25773364091127,23,22,1
+41-3041,Travel Agents,55110.0,9.146644375525446,48,45,1
+39-6012,Concierges,49250.0,8.519322826476758,12,12,1
+31-9094,Medical Transcriptionists,41550.0,8.698109236265667,30,30,1
+51-5111,Prepress Technicians and Workers,23840.0,9.24061763400922,12,12,1
+27-3092,Court Reporters and Simultaneous Captioners,12870.0,8.288881948641302,31,11,1
+43-6013,Medical Secretaries and Administrative Assistants,961610.0,9.512963450964282,39,39,2
+43-4061,"Eligibility Interviewers, Government Programs",154790.0,9.067295000083124,58,55,2
+41-9041,Telemarketers,58430.0,9.51296345096428,24,24,2
+27-1011,Art Directors,53070.0,8.35213959946449,52,21,2
+27-3043,Writers and Authors,47940.0,9.008068595459,42,33,2
+27-3042,Technical Writers,45510.0,9.144673678760315,21,10,2
+17-1021,Cartographers and Photogrammetrists,14260.0,9.146644376017258,14,13,2
+43-9081,Proofreaders and Copy Markers,4580.0,9.146644376062154,18,18,2
+43-9031,Desktop Publishers,3350.0,9.338004220804502,20,20,2
+43-9061,"Office Clerks, General",2464940.0,8.982840274921559,51,48,3
+11-3031,Financial Managers,841710.0,8.869476597980645,98,22,3
+15-1232,Computer User Support Specialists,717180.0,8.42321702069327,12,12,3
+41-3021,Insurance Sales Agents,479100.0,9.146644373931954,31,31,3
+11-2021,Marketing Managers,395240.0,8.473600056716082,88,17,3
+15-1231,Computer Network Support Specialists,146200.0,8.137346911002998,16,16,3
+13-2082,Tax Preparers,76460.0,9.146644376062941,58,54,3
+25-4031,Library Technicians,68690.0,8.219389820686361,29,27,3
+17-1022,Surveyors,50820.0,8.328363794967796,24,20,3
+27-3023,"News Analysts, Reporters, and Journalists",39250.0,9.146644376064827,37,37,3
+27-4012,Broadcast Technicians,21110.0,8.456557002090214,15,15,3
+27-1014,Special Effects Artists and Animators,19970.0,9.146644369543758,21,15,3
+27-1013,"Fine Artists, Including Painters, Sculptors, and Illustrators",11230.0,8.487231664300735,12,11,3
+11-3021,Computer and Information Systems Managers,670560.0,8.58835594664626,68,21,4
+41-9021,Real Estate Brokers,46100.0,9.146644376062154,31,27,4
+13-1011,"Agents and Business Managers of Artists, Performers, and Athletes",12620.0,8.396618551534191,49,43,4
+15-1244,Network and Computer Systems Administrators,314340.0,8.971494900811786,23,21,5
+41-3011,Advertising Sales Agents,91700.0,8.69523797295423,55,49,5
+13-2081,"Tax Examiners and Collectors, and Revenue Agents",56610.0,8.849714388675102,58,49,5
+13-2031,Budget Analysts,47160.0,8.783454266199833,39,25,5
+17-3013,Mechanical Drafters,39960.0,8.390018115374513,26,23,5
+31-9095,Pharmacy Aides,39520.0,8.394575956747262,15,15,5
+43-4011,Brokerage Clerks,35140.0,9.146644375971805,58,35,5
+15-1252,Software Developers,1687900.0,8.926583263145208,31,16,6
+11-2022,Sales Managers,637090.0,8.78176318766556,98,21,6
+13-2072,Loan Officers,274330.0,8.87711332993614,60,49,6
+15-1254,Web Developers,70190.0,9.146644376056512,33,28,6
+13-2041,Credit Analysts,64390.0,9.146644375956258,43,29,6
+27-2041,Music Directors and Composers,12540.0,8.355956245710038,55,51,6
+13-2053,Insurance Underwriters,105420.0,9.146644374904756,56,42,7
+11-3061,Purchasing Managers,84320.0,9.001313262930363,92,24,7
+19-3094,Political Scientists,5550.0,9.144310690370471,96,19,7
+41-1011,First-Line Supervisors of Retail Sales Workers,1121810.0,8.437482671614767,13,11,8
+43-4171,Receptionists and Information Clerks,910180.0,9.100747941919211,52,52,8
+43-4131,Loan Interviewers and Clerks,164790.0,9.146644371170801,66,66,8
+25-1194,"Career/Technical Education Teachers, Postsecondary",114110.0,8.057265504674255,11,10,8
+17-3011,Architectural and Civil Drafters,103700.0,8.778014709216562,40,40,8
+17-2061,Computer Hardware Engineers,76660.0,8.348482817577091,68,19,8
+27-1021,Commercial and Industrial Designers,33480.0,8.941360734307773,24,24,8
+51-9162,Computer Numerically Controlled Tool Programmers,28490.0,8.591342707219631,51,28,8
+11-2011,Advertising and Promotions Managers,21460.0,8.961567392047803,91,29,8
+19-2012,Physicists,20430.0,8.263945016752736,75,20,8
+43-2021,Telephone Operators,2830.0,9.281973061075458,46,46,8
+19-3032,Industrial-Organizational Psychologists,790.0,8.178365225208456,140,21,8
+41-2021,Counter and Rental Clerks,400810.0,8.01507247000915,25,25,9
+15-1212,Information Security Analysts,190640.0,9.146644312331297,41,25,9
+15-1241,Computer Network Architects,179740.0,8.53723398391454,44,26,9
+17-3023,Electrical and Electronic Engineering Technologists and Technicians,95130.0,8.108096751672537,38,33,9
+43-4121,"Library Assistants, Clerical",85520.0,8.536613201776259,33,33,9
+15-1242,Database Administrators,69990.0,9.146643283987956,31,24,9
+41-9031,Sales Engineers,51780.0,8.516984595132268,51,31,9
+11-2033,Fundraising Managers,38810.0,9.146644375570187,99,34,9
+19-4061,Social Science Research Assistants,30630.0,8.584280533019362,50,49,9
+17-3012,Electrical and Electronics Drafters,17920.0,8.971583242752287,35,34,9
+19-3011,Economists,17790.0,8.664864229483292,76,35,9
+41-3031,"Securities, Commodities, and Financial Services Sales Agents",489570.0,9.146644348503024,70,60,10
+15-1255,Web and Digital Interface Designers,113330.0,9.146644376030096,47,37,10
+43-9071,"Office Machine Operators, Except Computer",25130.0,8.888515844490774,45,45,10
+15-2021,Mathematicians,2020.0,8.245854173729741,47,30,10
+13-2011,Accountants and Auditors,1449500.0,9.146644375840495,57,45,11
+25-4022,Librarians and Media Collections Specialists,133790.0,8.73104217745114,67,65,11
+43-5031,Public Safety Telecommunicators,102500.0,8.627458523994811,16,15,11
+17-2011,Aerospace Engineers,67710.0,8.298120333981965,51,33,11
+11-3131,Training and Development Managers,48050.0,8.643197181203096,105,33,11
+13-1031,"Claims Adjusters, Examiners, and Investigators",324230.0,9.005973758670526,57,46,12
+15-2051,Data Scientists,262440.0,9.146644375937187,71,42,12
+15-1253,Software Quality Assurance Analysts and Testers,186740.0,8.828172072221463,40,33,12
+13-2061,Financial Examiners,67830.0,8.287979323663414,78,66,12
+15-1243,Database Architects,67130.0,9.146644366958327,60,27,12
+17-2171,Petroleum Engineers,18060.0,8.249068403892485,73,32,12
+13-2052,Personal Financial Advisors,266800.0,8.986509671820281,93,59,13
+25-3041,Tutors,175070.0,8.745968524793671,19,19,13
+13-1141,"Compensation, Benefits, and Job Analysis Specialists",112380.0,8.282080570475307,82,69,13
+15-1251,Computer Programmers,92230.0,9.146644375998475,46,39,13
+13-1075,Labor Relations Specialists,64820.0,8.515008280640615,94,68,13
+15-1221,Computer and Information Research Scientists,37200.0,8.319235339367648,68,30,13
+49-3091,Bicycle Repairers,12150.0,8.82622153488727,18,18,13
+29-2036,Medical Dosimetrists,3410.0,8.125141914059403,43,24,13
+11-3071,"Transportation, Storage, and Distribution Managers",221190.0,8.661740220411376,72,46,14
+19-2011,Astronomers,2120.0,8.082856131935104,65,38,14
+19-3092,Geographers,1400.0,8.537440947537979,86,68,14
+11-9141,"Property, Real Estate, and Community Association Managers",311180.0,8.506510350828169,48,47,15
+19-3091,Anthropologists and Archeologists,8990.0,8.415299639510252,78,77,15
+11-3121,Human Resources Managers,220660.0,8.760748686579095,135,31,16
+13-2099,"Financial Specialists, All Other",132130.0,9.028180974178973,87,81,16
+11-9121,Natural Sciences Managers,108690.0,8.60678139821513,115,36,16
+17-2072,"Electronics Engineers, Except Computer",96900.0,8.53649164168886,60,41,16
+27-1025,Interior Designers,71500.0,8.559758130446616,72,71,16
+13-1082,Project Management Specialists,1066670.0,9.146644375947055,84,61,17
+51-9141,Semiconductor Processing Technicians,31460.0,8.129911786019264,47,45,17
+15-2099,"Mathematical Science Occupations, All Other",3720.0,8.848823231436958,50,47,17
+13-1051,Cost Estimators,224220.0,9.146644376050581,66,63,18
+41-1012,First-Line Supervisors of Non-Retail Sales Workers,214390.0,8.787896177239404,56,48,18
+15-2041,Statisticians,29030.0,9.14664437267713,67,61,18
+43-1011,First-Line Supervisors of Office and Administrative Support Workers,1436670.0,8.474914990342725,67,58,19
+13-1161,Market Research Analysts and Marketing Specialists,899580.0,9.146644376064586,111,104,19
+15-1299,"Computer Occupations, All Other",435370.0,9.096035982910381,76,53,19
+17-1011,"Architects, Except Landscape and Naval",106770.0,8.30901480364416,69,62,19
+19-1013,Soil and Plant Scientists,15730.0,9.06385431648252,56,55,19
+19-2021,Atmospheric and Space Scientists,10000.0,8.71965309945236,83,77,19
+13-1071,Human Resources Specialists,912430.0,8.918890864564203,71,62,20
+17-2151,"Mining and Geological Engineers, Including Mining Safety Engineers",6080.0,8.058939181016958,60,48,20
+43-5021,Couriers and Messengers,68640.0,8.79223242719394,38,38,21
+19-2099,"Physical Scientists, All Other",22300.0,8.497916904935035,91,65,21
+19-2043,Hydrologists,5850.0,8.532783362308157,56,52,21
+17-2112,Industrial Engineers,365740.0,8.592047318910025,67,61,22
+19-1011,Animal Scientists,3100.0,8.920031189414061,61,61,23
+13-1081,Logisticians,251040.0,8.699053693030661,86,84,24
+15-2031,Operations Research Analysts,108500.0,8.763700476199384,77,75,24
+19-3051,Urban and Regional Planners,44240.0,8.724231657507147,115,102,24
+19-3099,"Social Scientists and Related Workers, All Other",37100.0,8.901452409549947,110,94,25
+17-2031,Bioengineers and Biomedical Engineers,23480.0,9.01745446202339,65,58,25
+17-2051,Civil Engineers,367840.0,8.55327746651823,81,70,26
+19-1029,"Biological Scientists, All Other",55850.0,8.142841886567675,80,75,26
+15-1211,Computer Systems Analysts,519530.0,8.928774307123547,78,66,27
+27-3031,Public Relations Specialists,283380.0,8.498710787924526,113,104,27
+13-2071,Credit Counselors,27770.0,9.052212691407526,116,116,27
+13-1199,"Business Operations Specialists, All Other",1087090.0,8.208743411457409,120,108,28
+13-1131,Fundraisers,111040.0,8.164894813805468,108,100,28
+19-2041,"Environmental Scientists and Specialists, Including Health",89240.0,8.78383914181338,99,97,30
+25-1021,"Computer Science Teachers, Postsecondary",35480.0,8.71112467658895,128,107,30
+19-3022,Survey Researchers,8290.0,9.14664432466826,123,121,30
+11-9111,Medical and Health Services Managers,597080.0,8.0296326519243,124,64,32
+25-1192,"Family and Consumer Sciences Teachers, Postsecondary",2770.0,8.717098463276693,109,103,35
+13-1151,Training and Development Specialists,458300.0,9.146644376064748,131,125,43
+47-2072,Pile Driver Operators,2220.0,8.546561955116278,177,79,45
+51-4071,Foundry Mold and Coremakers,12790.0,8.525864868551942,128,123,51
+49-3041,Farm Equipment Mechanics and Service Technicians,37870.0,8.168344756332486,112,107,52
+45-2092,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",265500.0,8.285679944441467,136,136,56
+47-2171,Reinforcing Iron and Rebar Workers,13800.0,8.7734812833341,140,117,60
+45-4022,Logging Equipment Operators,21050.0,8.237506446728867,137,130,64
+53-7051,Industrial Truck and Tractor Operators,774420.0,8.779726756928055,143,143,67
+47-2121,Glaziers,58480.0,8.269270943872874,141,126,67
+53-7062,"Laborers and Freight, Stock, and Material Movers, Hand",2950280.0,8.317373548900434,160,160,74
+51-2031,Engine and Other Machine Assemblers,34000.0,8.644570077317285,187,161,77

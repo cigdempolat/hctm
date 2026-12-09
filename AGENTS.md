@@ -15,7 +15,7 @@ emerging occupations, industries, skills and opportunities. Read `docs/V3_MASTER
 pip install -e .[dev,app,bayes]
 python -m pytest -q                 # must pass before every commit
 python -m hctm run-all              # full pipeline (needs data/raw/manual downloads, see docs/DATA_DOWNLOADS.md)
-python -m hctm phase3 | phase4 | phase5 [--part …] | phase6 | phase7 | phase8 … | phase9 | phase9b | phase10 | phase11
+python -m hctm phase3 | phase4 | phase5 [--part …] | phase6 | phase7 | phase8 … | phase9 | phase9b | phase10 | phase11 | phase12
 python -m hctm provenance           # regenerates docs/DATA_PROVENANCE.md and docs/ASSUMPTION_REGISTRY.md
 streamlit run app/streamlit_app.py
 ```

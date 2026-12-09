@@ -32,6 +32,14 @@ def main(argv: list[str] | None = None) -> int:
     p8.add_argument("--quick", action="store_true")
     p9 = sub.add_parser("phase9", help="emerging occupation engine")
     p9.add_argument("--quick", action="store_true")
+    p12 = sub.add_parser("phase12", help="personalized recommendation engine (examples + validation)")
+    p12.add_argument("--draws", type=int, default=20)
+    rc = sub.add_parser("recommend", help="career recommendations for one occupation (no data stored)")
+    rc.add_argument("--occupation", required=False)
+    rc.add_argument("--kind", default="employee")
+    rc.add_argument("--interests")
+    rc.add_argument("--education-years", type=float)
+    rc.add_argument("--max-education-gap", type=float)
     p11 = sub.add_parser("phase11", help="future skill intelligence")
     p11.add_argument("--draws", type=int, default=20)
     p10 = sub.add_parser("phase10", help="industry and business opportunity engine")
@@ -73,6 +81,21 @@ def main(argv: list[str] | None = None) -> int:
         res = run8(paths, part=args.part, quick=args.quick)
         for k, v in res.items():
             print(k, {a: b for a, b in v.items() if not hasattr(b, "to_string")})
+        return 0
+
+    if args.cmd == "phase12":
+        from hctm.recommend.run import run as run12, write_report as write12
+        write12(paths, run12(paths, n=args.draws))
+        print("report: reports/phase12/report.md; examples: reports/phase12/examples/")
+        return 0
+
+    if args.cmd == "recommend":
+        from hctm.recommend import engine as EN
+        from hctm.recommend.run import build_world, report_employee, report_student
+        w = build_world(paths)
+        p = EN.Profile(kind=args.kind, occupation=args.occupation, interests=args.interests,
+                       education_years=args.education_years, max_education_gap_years=args.max_education_gap)
+        print(report_student(w, p) if p.kind == "student" else report_employee(w, "cli", p))
         return 0
 
     if args.cmd == "phase11":

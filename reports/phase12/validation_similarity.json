@@ -1,0 +1,13 @@
+{
+  "n_occ": 441,
+  "share_pairs_observed": 0.3291640898783756,
+  "auc_similarity": 0.6342044038835254,
+  "auc_same_major_group": 0.5318449438758965,
+  "auc_wage_proximity": 0.5295818988630779,
+  "auc_similarity_plus_group": 0.6350105184484561,
+  "spearman_prob_given_observed": 0.29139116050643965,
+  "observed_rate_viable": 0.5416408987837559,
+  "observed_rate_not_viable": 0.3055555555555556,
+  "share_of_flow_in_viable": 0.3816522319458864,
+  "share_observed_flow_wage_ratio_ge_075": 0.6474389524431939
+}
