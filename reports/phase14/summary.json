@@ -1,0 +1,42 @@
+{
+ "emergence": {
+  "precision_at_k": 0.05,
+  "recall": 0.15714285714285714,
+  "median_lead_years": 7.5833333333332575,
+  "n_targets": 70,
+  "n_signals": 35,
+  "null_recall_mean": 0.1657142857142857,
+  "cv_auc_baseline": 0.7912989591353444,
+  "cv_auc_signals": 0.6489003770910619,
+  "persistence": {
+   "incorporated": 0.56,
+   "still_emerging": 0.303,
+   "not_retained": 0.137
+  }
+ },
+ "industry_formation": {
+  "n_sectors": 19,
+  "spearman_momentum_2011_15": 0.6666666666666666,
+  "spearman_entry_rate_2015": 0.6666666666666666,
+  "mae_momentum_pp": 0.8161193116939086,
+  "mae_mean_baseline_pp": 1.1587559159601728
+ },
+ "skill_premia": {
+  "rank_2015_vs_2025": 0.964805130358438,
+  "premium2015_vs_intensity_change": 0.7924189792724357
+ },
+ "rob_explorer": {
+  "k": 20,
+  "top_k_overlap_mean": 0.7795000000000001,
+  "top_k_overlap_p10": 0.65,
+  "spearman_mean": 0.8979146343603236,
+  "spearman_p10": 0.7955501873003276
+ },
+ "rob_skills": {
+  "k": 10,
+  "top_k_overlap_mean": 0.6715000000000001,
+  "top_k_overlap_p10": 0.3,
+  "spearman_mean": 0.8350422836710157,
+  "spearman_p10": 0.5833877367232843
+ }
+}

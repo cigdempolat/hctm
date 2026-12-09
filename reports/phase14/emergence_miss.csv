@@ -1,0 +1,60 @@
+new_code,new_title,kind
+11-2033,Fundraising Managers,split
+11-3012,Administrative Services Managers,split
+11-3013,Facilities Managers,split
+11-9072,"Entertainment and Recreation Managers, Except Gambling",carved_from_residual
+11-9179,"Personal Service Managers, All Other",carved_from_residual
+13-1199,"Business Operations Specialists, All Other",carved_from_residual
+13-2022,Appraisers of Personal and Business Property,split
+13-2023,Appraisers and Assessors of Real Estate,split
+13-2051,Financial and Investment Analysts,split
+13-2099,"Financial Specialists, All Other",carved_from_residual
+15-1242,Database Administrators,split
+15-1254,Web Developers,split
+17-3028,Calibration Technologists and Technicians,carved_from_residual
+19-3033,Clinical and Counseling Psychologists,split
+19-3034,School Psychologists,split
+19-4012,Agricultural Technicians,split
+19-4013,Food Science Technicians,split
+19-4043,"Geological Technicians, Except Hydrologic Technicians",split
+19-4099,"Life, Physical, and Social Science Technicians, All Other",carved_from_residual
+25-3041,Tutors,carved_from_residual
+25-9049,"Teaching Assistants, All Other",split
+27-2091,"Disc Jockeys, Except Radio",carved_from_residual
+27-4015,Lighting Technicians,carved_from_residual
+27-4099,"Media and Communication Equipment Workers, All Other",carved_from_residual
+29-1212,Cardiologists,carved_from_residual
+29-1213,Dermatologists,carved_from_residual
+29-1214,Emergency Medicine Physicians,carved_from_residual
+29-1217,Neurologists,carved_from_residual
+29-1222,"Physicians, Pathologists",carved_from_residual
+29-1224,Radiologists,carved_from_residual
+29-1229,"Physicians, All Other",carved_from_residual
+29-1241,"Ophthalmologists, Except Pediatric",carved_from_residual
+29-1242,"Orthopedic Surgeons, Except Pediatric",split
+29-1243,Pediatric Surgeons,split
+29-1249,"Surgeons, All Other",split
+29-1291,Acupuncturists,carved_from_residual
+29-1299,"Healthcare Diagnosing or Treating Practitioners, All Other",carved_from_residual
+29-2036,Medical Dosimetrists,carved_from_residual
+29-2042,Emergency Medical Technicians,split
+29-2043,Paramedics,split
+29-2072,Medical Records Specialists,split
+29-9093,Surgical Assistants,carved_from_residual
+29-9099,"Healthcare Practitioners and Technical Workers, All Other",carved_from_residual
+33-1091,First-Line Supervisors of Security Workers,carved_from_residual
+33-1099,"First-Line Supervisors of Protective Service Workers, All Other",carved_from_residual
+33-9094,School Bus Monitors,carved_from_residual
+33-9099,"Protective Service Workers, All Other",carved_from_residual
+39-1014,"First-line Supervisors of Entertainment and Recreation Workers, Except Gambling Services",split
+39-1022,First-Line Supervisors of Personal Service Workers,split
+39-4012,Crematory Operators,carved_from_residual
+39-9099,"Personal Care and Service Workers, All Other",carved_from_residual
+47-5022,"Excavating and Loading Machine and Dragline Operators, Surface Mining",split
+47-5023,"Earth Drillers, Except Oil and Gas",split
+53-1043,First-Line Supervisors of Material-Moving Machine and Vehicle Operators,split
+53-1049,"First Line Supervisors of Transportation Workers, All Other",split
+53-3051,"Bus Drivers, School",split
+53-3054,Taxi Drivers,split
+53-6032,Aircraft Service Attendants,carved_from_residual
+53-6099,"Transportation Workers, All Other",carved_from_residual

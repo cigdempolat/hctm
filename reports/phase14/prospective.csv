@@ -1,0 +1,6 @@
+id,component,resolve_after,intact,status
+P1_capability_2027,AI capability (Phase 2),2028-03-31,True,pending
+P2_emerging_occupations,Emerging occupations (Phase 9),2029-12-31,True,pending
+P3_energy_bottleneck,Bottlenecks (Phase 10),2031-12-31,True,pending
+P4_skill_shares,Skills (Phase 11),2031-06-30,True,pending
+P5_macro_2030,"Economy (Phase 8, conditional)",2031-06-30,True,pending

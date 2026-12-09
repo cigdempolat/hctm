@@ -203,7 +203,7 @@ def run(root: Path, write: bool = True) -> dict:
            "text_match": {k: v for k, v in tm.items() if k != "matches"}, "text_match_matches": tm["matches"],
            "text_match_null_recall": (float(np.mean(null_recall)), float(np.percentile(null_recall, 95))),
            "persistence_shares": fate, "persistence_auc": pers_auc, "n_new_2015": int(len(per)),
-           "post_growth": post, "signals": sigs, "panel": d, "persistence_rows": per}
+           "post_growth": post, "signals": sigs, "panel": d, "persistence_rows": per, "emb": emb, "classified": cls}
     if write:
         d.to_csv(out / "restructuring_panel.csv", index=False)
         auc.to_csv(out / "auc.csv", index=False)

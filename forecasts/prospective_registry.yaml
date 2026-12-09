@@ -1,0 +1,55 @@
+- id: P1_capability_2027
+  component: AI capability (Phase 2)
+  made: '2026-12-09'
+  vintage: 2026-12-09_v3_phase12
+  prediction: 'METR 50% time horizon of the best model released by end-2027: median 257 h, 80% interval 27-1236 h'
+  resolve_after: '2028-03-31'
+  data: METR time-horizon updates (eval-analysis-public)
+  success: observed value inside the 80% interval; also score CRPS against the ensemble
+  status: pending
+  hash: d51361ebb61c5048
+- id: P2_emerging_occupations
+  component: Emerging occupations (Phase 9)
+  made: '2026-12-09'
+  vintage: 2026-12-09_v3_phase12
+  prediction: Top candidates ['drones / drone / drone technology', 'vital', 'monitor, aircraft, airport, airspace'] gain a
+    dedicated SOC 2028 code, O*NET occupation or a named BLS occupation by 2029
+  resolve_after: '2029-12-31'
+  data: SOC 2028 final structure; O*NET releases; OEWS
+  success: precision of the top 3 (share recognized); record misses (new SOC 2028 occupations not flagged) for recall
+  status: pending
+  hash: 83f7a3bc9522f033
+- id: P3_energy_bottleneck
+  component: Bottlenecks (Phase 10)
+  made: '2026-12-09'
+  vintage: 2026-12-09_v3_phase12
+  prediction: Electric power real output grows faster 2025-2030 than its 90th-percentile sustained rate (2.0%/yr); required
+    3.0%/yr
+  resolve_after: '2031-12-31'
+  data: BLS EP industry output (2030 vintage) or BEA GDP by industry
+  success: realized 2025-30 real CAGR of NAICS 2211 vs 2.0%/yr; also check price growth > economy-wide (scarcity)
+  status: pending
+  hash: 84c0c7c20742bbba
+- id: P4_skill_shares
+  component: Skills (Phase 11)
+  made: '2026-12-09'
+  vintage: 2026-12-09_v3_phase12
+  prediction: Employment-weighted importance share rises 2025-2030 for ['Food Production', 'Biology', 'Therapy and Counseling',
+    'Medicine and Dentistry', 'Chemistry'] and falls for ['Programming', 'Economics and Accounting', 'Operations Analysis',
+    'Technology Design', 'Management of Financial Resources']
+  resolve_after: '2031-06-30'
+  data: OEWS May 2030 with O*NET 31.0 profiles held fixed
+  success: sign accuracy over the 10 elements >= 7/10 (binomial p < 0.2 vs coin flip); report all 68 rank correlation
+  status: pending
+  hash: da8d86e5f667e681
+- id: P5_macro_2030
+  component: Economy (Phase 8, conditional)
+  made: '2026-12-09'
+  vintage: 2026-12-09_v3_phase12
+  prediction: 'Conditional on the base AI scenario: employment -8.9M vs the BLS-based reference (80% range -14.6 to -4.4M)'
+  resolve_after: '2031-06-30'
+  data: CES/CPS 2030; BLS 2025-35 path; HCTM scenario tracking (Phase 13)
+  success: evaluated only if the realized AI-adoption path stays within the base scenario band; otherwise re-run conditional
+    on observed adoption
+  status: pending
+  hash: f5909cf81725a710

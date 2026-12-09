@@ -32,6 +32,8 @@ def main(argv: list[str] | None = None) -> int:
     p8.add_argument("--quick", action="store_true")
     p9 = sub.add_parser("phase9", help="emerging occupation engine")
     p9.add_argument("--quick", action="store_true")
+    p14 = sub.add_parser("phase14", help="independent scientific validation, prospective registry, model card")
+    p14.add_argument("--draws", type=int, default=20)
     up = sub.add_parser("update", help="continuous intelligence: status, quality, changes, drift, vintages, revisions")
     up.add_argument("--vintage", help="freeze current outputs as a new forecast vintage with this label")
     up.add_argument("--compare", nargs=2, metavar=("OLD", "NEW"), help="revision report between two vintage names")
@@ -84,6 +86,12 @@ def main(argv: list[str] | None = None) -> int:
         res = run8(paths, part=args.part, quick=args.quick)
         for k, v in res.items():
             print(k, {a: b for a, b in v.items() if not hasattr(b, "to_string")})
+        return 0
+
+    if args.cmd == "phase14":
+        from hctm.scival.run import run as run14, write_report as write14
+        write14(paths, run14(paths, n_draws=args.draws))
+        print("report: reports/phase14/VALIDATION_REPORT.md")
         return 0
 
     if args.cmd == "update":

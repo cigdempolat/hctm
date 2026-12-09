@@ -1,0 +1,16 @@
+profile,scenario_only,front_jaccard,pathways_same
+secretary,slow,1.0,4/4
+secretary,base,1.0,4/4
+secretary,fast,1.0,4/4
+accountant,slow,1.0,4/4
+accountant,base,1.0,4/4
+accountant,fast,0.9629629629629629,3/4
+software_developer,slow,1.0,4/4
+software_developer,base,1.0,4/4
+software_developer,fast,1.0,4/4
+warehouse_laborer,slow,0.7021276595744681,3/4
+warehouse_laborer,base,1.0,4/4
+warehouse_laborer,fast,0.9428571428571428,3/4
+data_scientist,slow,1.0,4/4
+data_scientist,base,1.0,4/4
+data_scientist,fast,1.0,4/4
