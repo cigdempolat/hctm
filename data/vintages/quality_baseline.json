@@ -1,0 +1,561 @@
+{
+ "bds_sector.csv": {
+  "columns": [
+   "year",
+   "sector",
+   "firms",
+   "estabs",
+   "emp",
+   "denom",
+   "estabs_entry",
+   "estabs_entry_rate",
+   "estabs_exit",
+   "estabs_exit_rate",
+   "job_creation",
+   "job_creation_births",
+   "job_creation_continuers",
+   "job_creation_rate_births",
+   "job_creation_rate",
+   "job_destruction",
+   "job_destruction_deaths",
+   "job_destruction_continuers",
+   "job_destruction_rate_deaths",
+   "job_destruction_rate",
+   "net_job_creation",
+   "net_job_creation_rate",
+   "reallocation_rate",
+   "firmdeath_firms",
+   "firmdeath_estabs",
+   "firmdeath_emp"
+  ],
+  "rows": 874,
+  "missing_share": 0.0
+ },
+ "bea_make_2025.csv": {
+  "columns": [
+   "Unnamed: 0",
+   "111CA",
+   "113FF",
+   "211",
+   "212",
+   "213",
+   "22",
+   "23",
+   "321",
+   "327",
+   "331",
+   "332",
+   "333",
+   "334",
+   "335",
+   "3361MV",
+   "3364OT",
+   "337",
+   "339",
+   "311FT",
+   "313TT",
+   "315AL",
+   "322",
+   "323",
+   "324",
+   "325",
+   "326",
+   "42",
+   "441",
+   "445",
+   "452",
+   "4A0",
+   "481",
+   "482",
+   "483",
+   "484",
+   "485",
+   "486",
+   "487OS",
+   "493",
+   "511",
+   "512",
+   "513",
+   "514",
+   "521CI",
+   "523",
+   "524",
+   "525",
+   "HS",
+   "ORE",
+   "532RL",
+   "5411",
+   "5415",
+   "5412OP",
+   "55",
+   "561",
+   "562",
+   "61",
+   "621",
+   "622",
+   "623",
+   "624",
+   "711AS",
+   "713",
+   "721",
+   "722",
+   "81",
+   "GFGD",
+   "GFGN",
+   "GFE",
+   "GSLG",
+   "GSLE",
+   "Used",
+   "Other"
+  ],
+  "rows": 71,
+  "missing_share": 0.0
+ },
+ "bea_total_requirements_2025.csv": {
+  "columns": [
+   "Unnamed: 0",
+   "111CA",
+   "113FF",
+   "211",
+   "212",
+   "213",
+   "22",
+   "23",
+   "321",
+   "327",
+   "331",
+   "332",
+   "333",
+   "334",
+   "335",
+   "3361MV",
+   "3364OT",
+   "337",
+   "339",
+   "311FT",
+   "313TT",
+   "315AL",
+   "322",
+   "323",
+   "324",
+   "325",
+   "326",
+   "42",
+   "441",
+   "445",
+   "452",
+   "4A0",
+   "481",
+   "482",
+   "483",
+   "484",
+   "485",
+   "486",
+   "487OS",
+   "493",
+   "511",
+   "512",
+   "513",
+   "514",
+   "521CI",
+   "523",
+   "524",
+   "525",
+   "HS",
+   "ORE",
+   "532RL",
+   "5411",
+   "5415",
+   "5412OP",
+   "55",
+   "561",
+   "562",
+   "61",
+   "621",
+   "622",
+   "623",
+   "624",
+   "711AS",
+   "713",
+   "721",
+   "722",
+   "81",
+   "GFGD",
+   "GFGN",
+   "GFE",
+   "GSLG",
+   "GSLE"
+  ],
+  "rows": 71,
+  "missing_share": 0.0
+ },
+ "bea_use_final_2025.csv": {
+  "columns": [
+   "code",
+   "pce",
+   "investment",
+   "exports",
+   "imports",
+   "government",
+   "total_final",
+   "commodity_output"
+  ],
+  "rows": 73,
+  "missing_share": 0.0
+ },
+ "bea_use_industry_2025.csv": {
+  "columns": [
+   "code",
+   "name",
+   "compensation",
+   "taxes",
+   "gos",
+   "value_added",
+   "gross_output",
+   "intermediate"
+  ],
+  "rows": 71,
+  "missing_share": 0.0
+ },
+ "bfs_national_annual.csv": {
+  "columns": [
+   "year",
+   "business_applications",
+   "counties_reporting"
+  ],
+  "rows": 21,
+  "missing_share": 0.0
+ },
+ "bls_ai_exposure_2025.csv": {
+  "columns": [
+   "soc",
+   "occupation",
+   "bls_ai_exposure"
+  ],
+  "rows": 831,
+  "missing_share": 0.0
+ },
+ "ep_industry_comm2025.csv": {
+  "columns": [
+   "SERIESNUMBER",
+   "SECTORNUMBER",
+   "1997",
+   "1998",
+   "1999",
+   "2000",
+   "2001",
+   "2002",
+   "2003",
+   "2004",
+   "2005",
+   "2006",
+   "2007",
+   "2008",
+   "2009",
+   "2010",
+   "2011",
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025"
+  ],
+  "rows": 690,
+  "missing_share": 0.0
+ },
+ "ep_industry_emp2025.csv": {
+  "columns": [
+   "SERIESNUMBER",
+   "SECTORNUMBER",
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025"
+  ],
+  "rows": 1380,
+  "missing_share": 0.0
+ },
+ "ep_industry_ind2025.csv": {
+  "columns": [
+   "SERIESNUMBER",
+   "SECTORNUMBER",
+   "1997",
+   "1998",
+   "1999",
+   "2000",
+   "2001",
+   "2002",
+   "2003",
+   "2004",
+   "2005",
+   "2006",
+   "2007",
+   "2008",
+   "2009",
+   "2010",
+   "2011",
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025"
+  ],
+  "rows": 690,
+  "missing_share": 0.0
+ },
+ "ep_industry_proj2035.csv": {
+  "columns": [
+   "SERIESNUMBER",
+   "SECTORNUMBER",
+   "2025",
+   "2035"
+  ],
+  "rows": 2760,
+  "missing_share": 0.0
+ },
+ "ep_occupation.csv": {
+  "columns": [
+   "soc",
+   "occupation",
+   "type",
+   "emp_base_k",
+   "emp_proj_k",
+   "openings_k_per_year",
+   "median_wage",
+   "education",
+   "base_year",
+   "proj_year"
+  ],
+  "rows": 1117,
+  "missing_share": 0.003939122649955237
+ },
+ "oews_national_2019.csv": {
+  "columns": [
+   "soc",
+   "occupation",
+   "employment",
+   "mean_wage",
+   "median_wage",
+   "median_is_approx",
+   "year"
+  ],
+  "rows": 789,
+  "missing_share": 0.0027159152634437804
+ },
+ "oews_national_2020.csv": {
+  "columns": [
+   "soc",
+   "occupation",
+   "employment",
+   "mean_wage",
+   "median_wage",
+   "median_is_approx",
+   "year"
+  ],
+  "rows": 789,
+  "missing_share": 0.0032590983161325366
+ },
+ "oews_national_2021.csv": {
+  "columns": [
+   "soc",
+   "occupation",
+   "employment",
+   "mean_wage",
+   "median_wage",
+   "median_is_approx",
+   "year"
+  ],
+  "rows": 828,
+  "missing_share": 0.011214630779848172
+ },
+ "oews_national_2022.csv": {
+  "columns": [
+   "soc",
+   "occupation",
+   "employment",
+   "mean_wage",
+   "median_wage",
+   "median_is_approx",
+   "year"
+  ],
+  "rows": 829,
+  "missing_share": 0.007754609684645873
+ },
+ "oews_national_2023.csv": {
+  "columns": [
+   "soc",
+   "occupation",
+   "employment",
+   "mean_wage",
+   "median_wage",
+   "median_is_approx",
+   "year"
+  ],
+  "rows": 830,
+  "missing_share": 0.00981067125645439
+ },
+ "oews_national_2024.csv": {
+  "columns": [
+   "soc",
+   "occupation",
+   "employment",
+   "mean_wage",
+   "median_wage",
+   "median_is_approx",
+   "year"
+  ],
+  "rows": 831,
+  "missing_share": 0.004641567818463125
+ },
+ "oews_national_2025.csv": {
+  "columns": [
+   "soc",
+   "occupation",
+   "employment",
+   "mean_wage",
+   "median_wage",
+   "median_is_approx",
+   "year"
+  ],
+  "rows": 830,
+  "missing_share": 0.005507745266781412
+ },
+ "oews_sector_2021.csv": {
+  "columns": [
+   "sector",
+   "sector_title",
+   "soc",
+   "employment",
+   "mean_wage"
+  ],
+  "rows": 8252,
+  "missing_share": 0.014590402326708676
+ },
+ "oews_sector_2022.csv": {
+  "columns": [
+   "sector",
+   "sector_title",
+   "soc",
+   "employment",
+   "mean_wage"
+  ],
+  "rows": 8381,
+  "missing_share": 0.013602195442071353
+ },
+ "oews_sector_2023.csv": {
+  "columns": [
+   "sector",
+   "sector_title",
+   "soc",
+   "employment",
+   "mean_wage"
+  ],
+  "rows": 8559,
+  "missing_share": 0.012992171982708262
+ },
+ "oews_sector_2025.csv": {
+  "columns": [
+   "sector",
+   "sector_title",
+   "soc",
+   "employment",
+   "mean_wage"
+  ],
+  "rows": 8527,
+  "missing_share": 0.016488800281458896
+ },
+ "onet_emerging_tasks.csv": {
+  "columns": [
+   "O*NET-SOC Code",
+   "Title",
+   "Task",
+   "Category",
+   "Original Task ID",
+   "Original Task",
+   "Date",
+   "Domain Source"
+  ],
+  "rows": 338,
+  "missing_share": 0.21597633136094674
+ },
+ "onet_job_zones.csv": {
+  "columns": [
+   "O*NET-SOC Code",
+   "Title",
+   "Job Zone"
+  ],
+  "rows": 923,
+  "missing_share": 0.0
+ },
+ "onet_occupation_data.csv": {
+  "columns": [
+   "O*NET-SOC Code",
+   "Title",
+   "Description"
+  ],
+  "rows": 1016,
+  "missing_share": 0.0
+ },
+ "onet_task_weights.csv": {
+  "columns": [
+   "onet_soc",
+   "Title",
+   "task_id",
+   "Task",
+   "task_type",
+   "freq_per_year",
+   "importance",
+   "relevance_pct",
+   "suppress",
+   "Date"
+  ],
+  "rows": 18838,
+  "missing_share": 0.011094596029302474
+ },
+ "onet_work_context.csv": {
+  "columns": [
+   "O*NET-SOC Code",
+   "consequence_of_error",
+   "deal_with_public",
+   "degree_of_automation",
+   "face_to_face",
+   "freedom_decisions",
+   "safety_of_others",
+   "impact_of_decisions",
+   "exactness",
+   "outdoors",
+   "physical_proximity",
+   "use_hands",
+   "walking"
+  ],
+  "rows": 911,
+  "missing_share": 0.0
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "label": "v2_retro",
+ "created_at": "2026-12-09T08:04:57+00:00",
+ "date": "2026-12-06",
+ "note": "v2 outputs (Phases 1-7) reconstructed from reports/",
+ "outputs": {
+  "phase2/capability_forecast.csv": "e59582607566934f",
+  "phase3/aggregate.csv": "ad5cf998cbda089a",
+  "phase4/results.csv": "8fd14741b6e10d40"
+ },
+ "inputs": null,
+ "params": null,
+ "code_commit": "fea19d1",
+ "retroactive": "created 2026-12-09 from v2 outputs kept in reports/"
+}

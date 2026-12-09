@@ -32,6 +32,9 @@ def main(argv: list[str] | None = None) -> int:
     p8.add_argument("--quick", action="store_true")
     p9 = sub.add_parser("phase9", help="emerging occupation engine")
     p9.add_argument("--quick", action="store_true")
+    up = sub.add_parser("update", help="continuous intelligence: status, quality, changes, drift, vintages, revisions")
+    up.add_argument("--vintage", help="freeze current outputs as a new forecast vintage with this label")
+    up.add_argument("--compare", nargs=2, metavar=("OLD", "NEW"), help="revision report between two vintage names")
     p12 = sub.add_parser("phase12", help="personalized recommendation engine (examples + validation)")
     p12.add_argument("--draws", type=int, default=20)
     rc = sub.add_parser("recommend", help="career recommendations for one occupation (no data stored)")
@@ -81,6 +84,23 @@ def main(argv: list[str] | None = None) -> int:
         res = run8(paths, part=args.part, quick=args.quick)
         for k, v in res.items():
             print(k, {a: b for a, b in v.items() if not hasattr(b, "to_string")})
+        return 0
+
+    if args.cmd == "update":
+        from hctm.continuous import revision as RV, schedule as SCH, vintages as VG
+        from hctm.continuous.run import run as run13, write_report as write13
+        if args.vintage:
+            print("created", VG.create(paths.root, args.vintage).name)
+            return 0
+        if args.compare:
+            vd = paths.root / VG.VDIR
+            txt, _, _ = RV.report(vd / args.compare[0], vd / args.compare[1], SCH.load(paths.root)["metrics"])
+            out = paths.root / "reports" / "phase13" / f"revision_{args.compare[0]}_to_{args.compare[1]}.md"
+            out.write_text(txt)
+            print(txt)
+            return 0
+        write13(paths, run13(paths))
+        print("report: reports/phase13/report.md")
         return 0
 
     if args.cmd == "phase12":

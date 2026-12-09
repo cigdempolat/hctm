@@ -1,0 +1,51 @@
+# Phase 13 update schedule. access: github (pinned commit; upstream checked by `git ls-remote`), url (remote file),
+# manual (owner downloads into data/raw/manual; HCTM reports when it is due), snapshot (hand-copied values in
+# data/snapshots with a source column), static (archived research release; no updates expected).
+# frequency_days: how often the publisher updates (used for due/overdue), not how often HCTM must re-run.
+sources:
+  - {id: metr_runs_th11, domain: ai_capability, access: github, repo: METR/eval-analysis-public, path: reports/time-horizon-1-1/data/raw/runs.jsonl, pinned: 52cb829, frequency_days: 30}
+  - {id: metr_release_dates, domain: ai_capability, access: github, repo: METR/eval-analysis-public, path: data/external/release_dates.yaml, pinned: 52cb829, frequency_days: 30}
+  - {id: eloundou_task_labels, domain: research, access: github, repo: openai/GPTs-are-GPTs, path: data/full_labelset.tsv, pinned: "0471612", frequency_days: 365}
+  - {id: tech_adoption_us, domain: adoption, access: url, url: "https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states.csv", frequency_days: 365}
+  - {id: fred_genai_adoption, domain: adoption, access: snapshot, path: data/snapshots/fred_genai_adoption.csv, source_page: "https://fred.stlouisfed.org/series/RPSGENAIUSAGESHAREALL", frequency_days: 90}
+  - {id: oews_national, domain: labor, access: manual, kind: oews_national, source_page: "https://www.bls.gov/oes/tables.htm", frequency_days: 365}
+  - {id: ep_projections, domain: labor, access: manual, kind: ep_occupation, source_page: "https://www.bls.gov/emp/", frequency_days: 365}
+  - {id: bls_ai_exposure, domain: labor, access: manual, kind: bls_ai_exposure, source_page: "https://www.bls.gov/emp/publications/ai-exposure-categories.htm", frequency_days: 365}
+  - {id: onet_db, domain: research, access: manual, kind: onet_db, source_page: "https://www.onetcenter.org/database.html", frequency_days: 180}
+  - {id: bfs, domain: business_formation, access: manual, kind: bfs_county_annual, source_page: "https://www.census.gov/econ/bfs/", frequency_days: 30}
+  - {id: bds, domain: business_formation, access: manual, kind: bds_sector, source_page: "https://www.census.gov/programs-surveys/bds.html", frequency_days: 365}
+  - {id: bea_use_make, domain: economy, access: manual, kind: bea_use, source_page: "https://apps.bea.gov/iTable/", frequency_days: 365}
+  - {id: bea_pce_product, domain: economy, access: manual, kind: bea_pce_product, source_page: "https://apps.bea.gov/iTable/", frequency_days: 30}
+  - {id: atus, domain: labor, access: manual, kind: atus_history, source_page: "https://www.bls.gov/tus/", frequency_days: 365}
+  - {id: cex, domain: economy, access: manual, kind: cex_quintiles, source_page: "https://www.bls.gov/cex/", frequency_days: 365}
+  - {id: oecd_ai_exposure, domain: research, access: manual, kind: oecd_paper, source_page: "https://oecd.ai/", frequency_days: 180}
+  - {id: robotics_ifr, domain: robotics, access: snapshot, path: data/catalog/clock_parameters.yaml, source_page: "https://ifr.org/worldrobotics/", frequency_days: 365}
+  - {id: delriochanona, domain: research, access: static, kind: delriochanona, source_page: "https://zenodo.org/record/4453162"}
+
+# Outputs preserved in every forecast vintage (paths under reports/).
+forecast_outputs:
+  - phase2/capability_forecast.csv
+  - phase3/aggregate.csv
+  - phase4/results.csv
+  - phase8/economy_2030.csv
+  - phase8/counterfactual_effects.csv
+  - phase8/structural_sobol_jobs_change_m.csv
+  - phase9/candidates.csv
+  - phase9b/domain_demand_2030.csv
+  - phase10/opportunity_explorer.csv
+  - phase10/bottlenecks_measured.csv
+  - phase11/skill_metrics.csv
+  - phase12/policy_transition_bottlenecks.csv
+
+# Headline metrics compared between vintages. noise: columns giving an interval (lo, hi); a change counts as
+# meaningful when it exceeds half the interval width or abs_tol, or flips sign. depends_on: sources and parameter
+# catalogs the metric uses (for attribution).
+metrics:
+  - {id: capability_median_hours_end2027, file: phase2/capability_forecast.csv, select: "t > 2027.5 and t < 2028", value: median_hours, noise: [p10_hours, p90_hours], abs_tol: 1.0, depends_on: [metr_runs_th11, metr_release_dates]}
+  - {id: jobs_vs_reference_2030_base_m, file: phase8/economy_2030.csv, select: "scenario == 'base' and policy == 'status_quo' and ai_investment == True", value: jobs_change_m, noise: [jobs_p10_m, jobs_p90_m], abs_tol: 0.2, alt: [{file: phase3/aggregate.csv, select: "scenario == 'base' and year == 2030", value: net, noise: [net_p10, net_p90], scale: 1.0e-6}], depends_on: [oews_national, ep_projections, bea_use_make, onet_db, metr_runs_th11], params: [activity_parameters.yaml, task_capability, parameter_registry.csv]}
+  - {id: unemployment_2030_base, file: phase8/economy_2030.csv, select: "scenario == 'base' and policy == 'status_quo' and ai_investment == True", value: unemployment_rate, abs_tol: 0.3, alt: [{file: phase4/results.csv, select: "scenario == 'base' and policy == 'status_quo' and year == 2030", value: unemployment_rate}], depends_on: [oews_national, ep_projections, bea_use_make], params: [activity_parameters.yaml, parameter_registry.csv]}
+  - {id: q1_real_income_2030_base_pct, file: phase8/economy_2030.csv, select: "scenario == 'base' and policy == 'status_quo' and ai_investment == True", value: real_income_q1_pct, abs_tol: 0.3, alt: [{file: phase4/results.csv, select: "scenario == 'base' and policy == 'status_quo' and year == 2030", value: real_income_q1_pct}], depends_on: [bea_use_make, cex], params: [parameter_registry.csv]}
+  - {id: energy_bottleneck_pressure, file: phase10/bottlenecks_measured.csv, select: "resource == 'energy' and case == 'BLS + HCTM AI median'", value: pressure, abs_tol: 0.1, depends_on: [ep_projections]}
+  - {id: top_emerging_candidate, file: phase9/candidates.csv, select: "rank == 1", value: label, kind: label, depends_on: [onet_db]}
+  - {id: top10_opportunity_industries, file: phase10/opportunity_explorer.csv, value: title, kind: topk, k: 10, depends_on: [ep_projections, bds, bea_use_make]}
+  - {id: top10_durable_skills, file: phase11/skill_metrics.csv, value: "Element ID", kind: topk, k: 10, depends_on: [onet_db, oews_national]}
