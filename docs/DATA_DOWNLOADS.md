@@ -31,3 +31,9 @@ Received 2026-12-07: ATUS 2003-24 summary file, CEX quintile tables 2023-25, del
 | BEA fixed assets by industry (Table 3.1ESI, current-cost net stock) | https://apps.bea.gov/iTable/?reqid=10&step=2 | capital requirements |
 | Mercatus RegData US (industry regulatory restrictions) | https://www.quantgov.org/ | regulation constraint |
 | BLS Employment Projections, 2015-25 industry output vintage (archived) | https://www.bls.gov/emp/data/projections-archive.htm | backtest BLS projections |
+
+## Phase 11 (optional)
+| File | Where | Used for |
+|---|---|---|
+| ESCO v1.2 classification, CSV (skills, occupations, relations) | https://esco.ec.europa.eu/en/use-esco/download | ESCO skill nodes |
+| IPEDS tuition and program length (Institutional Characteristics) | https://nces.ed.gov/ipeds/datacenter/ | training cost and time |

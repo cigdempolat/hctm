@@ -32,6 +32,8 @@ def main(argv: list[str] | None = None) -> int:
     p8.add_argument("--quick", action="store_true")
     p9 = sub.add_parser("phase9", help="emerging occupation engine")
     p9.add_argument("--quick", action="store_true")
+    p11 = sub.add_parser("phase11", help="future skill intelligence")
+    p11.add_argument("--draws", type=int, default=20)
     p10 = sub.add_parser("phase10", help="industry and business opportunity engine")
     p10.add_argument("--draws", type=int, default=20)
     p9b = sub.add_parser("phase9b", help="historical emergence backtest and Future Human Needs engine")
@@ -71,6 +73,12 @@ def main(argv: list[str] | None = None) -> int:
         res = run8(paths, part=args.part, quick=args.quick)
         for k, v in res.items():
             print(k, {a: b for a, b in v.items() if not hasattr(b, "to_string")})
+        return 0
+
+    if args.cmd == "phase11":
+        from hctm.skills.run import run as run11, write_report as write11
+        write11(paths, run11(paths, n=args.draws))
+        print("report: reports/phase11/report.md")
         return 0
 
     if args.cmd == "phase10":
