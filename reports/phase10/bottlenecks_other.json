@@ -1,0 +1,37 @@
+[
+  {
+    "resource": "attention",
+    "content_real_output_cagr": 0.04720336423521232,
+    "leisure_hours_cagr": -0.00042020852989543833,
+    "content_per_leisure_hour_x": 2.657570464119339,
+    "status": "measured trend (supply of attention fixed, content growing)"
+  },
+  {
+    "resource": "distribution / customer access",
+    "applications_per_estab_first": 0.37290847300815266,
+    "applications_per_estab_last": 0.7297322755768759,
+    "years": "2005-2023",
+    "change_x": 1.9568669751328558,
+    "status": "measured trend"
+  },
+  {
+    "resource": "intelligence (AI capability)",
+    "status": "abundant - see Phase 2/3 capability and cost trends",
+    "note": "METR 50% task horizon doubling every 3.4 months since 2024 (reports/step3); cost per successful task is not yet a validated trend (reports/phase2)"
+  },
+  {
+    "resource": "trust",
+    "status": "unvalidated - no data",
+    "would_measure_with": "FTC Consumer Sentinel fraud/identity reports; NIST/industry deepfake incident counts; survey trust indices"
+  },
+  {
+    "resource": "land",
+    "status": "unvalidated - no data",
+    "would_measure_with": "FHFA land price indexes (Davis et al.); data-center site and interconnection queues (LBNL)"
+  },
+  {
+    "resource": "regulation",
+    "status": "unvalidated - no data",
+    "would_measure_with": "Mercatus RegData industry regulatory restrictions by NAICS; state occupational licensing data"
+  }
+]

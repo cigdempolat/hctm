@@ -1,0 +1,12 @@
+resource,case,industries,required_cagr,capacity_cagr_p90,realized_cagr_2015_25,pressure,status,total_jobs_cagr
+energy,BLS + HCTM AI median,"Electric power generation, transmission ",0.02987391369819381,0.020125350144360253,0.005112622347204887,1.4843922457948096,measured,
+energy,BLS + HCTM AI p90,"Electric power generation, transmission ",0.033456091401364185,0.020125350144360253,0.005112622347204887,1.6623855565931418,measured,
+infrastructure,BLS + HCTM AI median,Construction,0.01781560286550765,0.028826266951485158,0.01639157821385373,0.6180336460316369,measured,
+infrastructure,BLS + HCTM AI p90,Construction,0.02792415594501607,0.028826266951485158,0.01639157821385373,0.9687052434507962,measured,
+compute (intelligence supply),BLS + HCTM AI median,"Computer and peripheral equipment manufa; Communications equipment manufacturing; Audio and video equipment manufacturing; Semiconductor and other electronic compo; Navigational, measuring, electromedical,; Manufacturing and reproducing magnetic a; Computing infrastructure providers, data",0.03548445920869936,0.08595343690054412,0.07062628935770687,0.41283351182056954,measured,
+compute (intelligence supply),BLS + HCTM AI p90,"Computer and peripheral equipment manufa; Communications equipment manufacturing; Audio and video equipment manufacturing; Semiconductor and other electronic compo; Navigational, measuring, electromedical,; Manufacturing and reproducing magnetic a; Computing infrastructure providers, data",0.04447391523557287,0.08595343690054412,0.07062628935770687,0.5174186959741145,measured,
+physical/care labor: construction and extraction,BLS 2025-35,,0.0050307745566597895,0.0061151015409817155,,0.8226804613046788,measured (capacity = OEWS 2019-25 CAGR),0.003422078117228722
+"physical/care labor: installation, maintenance and repair",BLS 2025-35,,0.005302502554096478,0.010586106330741973,,0.5008926217468693,measured (capacity = OEWS 2019-25 CAGR),0.003422078117228722
+physical/care labor: healthcare support,BLS 2025-35,,0.012593202940979875,0.03250490603958012,,0.38742468369684135,measured (capacity = OEWS 2019-25 CAGR),0.003422078117228722
+physical/care labor: healthcare practitioners,BLS 2025-35,,0.007734694560002531,0.02072166937254183,,0.3732659961388889,measured (capacity = OEWS 2019-25 CAGR),0.003422078117228722
+physical/care labor: transportation and material moving,BLS 2025-35,,0.004174196472660041,0.014478306012298381,,0.2883069655465448,measured (capacity = OEWS 2019-25 CAGR),0.003422078117228722

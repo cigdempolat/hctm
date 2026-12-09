@@ -137,3 +137,12 @@ def test_network_replication_if_archive_present():
         pytest.skip("del Rio-Chanona archive not downloaded")
     r = NET.replicate(root)
     assert r["max_abs_diff_u"] < 1e-8 and r["max_abs_diff_ltu"] < 1e-8
+
+
+def test_all_catalog_yaml_parse():
+    import glob
+    from pathlib import Path
+    import yaml
+    root = Path(__file__).resolve().parents[1]
+    for f in glob.glob(str(root / "data" / "catalog" / "*.yaml")):
+        yaml.safe_load(open(f))

@@ -20,14 +20,14 @@ reallocation:             # how freed home-production hours are re-spent
   default: proportional   # proportional to the person's current discretionary time (X)
   leisure_engel_elasticities:   # estimated here from ATUS 2003-07 cells (Aguiar et al. 2021 method, no instrument)
     class: E
-    source: reports/phase9b/leisure_engel_2003_2007.csv (full-sample: leisure_engel_2003_2024.csv)
-    status: estimated; NOT promoted - in the 2003-07 -> 2015-19 hindcast Engel weights do not beat proportional or
-            no-change at the broad level and beat them only marginally inside leisure (VALIDATION_LOG 9b)
+    source: "reports/phase9b/leisure_engel_2003_2007.csv (full sample: leisure_engel_2003_2024.csv)"
+    status: "estimated; NOT promoted - in the 2003-07 -> 2015-19 hindcast Engel weights do not beat proportional or
+            no-change at the broad level and beat them only marginally inside leisure (VALIDATION_LOG 9b)"
     values: {}                  # broad-category weights intentionally empty: proportional rule stays the default
 income_engel_elasticities:      # CEX 2023-25 income-quintile tables, log spending on log total expenditure (E)
   class: E
   source: reports/phase9b/cex_engel_elasticities.csv
-  use: income channel planned for Phase 10 (household income by quintile from the SFC model)
+  use: "income channel planned for Phase 10 (household income by quintile from the SFC model)"
 
 domains:
   # atus: activity key in time_use_2025; sectors: BEA sector -> share of THAT SECTOR's 2025 PCE that serves this

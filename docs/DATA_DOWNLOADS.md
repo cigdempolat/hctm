@@ -23,3 +23,11 @@ with the file name shown. Record the download date in `data/catalog/sources.yaml
 
 Received 2026-12-07: ATUS 2003-24 summary file, CEX quintile tables 2023-25, del Rio-Chanona archive (all in
 `manual_sources.yaml` with checksums).
+
+## Phase 10 (optional, fills unvalidated parts)
+| File | Where | Used for |
+|---|---|---|
+| BEA GDP by industry, value added and compensation, 1947-2025 (all tables, CSV) | https://apps.bea.gov/iTable/?reqid=150&step=2 | Acemoglu-Restrepo decomposition (reinstatement rho) |
+| BEA fixed assets by industry (Table 3.1ESI, current-cost net stock) | https://apps.bea.gov/iTable/?reqid=10&step=2 | capital requirements |
+| Mercatus RegData US (industry regulatory restrictions) | https://www.quantgov.org/ | regulation constraint |
+| BLS Employment Projections, 2015-25 industry output vintage (archived) | https://www.bls.gov/emp/data/projections-archive.htm | backtest BLS projections |
