@@ -167,6 +167,14 @@ def _reading(r: dict) -> str:
             f"recreation and retail, small against {r['pce_total']/1e6:,.1f} $tn of PCE.")
 
 
+def _map_txt(m, cov) -> str:
+    if "match" in m and (m["match"] == "crosswalk").any():
+        k = m.loc[m["used"]].groupby("match")["census_id"].nunique().to_dict()
+        return (f"Census 2010 code list + BLS SOC 2010->2018 crosswalk for {k.get('crosswalk', 0)} occupations, title "
+                f"similarity for {k.get('title', 0)}; {100*cov:.0f}% of SOC employment matched; unmatched nodes get the mean shock")
+    return f"title similarity, cosine >= 0.5, {100*cov:.0f}% of SOC employment; the rest get the mean shock"
+
+
 def _history_sections(r: dict) -> str:
     parts = []
     if "atus_ann" in r:
@@ -232,8 +240,7 @@ Replication of their automation-shock run with their code and data: max absolute
 unemployment change {rep['max_abs_diff_u']:.1e} (long-term {rep['max_abs_diff_ltu']:.1e}); correlation {rep['corr_u']:.6f}.
 **Exact replication.**
 
-HCTM shock: v3 2030 task savings mapped to their 464 Census occupations by title similarity (matches with cosine
->= 0.5 kept: {100*cov:.0f}% of SOC employment; the rest get the mean shock - a Census-SOC crosswalk would replace this),
+HCTM shock: v3 2030 task savings mapped to their 464 Census occupations ({_map_txt(m, cov)}),
 5-year sigmoid, total labor demand held constant (their assumption: a reallocation, not a level shock).
 
 - Aggregate unemployment: network {100*agg['network_agg']['u_0']:.2f}% -> {100*agg['network_agg']['u_2030']:.2f}%;

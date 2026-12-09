@@ -82,16 +82,24 @@ occupations*, OECD AI Papers No. 59, 25–26 May 2026, doi 10.1787/f3da0f0a-en)
 - **Naming.** No standalone "OECD AI Capability Gap Index 2026" was found; the item that matches the brief is
   this paper, which builds an "AI Capability Gap" index. It builds on the *OECD AI Capability Indicators* (2025:
   capability scales with five levels).
-- **Framework.** Maps AI capability levels in nine cognitive, social and physical domains to occupational
-  requirements; the gap between required and current AI level gives an index where a smaller gap means higher
-  potential exposure; designed to be forward-looking (5–10 years) and updatable as capability ratings change.
-- **Not verified.** The exact formula, the occupational requirement source (likely O*NET-type ability data) and
-  the aggregation could not be read: the PDF is robots-blocked for this environment. Download needed.
-- **Replication.** Occupation-level scores availability *not verified*.
-- **Validation / limitations.** *Not verified*; by construction a potential-exposure measure, not adoption.
-- **HCTM.** **adapt/benchmark**. Conceptually closest to HCTM's task-capability layer (feasibility from METR
-  time horizons vs task requirements). Action: when the PDF is downloaded, compare occupation rankings and
-  consider adding the nine-domain gap as a second capability axis (physical/social domains are thin in HCTM).
+- **Framework (verified in the PDF, downloaded 2026-12-08).** Nine capability domains (language, social interaction,
+  problem solving, creativity, metacognition/critical thinking, knowledge-learning-memory, vision, manipulation,
+  robotic intelligence), each on a 1-5 scale. For occupation j and domain i: gap CG_ji = max(0, H_ji - AI_i), where
+  H_ji is the level the occupation demands and AI_i the current AI level (same for all occupations). Total index
+  CG_j = sum_i CG_ji x Importance_ji, with importance from a factor analysis of mapped O*NET abilities/skills
+  (Table 6.2; e.g. language = oral/written comprehension and expression), normalised 0-1. Demand levels were rated
+  by OECD analysts for a sample of occupations with a consensus process, then extended to all ~900 O*NET
+  occupations with an LLM model average (Annexes 1-4). Higher gap = lower exposure; a reversed, normalised
+  exposure index is also provided.
+- **Findings.** Largest average gaps in physical domains (manipulation, robotic intelligence) and some social and
+  problem-solving demands; correlation with Felten et al.'s exposure measure is 0.40 overall, positive for
+  cognitive domains and negative for vision and manipulation.
+- **Replication.** The paper states the full dataset (total and domain gaps, reversed index, occupational demand
+  ratings) is published on OECD.AI ("Introducing the OECD AI Capability Indicators"); not yet downloaded.
+- **Limitations (stated).** The composite compresses different gaps, assumes equal steps between levels, may
+  double count overlapping domains; a zero gap is not adoption or substitution (cost, diffusion, regulation).
+- **HCTM.** **benchmark** next: correlate HCTM 2030 task savings with the reversed OECD index once the dataset is
+  downloaded; HCTM's task-capability layer lacks the physical/social domains that OECD covers.
 
 ## 5. ILO — *Generative AI and Jobs* (2025 refined index; 2026 updates)
 

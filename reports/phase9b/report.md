@@ -214,8 +214,9 @@ leisure sub-activities none 4.65, proportional 4.23, engel 4.17, trend_2003_07 4
 **Finding.** At the broad level no reallocation rule beats 'no change': composition moved for reasons other than
 total time (purchasing time fell 8 minutes per day from 2003 to 2024 as
 e-commerce grew; personal care and sleep rose). Inside leisure, Engel and proportional rules beat 'no change' only
-slightly and miss the dominant shifts: games, computer leisure and TV up; socializing and reading down - technology
-changing what people do with the same free time, not income-like Engel effects. Decision: the needs engine keeps
+slightly, the 2003-07 linear trend is best by a hair, and all miss the dominant shifts (games, computer leisure and,
+to 2019, TV up; socializing and reading down) - technology changing what people do with the same free time, not
+income-like Engel effects. Decision: the needs engine keeps
 the proportional default; Engel weights are stored (E) but not promoted; a technology-driven composition channel
 (new goods) is needed and is added to the Phase 10 plan. Plausibility check: the engine's 2030 median purchasing
 time cut (-3.1 min/day over 5 years) is
@@ -252,52 +253,51 @@ Replication of their automation-shock run with their code and data: max absolute
 unemployment change 1.4e-13 (long-term 4.8e-13); correlation 1.000000.
 **Exact replication.**
 
-HCTM shock: v3 2030 task savings mapped to their 464 Census occupations by title similarity (matches with cosine
->= 0.5 kept: 81% of SOC employment; the rest get the mean shock - a Census-SOC crosswalk would replace this),
+HCTM shock: v3 2030 task savings mapped to their 464 Census occupations (Census 2010 code list + BLS SOC 2010->2018 crosswalk for 445 occupations, title similarity for 5; 100% of SOC employment matched; unmatched nodes get the mean shock),
 5-year sigmoid, total labor demand held constant (their assumption: a reallocation, not a level shock).
 
 - Aggregate unemployment: network 5.26% -> 5.30%;
   complete network (no mobility frictions) 4.11% -> 4.11%.
-- Occupation demand changes range -3.4% to +4.5%; unemployment-rate changes
-  -0.39 to +0.48 pp with the network, ~0 without it.
+- Occupation demand changes range -3.7% to +4.2%; unemployment-rate changes
+  -0.45 to +0.54 pp with the network, ~0 without it.
 
 Largest increases (pp):
 
 | | demand_change_pct | du_network_pp | du_complete_pp |
 |---|---|---|---|
-| accountants and auditors | -3.28 | +0.48 | +0.01 |
-| secretaries and administrative assistants | -2.96 | +0.48 | +0.00 |
-| miscellaneous managers, including funeral service managers and postmasters and mail superintendents | -2.11 | +0.43 | +0.00 |
-| financial managers | -2.94 | +0.39 | +0.00 |
-| bookkeeping, accounting, and auditing clerks | -3.30 | +0.38 | +0.01 |
-| chief executives and legislators | -1.31 | +0.34 | +0.00 |
-| first-line supervisors of office and administrative support workers | -2.72 | +0.33 | +0.00 |
-| software developers, applications and systems software | -3.09 | +0.32 | +0.00 |
+| accountants and auditors | -3.51 | +0.54 | +0.01 |
+| secretaries and administrative assistants | -3.19 | +0.53 | +0.00 |
+| miscellaneous managers, including funeral service managers and postmasters and mail superintendents | -2.88 | +0.48 | +0.00 |
+| financial managers | -3.17 | +0.44 | +0.00 |
+| bookkeeping, accounting, and auditing clerks | -3.53 | +0.41 | +0.01 |
+| chief executives and legislators | -1.55 | +0.38 | +0.00 |
+| software developers, applications and systems software | -3.34 | +0.37 | +0.01 |
+| first-line supervisors of office and administrative support workers | -2.95 | +0.37 | +0.00 |
 
 By group (mean pp):
 
 | | du_network_pp | du_complete_pp |
 |---|---|---|
-| Computer, engineering, and science | +0.18 | +0.00 |
-| Management, business, and financial | +0.17 | +0.00 |
-| Sales and related | +0.13 | +0.00 |
-| Legal | +0.10 | +0.00 |
-| Office and administrative support | +0.10 | +0.00 |
-| Education, training and library | +0.09 | -0.00 |
-| Architecture and engineering | +0.09 | +0.00 |
-| Community and social service | +0.07 | +0.00 |
-| Arts, design, entertainment, sports and media | +0.06 | +0.00 |
-| Life, physical and social science | +0.04 | +0.00 |
-| Healthcare practitioners and technical  | +0.00 | -0.00 |
+| Computer, engineering, and science | +0.20 | +0.00 |
+| Management, business, and financial | +0.18 | +0.00 |
+| Legal | +0.15 | +0.00 |
+| Sales and related | +0.14 | +0.00 |
+| Education, training and library | +0.13 | +0.00 |
+| Office and administrative support | +0.12 | +0.00 |
+| Architecture and engineering | +0.10 | +0.00 |
+| Arts, design, entertainment, sports and media | +0.09 | +0.00 |
+| Community and social service | +0.08 | +0.00 |
+| Life, physical and social science | +0.06 | +0.00 |
+| Healthcare practitioners and technical  | +0.01 | -0.00 |
 | Healthcare support | -0.02 | -0.00 |
 | Protective service | -0.07 | -0.00 |
-| Personal care and service  | -0.07 | -0.00 |
-| Farming, fishing and forestry | -0.11 | -0.00 |
-| Installation, maintenance and repair | -0.13 | -0.00 |
-| Production | -0.15 | -0.00 |
-| Transportation and material moving | -0.15 | -0.00 |
-| Food preparation and serving | -0.17 | -0.00 |
-| Construction and extraction | -0.19 | -0.00 |
+| Personal care and service  | -0.08 | -0.00 |
+| Installation, maintenance and repair | -0.14 | -0.00 |
+| Farming, fishing and forestry | -0.15 | -0.00 |
+| Production | -0.16 | -0.00 |
+| Transportation and material moving | -0.17 | -0.00 |
+| Food preparation and serving | -0.21 | -0.00 |
+| Construction and extraction | -0.22 | -0.00 |
 
 Reading: HCTM's 2030 AI shock is small as a reallocation (a few % of demand per occupation), so aggregate
 unemployment barely moves; mobility frictions concentrate it in office, management, finance and software

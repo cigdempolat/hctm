@@ -60,6 +60,24 @@ files:
   sha256: 55033fc68b4c13ec23e7f74dc6378660f6e854e75d55d6e333ae0a761d3987cd
   bytes: 16237378
   source_page: https://www.onetcenter.org/database.html
+- kind: oecd_paper
+  description: 'OECD AI Papers No. 59, The OECD AI exposure measure (May 2026, corrected)'
+  file: f3da0f0a-en.pdf
+  sha256: a73f209605532e59b860e78e60b1018ce47ab7c4160d8ebbdcae57c2db40372b
+  bytes: 6097416
+  source_page: https://www.oecd.org/en/publications/the-oecd-ai-exposure-measure_f3da0f0a-en
+- kind: census_occ_codes
+  description: 'Census 2010 occupation code list with SOC 2010 codes (Aug-Nov 2011)'
+  file: 2010-occ-codes-with-crosswalk-from-2002-2011.xls
+  sha256: ebf7e6f31c0cda16c7c8518a23bfa13ca537105ba41c427f99dff155a68c2cc6
+  bytes: 376320
+  source_page: https://www.census.gov/topics/employment/industry-occupation/guidance/code-lists.html
+- kind: bea_pce_product
+  description: 'BEA NIPA Table 2.4.5U PCE by type of product, quarterly 2024Q1-2026Q3 (revised Nov 25 2026)'
+  file: BEA TABLE 2.4.5.csv
+  sha256: 9a0a89dbcb68b4e3f2e23fb4ce66d4237bfe78d6b8b1a8a2a3fbdfe6ecd31f15
+  bytes: 52089
+  source_page: https://apps.bea.gov/iTable/
 - kind: atus_history
   description: 'ATUS 2003-24 Activity Summary file (BLS microdata)'
   file: atussum-0324.zip

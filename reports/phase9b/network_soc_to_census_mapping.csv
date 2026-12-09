@@ -1,772 +1,738 @@
-soc,occupation,employment,ai_saved_v2_pct,ai_saved_v3_pct,bls_ai_exposure,census_id,match_cos,census_label,used
-11-1011,Chief Executives,204350.0,6.805652177850038,5.5263136217137285,Very high,0,0.7220695454064323,chief executives and legislators,True
-11-1021,General and Operations Managers,3503010.0,7.499670376606615,5.729206293079117,High,1,0.9999999999999998,general and operations managers,True
-11-2011,Advertising and Promotions Managers,21460.0,7.999573659520111,7.266424202148801,Very high,2,1.0,advertising and promotions managers,True
-11-2021,Marketing Managers,395240.0,7.564427782851172,6.8415753555961,Very high,3,0.6201196022458246,marketing and sales managers,True
-11-2022,Sales Managers,637090.0,7.83907082398496,7.120631221386862,High,3,0.6383326420502793,marketing and sales managers,True
-11-2032,Public Relations Managers,74860.0,7.059737096429148,6.401629993886666,Very high,136,0.6817618791388484,public relations specialists,True
-11-2033,Fundraising Managers,38810.0,8.165087553932912,7.404472749819435,High,4,0.6605626186752345,public relations and fundraising managers,True
-11-3012,Administrative Services Managers,263950.0,6.426954963243051,4.983721843246293,Moderate,5,1.0000000000000002,administrative services managers,True
-11-3013,Facilities Managers,156170.0,6.111693261517258,4.66867234015919,High,20,0.21435379402820198,gaming managers,False
-11-3021,Computer and Information Systems Managers,670560.0,7.667122718507493,6.800663480949838,Very high,6,0.9999999999999998,computer and information systems managers,True
-11-3031,Financial Managers,841710.0,7.917375343712201,7.084970443007063,Very high,7,0.9999999999999997,financial managers,True
-11-3051,Industrial Production Managers,246250.0,5.810017317030317,4.285049594592332,High,8,1.0,industrial production managers,True
-11-3061,Purchasing Managers,84320.0,8.11980250455485,7.298651863391722,Very high,9,0.9999999999999997,purchasing managers,True
-11-3071,"Transportation, Storage, and Distribution Managers",221190.0,7.732018043452698,7.011928834830713,Very high,10,0.9999999999999993,"transportation, storage, and distribution managers",True
-11-3111,Compensation and Benefits Managers,22940.0,6.893844751562892,6.25703428813322,High,11,1.0,compensation and benefits managers,True
-11-3121,Human Resources Managers,220660.0,7.820494421225038,7.092079046999176,High,12,1.0,human resources managers,True
-11-3131,Training and Development Managers,48050.0,7.505018584630766,6.824146774519627,Very high,13,1.0000000000000002,training and development managers,True
-11-9013,"Farmers, Ranchers, and Other Agricultural Managers",6500.0,5.547279687933645,4.237632842682934,Moderate,14,1.0000000000000002,"farmers, ranchers, and other agricultural managers",True
-11-9021,Construction Managers,380370.0,6.425583506503643,4.714192140779453,High,15,1.0,construction managers,True
-11-9031,"Education and Childcare Administrators, Preschool and Daycare",73660.0,6.250535211920239,4.610170949510149,High,16,0.404231894219943,education administrators,False
-11-9032,"Education Administrators, Kindergarten through Secondary",328330.0,5.67639436344674,5.147737719570504,High,16,0.5280903503698343,education administrators,True
-11-9033,"Education Administrators, Postsecondary",180470.0,6.915240029007156,6.27113992280815,High,16,0.7743062849959893,education administrators,True
-11-9041,Architectural and Engineering Managers,220260.0,6.906346153899183,6.263070103597045,High,17,0.9999999999999996,architectural and engineering managers,True
-11-9051,Food Service Managers,238430.0,5.750052795935051,4.458871680732185,Moderate,18,1.0000000000000002,food service managers,True
-11-9071,Gambling Managers,5030.0,7.407492019609119,5.03548740890368,High,20,0.3233387832260616,gaming managers,False
-11-9072,"Entertainment and Recreation Managers, Except Gambling",37990.0,5.617088215549844,4.48383665441234,Very high,226,0.307195874711749,miscellaneous entertainment attendants and related workers,False
-11-9081,Lodging Managers,42620.0,7.042264873423298,5.379574536017391,High,21,0.9999999999999997,lodging managers,True
-11-9111,Medical and Health Services Managers,597080.0,7.167678939188395,6.50635076616726,High,22,0.9999999999999998,medical and health services managers,True
-11-9121,Natural Sciences Managers,108690.0,7.683395980541821,6.967438146484066,High,23,1.0000000000000002,natural sciences managers,True
-11-9131,Postmasters and Mail Superintendents,13810.0,7.876650646311376,6.291435890201727,High,19,0.6279674910410282,"miscellaneous managers, including funeral service managers and postmasters and mail superintendents",True
-11-9141,"Property, Real Estate, and Community Association Managers",311180.0,7.098228258437247,6.437236119992128,High,24,0.9999999999999978,"property, real estate, and community association managers",True
-11-9151,Social and Community Service Managers,209330.0,5.409891717924986,4.905740771369207,Very high,25,0.9999999999999999,social and community service managers,True
-11-9161,Emergency Management Directors,13500.0,6.7040483522761765,5.12140855267112,High,26,0.9999999999999997,emergency management directors,True
-11-9171,Funeral Home Managers,13910.0,4.4568226741966015,3.9996481558900143,High,19,0.2875902993072932,"miscellaneous managers, including funeral service managers and postmasters and mail superintendents",False
-11-9179,"Personal Service Managers, All Other",9870.0,6.012518382140426,5.466697140301726,High,18,0.4395587642671214,food service managers,False
-11-9199,"Managers, All Other",622180.0,7.228335130836026,5.928959935308133,High,95,0.35945781010544386,"physical scientists, all other",False
-13-1011,"Agents and Business Managers of Artists, Performers, and Athletes",12620.0,7.574328787719163,6.797305186726915,Very high,27,0.9999999999999997,"agents and business managers of artists, performers, and athletes",True
-13-1031,"Claims Adjusters, Examiners, and Investigators",324230.0,8.039629755686533,7.290595823106957,Very high,31,0.8098265325211033,"claims adjusters, appraisers, examiners, and investigators",True
-13-1032,"Insurance Appraisers, Auto Damage",11560.0,8.164783259754207,7.416492579372842,High,245,0.25372886061308064,insurance sales agents,False
-13-1041,Compliance Officers,417070.0,7.192710065382199,6.062571551242946,Very high,32,0.9999999999999998,compliance officers,True
-13-1051,Cost Estimators,224220.0,8.164783259754207,7.416492579372842,High,33,0.9999999999999999,cost estimators,True
-13-1071,Human Resources Specialists,912430.0,8.92677106720087,7.220099706579752,Very high,34,0.6994356215331702,human resources workers,True
-13-1074,Farm Labor Contractors,310.0,2.164897536921502,1.6788681539869863,Low,129,0.1401617349510056,actors,False
-13-1075,Labor Relations Specialists,64820.0,7.601697059417079,6.893145091385983,High,136,0.6079974624355167,public relations specialists,True
-13-1081,Logisticians,251040.0,7.765682047215043,7.048777586104267,Very high,35,1.0,logisticians,True
-13-1082,Project Management Specialists,1066670.0,8.165392103068111,7.41145694002117,Very high,36,0.342115618507695,management analysts,False
-13-1111,Management Analysts,898280.0,5.949091330083396,5.394810903555389,Very high,36,0.9999999999999999,management analysts,True
-13-1121,"Meeting, Convention, and Event Planners",142860.0,6.92539860053361,6.297047041113027,High,37,1.000000000000001,"meeting, convention, and event planners",True
-13-1131,Fundraisers,111040.0,7.28918859039776,6.615952675611533,High,38,1.0000000000000002,fundraisers,True
-13-1141,"Compensation, Benefits, and Job Analysis Specialists",112380.0,6.819302708355416,6.184119678881797,Very high,39,0.999999999999998,"compensation, benefits, and job analysis specialists",True
-13-1151,Training and Development Specialists,458300.0,8.165506134628245,7.416492579372842,Very high,40,0.9999999999999999,training and development specialists,True
-13-1161,Market Research Analysts and Marketing Specialists,899580.0,8.165278755428943,7.416492579372842,Very high,41,1.0000000000000002,market research analysts and marketing specialists,True
-13-1199,"Business Operations Specialists, All Other",1087090.0,7.647366146661744,6.656002147061421,Very high,42,0.9999999999999998,"business operations specialists, all other",True
-13-2011,Accountants and Auditors,1449500.0,8.165582326164223,7.404472749819435,Very high,43,1.0000000000000007,accountants and auditors,True
-13-2031,Budget Analysts,47160.0,7.840952546813948,7.110459868468847,Very high,45,0.9999999999999999,budget analysts,True
-13-2041,Credit Analysts,64390.0,8.165670359763022,7.411456940021171,Very high,46,0.9999999999999998,credit analysts,True
-13-2051,Financial and Investment Analysts,361980.0,7.5367230090038815,6.8348979229102405,Very high,47,0.5224582736555053,financial analysts,True
-13-2052,Personal Financial Advisors,266800.0,8.022045909630421,7.27483908611409,Very high,48,0.9999999999999994,personal financial advisors,True
-13-2053,Insurance Underwriters,105420.0,8.165805050462922,7.404472749819432,Very high,49,0.9999999999999999,insurance underwriters,True
-13-2054,Financial Risk Specialists,63850.0,8.165150253673142,7.404472749819427,Very high,54,0.47051791387036873,"financial specialists, all other",False
-13-2061,Financial Examiners,67830.0,7.398722918485831,6.7202500310259285,Very high,50,0.9999999999999989,financial examiners,True
-13-2071,Credit Counselors,27770.0,8.259621202271052,7.339923308759904,Very high,51,0.6990952423035716,credit counselors and loan officers,True
-13-2072,Loan Officers,274330.0,7.92529891788175,7.186279586838484,Very high,51,0.5933560072320577,credit counselors and loan officers,True
-13-2081,"Tax Examiners and Collectors, and Revenue Agents",56610.0,7.9830005444600785,7.175728977176483,Very high,52,0.9999999999999983,"tax examiners and collectors, and revenue agents",True
-13-2082,Tax Preparers,76460.0,8.25077805065967,7.416492579372842,Very high,53,1.0,tax preparers,True
-13-2099,"Financial Specialists, All Other",132130.0,8.085477564638612,7.256003698006569,Very high,54,1.0000000000000004,"financial specialists, all other",True
-15-1211,Computer Systems Analysts,519530.0,8.58351617730721,7.178237647000685,Very high,56,1.0000000000000004,computer systems analysts,True
-15-1212,Information Security Analysts,190640.0,9.223388628346148,7.384990558955434,Very high,57,0.9999999999999999,information security analysts,True
-15-1221,Computer and Information Research Scientists,37200.0,8.588319511663704,6.734661248929837,Very high,55,1.0000000000000002,computer and information research scientists,True
-15-1231,Computer Network Support Specialists,146200.0,7.956252881393147,6.239189907874335,Very high,64,0.7002171131192263,computer support specialists,True
-15-1232,Computer User Support Specialists,717180.0,7.134326066130211,5.595023905285503,Very high,64,0.7156452408338311,computer support specialists,True
-15-1241,Computer Network Architects,179740.0,8.484486805244142,6.785185702944016,Very high,63,1.0,computer network architects ,True
-15-1242,Database Administrators,69990.0,9.44537118298285,7.2427421627518,Very high,61,1.000000000000001,database administrators,True
-15-1243,Database Architects,67130.0,9.443962490594506,7.404472749819381,Very high,61,0.44759512659683326,database administrators,False
-15-1244,Network and Computer Systems Administrators,314340.0,9.10383072871103,7.13852140704605,Very high,62,0.9999999999999999,network and computer systems administrators,True
-15-1251,Computer Programmers,92230.0,9.445786879532726,7.411456940021171,Very high,58,0.9999999999999999,computer programmers,True
-15-1252,Software Developers,1687900.0,9.218248669035756,7.226326924521143,Very high,59,0.7086804082675406,"software developers, applications and systems software",True
-15-1253,Software Quality Assurance Analysts and Testers,186740.0,9.1168649640259,7.146660223728866,Very high,59,0.26979096222318383,"software developers, applications and systems software",False
-15-1254,Web Developers,70190.0,9.445478498993271,7.416492579372841,Very high,60,0.9999999999999999,web developers,True
-15-1255,Web and Digital Interface Designers,113330.0,9.44201330392118,7.416492579372842,Very high,128,0.3977769860380216,designers,False
-15-1299,"Computer Occupations, All Other",435370.0,9.22461340789771,7.363503858731146,Very high,65,0.9999999999999987,"computer occupations, all other",True
-15-2011,Actuaries,26670.0,6.734101492464342,6.112777480223553,Very high,66,0.9999999999999999,actuaries,True
-15-2021,Mathematicians,2020.0,8.516200439893632,6.675257069464174,Very high,67,0.4831542229899898,"miscellaneous mathematical science occupations, including mathematicians and statisticians",False
-15-2031,Operations Research Analysts,108500.0,7.824211953190543,7.094468605740664,Very high,68,0.9999999999999999,operations research analysts,True
-15-2041,Statisticians,29030.0,9.29871565705622,7.404472749819421,Very high,67,0.36071147064549425,"miscellaneous mathematical science occupations, including mathematicians and statisticians",False
-15-2051,Data Scientists,262440.0,8.99713010941528,7.411456940021171,Very high,88,0.3406429307658371,biological scientists,False
-15-2099,"Mathematical Science Occupations, All Other",3720.0,9.136786320073252,7.16337793321998,Very high,67,0.5831767225237583,"miscellaneous mathematical science occupations, including mathematicians and statisticians",True
-17-1011,"Architects, Except Landscape and Naval",106770.0,7.417499193085186,6.677958429726075,High,63,0.532590760844131,computer network architects ,True
-17-1012,Landscape Architects,19610.0,6.619640654424449,6.00887740774607,High,63,0.31294001362438306,computer network architects ,False
-17-1021,Cartographers and Photogrammetrists,14260.0,8.164976036069572,7.411456940021171,High,70,0.8356879191502201,"surveyors, cartographers, and photogrammetrists",True
-17-1022,Surveyors,50820.0,7.14710145357294,6.480933997919033,High,70,0.4182547809600015,"surveyors, cartographers, and photogrammetrists",False
-17-2011,Aerospace Engineers,67710.0,7.485360071922381,6.717568040493838,Very high,71,1.0,aerospace engineers,True
-17-2021,Agricultural Engineers,1470.0,5.937131207307796,5.383934142837397,High,72,0.6933589559467858,biomedical and agricultural engineers,True
-17-2031,Bioengineers and Biomedical Engineers,23480.0,9.116346392204342,7.306775327314307,Very high,72,0.45520415333858655,biomedical and agricultural engineers,False
-17-2041,Chemical Engineers,21070.0,7.14902108821324,5.224831497260403,High,73,1.0,chemical engineers,True
-17-2051,Civil Engineers,367840.0,7.37001518287696,6.683335738673519,High,74,0.9999999999999998,civil engineers,True
-17-2061,Computer Hardware Engineers,76660.0,8.391598819551401,6.586099839654539,Very high,75,0.9999999999999998,computer hardware engineers,True
-17-2071,Electrical Engineers,198760.0,7.22737270047698,5.802100991768317,High,76,0.5875696469939742,electrical and electronics engineers,True
-17-2072,"Electronics Engineers, Except Computer",96900.0,8.43120799961893,6.691752687510869,Very high,76,0.7911875523025849,electrical and electronics engineers,True
-17-2081,Environmental Engineers,38340.0,7.948266278951211,5.934314258005051,Very high,77,1.0000000000000002,environmental engineers,True
-17-2111,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",21450.0,6.911410795708016,5.677475533502642,High,78,0.6509050166928027,"industrial engineers, including health and safety",True
-17-2112,Industrial Engineers,365740.0,7.618993780043494,6.9085715360092,Very high,78,0.5837186858362651,"industrial engineers, including health and safety",True
-17-2121,Marine Engineers and Naval Architects,8260.0,6.309046287140271,5.596035614029761,High,79,1.0000000000000007,marine engineers and naval architects,True
-17-2131,Materials Engineers,22770.0,7.024630036376908,6.370019569287846,High,80,1.0000000000000002,materials engineers,True
-17-2141,Mechanical Engineers,296810.0,6.784411432921441,6.151744805761354,Very high,81,1.0000000000000007,mechanical engineers,True
-17-2151,"Mining and Geological Engineers, Including Mining Safety Engineers",6080.0,7.194778964103102,6.523943985759879,High,82,0.9007130825882849,"petroleum, mining and geological engineers, including mining safety engineers",True
-17-2161,Nuclear Engineers,15280.0,6.7408958169660735,5.969304385768328,High,83,0.6682125962056471,"miscellaneous engineers, including nuclear engineers",True
-17-2171,Petroleum Engineers,18060.0,7.364562419922444,6.677859081354903,High,82,0.4079100603911202,"petroleum, mining and geological engineers, including mining safety engineers",False
-17-2199,"Engineers, All Other",154070.0,6.914477883898844,6.063024657097704,Very high,95,0.34583820333986987,"physical scientists, all other",False
-17-3011,Architectural and Civil Drafters,103700.0,7.836152547290586,7.117591793871422,High,84,0.4537322853794576,drafters,False
-17-3012,Electrical and Electronics Drafters,17920.0,7.850581174999352,7.125401948996863,Very high,76,0.7094331751322656,electrical and electronics engineers,True
-17-3013,Mechanical Drafters,39960.0,7.489628316876281,6.798368388623851,High,84,0.637735539379747,drafters,True
-17-3021,Aerospace Engineering and Operations Technologists and Technicians,11280.0,4.955554641376693,4.493611535685285,High,71,0.41866764640194426,aerospace engineers,False
-17-3022,Civil Engineering Technologists and Technicians,68520.0,8.166012606941289,7.4247608446053075,Very high,173,0.4378356420614882,miscellaneous health technologists and technicians,False
-17-3023,Electrical and Electronic Engineering Technologists and Technicians,95130.0,4.89074082232275,4.248675293291577,High,76,0.4780388897026076,electrical and electronics engineers,False
-17-3024,Electro-Mechanical and Mechatronics Technologists and Technicians,15520.0,4.674219999716869,3.4216060712453937,Moderate,165,0.3392912552793747,clinical laboratory technologists and technicians,False
-17-3025,Environmental Engineering Technologists and Technicians,12190.0,5.515070716831199,5.000738086377671,High,77,0.4583393420877912,environmental engineers,False
-17-3026,Industrial Engineering Technologists and Technicians,75580.0,5.768341065466808,5.230534998228019,High,173,0.4319654632459378,miscellaneous health technologists and technicians,False
-17-3027,Mechanical Engineering Technologists and Technicians,36180.0,5.222102806895218,4.735123177856885,High,165,0.4440709193045972,clinical laboratory technologists and technicians,False
-17-3028,Calibration Technologists and Technicians,16540.0,5.314449621264192,4.254669259304247,High,173,0.4685791964193966,miscellaneous health technologists and technicians,False
-17-3029,"Engineering Technologists and Technicians, Except Drafters, All Other",59930.0,4.412603874985714,3.503008262051259,High,173,0.5223984471579931,miscellaneous health technologists and technicians,True
-17-3031,Surveying and Mapping Technicians,58010.0,7.179254805682114,6.516303009424004,High,86,1.0,surveying and mapping technicians,True
-19-1011,Animal Scientists,3100.0,7.963168745921808,7.169032536642253,High,221,0.36289115143745093,animal trainers,False
-19-1012,Food Scientists and Technologists,13060.0,5.53445965275913,5.019086775496777,High,87,0.47784879503158173,agricultural and food scientists,False
-19-1013,Soil and Plant Scientists,15730.0,8.090880444732523,7.337451818270512,Very high,90,0.2771716091717549,"medical scientists, and life scientists, all other",False
-19-1021,Biochemists and Biophysicists,33840.0,6.666904869577952,5.841999221692161,Very high,91,0.16647602817539903,astronomers and physicists,False
-19-1022,Microbiologists,18930.0,5.489320101497308,4.86919471131684,High,163,0.16215769898463256,audiologists,False
-19-1023,Zoologists and Wildlife Biologists,18120.0,6.332754285159894,5.742701386673704,High,163,0.18014844049941123,audiologists,False
-19-1029,"Biological Scientists, All Other",55850.0,7.209613671052709,6.470089324024672,Very high,88,0.7793036012313164,biological scientists,True
-19-1031,Conservation Scientists,25950.0,6.285100542744032,5.704767842032498,High,89,0.7395427514619727,conservation scientists and foresters,True
-19-1032,Foresters,10430.0,6.270201714725046,5.686316005643668,Moderate,89,0.5008496166380906,conservation scientists and foresters,True
-19-1041,Epidemiologists,12090.0,6.459007485850277,5.85754004709463,High,163,0.1580351166614182,audiologists,False
-19-1042,"Medical Scientists, Except Epidemiologists",172330.0,6.63455900377444,5.774586716661177,Very high,90,0.6455320352929351,"medical scientists, and life scientists, all other",True
-19-2011,Astronomers,2120.0,7.092282725317006,6.437763207879263,Very high,91,0.6307250633656126,astronomers and physicists,True
-19-2012,Physicists,20430.0,8.53121140682541,6.6417358087757865,Very high,91,0.550949111931011,astronomers and physicists,True
-19-2021,Atmospheric and Space Scientists,10000.0,7.784616899175134,7.070269691041863,Very high,92,0.9999999999999999,atmospheric and space scientists,True
-19-2031,Chemists,82780.0,5.6171212932805705,5.080262953029238,Very high,93,0.5156622264245144,chemists and materials scientists,True
-19-2032,Materials Scientists,8470.0,6.754663542407739,6.125162581104659,Very high,93,0.7287210388389478,chemists and materials scientists,True
-19-2041,"Environmental Scientists and Specialists, Including Health",89240.0,7.841137049125116,7.117478595744522,Very high,94,0.5654921896881737,environmental scientists and geoscientists,True
-19-2042,"Geoscientists, Except Hydrologists and Geographers",23460.0,6.986188893849353,6.340881712757934,High,94,0.595139337384556,environmental scientists and geoscientists,True
-19-2043,Hydrologists,5850.0,7.3305078294267,6.658331642841911,High,163,0.1450909273255903,audiologists,False
-19-2099,"Physical Scientists, All Other",22300.0,7.585694472848113,6.885797963896334,High,95,0.9999999999999997,"physical scientists, all other",True
-19-3011,Economists,17790.0,7.735302370467077,7.014457809321652,Very high,96,0.9999999999999992,economists,True
-19-3022,Survey Researchers,8290.0,8.165502015099149,7.384990558956023,Very high,97,0.5119411412116271,"miscellaneous social scientists, including survey researchers and sociologists",True
-19-3032,Industrial-Organizational Psychologists,790.0,7.300782981630618,6.603203091778638,Very high,98,0.4540356622836857,psychologists,False
-19-3033,Clinical and Counseling Psychologists,75990.0,5.0957177402136535,4.343379433706774,High,98,0.47904716476114345,psychologists,False
-19-3034,School Psychologists,63940.0,6.638494600468911,5.976967752381743,Very high,98,0.7023743610665472,psychologists,True
-19-3039,"Psychologists, All Other",18820.0,6.993892649855718,6.342082368407315,High,98,0.6531729265011026,psychologists,True
-19-3041,Sociologists,2260.0,7.0271521878953385,6.378123309546304,Very high,97,0.38470898824364597,"miscellaneous social scientists, including survey researchers and sociologists",False
-19-3051,Urban and Regional Planners,44240.0,7.787715107651885,7.069179100689543,Very high,99,1.000000000000001,urban and regional planners,True
-19-3091,Anthropologists and Archeologists,8990.0,7.359208099477332,6.673556123340255,Very high,163,0.153343758683635,audiologists,False
-19-3092,Geographers,1400.0,7.528507485341971,6.84539367456658,Very high,142,0.26959728569601865,photographers,False
-19-3093,Historians,3450.0,7.304029965653651,6.629574089916638,Very high,123,0.09737674792551293,librarians,False
-19-3094,Political Scientists,5550.0,7.762731040680812,7.043925534825996,Very high,88,0.33071320212703775,biological scientists,False
-19-3099,"Social Scientists and Related Workers, All Other",37100.0,7.946444114133404,7.22572700907543,Very high,127,0.4734443345857685,artists and related workers,False
-19-4012,Agricultural Technicians,15130.0,5.405256385508387,4.905913168921824,High,100,0.5413802898282178,agricultural and food science technicians,True
-19-4013,Food Science Technicians,14600.0,4.154065183062546,2.768795483193408,High,100,0.7298393548353427,agricultural and food science technicians,True
-19-4021,Biological Technicians,69630.0,5.8944367215635145,4.718983354509279,High,101,0.9999999999999991,biological technicians,True
-19-4031,Chemical Technicians,57540.0,5.243470515102322,3.8669812800338224,High,102,0.9999999999999999,chemical technicians,True
-19-4042,"Environmental Science and Protection Technicians, Including Health",34670.0,5.924454346239559,4.972681765510566,High,77,0.32329299921724003,environmental engineers,False
-19-4043,"Geological Technicians, Except Hydrologic Technicians",6980.0,5.796544609035205,5.25659355818377,High,103,0.4852976740599945,"geological and petroleum technicians, and nuclear technicians",False
-19-4044,Hydrologic Technicians,2830.0,6.634918568947297,6.021808763767201,Very high,101,0.3009466100559523,biological technicians,False
-19-4051,Nuclear Technicians,6460.0,2.603440462199122,1.7787670815262744,Moderate,103,0.5857020403733761,"geological and petroleum technicians, and nuclear technicians",True
-19-4061,Social Science Research Assistants,30630.0,8.72874540575198,6.9682636997949245,Very high,104,0.6791460239580916,"miscellaneous life, physical, and social science technicians, including social science research assistants",True
-19-4071,Forest and Conservation Technicians,30410.0,4.367577442609699,3.336197934119717,Moderate,307,0.7737869654358596,forest and conservation workers,True
-19-4092,Forensic Science Technicians,19120.0,5.482213032310358,4.971083466818464,High,100,0.39709366123055334,agricultural and food science technicians,False
-19-4099,"Life, Physical, and Social Science Technicians, All Other",43380.0,7.285833886433162,6.609971744100054,Very high,104,0.6873007237407297,"miscellaneous life, physical, and social science technicians, including social science research assistants",True
-19-5011,Occupational Health and Safety Specialists,140610.0,5.297677591199333,3.907298634654726,High,78,0.41644056246556665,"industrial engineers, including health and safety",False
-19-5012,Occupational Health and Safety Technicians,30590.0,5.344555664109053,3.700977585454694,Moderate,78,0.42146384173063556,"industrial engineers, including health and safety",False
-21-1012,"Educational, Guidance, and Career Counselors and Advisors",353310.0,4.773448726217419,4.297400200650235,Very high,105,0.3671688252059583,counselors,False
-21-1013,Marriage and Family Therapists,66750.0,1.356828239407735,1.040517416770962,High,153,0.2667153311329377,physical therapists,False
-21-1015,Rehabilitation Counselors,94740.0,5.760017231686811,5.222946488053726,High,105,0.5506585077485018,counselors,True
-21-1021,"Child, Family, and School Social Workers",392550.0,3.70154798649024,3.31183769530868,High,106,0.4440963651207345,social workers,False
-21-1022,Healthcare Social Workers,187630.0,5.354942606629143,4.856082074617466,High,106,0.6501134976831471,social workers,True
-21-1023,Mental Health and Substance Abuse Social Workers,132810.0,4.050177187849114,3.663357537216944,Moderate,106,0.4089684022832867,social workers,False
-21-1091,Health Education Specialists,65690.0,7.074840368988604,5.65294240907406,Very high,120,0.3882739647338798,special education teachers,False
-21-1092,Probation Officers and Correctional Treatment Specialists,89390.0,4.988161653179891,4.109658140421487,High,108,1.0000000000000004,probation officers and correctional treatment specialists,True
-21-1093,Social and Human Service Assistants,437860.0,5.542938447401199,4.791550306795608,High,109,1.0,social and human service assistants,True
-21-1094,Community Health Workers,61660.0,5.459171182324007,4.958410261024909,High,107,0.6175348545073941,"miscellaneous community and social service specialists, including health educators and community health workers",True
-21-2011,Clergy,57210.0,4.582233524281958,3.5935792090942096,High,110,1.0,clergy,True
-21-2021,"Directors, Religious Activities and Education",22160.0,5.765262956067535,5.258688723465391,Very high,111,0.9999999999999996,"directors, religious activities and education",True
-23-1011,Lawyers,754500.0,6.677964607567483,4.7030373489011,Very high,112,0.34389789607402543,"lawyers, and judges, magistrates, and other judicial workers",False
-23-1012,Judicial Law Clerks,13270.0,7.8917643012515954,5.8201093080284725,High,113,1.0000000000000002,judicial law clerks,True
-23-1021,"Administrative Law Judges, Adjudicators, and Hearing Officers",16290.0,6.462074363080247,4.8895324072922906,Very high,5,0.23724152467220003,administrative services managers,False
-23-1022,"Arbitrators, Mediators, and Conciliators",3190.0,7.645938950906064,5.840482272609717,Very high,141,0.07395652337817872,"broadcast and sound engineering technicians and radio operators, and media and communication equipment workers, all other",False
-23-1023,"Judges, Magistrate Judges, and Magistrates",24030.0,7.458783453566816,5.329374560246324,High,112,0.47481603592314653,"lawyers, and judges, magistrates, and other judicial workers",False
-23-2011,Paralegals and Legal Assistants,392880.0,5.874495368050543,5.280400186829,High,114,0.9999999999999982,paralegals and legal assistants,True
-23-2093,"Title Examiners, Abstractors, and Searchers",48570.0,7.726721509202683,7.006125853301745,High,50,0.24948470270253828,financial examiners,False
-25-1011,"Business Teachers, Postsecondary",82150.0,6.517671281527937,5.915357345171297,Very high,116,0.519437677794441,postsecondary teachers,True
-25-1021,"Computer Science Teachers, Postsecondary",35480.0,7.591000083449987,6.894388561243131,Very high,116,0.4907715957755296,postsecondary teachers,False
-25-1022,"Mathematical Science Teachers, Postsecondary",47680.0,6.978318838244096,5.579675641786116,Very high,116,0.43987115567461205,postsecondary teachers,False
-25-1031,"Architecture Teachers, Postsecondary",7700.0,6.3740380896348965,5.785061231332223,High,116,0.487911067358295,postsecondary teachers,False
-25-1032,"Engineering Teachers, Postsecondary",40270.0,6.75783896528378,6.127800975374931,Very high,116,0.5440954025306128,postsecondary teachers,True
-25-1041,"Agricultural Sciences Teachers, Postsecondary",8920.0,6.233346275763964,5.652115299562497,High,116,0.43637040016732276,postsecondary teachers,False
-25-1042,"Biological Science Teachers, Postsecondary",50180.0,6.754833506189748,6.125107778351259,Very high,116,0.4642654509267983,postsecondary teachers,False
-25-1043,"Forestry and Conservation Science Teachers, Postsecondary",1520.0,6.200893741892812,5.622591847448841,Very high,307,0.4311545758766918,forest and conservation workers,False
-25-1051,"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",9900.0,6.008175113129983,5.44778909360011,Very high,92,0.4490878920624053,atmospheric and space scientists,False
-25-1052,"Chemistry Teachers, Postsecondary",19980.0,5.623116702074758,4.124963513763221,Very high,116,0.5092060302782144,postsecondary teachers,True
-25-1053,"Environmental Science Teachers, Postsecondary",6690.0,6.073568495168444,5.450574523172504,Very high,116,0.4365165404005585,postsecondary teachers,False
-25-1054,"Physics Teachers, Postsecondary",13090.0,5.971221791481729,5.414449637992022,High,116,0.532550589488585,postsecondary teachers,True
-25-1061,"Anthropology and Archeology Teachers, Postsecondary",5240.0,6.18414227090342,5.53247010359999,Very high,116,0.35248167694743526,postsecondary teachers,False
-25-1062,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",11300.0,6.401440607274996,5.781506492933497,High,116,0.32647955936028306,postsecondary teachers,False
-25-1063,"Economics Teachers, Postsecondary",11550.0,6.563404032912795,5.957116508230187,High,116,0.49543772469576597,postsecondary teachers,False
-25-1064,"Geography Teachers, Postsecondary",3320.0,6.335300648977241,5.690837171233784,High,116,0.48958446234537323,postsecondary teachers,False
-25-1065,"Political Science Teachers, Postsecondary",16980.0,6.297562983675858,5.719728151546648,High,116,0.4585620571349734,postsecondary teachers,False
-25-1066,"Psychology Teachers, Postsecondary",41520.0,6.335463081242756,5.750287455618186,Very high,116,0.48847059196751624,postsecondary teachers,False
-25-1067,"Sociology Teachers, Postsecondary",11840.0,5.885050328642248,5.341279301741404,High,116,0.49847252951686927,postsecondary teachers,False
-25-1071,"Health Specialties Teachers, Postsecondary",221270.0,6.777306224519679,6.1294087243110775,Very high,116,0.4352955934157859,postsecondary teachers,False
-25-1072,"Nursing Instructors and Teachers, Postsecondary",77960.0,5.235224848268868,4.462396985918958,Very high,116,0.43172687683678307,postsecondary teachers,False
-25-1081,"Education Teachers, Postsecondary",60840.0,6.417877323649412,5.81960302074151,Very high,120,0.5807832304472166,special education teachers,True
-25-1082,"Library Science Teachers, Postsecondary",3640.0,6.493330742332873,5.893396934389836,Very high,116,0.4806441419618033,postsecondary teachers,False
-25-1111,"Criminal Justice and Law Enforcement Teachers, Postsecondary",13150.0,6.3204447773478485,5.730938971123124,High,193,0.3920952646945496,miscellaneous law enforcement workers,False
-25-1112,"Law Teachers, Postsecondary",20060.0,6.090940923597903,5.528222381080651,High,116,0.591108273563607,postsecondary teachers,True
-25-1113,"Social Work Teachers, Postsecondary",12610.0,5.977793370114493,5.420407543777428,High,116,0.5094619270381333,postsecondary teachers,True
-25-1121,"Art, Drama, and Music Teachers, Postsecondary",93570.0,5.715003574750495,5.190586698774055,Very high,116,0.38827116968505593,postsecondary teachers,False
-25-1122,"Communications Teachers, Postsecondary",29420.0,6.239705479841942,5.657945887283825,Very high,116,0.49389393778880314,postsecondary teachers,False
-25-1123,"English Language and Literature Teachers, Postsecondary",57720.0,6.714710478247393,6.035655370439947,Very high,116,0.35014094706030086,postsecondary teachers,False
-25-1124,"Foreign Language and Literature Teachers, Postsecondary",19830.0,6.986786746010543,5.633451339617992,Very high,116,0.34751309981225725,postsecondary teachers,False
-25-1125,"History Teachers, Postsecondary",18790.0,6.355508572265182,5.768201348280632,Very high,116,0.5174569066833332,postsecondary teachers,True
-25-1126,"Philosophy and Religion Teachers, Postsecondary",20450.0,6.331535488341647,5.681992030788496,Very high,116,0.3718107671802946,postsecondary teachers,False
-25-1192,"Family and Consumer Sciences Teachers, Postsecondary",2770.0,7.50329497859043,6.810118222118937,High,116,0.3737226232943435,postsecondary teachers,False
-25-1193,"Recreation and Fitness Studies Teachers, Postsecondary",12630.0,7.488799703072496,6.2460595772293726,Very high,236,0.6053796040302197,recreation and fitness workers,True
-25-1194,"Career/Technical Education Teachers, Postsecondary",114110.0,6.699013446076801,6.09134585946522,Very high,116,0.4012785913767641,postsecondary teachers,False
-25-2011,"Preschool Teachers, Except Special Education",478770.0,2.3962188758360474,1.8303536867375017,Moderate,117,0.5023449397213777,preschool and kindergarten teachers,True
-25-2012,"Kindergarten Teachers, Except Special Education",108870.0,2.9227987736761247,2.2664277204391534,Moderate,117,0.7390780134148417,preschool and kindergarten teachers,True
-25-2021,"Elementary School Teachers, Except Special Education",1388380.0,4.559357027253866,3.535591816924678,High,118,0.693136646281749,elementary and middle school teachers,True
-25-2022,"Middle School Teachers, Except Special and Career/Technical Education",620090.0,5.442768786404092,4.220521490265126,High,118,0.7411777259109615,elementary and middle school teachers,True
-25-2023,"Career/Technical Education Teachers, Middle School",16870.0,4.112305415868876,2.773950289258471,High,118,0.4221549824206353,elementary and middle school teachers,False
-25-2031,"Secondary School Teachers, Except Special and Career/Technical Education",1065200.0,5.417800877330118,4.201387048350074,High,119,1.000000000000001,secondary school teachers,True
-25-2032,"Career/Technical Education Teachers, Secondary School",111420.0,4.052544591877581,3.063530950790983,High,119,0.5515862667426785,secondary school teachers,True
-25-2051,"Special Education Teachers, Preschool",29510.0,1.8812519962585497,1.2779426751508365,High,120,0.7666638344742994,special education teachers,True
-25-2057,"Special Education Teachers, Middle School",95200.0,4.256623537064631,3.251484344444518,High,120,0.6968511350558341,special education teachers,True
-25-2058,"Special Education Teachers, Secondary School",163930.0,4.1473976693854375,3.1678205031618183,High,120,0.7120073092979848,special education teachers,True
-25-2059,"Special Education Teachers, All Other",33930.0,3.345721963412005,2.2538576876883787,High,120,0.8030055066542406,special education teachers,True
-25-3011,"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",37310.0,4.827125638973563,4.3390008794068455,Very high,16,0.2028853488288393,education administrators,False
-25-3021,Self-Enrichment Teachers,332110.0,4.470037809989881,4.068770562566545,High,116,0.15412553604697282,postsecondary teachers,False
-25-3031,"Substitute Teachers, Short-Term",524780.0,4.652578654897902,3.722971967085088,High,116,0.1272517647316717,postsecondary teachers,False
-25-3041,Tutors,175070.0,7.506991749096642,6.947908449109519,Very high,413,0.06707616365915971,"power plant operators, distributors, and dispatchers",False
-25-4011,Archivists,7970.0,7.91790706096889,7.180101717709936,Very high,122,0.4594300876113794,"archivists, curators, and museum technicians",False
-25-4012,Curators,12150.0,6.872962412071995,6.2319886803487625,Very high,122,0.3894520017270241,"archivists, curators, and museum technicians",False
-25-4013,Museum Technicians and Conservators,12310.0,4.831312900778558,4.168719705137904,Moderate,122,0.44038847514461316,"archivists, curators, and museum technicians",False
-25-4022,Librarians and Media Collections Specialists,133790.0,7.794910944832704,7.074697613628067,Very high,123,0.4720498004981032,librarians,False
-25-4031,Library Technicians,68690.0,7.009249331389002,5.620670457633173,Very high,124,0.9999999999999999,library technicians,True
-25-9021,Farm and Home Management Educators,8220.0,5.578674084336219,5.058560343601164,High,36,0.31570694137536526,management analysts,False
-25-9031,Instructional Coordinators,227760.0,6.05558451448172,5.499853666209519,Very high,15,0.16465033760354716,construction managers,False
-25-9044,"Teaching Assistants, Postsecondary",164100.0,6.491171176334184,5.191046133110355,Very high,116,0.3898518085028474,postsecondary teachers,False
-27-1011,Art Directors,53070.0,7.455971864848945,6.779824000707182,Very high,130,0.38040587397540776,producers and directors,False
-27-1012,Craft Artists,4300.0,3.069328634334064,2.8409313271592627,High,127,0.3279668852348338,artists and related workers,False
-27-1013,"Fine Artists, Including Painters, Sculptors, and Illustrators",11230.0,6.791054490354011,6.175541207823736,High,322,0.16203229622007292,painters and paperhangers,False
-27-1014,Special Effects Artists and Animators,19970.0,8.165039454931062,7.404472749819405,High,127,0.30487667967389886,artists and related workers,False
-27-1021,Commercial and Industrial Designers,33480.0,7.9815361188339375,7.2382897149170065,High,128,0.4602083868745212,designers,False
-27-1022,Fashion Designers,21440.0,6.775786700888603,6.271581507882429,High,128,0.5875209262895029,designers,True
-27-1023,Floral Designers,40570.0,2.402899081247176,2.2237602530709366,Moderate,128,0.6067402351034775,designers,True
-27-1024,Graphic Designers,197830.0,7.207423696297018,6.546873647395754,Very high,128,0.6011861194984237,designers,True
-27-1025,Interior Designers,71500.0,7.64089725341885,6.94061997445321,High,128,0.5852087714890829,designers,True
-27-1026,Merchandise Displayers and Window Trimmers,165200.0,5.004262116239509,4.6318810101694,Moderate,282,0.06436242686486299,dispatchers,False
-27-1027,Set and Exhibit Designers,10640.0,6.631367562839127,6.013849829316471,High,128,0.46988480173871544,designers,False
-27-2011,Actors,55000.0,1.5898373067625,1.27194276442344,Moderate,129,1.0,actors,True
-27-2012,Producers and Directors,143120.0,6.848785335029916,6.210393169752152,High,130,1.000000000000001,producers and directors,True
-27-2021,Athletes and Sports Competitors,15070.0,0.0,0.0,Moderate,27,0.19813708425394227,"agents and business managers of artists, performers, and athletes",False
-27-2022,Coaches and Scouts,248950.0,4.750334699125681,4.311637936010018,Moderate,131,0.22522194090117956,"athletes, coaches, umpires, and related workers",False
-27-2023,"Umpires, Referees, and Other Sports Officials",15780.0,2.681536334196381,2.184735779339125,Moderate,131,0.2157265146743706,"athletes, coaches, umpires, and related workers",False
-27-2031,Dancers,8110.0,0.271453704863086,0.2465753619797802,Low,132,0.5094477637554998,dancers and choreographers,True
-27-2032,Choreographers,2860.0,3.426528107675072,3.171244783504089,Moderate,132,0.6630482066618683,dancers and choreographers,True
-27-2041,Music Directors and Composers,12540.0,8.626298194474474,6.775368642520318,High,130,0.2617020976962524,producers and directors,False
-27-2042,Musicians and Singers,36190.0,4.730936449121481,3.715985983741392,Moderate,133,0.5605576691734439,"musicians, singers, and related workers",True
-27-2091,"Disc Jockeys, Except Radio",7910.0,6.336792962899813,5.071783080608526,High,282,0.040135571891195515,dispatchers,False
-27-3011,Broadcast Announcers and Radio Disc Jockeys,21240.0,8.375808518981184,6.6859500112706165,Very high,134,0.4196932926385903,announcers,False
-27-3023,"News Analysts, Reporters, and Journalists",39250.0,8.250898520532049,7.416492579372842,Very high,135,0.6339753759318281,"news analysts, reporters and correspondents",True
-27-3031,Public Relations Specialists,283380.0,8.002042708004936,6.879951800501005,Very high,136,1.0,public relations specialists,True
-27-3041,Editors,91690.0,7.644723683636304,6.340168937428338,Very high,137,0.9999999999999998,editors,True
-27-3042,Technical Writers,45510.0,9.050587124988294,7.108063795253513,Very high,138,1.0,technical writers,True
-27-3043,Writers and Authors,47940.0,9.302367467700256,7.304129377496582,Very high,139,1.0,writers and authors,True
-27-3091,Interpreters and Translators,52070.0,8.056085268213076,6.269140496325434,Very high,0,0.08284479047874398,chief executives and legislators,False
-27-3092,Court Reporters and Simultaneous Captioners,12870.0,8.560300115992744,6.716418515670439,Very high,135,0.22660319547726057,"news analysts, reporters and correspondents",False
-27-4011,Audio and Video Technicians,70230.0,6.270245755532482,5.701386165495897,High,102,0.21289571359873805,chemical technicians,False
-27-4012,Broadcast Technicians,21110.0,6.354729651959336,5.718432107793173,High,141,0.33925162677920384,"broadcast and sound engineering technicians and radio operators, and media and communication equipment workers, all other",False
-27-4014,Sound Engineering Technicians,13080.0,7.019090227672549,6.375465252259113,Moderate,141,0.4680311227348837,"broadcast and sound engineering technicians and radio operators, and media and communication equipment workers, all other",False
-27-4015,Lighting Technicians,8910.0,2.041539871737553,1.8528642350052928,Moderate,124,0.2666751259933949,library technicians,False
-27-4021,Photographers,51770.0,6.547255763525656,5.953534379733714,High,142,1.0,photographers,True
-27-4031,"Camera Operators, Television, Video, and Film",21550.0,6.521921385136756,5.914520528403851,High,143,0.6418086050767393,"television, video, and motion picture camera operators and editors",True
-27-4032,Film and Video Editors,25610.0,7.786072757391325,7.067255831804362,High,137,0.47430687112610403,editors,False
-29-1011,Chiropractors,39630.0,5.17057094763242,3.4448867689385856,Moderate,144,0.9999999999999999,chiropractors,True
-29-1021,"Dentists, General",124390.0,3.7661723725823992,2.579106869892521,Moderate,145,0.6063186598306891,dentists,True
-29-1022,Oral and Maxillofacial Surgeons,4920.0,1.2725370306758492,0.8779531891823008,Low,149,0.2944331029356637,physicians and surgeons,False
-29-1023,Orthodontists,6200.0,4.3130306992099365,3.181229091679611,Moderate,145,0.11753836973663175,dentists,False
-29-1024,Prosthodontists,870.0,0.7275564421963903,0.5198462749752921,Low,145,0.1078192612916663,dentists,False
-29-1031,Dietitians and Nutritionists,77570.0,7.977808125564875,6.094247983969226,Very high,146,0.9999999999999998,dietitians and nutritionists,True
-29-1041,Optometrists,42790.0,4.91797803564561,3.608267659867518,Low,147,0.9999999999999999,optometrists,True
-29-1051,Pharmacists,321960.0,5.898185833644407,4.039167819973515,High,148,1.0000000000000002,pharmacists,True
-29-1071,Physician Assistants,162150.0,4.494799603598164,3.078267178460395,Low,150,0.9999999999999999,physician assistants,True
-29-1081,Podiatrists,9670.0,4.769282137966226,3.4076992655629508,Moderate,151,1.0000000000000004,podiatrists,True
-29-1122,Occupational Therapists,162450.0,3.678616029917072,2.38919317739681,High,152,1.0,occupational therapists,True
-29-1123,Physical Therapists,267330.0,2.792899617508831,1.7489260401300124,High,153,0.9999999999999999,physical therapists,True
-29-1124,Radiation Therapists,17070.0,3.9821975703610346,2.910199353649804,Moderate,154,0.9999999999999999,radiation therapists,True
-29-1125,Recreational Therapists,14940.0,3.8741769312120073,2.986232791500058,Moderate,155,0.9999999999999999,recreational therapists,True
-29-1126,Respiratory Therapists,139790.0,2.681594098207717,1.86266821187357,Low,156,1.0,respiratory therapists,True
-29-1127,Speech-Language Pathologists,183390.0,5.976539314911081,4.339152242989775,High,157,0.9999999999999999,speech-language pathologists,True
-29-1128,Exercise Physiologists,8560.0,4.287235338980387,3.161901322561679,Moderate,158,0.6838022362854741,"other therapists, including exercise physiologists",True
-29-1129,"Therapists, All Other",22640.0,5.374912283382663,4.111072014594734,High,95,0.3864784452146213,"physical scientists, all other",False
-29-1131,Veterinarians,83900.0,3.129408840320462,2.1750055068329903,High,159,0.9999999999999998,veterinarians,True
-29-1141,Registered Nurses,3379720.0,5.624198065584105,3.960624587946846,High,160,1.0,registered nurses,True
-29-1151,Nurse Anesthetists,51840.0,2.6023400911669285,1.7787745415679692,Low,161,1.0000000000000002,nurse anesthetists,True
-29-1161,Nurse Midwives,7920.0,5.238494212270149,3.1024749810480667,High,162,0.7484767478042473,nurse practitioners and nurse midwives,True
-29-1171,Nurse Practitioners,323040.0,7.637921768226286,5.230625875088074,High,162,0.7475853973527852,nurse practitioners and nurse midwives,True
-29-1181,Audiologists,13650.0,5.476524325646036,4.128621327297679,High,163,1.0,audiologists,True
-29-1211,Anesthesiologists,38760.0,3.357967277322272,2.2997066316653227,Low,161,0.20559970639156683,nurse anesthetists,False
-29-1212,Cardiologists,16280.0,5.552052616632861,4.073481369228935,High,163,0.26144572486476075,audiologists,False
-29-1213,Dermatologists,11360.0,6.491064094000684,4.511814504871446,Moderate,163,0.1335925903731368,audiologists,False
-29-1214,Emergency Medicine Physicians,32880.0,7.396429770655175,4.942094489201978,High,168,0.3532242776261296,emergency medical technicians and paramedics,False
-29-1215,Family Medicine Physicians,99020.0,7.5799231933922755,5.064963444602005,High,149,0.27723490335451373,physicians and surgeons,False
-29-1216,General Internal Medicine Physicians,67150.0,7.661684871316668,5.247111139911237,High,149,0.23759783338666418,physicians and surgeons,False
-29-1217,Neurologists,10590.0,7.220593490337065,4.944825536030447,High,163,0.14188543114902846,audiologists,False
-29-1218,Obstetricians and Gynecologists,21260.0,6.239947417905988,4.394558444998947,High,319,0.12491430260550304,electricians,False
-29-1221,"Pediatricians, General",39390.0,8.11583415441151,5.798843785579582,High,298,0.2728969405364904,"office clerks, general",False
-29-1222,"Physicians, Pathologists",11110.0,7.854346562860985,5.378617916564895,High,157,0.3373588807461311,speech-language pathologists,False
-29-1223,Psychiatrists,27980.0,7.128001989499963,5.22959640707137,High,175,0.23531121656202775,"nursing, psychiatric, and home health aides",False
-29-1224,Radiologists,26770.0,8.032775487996583,5.657179298700264,High,163,0.28883895187276293,audiologists,False
-29-1229,"Physicians, All Other",342720.0,6.187612213586929,4.300494087138236,High,95,0.44122254404683053,"physical scientists, all other",False
-29-1241,"Ophthalmologists, Except Pediatric",8960.0,7.0619295118301855,4.718520733359793,Moderate,424,0.16450012875894576,"medical, dental, and ophthalmic laboratory technicians",False
-29-1242,"Orthopedic Surgeons, Except Pediatric",13180.0,4.899236949771459,3.5942482669667064,Moderate,149,0.36126981303284295,physicians and surgeons,False
-29-1243,Pediatric Surgeons,120.0,4.990201426381351,3.6608084200586815,Moderate,149,0.38295121516443753,physicians and surgeons,False
-29-1291,Acupuncturists,7830.0,1.705889578110101,1.0776097499076176,Moderate,151,0.059531963729286444,podiatrists,False
-29-1292,Dental Hygienists,222740.0,2.867777393514284,2.190688590455599,Low,166,0.9999999999999998,dental hygienists,True
-29-1299,"Healthcare Diagnosing or Treating Practitioners, All Other",28630.0,6.843868628216726,5.020491741041246,High,164,0.7320254583982433,"health diagnosing and treating practitioners, all other",True
-29-2031,Cardiovascular Technologists and Technicians,62960.0,5.622737989986049,5.098778464438729,Moderate,173,0.4237114000818929,miscellaneous health technologists and technicians,False
-29-2032,Diagnostic Medical Sonographers,90160.0,4.289765419253082,3.805014356795072,Moderate,167,0.2945676281709344,diagnostic related technologists and technicians,False
-29-2033,Nuclear Medicine Technologists,17080.0,4.839030509670019,4.292155478428769,High,103,0.24620617704028064,"geological and petroleum technicians, and nuclear technicians",False
-29-2034,Radiologic Technologists and Technicians,230490.0,6.339038413280426,4.650884395073437,Moderate,173,0.4844580477536566,miscellaneous health technologists and technicians,False
-29-2035,Magnetic Resonance Imaging Technologists,43390.0,5.04549305868649,3.7016644494481903,Moderate,167,0.18113495249198464,diagnostic related technologists and technicians,False
-29-2036,Medical Dosimetrists,3410.0,7.253838082541858,6.183058381041483,High,180,0.2565053897665938,medical assistants,False
-29-2042,Emergency Medical Technicians,180510.0,2.360783831769952,1.8528642350052928,Low,168,0.7721313993810005,emergency medical technicians and paramedics,True
-29-2043,Paramedics,100610.0,1.8284289666758176,1.336166773149746,Low,168,0.5297251886939529,emergency medical technicians and paramedics,True
-29-2051,Dietetic Technicians,31550.0,7.658300130413376,5.902991409168858,High,102,0.24220338427866406,chemical technicians,False
-29-2052,Pharmacy Technicians,471680.0,5.7033834865902175,4.460929566745742,High,183,0.5285024012575673,pharmacy aides,True
-29-2053,Psychiatric Technicians,156970.0,1.9434726508061075,1.765356168603485,Moderate,175,0.32852550014465076,"nursing, psychiatric, and home health aides",False
-29-2055,Surgical Technologists,117460.0,0.4643776868709882,0.2946243705715396,Low,165,0.2766150236717485,clinical laboratory technologists and technicians,False
-29-2056,Veterinary Technologists and Technicians,129130.0,1.999893158224969,1.813375745787608,Moderate,173,0.4776553366343379,miscellaneous health technologists and technicians,False
-29-2057,Ophthalmic Medical Technicians,71010.0,5.548007656273085,5.0356701048285775,Low,424,0.5099568396651275,"medical, dental, and ophthalmic laboratory technicians",True
-29-2061,Licensed Practical and Licensed Vocational Nurses,648420.0,3.6899525852707975,2.8185398169685816,Low,170,1.0,licensed practical and licensed vocational nurses,True
-29-2072,Medical Records Specialists,194720.0,8.165707233159916,7.416492579372842,Very high,171,0.4761599288217039,medical records and health information technicians,False
-29-2081,"Opticians, Dispensing",73530.0,4.30147877376278,3.911076765754843,Moderate,172,0.9999999999999998,"opticians, dispensing",True
-29-2091,Orthotists and Prosthetists,9390.0,2.7940927012340286,1.7997054451082122,Low,161,0.19444353659464803,nurse anesthetists,False
-29-2092,Hearing Aid Specialists,11260.0,3.0561929021323126,2.779192131794048,Moderate,64,0.23314534678155557,computer support specialists,False
-29-2099,"Health Technologists and Technicians, All Other",182610.0,5.979192686613027,5.422109056073898,High,173,0.6653430851364001,miscellaneous health technologists and technicians,True
-29-9021,Health Information Technologists and Medical Registrars,38090.0,8.568618483924913,7.41145694002117,Very high,171,0.44892305859196463,medical records and health information technicians,False
-29-9091,Athletic Trainers,30500.0,3.75651362116875,2.6183807742505336,Moderate,221,0.3853945197507568,animal trainers,False
-29-9092,Genetic Counselors,3740.0,6.9696239664940345,5.941131569635042,Very high,105,0.626174033957715,counselors,True
-29-9093,Surgical Assistants,21200.0,0.7190777207534879,0.5275795999738504,Low,180,0.39015585091879207,medical assistants,False
-29-9099,"Healthcare Practitioners and Technical Workers, All Other",35000.0,5.358536178153706,4.419224398118853,Moderate,174,0.7348349076444364,other healthcare practitioners and technical occupations,True
-31-1131,Nursing Assistants,1448910.0,1.1896112580057423,0.7999394850481687,Low,180,0.3675559459479599,medical assistants,False
-31-1132,Orderlies,52440.0,0.0,0.0,Low,289,0.11789953403936072,stock clerks and order fillers,False
-31-1133,Psychiatric Aides,35520.0,1.3689049603511034,1.0740014521974193,Low,175,0.4802790583138148,"nursing, psychiatric, and home health aides",False
-31-2011,Occupational Therapy Assistants,51290.0,2.496946683512026,1.674340742423555,Moderate,176,0.8447839397674424,occupational therapy assistants and aides,True
-31-2012,Occupational Therapy Aides,4310.0,2.513047293447148,1.659398358867785,Moderate,176,0.7404812205436542,occupational therapy assistants and aides,True
-31-2021,Physical Therapist Assistants,112440.0,2.234623640111956,1.7838445155467946,Low,177,0.8373939576057025,physical therapist assistants and aides,True
-31-2022,Physical Therapist Aides,48150.0,2.196934351945079,1.4733294767418534,Low,177,0.7299333908970953,physical therapist assistants and aides,True
-31-9011,Massage Therapists,98790.0,0.7727757767824162,0.606708456777917,Low,178,1.0000000000000009,massage therapists,True
-31-9091,Dental Assistants,387790.0,4.224943002038059,2.872051806352465,Low,179,1.0000000000000013,dental assistants,True
-31-9092,Medical Assistants,817870.0,5.343509533693543,4.266623629519056,Moderate,180,1.0000000000000009,medical assistants,True
-31-9093,Medical Equipment Preparers,77420.0,1.4193708500490425,1.11306195976157,Low,181,0.5791488052203421,"healthcare support workers, all other, including medical equipment preparers",True
-31-9094,Medical Transcriptionists,41550.0,8.982101680883783,7.052801000348147,High,182,1.0000000000000002,medical transcriptionists,True
-31-9095,Pharmacy Aides,39520.0,6.009651778043831,4.712939831643961,Moderate,183,1.0,pharmacy aides,True
-31-9096,Veterinary Assistants and Laboratory Animal Caretakers,126580.0,2.930593326822561,2.613445645654223,Moderate,184,1.0000000000000004,veterinary assistants and laboratory animal caretakers,True
-31-9097,Phlebotomists,143540.0,1.8472579607706383,1.1411315513390303,Low,185,1.0000000000000002,phlebotomists,True
-31-9099,"Healthcare Support Workers, All Other",109740.0,4.151524050617655,3.275360599698998,Moderate,181,0.672841050223997,"healthcare support workers, all other, including medical equipment preparers",True
-33-1011,First-Line Supervisors of Correctional Officers,53380.0,3.080587898460068,2.034674736825796,Moderate,186,0.9999999999999999,first-line supervisors of correctional officers,True
-33-1012,First-Line Supervisors of Police and Detectives,154610.0,4.756748935254159,3.6335150212818017,Moderate,187,1.0,first-line supervisors of police and detectives,True
-33-1021,First-Line Supervisors of Firefighting and Prevention Workers,99140.0,4.8372418244998885,3.042255900555601,Low,188,0.746133525186945,first-line supervisors of fire fighting and prevention workers,True
-33-1091,First-Line Supervisors of Security Workers,81480.0,4.609180548463954,3.15204344775129,Moderate,219,0.6142601553422521,first-line supervisors of gaming workers,True
-33-2011,Firefighters,345990.0,1.5439790277485594,1.0196785573415448,Low,189,1.0,firefighters,True
-33-2021,Fire Inspectors and Investigators,13790.0,3.9924136871808233,2.86999210116014,Moderate,190,0.6894326396849126,fire inspectors,True
-33-2022,Forest Fire Inspectors and Prevention Specialists,2430.0,3.740265215170756,2.443147199684942,Moderate,190,0.5466411853638347,fire inspectors,True
-33-3011,Bailiffs,17200.0,0.5395501475018611,0.359496422964681,Moderate,191,0.42886615831891134,"bailiffs, correctional officers, and jailers",False
-33-3012,Correctional Officers and Jailers,380490.0,2.623909770853192,1.7329518918160127,Moderate,191,0.8059808766761223,"bailiffs, correctional officers, and jailers",True
-33-3021,Detectives and Criminal Investigators,114420.0,6.437855318125052,4.807967693612147,High,192,0.9999999999999997,detectives and criminal investigators,True
-33-3031,Fish and Game Wardens,5770.0,3.490664113831146,2.6388042837948325,Moderate,380,0.13037958402120456,"butchers and other meat, poultry, and fish processing workers",False
-33-3041,Parking Enforcement Workers,9050.0,5.393763182736482,3.6885701825345465,Moderate,193,0.5196993538121705,miscellaneous law enforcement workers,True
-33-3051,Police and Sheriff's Patrol Officers,670520.0,4.726429247528531,3.339548081375711,High,194,0.44845853003965336,police officers,False
-33-3052,Transit and Railroad Police,4390.0,3.4085606669036803,2.2961865785867666,Moderate,194,0.27674997150525127,police officers,False
-33-9011,Animal Control Workers,12080.0,4.872440000210494,3.2185143206022278,Moderate,195,1.0000000000000007,animal control workers,True
-33-9021,Private Detectives and Investigators,35580.0,7.36011938768997,5.707075857348963,High,196,0.9999999999999997,private detectives and investigators,True
-33-9031,Gambling Surveillance Officers and Gambling Investigators,9520.0,6.3717941085243535,4.331425064270809,High,197,0.381317324883254,security guards and gaming surveillance officers,False
-33-9032,Security Guards,1283470.0,1.7308140635685247,1.1601183665049075,Moderate,197,0.5651373881298716,security guards and gaming surveillance officers,True
-33-9091,Crossing Guards and Flaggers,94360.0,1.0369494273096185,0.6849879300567225,Moderate,198,0.728410270218189,crossing guards,True
-33-9092,"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",157550.0,0.8845863664099383,0.5840703609728126,Low,199,0.6636562649231474,"lifeguards and other recreational, and all other protective service workers",True
-33-9093,Transportation Security Screeners,50300.0,4.930778788564605,3.7667587302693457,Moderate,200,0.9999999999999992,transportation security screeners,True
-33-9094,School Bus Monitors,78420.0,1.3254954965101928,0.8884441735183161,High,119,0.241967313842898,secondary school teachers,False
-33-9099,"Protective Service Workers, All Other",81500.0,5.722891985197799,4.437623504748143,Moderate,199,0.6150340171554058,"lifeguards and other recreational, and all other protective service workers",True
-35-1011,Chefs and Head Cooks,200040.0,2.564226471033204,1.9764371733465425,Moderate,201,0.9999999999999999,chefs and head cooks,True
-35-1012,First-Line Supervisors of Food Preparation and Serving Workers,1223240.0,6.299035239455349,5.668360034052123,High,202,0.9999999999999998,first-line supervisors of food preparation and serving workers,True
-35-2011,"Cooks, Fast Food",641070.0,0.0,0.0,Moderate,203,0.42626633627166294,cooks,False
-35-2012,"Cooks, Institution and Cafeteria",441050.0,1.313792587529029,1.0186693238716928,Low,203,0.3199023554707386,cooks,False
-35-2013,"Cooks, Private Household",1100.0,2.729981850639942,2.1467449718623124,Moderate,203,0.3370441648787129,cooks,False
-35-2014,"Cooks, Restaurant",1409880.0,0.5481924289873101,0.5073232239830807,Moderate,203,0.4467962856396046,cooks,False
-35-2015,"Cooks, Short Order",138650.0,0.0,0.0,Low,203,0.3855392601527781,cooks,False
-35-2021,Food Preparation Workers,893600.0,0.4959104075467465,0.3976775187819865,Low,204,0.9999999999999996,food preparation workers,True
-35-3011,Bartenders,756390.0,1.7046082453488571,1.4029796779987342,Moderate,205,0.9999999999999997,bartenders,True
-35-3023,Fast Food and Counter Workers,3854040.0,1.055671563695565,0.8448840338365105,Moderate,206,0.3642202542309061,"combined food preparation and serving workers, including fast food",False
-35-3031,Waiters and Waitresses,2270910.0,2.424925484642314,2.1209161501991853,Moderate,208,1.0000000000000004,waiters and waitresses,True
-35-3041,"Food Servers, Nonrestaurant",293900.0,1.747916050942383,1.5371433025913703,Moderate,209,1.0,"food servers, nonrestaurant",True
-35-9011,Dining Room and Cafeteria Attendants and Bartender Helpers,542750.0,0.0,0.0,Low,210,0.720176171404797,"miscellaneous food preparation and serving related workers, including dining room and cafeteria attendants and bartender helpers",True
-35-9021,Dishwashers,477450.0,0.0,0.0,Low,211,0.9999999999999998,dishwashers,True
-35-9031,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",432690.0,2.3497902168451,2.1746305619984065,High,212,0.9999999999999986,"hosts and hostesses, restaurant, lounge, and coffee shop",True
-37-1011,First-Line Supervisors of Housekeeping and Janitorial Workers,178760.0,2.782331069000666,1.8992330707348064,High,213,1.0000000000000004,first-line supervisors of housekeeping and janitorial workers,True
-37-1012,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",130750.0,4.228910020224778,3.217717072215408,High,214,1.0000000000000007,"first-line supervisors of landscaping, lawn service, and groundskeeping workers",True
-37-2011,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",2209760.0,0.0,0.0,Low,215,0.6937974536554878,janitors and building cleaners,True
-37-2012,Maids and Housekeeping Cleaners,860670.0,0.0,0.0,Low,216,0.9999999999999997,maids and housekeeping cleaners,True
-37-2021,Pest Control Workers,102620.0,4.520105362696273,3.550391501059595,Moderate,217,0.9999999999999997,pest control workers,True
-37-3011,Landscaping and Groundskeeping Workers,952640.0,0.0,0.0,Low,214,0.6203527602283749,"first-line supervisors of landscaping, lawn service, and groundskeeping workers",True
-37-3012,"Pesticide Handlers, Sprayers, and Applicators, Vegetation",27060.0,0.6250239301484382,0.5683743286098142,Low,59,0.092849575024668,"software developers, applications and systems software",False
-37-3013,Tree Trimmers and Pruners,55160.0,0.577876330927945,0.4536287481492412,Low,58,0.06908258482097296,computer programmers,False
-39-1013,First-Line Supervisors of Gambling Services Workers,26010.0,5.140505642868162,4.037906071367124,High,219,0.5857757293438213,first-line supervisors of gaming workers,True
-39-1014,"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services",103200.0,4.461682707401987,3.4595051491683395,High,219,0.4955378181623298,first-line supervisors of gaming workers,False
-39-1022,First-Line Supervisors of Personal Service Workers,114110.0,5.961153155802871,4.553486758692305,High,220,1.0000000000000018,first-line supervisors of personal service workers,True
-39-2011,Animal Trainers,18770.0,0.8594200633557539,0.6757325449784344,Low,221,0.9999999999999998,animal trainers,True
-39-2021,Animal Caretakers,266910.0,3.649515595938639,2.8667728480735053,Moderate,222,0.7355697517868673,nonfarm animal caretakers,True
-39-3011,Gambling Dealers,83910.0,1.017881875370012,0.8143055002960097,Moderate,20,0.06308737144165702,gaming managers,False
-39-3012,Gambling and Sports Book Writers and Runners,8960.0,3.902333807422401,3.1228441829162503,High,139,0.2862632162116575,writers and authors,False
-39-3021,Motion Picture Projectionists,1480.0,2.57089632620284,2.1792082699323734,Low,224,0.9999999999999999,motion picture projectionists,True
-39-3031,"Ushers, Lobby Attendants, and Ticket Takers",121760.0,1.732468514979689,1.3867174798255368,Moderate,225,1.0000000000000007,"ushers, lobby attendants, and ticket takers",True
-39-3091,Amusement and Recreation Attendants,397830.0,2.691945533820519,2.153743001713705,High,438,0.2622903000240457,flight attendants,False
-39-3092,Costume Attendants,6510.0,3.31071700767318,2.697284101955006,Moderate,438,0.3284570030862781,flight attendants,False
-39-3093,"Locker Room, Coatroom, and Dressing Room Attendants",15560.0,0.3482031734261351,0.278562538740908,Moderate,210,0.18305663497874952,"miscellaneous food preparation and serving related workers, including dining room and cafeteria attendants and bartender helpers",False
-39-4011,Embalmers,3890.0,0.5441118476157575,0.4238779212145119,Low,227,0.5584676265957425,embalmers and funeral attendants,True
-39-4012,Crematory Operators,2960.0,0.6803986049795172,0.6187300703837756,Moderate,292,0.19345630536186323,computer operators,False
-39-4021,Funeral Attendants,31090.0,1.612084145719115,1.289667316575292,Moderate,227,0.6866598743487256,embalmers and funeral attendants,True
-39-4031,"Morticians, Undertakers, and Funeral Arrangers",25090.0,2.290502771051105,1.8317276458939036,Moderate,228,0.7574147801739816,"morticians, undertakers, and funeral directors",True
-39-5011,Barbers,15000.0,1.213560531093027,0.9531597720593916,Moderate,229,0.9999999999999999,barbers,True
-39-5012,"Hairdressers, Hairstylists, and Cosmetologists",305710.0,1.3148131433446015,1.0341303920334295,Moderate,230,1.0,"hairdressers, hairstylists, and cosmetologists",True
-39-5091,"Makeup Artists, Theatrical and Performance",2340.0,4.687734250489648,3.635167069024976,Moderate,27,0.20646759883588206,"agents and business managers of artists, performers, and athletes",False
-39-5092,Manicurists and Pedicurists,152770.0,1.0665349820230632,0.8536599233647822,Low,151,0.08118436565335473,podiatrists,False
-39-5093,Shampooers,8070.0,1.725913014231136,1.3807304113849088,Low,431,0.031112476027894027,"molders, shapers, and casters, except metal and plastic",False
-39-5094,Skincare Specialists,72890.0,2.520974323014428,2.268567904604597,Moderate,64,0.2427736044340526,computer support specialists,False
-39-6011,Baggage Porters and Bellhops,28510.0,1.535206591810757,1.3958683571406627,Moderate,232,0.6488040225317995,"baggage porters, bellhops, and concierges",True
-39-6012,Concierges,49250.0,6.160838515674122,5.70208547682784,Very high,232,0.44648237561764703,"baggage porters, bellhops, and concierges",False
-39-9011,Childcare Workers,518910.0,1.313383630817885,1.032660286665205,Moderate,234,0.9999999999999998,childcare workers,True
-39-9031,Exercise Trainers and Group Fitness Instructors,322930.0,0.0925755014126933,0.0841848382487695,Moderate,236,0.23268626315589036,recreation and fitness workers,False
-39-9032,Recreation Workers,331490.0,3.3719156605145004,3.018077864786944,Moderate,236,0.5134140468337298,recreation and fitness workers,True
-39-9041,Residential Advisors,84760.0,3.003177850131375,2.1783773617206887,High,237,0.9999999999999994,residential advisors,True
-41-1011,First-Line Supervisors of Retail Sales Workers,1121810.0,7.242041152466086,6.702843370307051,High,238,1.0000000000000002,first-line supervisors of retail sales workers,True
-41-1012,First-Line Supervisors of Non-Retail Sales Workers,214390.0,7.845028391597951,7.125604113064702,Very high,239,1.0000000000000002,first-line supervisors of non-retail sales workers,True
-41-2011,Cashiers,3089410.0,2.960360599923267,2.369487825425542,High,240,1.0000000000000009,cashiers,True
-41-2012,Gambling Change Persons and Booth Cashiers,21530.0,2.604634904393132,2.0839984774359963,Moderate,240,0.39501547474443544,cashiers,False
-41-2021,Counter and Rental Clerks,400810.0,7.690286995360269,6.367275342545946,Very high,241,1.0000000000000002,counter and rental clerks,True
-41-2022,Parts Salespersons,269930.0,4.930077088078362,4.225309349244006,High,242,0.9999999999999999,parts salespersons,True
-41-2031,Retail Salespersons,3897850.0,4.79208373876177,4.435072637009837,Very high,243,1.0,retail salespersons,True
-41-3011,Advertising Sales Agents,91700.0,7.762818029776879,7.058333065299245,Very high,244,1.0,advertising sales agents,True
-41-3021,Insurance Sales Agents,479100.0,8.165678361861215,7.40447274981943,Very high,245,1.0000000000000002,insurance sales agents,True
-41-3031,"Securities, Commodities, and Financial Services Sales Agents",489570.0,8.165815812052642,7.404472749819235,Very high,246,0.9999999999999999,"securities, commodities, and financial services sales agents",True
-41-3041,Travel Agents,55110.0,8.165429817992287,7.404472749819435,Very high,247,0.9999999999999998,travel agents,True
-41-3091,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",1256010.0,8.986636813718071,7.272262975830166,Very high,248,0.6253537431156003,"sales representatives, services, all other",True
-41-4011,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",284770.0,7.564409169700389,6.870496842942892,Very high,249,0.7506242141517848,"sales representatives, wholesale and manufacturing",True
-41-4012,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",1238190.0,8.165901886129456,7.4247608446053075,Very high,249,0.9999999999999989,"sales representatives, wholesale and manufacturing",True
-41-9011,Demonstrators and Product Promoters,64520.0,1.0574412293166056,0.9714447154433316,High,250,0.8545094740680322,"models, demonstrators, and product promoters",True
-41-9012,Models,3780.0,3.222417788059074,2.5790627314675465,High,250,0.3495310816872667,"models, demonstrators, and product promoters",False
-41-9021,Real Estate Brokers,46100.0,8.164783259754206,7.416492579372841,Very high,251,0.7759863974497502,real estate brokers and sales agents,True
-41-9022,Real Estate Sales Agents,193380.0,7.422808052479252,6.870456195497497,Very high,251,0.7282575180891463,real estate brokers and sales agents,True
-41-9031,Sales Engineers,51780.0,7.603576798246041,6.894744974619544,Very high,252,1.0,sales engineers,True
-41-9041,Telemarketers,58430.0,9.443199500032634,7.557218957472073,Very high,253,1.0,telemarketers,True
-41-9091,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",2760.0,3.3616848173920446,2.690391818889405,Very high,254,0.9999999999999999,"door-to-door sales workers, news and street vendors, and related workers",True
-43-1011,First-Line Supervisors of Office and Administrative Support Workers,1436670.0,7.565719840727235,6.871825508079596,Very high,255,1.0000000000000002,first-line supervisors of office and administrative support workers,True
-43-2011,"Switchboard Operators, Including Answering Service",34280.0,7.137387562383024,5.711593897027933,Very high,256,1.0000000000000002,"switchboard operators, including answering service",True
-43-2021,Telephone Operators,2830.0,9.216357994302165,7.373717258715443,High,257,0.9999999999999998,telephone operators,True
-43-3011,Bill and Account Collectors,158830.0,9.223393167678845,7.4247608446053075,Very high,258,1.0000000000000002,bill and account collectors,True
-43-3021,Billing and Posting Clerks,404060.0,8.665370713899632,6.933498681287665,Very high,259,0.9999999999999997,billing and posting clerks ,True
-43-3031,"Bookkeeping, Accounting, and Auditing Clerks",1373680.0,9.443258365778805,7.4247608446053075,Very high,260,0.9999999999999991,"bookkeeping, accounting, and auditing clerks",True
-43-3041,Gambling Cage Workers,14430.0,3.5733043493237875,2.801264914663871,High,261,0.5703493224390991,gaming cage workers,True
-43-3051,Payroll and Timekeeping Clerks,153140.0,9.443873845954236,7.4247608446053075,Very high,262,1.0000000000000002,payroll and timekeeping clerks,True
-43-3061,Procurement Clerks,55810.0,8.02947375472333,7.354461155553987,Very high,263,0.9999999999999999,procurement clerks,True
-43-3071,Tellers,329480.0,7.312862578789971,5.879454238525765,High,264,1.0000000000000002,tellers,True
-43-4011,Brokerage Clerks,35140.0,9.442165656706386,7.411456940021171,Very high,265,1.0000000000000002,brokerage clerks,True
-43-4021,Correspondence Clerks,4290.0,9.260011842318152,7.408009473854521,Very high,266,0.7755455705402025,correspondence clerks and order clerks,True
-43-4031,"Court, Municipal, and License Clerks",179740.0,8.99256474281148,7.198072312086976,Very high,267,1.0000000000000002,"court, municipal, and license clerks",True
-43-4041,"Credit Authorizers, Checkers, and Clerks",12030.0,8.879534790964005,7.323540474390275,Very high,268,1.0,"credit authorizers, checkers, and clerks",True
-43-4051,Customer Service Representatives,2595750.0,8.16540384662591,7.557218957472073,Very high,269,0.9999999999999998,customer service representatives,True
-43-4061,"Eligibility Interviewers, Government Programs",154790.0,9.195205046595929,7.35215269318665,Very high,270,0.9999999999999997,"eligibility interviewers, government programs",True
-43-4071,File Clerks,73450.0,8.71218046926509,6.849475391823964,Very high,271,1.0,file clerks,True
-43-4081,"Hotel, Motel, and Resort Desk Clerks",261420.0,6.87818478998902,6.365296866062659,Very high,272,0.9999999999999998,"hotel, motel, and resort desk clerks",True
-43-4111,"Interviewers, Except Eligibility and Loan",148060.0,8.16162792680204,6.417465812980391,Very high,275,0.587074106526202,loan interviewers and clerks,True
-43-4121,"Library Assistants, Clerical",85520.0,6.974112897111928,5.698552781299165,High,274,1.0,"library assistants, clerical",True
-43-4131,Loan Interviewers and Clerks,164790.0,8.165880616974013,7.404472749819413,Very high,275,1.0,loan interviewers and clerks,True
-43-4141,New Accounts Clerks,36840.0,7.711627886810386,6.172903811784855,High,276,0.9999999999999999,new accounts clerks,True
-43-4151,Order Clerks,75200.0,9.275885544052146,7.557218957472073,Very high,266,0.6438172510118761,correspondence clerks and order clerks,True
-43-4161,"Human Resources Assistants, Except Payroll and Timekeeping",90220.0,7.986689746225436,7.186987508121287,Very high,34,0.7039016943772809,human resources workers,True
-43-4171,Receptionists and Information Clerks,910180.0,7.41258583424877,6.860146410096917,Very high,278,1.0000000000000002,receptionists and information clerks,True
-43-4181,Reservation and Transportation Ticket Agents and Travel Clerks,118720.0,7.307708300035171,6.637453261318715,Very high,279,0.9999999999999999,reservation and transportation ticket agents and travel clerks,True
-43-5011,Cargo and Freight Agents,97680.0,7.7555125628595,7.051553355201263,Very high,280,1.0000000000000002,cargo and freight agents,True
-43-5021,Couriers and Messengers,68640.0,3.7841252248268815,2.975434513773836,Moderate,281,1.0,couriers and messengers,True
-43-5031,Public Safety Telecommunicators,102500.0,8.515742740634941,6.816539680256017,Very high,136,0.237036698377514,public relations specialists,False
-43-5032,"Dispatchers, Except Police, Fire, and Ambulance",202810.0,8.972401946599717,6.648500466922588,Very high,282,1.0000000000000002,dispatchers,True
-43-5041,"Meter Readers, Utilities",19430.0,4.451350088799718,3.563015935461083,Moderate,283,0.9999999999999999,"meter readers, utilities",True
-43-5051,Postal Service Clerks,73720.0,5.116042960581052,4.3544755137949736,High,284,0.9999999999999998,postal service clerks,True
-43-5052,Postal Service Mail Carriers,328820.0,2.5365822918967105,1.994598609516324,Moderate,285,0.9999999999999994,postal service mail carriers,True
-43-5053,"Postal Service Mail Sorters, Processors, and Processing Machine Operators",105200.0,0.9420886067201022,0.7536708853760818,Low,286,0.9999999999999999,"postal service mail sorters, processors, and processing machine operators",True
-43-5061,"Production, Planning, and Expediting Clerks",390160.0,7.531777376638556,6.718434318426249,Very high,287,1.0000000000000002,"production, planning, and expediting clerks",True
-43-5071,"Shipping, Receiving, and Inventory Clerks",816880.0,6.613536502522566,4.604278105012077,High,288,0.6667889159049345,"shipping, receiving, and traffic clerks",True
-43-5111,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",53300.0,3.1671054698202568,2.56058401971266,Moderate,290,0.9999999999999996,"weighers, measurers, checkers, and samplers, recordkeeping",True
-43-6011,Executive Secretaries and Executive Administrative Assistants,459910.0,8.557074048980349,6.8620590810513,Very high,291,0.6361175227692634,secretaries and administrative assistants,True
-43-6012,Legal Secretaries and Administrative Assistants,156290.0,9.018675745110562,7.4247608446053075,Very high,291,0.8703788668627708,secretaries and administrative assistants,True
-43-6013,Medical Secretaries and Administrative Assistants,961610.0,9.019756346131258,7.557218957472073,Very high,291,0.8952756109059765,secretaries and administrative assistants,True
-43-6014,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",1706790.0,8.428065265821163,6.879002242730669,Very high,291,1.0000000000000002,secretaries and administrative assistants,True
-43-9021,Data Entry Keyers,127080.0,8.961046662637237,7.04410970149178,Very high,293,1.000000000000001,data entry keyers,True
-43-9022,Word Processors and Typists,35010.0,6.959595555416666,5.470799651296204,Very high,294,1.0000000000000002,word processors and typists,True
-43-9031,Desktop Publishers,3350.0,8.418841548409297,7.32976644998295,Very high,295,0.5346789469837546,"miscellaneous office and administrative support workers, including desktop publishers",True
-43-9041,Insurance Claims and Policy Processing Clerks,214250.0,9.44332909843984,7.557218957472073,Very high,296,0.9999999999999988,insurance claims and policy processing clerks,True
-43-9051,"Mail Clerks and Mail Machine Operators, Except Postal Service",55230.0,3.4202799613833075,2.8201212857816502,Moderate,297,0.7648066960984682,"mail clerks and mail machine operators, except postal service",True
-43-9061,"Office Clerks, General",2464940.0,6.811524858097708,5.549651567133883,Very high,298,0.9999999999999994,"office clerks, general",True
-43-9071,"Office Machine Operators, Except Computer",25130.0,5.000605097444572,4.002151509363704,High,299,0.6684414848795894,"office machine operators, except computer",True
-43-9081,Proofreaders and Copy Markers,4580.0,9.44579686567378,7.416492579372842,Very high,300,1.0000000000000002,proofreaders and copy markers,True
-43-9111,Statistical Assistants,4720.0,8.17937413597358,6.422361085467107,Very high,301,0.9999999999999998,statistical assistants,True
-45-1011,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",27960.0,3.1782216066430995,2.728288371475747,Low,302,0.9999999999999997,"first-line supervisors of farming, fishing, and forestry workers",True
-45-2011,Agricultural Inspectors,14410.0,3.5591621736266643,3.2362347845776758,Moderate,303,1.0000000000000007,agricultural inspectors,True
-45-2021,Animal Breeders,1330.0,2.555931193502329,2.1667152676170227,Moderate,304,0.567060092252895,"miscellaneous agricultural workers, including animal breeders",True
-45-2041,"Graders and Sorters, Agricultural Products",25180.0,1.0666385545773929,0.8533108436619141,Low,305,0.9999999999999992,"graders and sorters, agricultural products",True
-45-2091,Agricultural Equipment Operators,28500.0,0.0,0.0,Low,303,0.4221210272514562,agricultural inspectors,False
-45-2092,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",265500.0,2.0518871887248977,1.8019125530073128,Low,315,0.19475938461874825,construction laborers,False
-45-2093,"Farmworkers, Farm, Ranch, and Aquacultural Animals",32810.0,1.110280457959003,1.0096491980893836,Moderate,14,0.18009236573390663,"farmers, ranchers, and other agricultural managers",False
-45-4011,Forest and Conservation Workers,6060.0,0.6760155380881394,0.5307417186121621,Low,307,1.0000000000000002,forest and conservation workers,True
-45-4021,Fallers,3130.0,0.6286899190311317,0.5717080473194275,Low,264,0.12442406542697917,tellers,False
-45-4022,Logging Equipment Operators,21050.0,0.8060482888664107,0.5322136231314554,Low,308,0.4870702055791637,logging workers,False
-45-4023,Log Graders and Scalers,3050.0,4.219413079922033,3.8369828109758894,Low,305,0.289921429103204,"graders and sorters, agricultural products",False
-47-1011,First-Line Supervisors of Construction Trades and Extraction Workers,812220.0,6.482615653224297,4.952143713132227,Moderate,309,0.9999999999999984,first-line supervisors of construction trades and extraction workers,True
-47-2011,Boilermakers,10190.0,0.8170759704230683,0.740989266347287,Low,310,0.9999999999999999,boilermakers,True
-47-2021,Brickmasons and Blockmasons,52550.0,0.6381615868150083,0.580321242043344,Low,311,0.45125489951040626,"brickmasons, blockmasons, stonemasons, and reinforcing iron and rebar workers",False
-47-2022,Stonemasons,7800.0,0.0,0.0,Low,311,0.37144191068260946,"brickmasons, blockmasons, stonemasons, and reinforcing iron and rebar workers",False
-47-2031,Carpenters,670090.0,2.2320263134445693,1.7049285490981243,Low,312,0.9999999999999999,carpenters,True
-47-2041,Carpet Installers,13780.0,0.6165053328657218,0.5606278219918812,Low,313,0.40934867486810345,"carpet, floor, and tile installers and finishers",False
-47-2042,"Floor Layers, Except Carpet, Wood, and Hard Tiles",23640.0,0.0,0.0,Low,313,0.1987287856511474,"carpet, floor, and tile installers and finishers",False
-47-2043,Floor Sanders and Finishers,3710.0,1.5761713207932884,1.4333136269153255,Low,313,0.40456495551026167,"carpet, floor, and tile installers and finishers",False
-47-2044,Tile and Stone Setters,35860.0,1.3404308101011249,1.21888652543759,Low,423,0.2206453150739227,jewelers and precious stone and metal workers,False
-47-2051,Cement Masons and Concrete Finishers,206160.0,0.0,0.0,Low,314,0.6835539829814826,"cement masons, concrete finishers, and terrazzo workers",True
-47-2053,Terrazzo Workers and Finishers,1180.0,0.0,0.0,Low,314,0.5502809488791743,"cement masons, concrete finishers, and terrazzo workers",True
-47-2061,Construction Laborers,1096780.0,0.9848421408203872,0.8939753680158681,Low,315,1.0000000000000002,construction laborers,True
-47-2071,"Paving, Surfacing, and Tamping Equipment Operators",41820.0,0.0,0.0,Low,316,1.0000000000000004,"paving, surfacing, and tamping equipment operators",True
-47-2072,Pile Driver Operators,2220.0,0.0,0.0,Low,441,0.2592421678097669,driver/sales workers and truck drivers,False
-47-2073,Operating Engineers and Other Construction Equipment Operators,478090.0,0.3883436094570806,0.2462640208668524,Low,317,0.46029294253722264,"construction equipment operators except paving, surfacing, and tamping equipment operators",False
-47-2081,Drywall and Ceiling Tile Installers,83080.0,1.220862554498983,0.9467733360065548,Low,318,0.7444564741211742,"drywall installers, ceiling tile installers, and tapers",True
-47-2082,Tapers,12840.0,0.0,0.0,Low,318,0.3251486595624531,"drywall installers, ceiling tile installers, and tapers",False
-47-2111,Electricians,757210.0,1.4237912799778778,1.0861811901436238,Moderate,319,1.0,electricians,True
-47-2121,Glaziers,58480.0,1.4516260189507364,1.3176912834293188,Low,320,1.0000000000000002,glaziers,True
-47-2131,"Insulation Workers, Floor, Ceiling, and Wall",44440.0,0.5641441013242949,0.5221645647703759,Low,321,0.5166564146204919,insulation workers,True
-47-2132,"Insulation Workers, Mechanical",25670.0,0.603340467469821,0.5584442199522949,Moderate,321,0.7453232616691624,insulation workers,True
-47-2141,"Painters, Construction and Maintenance",225190.0,0.2911982473063492,0.2329585978450793,Low,15,0.3412468997227156,construction managers,False
-47-2142,Paperhangers,1550.0,0.6196385878261317,0.5735295517007802,Low,322,0.6582894063450577,painters and paperhangers,True
-47-2151,Pipelayers,33050.0,0.7188098564240136,0.5574337612477924,Low,323,0.4387417638122668,"pipelayers, plumbers, pipefitters, and steamfitters",False
-47-2152,"Plumbers, Pipefitters, and Steamfitters",465840.0,1.1416933183422455,0.8720803669891354,Moderate,323,0.8811475305595705,"pipelayers, plumbers, pipefitters, and steamfitters",True
-47-2161,Plasterers and Stucco Masons,19310.0,0.5655421081436041,0.4445037174812533,Low,324,1.0,plasterers and stucco masons,True
-47-2171,Reinforcing Iron and Rebar Workers,13800.0,1.0562962448015905,0.8191529143199969,Low,311,0.6413007136769451,"brickmasons, blockmasons, stonemasons, and reinforcing iron and rebar workers",True
-47-2181,Roofers,135500.0,0.6932751730919534,0.5296121409420014,Low,325,1.0000000000000007,roofers,True
-47-2211,Sheet Metal Workers,119770.0,0.9225323953299096,0.8374146509760559,Low,326,1.0,sheet metal workers,True
-47-2221,Structural Iron and Steel Workers,68380.0,0.822679822717428,0.6379844457913619,Low,327,1.0000000000000002,structural iron and steel workers,True
-47-2231,Solar Photovoltaic Installers,31330.0,2.0315674940924096,1.551970778379148,Moderate,328,0.5100321887336429,"miscellaneous construction workers, including solar photovoltaic installers, septic tank servicers and sewer pipe cleaners",True
-47-3011,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",14140.0,0.0,0.0,Low,311,0.5409872083191057,"brickmasons, blockmasons, stonemasons, and reinforcing iron and rebar workers",True
-47-3012,Helpers--Carpenters,21680.0,0.0,0.0,Low,312,0.5722470135838803,carpenters,True
-47-3013,Helpers--Electricians,63620.0,0.2234112452621154,0.1755963483817371,Low,319,0.5835190205169154,electricians,True
-47-3014,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",7490.0,0.0,0.0,Low,324,0.6580037424713515,plasterers and stucco masons,True
-47-3015,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",44330.0,0.0,0.0,Low,323,0.8966958363167515,"pipelayers, plumbers, pipefitters, and steamfitters",True
-47-3016,Helpers--Roofers,6020.0,0.0,0.0,Low,325,0.5587912421984261,roofers,True
-47-4011,Construction and Building Inspectors,146720.0,5.7619404809575965,5.233866896436936,High,330,0.9999999999999999,construction and building inspectors,True
-47-4021,Elevator and Escalator Installers and Repairers,23790.0,2.5872505629925917,1.6411152243460605,Low,331,0.672512091165098,elevator installers and repairers,True
-47-4031,Fence Erectors,24460.0,0.3590172114589587,0.2370501290261924,Low,332,0.9999999999999997,fence erectors,True
-47-4041,Hazardous Materials Removal Workers,51720.0,1.606487360119509,1.10161038099896,Low,333,1.0,hazardous materials removal workers,True
-47-4051,Highway Maintenance Workers,154950.0,0.207392735431145,0.1584330650954066,Low,334,0.9999999999999999,highway maintenance workers,True
-47-4061,Rail-Track Laying and Maintenance Equipment Operators,19580.0,0.0,0.0,Low,335,0.9999999999999988,rail-track laying and maintenance equipment operators,True
-47-4071,Septic Tank Servicers and Sewer Pipe Cleaners,30650.0,0.9308252681878076,0.7445678776185535,Low,328,0.6569477832908901,"miscellaneous construction workers, including solar photovoltaic installers, septic tank servicers and sewer pipe cleaners",True
-47-5011,"Derrick Operators, Oil and Gas",10590.0,0.0,0.0,Low,337,0.341977212270744,"earth drillers, except oil and gas",False
-47-5012,"Rotary Drill Operators, Oil and Gas",12580.0,0.7684399002292717,0.494886875848372,Low,336,0.4153418025889711,"derrick, rotary drill, and service unit operators, and roustabouts, oil, gas, and mining",False
-47-5013,"Service Unit Operators, Oil and Gas",43110.0,1.0926399102621485,0.72144293766378,Low,336,0.41932081164988483,"derrick, rotary drill, and service unit operators, and roustabouts, oil, gas, and mining",False
-47-5022,"Excavating and Loading Machine and Dragline Operators, Surface Mining",34480.0,0.0,0.0,Low,455,0.5561225822522412,"dredge, excavating, and loading machine operators",True
-47-5023,"Earth Drillers, Except Oil and Gas",19450.0,1.4949081557943418,1.1722031414135576,Low,337,0.6457573251480706,"earth drillers, except oil and gas",True
-47-5032,"Explosives Workers, Ordnance Handling Experts, and Blasters",5100.0,1.1827217989951622,0.7810356870466773,Low,338,0.9999999999999999,"explosives workers, ordnance handling experts, and blasters",True
-47-5041,Continuous Mining Machine Operators,14000.0,0.0,0.0,Low,339,0.6934237673233397,mining machine operators,True
-47-5043,"Roof Bolters, Mining",2160.0,0.0,0.0,Low,340,0.4331345646784134,"miscellaneous extraction workers, including roof bolters and helpers",False
-47-5044,"Loading and Moving Machine Operators, Underground Mining",5930.0,0.26081985882584,0.1737814487127337,Low,339,0.4161097508150655,mining machine operators,False
-47-5051,"Rock Splitters, Quarry",3300.0,1.0578549807841782,0.9609040883804968,Low,323,0.06961780662822302,"pipelayers, plumbers, pipefitters, and steamfitters",False
-47-5071,"Roustabouts, Oil and Gas",44970.0,0.0,0.0,Low,336,0.43512796370834306,"derrick, rotary drill, and service unit operators, and roustabouts, oil, gas, and mining",False
-47-5081,Helpers--Extraction Workers,6700.0,0.0,0.0,Low,340,0.41478645512057827,"miscellaneous extraction workers, including roof bolters and helpers",False
-49-1011,"First-Line Supervisors of Mechanics, Installers, and Repairers",617500.0,6.307152498156052,4.891052962865117,High,341,1.0,"first-line supervisors of mechanics, installers, and repairers",True
-49-2011,"Computer, Automated Teller, and Office Machine Repairers",65600.0,4.352373224279206,3.4834175391390616,High,342,1.0,"computer, automated teller, and office machine repairers",True
-49-2021,"Radio, Cellular, and Tower Equipment Installers and Repairers",11140.0,1.6952319694884594,1.521321274691579,Moderate,343,0.4651604543758384,radio and telecommunications equipment installers and repairers,False
-49-2022,"Telecommunications Equipment Installers and Repairers, Except Line Installers",140920.0,2.6068786510749904,2.0474388216582766,High,343,0.852742723360335,radio and telecommunications equipment installers and repairers,True
-49-2091,Avionics Technicians,18830.0,3.159776405900466,2.536637405480919,Moderate,344,1.0,avionics technicians,True
-49-2092,"Electric Motor, Power Tool, and Related Repairers",14450.0,1.3214927014226652,1.0358261949887984,Low,345,1.0,"electric motor, power tool, and related repairers",True
-49-2093,"Electrical and Electronics Installers and Repairers, Transportation Equipment",6940.0,3.0154188906466666,2.0313482827976905,Moderate,346,0.681836947715046,"electrical and electronics repairers, transportation equipment, and industrial and utility",True
-49-2094,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",65010.0,3.639651443649808,2.9053476945795413,Moderate,346,0.6269027538405176,"electrical and electronics repairers, transportation equipment, and industrial and utility",True
-49-2095,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",20720.0,4.42474524273695,2.7962424187871955,Moderate,76,0.47344068165788117,electrical and electronics engineers,False
-49-2096,"Electronic Equipment Installers and Repairers, Motor Vehicles",8550.0,1.9173986999309545,1.5029154512074143,Moderate,347,0.9999999999999999,"electronic equipment installers and repairers, motor vehicles",True
-49-2097,Audiovisual Equipment Installers and Repairers,19780.0,2.0179161184814345,1.5867054529298426,Moderate,343,0.4660490773129092,radio and telecommunications equipment installers and repairers,False
-49-2098,Security and Fire Alarm Systems Installers,86340.0,1.4516443131069634,1.3027207138355483,Moderate,349,0.9999999999999998,security and fire alarm systems installers,True
-49-3011,Aircraft Mechanics and Service Technicians,138090.0,2.4174846920447326,1.611531861052728,Low,350,1.0000000000000002,aircraft mechanics and service technicians,True
-49-3021,Automotive Body and Related Repairers,149310.0,0.6012593040467029,0.5461547508213332,Low,351,1.0,automotive body and related repairers,True
-49-3022,Automotive Glass Installers and Repairers,20310.0,0.0,0.0,Low,352,1.0000000000000002,automotive glass installers and repairers,True
-49-3023,Automotive Service Technicians and Mechanics,704640.0,1.185361132192681,1.0637641923719938,Moderate,353,1.0,automotive service technicians and mechanics,True
-49-3031,Bus and Truck Mechanics and Diesel Engine Specialists,289960.0,0.0,0.0,Low,354,1.0,bus and truck mechanics and diesel engine specialists,True
-49-3041,Farm Equipment Mechanics and Service Technicians,37870.0,1.3001733545635397,1.0191154421310946,Moderate,350,0.6073542817494153,aircraft mechanics and service technicians,True
-49-3042,"Mobile Heavy Equipment Mechanics, Except Engines",176590.0,1.182926055639193,0.8942349956819539,Low,355,0.5530895198407052,heavy vehicle and mobile equipment service technicians and mechanics,True
-49-3043,Rail Car Repairers,21350.0,1.7701417066500005,1.3894310362900737,Low,360,0.20534601765979663,home appliance repairers,False
-49-3051,Motorboat Mechanics and Service Technicians,23220.0,0.9773779573452398,0.7660985864946066,Low,350,0.6171170758364991,aircraft mechanics and service technicians,True
-49-3052,Motorcycle Mechanics,13500.0,0.0,0.0,Low,356,0.25563562266361095,small engine mechanics,False
-49-3053,Outdoor Power Equipment and Other Small Engine Mechanics,36060.0,2.304325910158528,1.8096286838230755,Low,356,0.6137329694408535,small engine mechanics,True
-49-3091,Bicycle Repairers,12150.0,1.3835312472959946,1.2581336583477762,Moderate,360,0.1903314234592272,home appliance repairers,False
-49-3092,Recreational Vehicle Service Technicians,17430.0,0.5634846229099653,0.4428865791252477,Moderate,355,0.3945837503444129,heavy vehicle and mobile equipment service technicians and mechanics,False
-49-3093,Tire Repairers and Changers,108410.0,0.0,0.0,Low,433,0.2705929299716051,tire builders,False
-49-9011,Mechanical Door Repairers,27090.0,1.7115478255470151,1.3457881770411553,Low,81,0.37937780589609094,mechanical engineers,False
-49-9012,"Control and Valve Installers and Repairers, Except Mechanical Door",48240.0,1.5872865603516992,1.0122286128181563,Moderate,358,0.9999999999999999,control and valve installers and repairers,True
-49-9021,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",409670.0,1.410180445188663,0.8958855809758998,Moderate,359,0.9999999999999994,"heating, air conditioning, and refrigeration mechanics and installers",True
-49-9031,Home Appliance Repairers,32140.0,2.6692712573624675,2.3584288847487835,Moderate,360,1.0,home appliance repairers,True
-49-9041,Industrial Machinery Mechanics,439640.0,3.030220004497592,2.3828671849402885,Moderate,361,0.6764245459542103,industrial and refractory machinery mechanics,True
-49-9043,"Maintenance Workers, Machinery",60020.0,1.5975394935804517,1.252590513889296,Moderate,362,1.0000000000000002,"maintenance workers, machinery",True
-49-9044,Millwrights,40320.0,0.1742373673272647,0.1320706610260466,Low,363,0.9999999999999994,millwrights,True
-49-9045,"Refractory Materials Repairers, Except Brickmasons",1080.0,0.0,0.0,Low,80,0.34236673395611067,materials engineers,False
-49-9051,Electrical Power-Line Installers and Repairers,131070.0,0.0,0.0,Low,364,0.9999999999999999,electrical power-line installers and repairers,True
-49-9052,Telecommunications Line Installers and Repairers,97720.0,0.3405230946506665,0.2676436984635761,Moderate,365,1.0000000000000002,telecommunications line installers and repairers,True
-49-9061,Camera and Photographic Equipment Repairers,1650.0,2.634683826134557,2.389218631048551,Moderate,366,0.2995829675319407,precision instrument and equipment repairers,False
-49-9062,Medical Equipment Repairers,65980.0,3.4952944182820125,2.795256674938471,Moderate,366,0.4366311570122361,precision instrument and equipment repairers,False
-49-9063,Musical Instrument Repairers and Tuners,5390.0,0.5631536747925231,0.5115414478584736,Low,366,0.3498568722312918,precision instrument and equipment repairers,False
-49-9064,Watch and Clock Repairers,1300.0,2.118504601870006,1.688121968586767,Moderate,370,0.17693688233621474,locksmiths and safe repairers,False
-49-9071,"Maintenance and Repair Workers, General",1529700.0,1.985321114268307,1.516478946112951,Low,367,0.9999999999999999,"maintenance and repair workers, general",True
-49-9081,Wind Turbine Service Technicians,9960.0,0.4502569033644998,0.3217130114186039,Moderate,368,0.5846005521965594,"miscellaneous installation, maintenance, and repair workers, including wind turbine service technicians",True
-49-9091,"Coin, Vending, and Amusement Machine Servicers and Repairers",26400.0,2.689781900674309,2.151825520539447,Moderate,369,0.9999999999999996,"coin, vending, and amusement machine servicers and repairers",True
-49-9092,Commercial Divers,3460.0,1.0442562622666764,0.7702283225806611,Low,440,0.09688587681921221,bus drivers,False
-49-9094,Locksmiths and Safe Repairers,15040.0,0.6735677563376343,0.5294095123179761,Low,370,0.9999999999999997,locksmiths and safe repairers,True
-49-9095,Manufactured Building and Mobile Home Installers,3020.0,1.0792784084082765,0.8473445432328558,Moderate,357,0.25522820186664513,"miscellaneous vehicle and mobile equipment mechanics, installers, and repairers",False
-49-9096,Riggers,22540.0,0.0,0.0,Moderate,371,0.9999999999999998,riggers,True
-49-9097,Signal and Track Switch Repairers,8720.0,0.9081655737422426,0.5996391247035092,Low,331,0.1432883222163445,elevator installers and repairers,False
-49-9098,"Helpers--Installation, Maintenance, and Repair Workers",95570.0,0.3804453813279229,0.3453434674304774,Low,372,1.0,"helpers--installation, maintenance, and repair workers ",True
-49-9099,"Installation, Maintenance, and Repair Workers, All Other",176300.0,3.0851404170789443,2.2457533799828684,Moderate,372,0.755018512734417,"helpers--installation, maintenance, and repair workers ",True
-51-1011,First-Line Supervisors of Production and Operating Workers,673430.0,4.790870050815774,3.652807915261733,High,373,1.0000000000000013,first-line supervisors of production and operating workers,True
-51-2011,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",34020.0,0.6340833246903981,0.5759704970309238,Moderate,374,1.0,"aircraft structure, surfaces, rigging, and systems assemblers",True
-51-2021,"Coil Winders, Tapers, and Finishers",12830.0,2.165681318339645,1.6991280974663363,Low,409,0.23958678512316064,furniture finishers,False
-51-2031,Engine and Other Machine Assemblers,34000.0,1.6192370487552232,1.470836294642831,Low,376,0.9999999999999999,engine and other machine assemblers,True
-51-2041,Structural Metal Fabricators and Fitters,52330.0,0.6468081163643623,0.5881840856727901,Low,377,1.0,structural metal fabricators and fitters,True
-51-2051,Fiberglass Laminators and Fabricators,16170.0,0.3314970244163179,0.301451495855573,Low,378,0.3313437366032761,miscellaneous assemblers and fabricators,False
-51-2061,Timing Device Assemblers and Adjusters,250.0,1.106647559221014,1.0242988267684905,Moderate,378,0.2926613565081849,miscellaneous assemblers and fabricators,False
-51-3011,Bakers,236200.0,2.644819028560645,2.1209171917066927,Moderate,379,1.0000000000000002,bakers,True
-51-3021,Butchers and Meat Cutters,136440.0,0.9731454848227716,0.7775725019959144,Moderate,380,0.3650895165944117,"butchers and other meat, poultry, and fish processing workers",False
-51-3022,"Meat, Poultry, and Fish Cutters and Trimmers",145700.0,0.0,0.0,Moderate,380,0.539324685607853,"butchers and other meat, poultry, and fish processing workers",True
-51-3023,Slaughterers and Meat Packers,69950.0,0.0,0.0,Low,460,0.2568646356096723,"packers and packagers, hand",False
-51-3091,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",20330.0,0.8288398758347177,0.650282712144822,Low,381,0.9999999999999998,"food and tobacco roasting, baking, and drying machine operators and tenders",True
-51-3092,Food Batchmakers,174530.0,1.1683057295653243,0.7832407247831359,Moderate,382,1.0000000000000002,food batchmakers,True
-51-3093,Food Cooking Machine Operators and Tenders,31240.0,1.3253884049705054,1.0398596782780638,Low,383,0.9999999999999998,food cooking machine operators and tenders,True
-51-4021,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",60840.0,0.5699491279929467,0.4393657600707024,Moderate,385,1.0000000000000002,"extruding and drawing machine setters, operators, and tenders, metal and plastic",True
-51-4022,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",8920.0,1.1716244497513009,1.0654332224561187,Low,386,1.000000000000001,"forging machine setters, operators, and tenders, metal and plastic",True
-51-4023,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",25250.0,2.2038396825424007,1.5129001709025665,Moderate,387,0.9999999999999998,"rolling machine setters, operators, and tenders, metal and plastic",True
-51-4031,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",171180.0,0.1246246304312388,0.1131260993368957,Low,388,0.6379165296012717,"machine tool cutting setters, operators, and tenders, metal and plastic",True
-51-4032,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",4680.0,0.6575598646180311,0.5968898949375662,Low,388,0.653214179991202,"machine tool cutting setters, operators, and tenders, metal and plastic",True
-51-4033,"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",66990.0,0.9995029143163908,0.8006107358895173,Low,388,0.5417198502941508,"machine tool cutting setters, operators, and tenders, metal and plastic",True
-51-4034,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",16710.0,1.5469397304954082,1.2380976641445771,Moderate,388,0.6503642353473107,"machine tool cutting setters, operators, and tenders, metal and plastic",True
-51-4035,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",12450.0,2.415974314343892,1.8994109608518088,Moderate,387,0.6884822149126987,"rolling machine setters, operators, and tenders, metal and plastic",True
-51-4041,Machinists,287050.0,2.1905664684218125,1.7194786322235145,Moderate,389,0.9999999999999998,machinists,True
-51-4051,Metal-Refining Furnace Operators and Tenders,16780.0,1.2880009821086682,0.8534407738781179,Low,390,0.4298262172533113,"metal furnace operators, tenders, pourers, and casters",False
-51-4052,"Pourers and Casters, Metal",4560.0,0.0,0.0,Low,390,0.6399481330749159,"metal furnace operators, tenders, pourers, and casters",True
-51-4061,"Model Makers, Metal and Plastic",2590.0,2.2174238405668416,1.7437730594473602,Low,391,0.6104918677335237,"model makers, patternmakers, and molding machine setters, metal and plastic",True
-51-4062,"Patternmakers, Metal and Plastic",1470.0,2.774818645280112,2.222643453780235,Moderate,391,0.5713874982779813,"model makers, patternmakers, and molding machine setters, metal and plastic",True
-51-4071,Foundry Mold and Coremakers,12790.0,0.0,0.0,Low,391,0.10621579630996861,"model makers, patternmakers, and molding machine setters, metal and plastic",False
-51-4072,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",150470.0,1.3821607866385577,1.255359707800111,Low,387,0.5702680175470709,"rolling machine setters, operators, and tenders, metal and plastic",True
-51-4081,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",124570.0,1.0865161806040615,0.8703139915157773,Moderate,388,0.7102493771730434,"machine tool cutting setters, operators, and tenders, metal and plastic",True
-51-4111,Tool and Die Makers,56930.0,2.777952773106525,2.305395093432696,Moderate,393,0.9999999999999998,tool and die makers,True
-51-4121,"Welders, Cutters, Solderers, and Brazers",416200.0,0.8531033039736142,0.669918560361398,Low,394,0.1976526294709091,"welding, soldering, and brazing workers",False
-51-4122,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",31600.0,1.20931039717323,0.7988540445138852,Low,394,0.7606817250830084,"welding, soldering, and brazing workers",True
-51-4191,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",14000.0,2.307718078398893,1.5468016951203694,Moderate,387,0.5657534040108468,"rolling machine setters, operators, and tenders, metal and plastic",True
-51-4192,"Layout Workers, Metal and Plastic",5970.0,2.0544289048553583,1.8661434410406537,Low,387,0.3467515122650239,"rolling machine setters, operators, and tenders, metal and plastic",False
-51-4193,"Plating Machine Setters, Operators, and Tenders, Metal and Plastic",32410.0,1.5320800475638798,1.2249868343234778,Low,387,0.7528365640787011,"rolling machine setters, operators, and tenders, metal and plastic",True
-51-4194,"Tool Grinders, Filers, and Sharpeners",5590.0,0.5316334226584537,0.4825820961263116,Low,393,0.153325879945121,tool and die makers,False
-51-5111,Prepress Technicians and Workers,23840.0,7.207565679312785,6.546361068053291,High,395,0.9999999999999997,prepress technicians and workers,True
-51-5112,Printing Press Operators,144260.0,3.587137211398577,2.876586152099547,Moderate,396,1.0,printing press operators,True
-51-5113,Print Binding and Finishing Workers,33180.0,1.34129694769543,1.075601026945194,Low,397,0.9999999999999999,print binding and finishing workers,True
-51-6011,Laundry and Dry-Cleaning Workers,198040.0,0.8816545769443975,0.7196222909201457,Low,398,1.0000000000000002,laundry and dry-cleaning workers,True
-51-6021,"Pressers, Textile, Garment, and Related Materials",26120.0,0.1567056408395849,0.145044736892547,Low,399,0.9999999999999997,"pressers, textile, garment, and related materials",True
-51-6031,Sewing Machine Operators,104880.0,0.926226455046211,0.8117536925397206,Low,400,0.9999999999999999,sewing machine operators,True
-51-6041,Shoe and Leather Workers and Repairers,7450.0,1.0102289584237545,0.9346833534376742,Low,401,0.874715997889725,shoe and leather workers,True
-51-6042,Shoe Machine Operators and Tenders,3280.0,0.6526392494223727,0.5221113995378982,Low,383,0.4886160349693936,food cooking machine operators and tenders,False
-51-6051,"Sewers, Hand",2180.0,0.214661555005946,0.1986879897875214,Low,402,0.29886611586010803,"tailors, dressmakers, and sewers",False
-51-6052,"Tailors, Dressmakers, and Custom Sewers",13920.0,0.7496767805862458,0.6746173190427908,Moderate,402,0.7858544423345776,"tailors, dressmakers, and sewers",True
-51-6061,Textile Bleaching and Dyeing Machine Operators and Tenders,5310.0,1.5689849594473255,1.233648852561594,Moderate,403,0.7656178809171055,"textile bleaching and dyeing, and cutting machine setters, operators, and tenders",True
-51-6062,"Textile Cutting Machine Setters, Operators, and Tenders",8990.0,2.2814005825475347,1.80156458970586,Moderate,403,0.6906528502081559,"textile bleaching and dyeing, and cutting machine setters, operators, and tenders",True
-51-6063,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",13030.0,1.7668250987680891,1.4141260203504054,Moderate,404,1.0000000000000002,"textile knitting and weaving machine setters, operators, and tenders",True
-51-6064,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",22020.0,0.7553651212296921,0.5937004506073275,Low,405,0.9999999999999999,"textile winding, twisting, and drawing out machine setters, operators, and tenders",True
-51-6091,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",12850.0,0.7072128038606175,0.5548577880557166,Low,385,0.45504354754111515,"extruding and drawing machine setters, operators, and tenders, metal and plastic",False
-51-6092,Fabric and Apparel Patternmakers,2950.0,7.129665670621896,6.465175587935076,Moderate,391,0.25189336202789236,"model makers, patternmakers, and molding machine setters, metal and plastic",False
-51-6093,Upholsterers,20140.0,2.5666380351504614,2.0911119161264966,Low,407,0.9999999999999981,upholsterers,True
-51-7011,Cabinetmakers and Bench Carpenters,77170.0,1.296713900273988,1.1776784003504095,Low,408,1.0000000000000004,cabinetmakers and bench carpenters,True
-51-7021,Furniture Finishers,14480.0,0.5433656667897324,0.502932311521817,Low,409,1.0000000000000007,furniture finishers,True
-51-7031,"Model Makers, Wood",270.0,1.8056418978802045,1.6417416066491113,Moderate,410,0.44165296817629623,"miscellaneous woodworkers, including model makers and patternmakers",False
-51-7032,"Patternmakers, Wood",200.0,2.769334170136684,2.214224046358288,Moderate,410,0.36847449964097284,"miscellaneous woodworkers, including model makers and patternmakers",False
-51-7041,"Sawing Machine Setters, Operators, and Tenders, Wood",40790.0,1.1572453389803778,1.071131484567048,Low,411,1.0,"sawing machine setters, operators, and tenders, wood",True
-51-7042,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",61410.0,1.0422933590291183,0.9477403888624856,Low,412,0.7894443858801663,"woodworking machine setters, operators, and tenders, except sawing",True
-51-8011,Nuclear Power Reactor Operators,5150.0,3.726407955859477,2.3739052343685696,Moderate,83,0.19505333644684159,"miscellaneous engineers, including nuclear engineers",False
-51-8012,Power Distributors and Dispatchers,8520.0,5.81493369851901,4.154546496420196,Moderate,413,0.7687669608446877,"power plant operators, distributors, and dispatchers",True
-51-8013,Power Plant Operators,29310.0,2.2130116499014347,1.6193638714922451,Moderate,413,0.5859073989982784,"power plant operators, distributors, and dispatchers",True
-51-8021,Stationary Engineers and Boiler Operators,28250.0,1.2824885375119972,0.8133692417128913,Moderate,414,0.9999999999999997,stationary engineers and boiler operators,True
-51-8031,Water and Wastewater Treatment Plant and System Operators,128490.0,1.796003447560194,1.1966576564190403,Low,415,1.0000000000000002,water and wastewater treatment plant and system operators,True
-51-8091,Chemical Plant and System Operators,16570.0,2.4527828766841973,1.9019223834288104,Low,416,0.6512916742016854,miscellaneous plant and system operators,True
-51-8092,Gas Plant Operators,18020.0,1.299367292243454,0.8753226886500184,Moderate,413,0.3363483682821074,"power plant operators, distributors, and dispatchers",False
-51-8093,"Petroleum Pump System Operators, Refinery Operators, and Gaugers",33160.0,2.845125339636584,2.173296613143348,Moderate,416,0.26571811877369966,miscellaneous plant and system operators,False
-51-8099,"Plant and System Operators, All Other",14080.0,2.1619395729153164,1.651565626809269,Low,416,0.6502271404809652,miscellaneous plant and system operators,True
-51-9011,Chemical Equipment Operators and Tenders,139610.0,1.6145158641717,1.0763135087028226,Moderate,417,0.4687312531867914,"chemical processing machine setters, operators, and tenders",False
-51-9012,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",60100.0,1.7128335193251645,1.131334133072049,Moderate,411,0.3000229976246587,"sawing machine setters, operators, and tenders, wood",False
-51-9021,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",26000.0,0.7908486445084808,0.5221776762709762,Moderate,418,0.5278885598959793,"crushing, grinding, polishing, mixing, and blending workers",True
-51-9022,"Grinding and Polishing Workers, Hand",10500.0,0.4035560463405717,0.3168329979468591,Low,418,0.40636713234749294,"crushing, grinding, polishing, mixing, and blending workers",False
-51-9023,"Mixing and Blending Machine Setters, Operators, and Tenders",94900.0,1.0990871716910795,0.7323098855198598,Low,411,0.4565316929716021,"sawing machine setters, operators, and tenders, wood",False
-51-9031,"Cutters and Trimmers, Hand",6060.0,0.0,0.0,Low,460,0.1589854708319709,"packers and packagers, hand",False
-51-9032,"Cutting and Slicing Machine Setters, Operators, and Tenders",44930.0,0.9777556402400968,0.6674187420533073,Moderate,388,0.5158553508767467,"machine tool cutting setters, operators, and tenders, metal and plastic",True
-51-9041,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",58750.0,0.9081917630530404,0.7130239321353213,Low,420,1.0000000000000022,"extruding, forming, pressing, and compacting machine setters, operators, and tenders",True
-51-9051,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",14250.0,1.2926973985802888,0.853535917902117,Moderate,421,0.9999999999999998,"furnace, kiln, oven, drier, and kettle operators and tenders",True
-51-9061,"Inspectors, Testers, Sorters, Samplers, and Weighers",597370.0,5.585833067242975,4.550864882391547,Moderate,422,0.9999999999999999,"inspectors, testers, sorters, samplers, and weighers",True
-51-9071,Jewelers and Precious Stone and Metal Workers,22440.0,3.1825045725152297,2.8938178322302366,Moderate,423,1.0000000000000009,jewelers and precious stone and metal workers,True
-51-9081,Dental Laboratory Technicians,34410.0,0.921873170619202,0.8383183733295635,Low,424,0.5549903453512367,"medical, dental, and ophthalmic laboratory technicians",True
-51-9082,Medical Appliance Technicians,11290.0,1.9481843683793112,1.5682769769752407,Low,360,0.38379137565401145,home appliance repairers,False
-51-9083,Ophthalmic Laboratory Technicians,18660.0,1.7971752471000264,1.6634424228050777,Low,424,0.7392039143245517,"medical, dental, and ophthalmic laboratory technicians",True
-51-9111,Packaging and Filling Machine Operators and Tenders,378920.0,0.0,0.0,Low,425,1.0,packaging and filling machine operators and tenders,True
-51-9123,"Painting, Coating, and Decorating Workers",7940.0,0.0,0.0,Low,426,0.4160099818870823,painting workers,False
-51-9124,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",158740.0,0.6010155236369201,0.490550271135532,Low,411,0.3892865270236724,"sawing machine setters, operators, and tenders, wood",False
-51-9141,Semiconductor Processing Technicians,31460.0,3.6232291638821055,2.8997813146003013,Moderate,427,0.3697054611939232,"miscellaneous production workers, including semiconductor processors",False
-51-9151,Photographic Process Workers and Processing Machine Operators,4810.0,5.94837981573793,5.505323404396638,Moderate,428,0.9999999999999996,photographic process workers and processing machine operators,True
-51-9161,Computer Numerically Controlled Tool Operators,169370.0,2.3782807059139377,1.867628890263044,High,292,0.3304890662372039,computer operators,False
-51-9162,Computer Numerically Controlled Tool Programmers,28490.0,8.735675842064865,6.859608102781116,Very high,58,0.45983577105419626,computer programmers,False
-51-9191,Adhesive Bonding Machine Operators and Tenders,11500.0,0.6816322104423027,0.534788027718012,Low,429,1.0000000000000016,adhesive bonding machine operators and tenders,True
-51-9192,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",14740.0,1.062571794080548,0.8351581708211129,Low,317,0.26447792066351267,"construction equipment operators except paving, surfacing, and tamping equipment operators",False
-51-9193,Cooling and Freezing Equipment Operators and Tenders,6900.0,1.051101068232951,0.7045249284581497,Low,317,0.2767572502214106,"construction equipment operators except paving, surfacing, and tamping equipment operators",False
-51-9194,Etchers and Engravers,7750.0,3.2478274445561937,2.9534577064941323,Low,430,0.9999999999999989,etchers and engravers,True
-51-9195,"Molders, Shapers, and Casters, Except Metal and Plastic",33180.0,0.654612683956822,0.5945542275865616,Low,431,0.7616315014963185,"molders, shapers, and casters, except metal and plastic",True
-51-9196,"Paper Goods Machine Setters, Operators, and Tenders",96130.0,0.0,0.0,Low,432,1.0,"paper goods machine setters, operators, and tenders",True
-51-9197,Tire Builders,20770.0,0.4418460682232212,0.4013515095195848,Low,433,1.0,tire builders,True
-51-9198,Helpers--Production Workers,165700.0,1.7606129330815057,1.304158418504207,Low,434,1.0000000000000018,helpers--production workers,True
-53-1041,Aircraft Cargo Handling Supervisors,9750.0,5.291216993235874,3.710245293449982,Low,350,0.2421010162391816,aircraft mechanics and service technicians,False
-53-2011,"Airline Pilots, Copilots, and Flight Engineers",103560.0,4.621838076695271,3.254772681959216,Moderate,436,0.5478296465161144,aircraft pilots and flight engineers,True
-53-2012,Commercial Pilots,46310.0,3.43338540725182,2.274157290079538,Moderate,436,0.2671502035116888,aircraft pilots and flight engineers,False
-53-2021,Air Traffic Controllers,22510.0,5.0201887773863065,3.683109124796501,Moderate,437,0.6686803076647689,air traffic controllers and airfield operations specialists,True
-53-2022,Airfield Operations Specialists,15180.0,4.690252528452564,3.3508743358385917,High,437,0.6781312538496127,air traffic controllers and airfield operations specialists,True
-53-2031,Flight Attendants,131650.0,1.4968318550220954,0.9642518023550344,High,438,1.0,flight attendants,True
-53-3011,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",12620.0,0.9445655188704596,0.6236731025011907,Low,439,0.6772864777870141,"ambulance drivers and attendants, except emergency medical technicians",True
-53-3031,Driver/Sales Workers,409180.0,4.39451896093351,3.5277892508928805,Moderate,441,0.7705259217361251,driver/sales workers and truck drivers,True
-53-3032,Heavy and Tractor-Trailer Truck Drivers,2062040.0,3.973352899568308,3.115911630945576,Moderate,456,0.3419623599031995,industrial truck and tractor operators,False
-53-3033,Light Truck Drivers,983300.0,4.516418277418683,3.6256644327094736,Moderate,441,0.49696629550175014,driver/sales workers and truck drivers,False
-53-3051,"Bus Drivers, School",402930.0,2.643482060381513,2.0757928988294974,Moderate,440,0.7387119025171955,bus drivers,True
-53-3052,"Bus Drivers, Transit and Intercity",159240.0,2.2379009088462256,1.756023483349657,Moderate,440,0.5243365734639974,bus drivers,True
-53-3053,Shuttle Drivers and Chauffeurs,248520.0,2.694402290505312,2.112680388444841,Moderate,442,0.685385396652732,taxi drivers and chauffeurs,True
-53-3054,Taxi Drivers,41050.0,2.9514033359324747,2.3202377639391583,Moderate,442,0.6625937591468054,taxi drivers and chauffeurs,True
-53-4011,Locomotive Engineers,33470.0,3.6460060249532895,2.349138699359504,Moderate,443,0.8252659698483196,locomotive engineers and operators,True
-53-4013,"Rail Yard Engineers, Dinkey Operators, and Hostlers",270.0,2.0607152353670743,1.3137206306594436,Moderate,443,0.1820440094799491,locomotive engineers and operators,False
-53-4022,"Railroad Brake, Signal, and Switch Operators and Locomotive Firers",12400.0,2.144555512979797,1.4502580487286836,Low,443,0.3033932153547537,locomotive engineers and operators,False
-53-4031,Railroad Conductors and Yardmasters,46440.0,4.233308406970698,3.1058009061118588,Moderate,445,0.9999999999999999,railroad conductors and yardmasters,True
-53-4041,Subway and Streetcar Operators,10200.0,3.399178992361171,2.244393285346576,Moderate,444,0.4097711400153301,"subway, streetcar, and other rail transportation workers",False
-53-5011,Sailors and Marine Oilers,31670.0,0.8107547803271649,0.5461591112780366,Low,446,0.7872711996228673,"sailors and marine oilers, and ship engineers",True
-53-5021,"Captains, Mates, and Pilots of Water Vessels",36850.0,2.631836335228524,1.6696541475015692,Moderate,447,0.21020884507079735,ship and boat captains and operators,False
-53-5022,Motorboat Operators,2480.0,0.0,0.0,Low,447,0.18531022442520623,ship and boat captains and operators,False
-53-5031,Ship Engineers,8400.0,2.1508982233309637,1.3592529675410916,Low,446,0.5116368031194044,"sailors and marine oilers, and ship engineers",True
-53-6011,Bridge and Lock Tenders,3040.0,2.0699397254305545,1.622481749116466,Low,448,0.56172973995315,"miscellaneous transportation workers, including bridge and lock tenders and traffic technicians",True
-53-6021,Parking Attendants,137880.0,1.5779249065698795,1.4333103510619574,Moderate,449,0.6508927654342641,parking lot attendants,True
-53-6031,Automotive and Watercraft Service Attendants,102010.0,1.0140220853069375,0.7955710759500636,Low,450,1.0000000000000002,automotive and watercraft service attendants   ,True
-53-6032,Aircraft Service Attendants,31300.0,3.482110784022578,2.299759884020015,Low,450,0.49228474682112994,automotive and watercraft service attendants   ,False
-53-6041,Traffic Technicians,7860.0,6.618240711828462,6.001081123559965,High,448,0.42508133438858275,"miscellaneous transportation workers, including bridge and lock tenders and traffic technicians",False
-53-6051,Transportation Inspectors,24500.0,5.119741705052777,4.01561880933598,Moderate,451,1.000000000000002,transportation inspectors,True
-53-6061,Passenger Attendants,27100.0,3.137083031673339,2.2087968532654987,High,438,0.3172546377560957,flight attendants,False
-53-7011,Conveyor Operators and Tenders,22930.0,1.4550632681868194,0.9961311906629448,Low,453,0.6695386859801544,"conveyor operators and tenders, and hoist and winch operators",True
-53-7021,Crane and Tower Operators,42890.0,1.318112344198665,0.9669453783580806,Low,454,1.0,crane and tower operators,True
-53-7031,Dredge Operators,1030.0,0.0,0.0,Low,455,0.37511076205162813,"dredge, excavating, and loading machine operators",False
-53-7041,Hoist and Winch Operators,2600.0,0.0,0.0,Low,453,0.7392286693222127,"conveyor operators and tenders, and hoist and winch operators",True
-53-7051,Industrial Truck and Tractor Operators,774420.0,0.7560315345148564,0.5775534667256454,Low,456,0.9999999999999992,industrial truck and tractor operators,True
-53-7061,Cleaners of Vehicles and Equipment,380430.0,1.0108800930895878,0.8530519379453788,Low,457,0.9999999999999984,cleaners of vehicles and equipment,True
-53-7062,"Laborers and Freight, Stock, and Material Movers, Hand",2950280.0,0.6389365408890714,0.501630892619161,Low,458,0.9999999999999998,"laborers and freight, stock, and material movers, hand",True
-53-7063,Machine Feeders and Offbearers,42320.0,1.022283900659273,0.8034927684799347,Low,459,0.9999999999999997,machine feeders and offbearers,True
-53-7064,"Packers and Packagers, Hand",559820.0,0.8403303388679343,0.6722642710943474,Low,460,1.0,"packers and packagers, hand",True
-53-7065,Stockers and Order Fillers,2833810.0,1.9022682636931,1.6488850256591157,Moderate,289,0.6814243520403672,stock clerks and order fillers,True
-53-7071,Gas Compressor and Gas Pumping Station Operators,3510.0,2.861448774324233,1.874992083769312,Low,461,0.6270296526570346,pumping station operators,True
-53-7072,"Pump Operators, Except Wellhead Pumpers",9780.0,3.4312530526792595,2.309728155237716,Moderate,461,0.30568337118509725,pumping station operators,False
-53-7073,Wellhead Pumpers,17990.0,0.0,0.0,Low,461,0.08903644085431113,pumping station operators,False
-53-7081,Refuse and Recyclable Material Collectors,147240.0,1.4712334629871098,1.1564886770222378,Low,462,1.0,refuse and recyclable material collectors,True
-53-7121,"Tank Car, Truck, and Ship Loaders",10700.0,0.6947066052763693,0.4405408967004727,Low,463,0.6191001937233505,"miscellaneous material moving workers, including mine shuttle car operators, and tank car, truck, and ship loaders",True
+census_id,soc,occupation,employment,ai_saved_v3_pct,match,match_cos,used
+0,11-1011,Chief Executives,204350.0,5.5263136217137285,crosswalk,1.0,True
+1,11-1021,General and Operations Managers,3503010.0,5.729206293079117,crosswalk,1.0,True
+2,11-2011,Advertising and Promotions Managers,21460.0,7.266424202148801,crosswalk,1.0,True
+3,11-2021,Marketing Managers,395240.0,6.8415753555961,crosswalk,1.0,True
+3,11-2022,Sales Managers,637090.0,7.120631221386862,crosswalk,1.0,True
+4,11-2032,Public Relations Managers,74860.0,6.401629993886666,crosswalk,1.0,True
+4,11-2033,Fundraising Managers,38810.0,7.404472749819435,crosswalk,1.0,True
+5,11-3012,Administrative Services Managers,263950.0,4.983721843246293,crosswalk,1.0,True
+5,11-3013,Facilities Managers,156170.0,4.66867234015919,crosswalk,1.0,True
+6,11-3021,Computer and Information Systems Managers,670560.0,6.800663480949838,crosswalk,1.0,True
+7,11-3031,Financial Managers,841710.0,7.084970443007063,crosswalk,1.0,True
+8,11-3051,Industrial Production Managers,246250.0,4.285049594592332,crosswalk,1.0,True
+9,11-3061,Purchasing Managers,84320.0,7.298651863391722,crosswalk,1.0,True
+10,11-3071,"Transportation, Storage, and Distribution Managers",221190.0,7.011928834830713,crosswalk,1.0,True
+11,11-3111,Compensation and Benefits Managers,22940.0,6.25703428813322,crosswalk,1.0,True
+12,11-3121,Human Resources Managers,220660.0,7.092079046999176,crosswalk,1.0,True
+13,11-3131,Training and Development Managers,48050.0,6.824146774519627,crosswalk,1.0,True
+14,11-9013,"Farmers, Ranchers, and Other Agricultural Managers",6500.0,4.237632842682934,crosswalk,1.0,True
+15,11-9021,Construction Managers,380370.0,4.714192140779453,crosswalk,1.0,True
+16,11-9033,"Education Administrators, Postsecondary",180470.0,6.27113992280815,crosswalk,1.0,True
+16,11-9032,"Education Administrators, Kindergarten through Secondary",328330.0,5.147737719570504,crosswalk,1.0,True
+16,11-9031,"Education and Childcare Administrators, Preschool and Daycare",73660.0,4.610170949510149,crosswalk,1.0,True
+17,11-9041,Architectural and Engineering Managers,220260.0,6.263070103597045,crosswalk,1.0,True
+18,11-9051,Food Service Managers,238430.0,4.458871680732185,crosswalk,1.0,True
+19,11-9072,"Entertainment and Recreation Managers, Except Gambling",37990.0,4.48383665441234,crosswalk,1.0,True
+19,11-9179,"Personal Service Managers, All Other",9870.0,5.466697140301726,crosswalk,1.0,True
+19,11-9199,"Managers, All Other",622180.0,5.928959935308133,crosswalk,1.0,True
+19,13-1082,Project Management Specialists,1066670.0,7.41145694002117,crosswalk,1.0,True
+20,11-9071,Gambling Managers,5030.0,5.03548740890368,crosswalk,1.0,True
+21,11-9081,Lodging Managers,42620.0,5.379574536017391,crosswalk,1.0,True
+22,11-9111,Medical and Health Services Managers,597080.0,6.50635076616726,crosswalk,1.0,True
+23,11-9121,Natural Sciences Managers,108690.0,6.967438146484066,crosswalk,1.0,True
+24,11-9141,"Property, Real Estate, and Community Association Managers",311180.0,6.437236119992128,crosswalk,1.0,True
+25,11-9151,Social and Community Service Managers,209330.0,4.905740771369207,crosswalk,1.0,True
+26,11-9161,Emergency Management Directors,13500.0,5.12140855267112,crosswalk,1.0,True
+27,13-1011,"Agents and Business Managers of Artists, Performers, and Athletes",12620.0,6.797305186726915,crosswalk,1.0,True
+31,13-1032,"Insurance Appraisers, Auto Damage",11560.0,7.416492579372842,crosswalk,1.0,True
+31,13-1031,"Claims Adjusters, Examiners, and Investigators",324230.0,7.290595823106957,crosswalk,1.0,True
+32,13-1041,Compliance Officers,417070.0,6.062571551242946,crosswalk,1.0,True
+33,13-1051,Cost Estimators,224220.0,7.416492579372842,crosswalk,1.0,True
+34,13-1074,Farm Labor Contractors,310.0,1.6788681539869863,crosswalk,1.0,True
+34,13-1071,Human Resources Specialists,912430.0,7.220099706579752,crosswalk,1.0,True
+34,13-1075,Labor Relations Specialists,64820.0,6.893145091385983,crosswalk,1.0,True
+35,13-1081,Logisticians,251040.0,7.048777586104267,crosswalk,1.0,True
+36,13-1111,Management Analysts,898280.0,5.394810903555389,crosswalk,1.0,True
+37,13-1121,"Meeting, Convention, and Event Planners",142860.0,6.297047041113027,crosswalk,1.0,True
+38,13-1131,Fundraisers,111040.0,6.615952675611533,crosswalk,1.0,True
+39,13-1141,"Compensation, Benefits, and Job Analysis Specialists",112380.0,6.184119678881797,crosswalk,1.0,True
+40,13-1151,Training and Development Specialists,458300.0,7.416492579372842,crosswalk,1.0,True
+41,13-1161,Market Research Analysts and Marketing Specialists,899580.0,7.416492579372842,crosswalk,1.0,True
+42,13-1082,Project Management Specialists,1066670.0,7.41145694002117,crosswalk,1.0,True
+42,13-1199,"Business Operations Specialists, All Other",1087090.0,6.656002147061421,crosswalk,1.0,True
+43,13-2011,Accountants and Auditors,1449500.0,7.404472749819435,crosswalk,1.0,True
+45,13-2031,Budget Analysts,47160.0,7.110459868468847,crosswalk,1.0,True
+46,13-2041,Credit Analysts,64390.0,7.411456940021171,crosswalk,1.0,True
+47,13-2051,Financial and Investment Analysts,361980.0,6.8348979229102405,crosswalk,1.0,True
+47,13-2054,Financial Risk Specialists,63850.0,7.404472749819427,crosswalk,1.0,True
+48,13-2052,Personal Financial Advisors,266800.0,7.27483908611409,crosswalk,1.0,True
+49,13-2053,Insurance Underwriters,105420.0,7.404472749819432,crosswalk,1.0,True
+50,13-2061,Financial Examiners,67830.0,6.7202500310259285,crosswalk,1.0,True
+51,13-2071,Credit Counselors,27770.0,7.339923308759904,crosswalk,1.0,True
+51,13-2072,Loan Officers,274330.0,7.186279586838484,crosswalk,1.0,True
+52,13-2081,"Tax Examiners and Collectors, and Revenue Agents",56610.0,7.175728977176483,crosswalk,1.0,True
+53,13-2082,Tax Preparers,76460.0,7.416492579372842,crosswalk,1.0,True
+54,13-2054,Financial Risk Specialists,63850.0,7.404472749819427,crosswalk,1.0,True
+54,13-2099,"Financial Specialists, All Other",132130.0,7.256003698006569,crosswalk,1.0,True
+55,15-1221,Computer and Information Research Scientists,37200.0,6.734661248929837,crosswalk,1.0,True
+56,15-1211,Computer Systems Analysts,519530.0,7.178237647000685,crosswalk,1.0,True
+57,15-1212,Information Security Analysts,190640.0,7.384990558955434,crosswalk,1.0,True
+58,15-1251,Computer Programmers,92230.0,7.411456940021171,crosswalk,1.0,True
+59,15-1252,Software Developers,1687900.0,7.226326924521143,crosswalk,1.0,True
+59,15-1253,Software Quality Assurance Analysts and Testers,186740.0,7.146660223728866,crosswalk,1.0,True
+59,15-1254,Web Developers,70190.0,7.416492579372841,crosswalk,1.0,True
+59,15-1255,Web and Digital Interface Designers,113330.0,7.416492579372842,crosswalk,1.0,True
+59,15-1251,Computer Programmers,92230.0,7.411456940021171,crosswalk,1.0,True
+60,15-1254,Web Developers,70190.0,7.416492579372841,crosswalk,1.0,True
+60,15-1255,Web and Digital Interface Designers,113330.0,7.416492579372842,crosswalk,1.0,True
+61,15-1242,Database Administrators,69990.0,7.2427421627518,crosswalk,1.0,True
+61,15-1243,Database Architects,67130.0,7.404472749819381,crosswalk,1.0,True
+62,15-1244,Network and Computer Systems Administrators,314340.0,7.13852140704605,crosswalk,1.0,True
+63,15-1241,Computer Network Architects,179740.0,6.785185702944016,crosswalk,1.0,True
+64,15-1231,Computer Network Support Specialists,146200.0,6.239189907874335,crosswalk,1.0,True
+64,15-1232,Computer User Support Specialists,717180.0,5.595023905285503,crosswalk,1.0,True
+65,13-1082,Project Management Specialists,1066670.0,7.41145694002117,crosswalk,1.0,True
+65,15-1243,Database Architects,67130.0,7.404472749819381,crosswalk,1.0,True
+65,15-1253,Software Quality Assurance Analysts and Testers,186740.0,7.146660223728866,crosswalk,1.0,True
+65,15-1255,Web and Digital Interface Designers,113330.0,7.416492579372842,crosswalk,1.0,True
+65,15-1299,"Computer Occupations, All Other",435370.0,7.363503858731146,crosswalk,1.0,True
+66,15-2011,Actuaries,26670.0,6.112777480223553,crosswalk,1.0,True
+67,15-2051,Data Scientists,262440.0,7.411456940021171,crosswalk,1.0,True
+67,15-2099,"Mathematical Science Occupations, All Other",3720.0,7.16337793321998,crosswalk,1.0,True
+68,15-2031,Operations Research Analysts,108500.0,7.094468605740664,crosswalk,1.0,True
+69,17-1011,"Architects, Except Landscape and Naval",106770.0,6.677958429726075,crosswalk,1.0,True
+69,17-1012,Landscape Architects,19610.0,6.00887740774607,crosswalk,1.0,True
+70,17-1022,Surveyors,50820.0,6.480933997919033,crosswalk,1.0,True
+70,17-1021,Cartographers and Photogrammetrists,14260.0,7.411456940021171,crosswalk,1.0,True
+71,17-2011,Aerospace Engineers,67710.0,6.717568040493838,crosswalk,1.0,True
+72,17-2031,Bioengineers and Biomedical Engineers,23480.0,7.306775327314307,crosswalk,1.0,True
+73,17-2041,Chemical Engineers,21070.0,5.224831497260403,crosswalk,1.0,True
+74,17-2051,Civil Engineers,367840.0,6.683335738673519,crosswalk,1.0,True
+75,17-2061,Computer Hardware Engineers,76660.0,6.586099839654539,crosswalk,1.0,True
+76,17-2072,"Electronics Engineers, Except Computer",96900.0,6.691752687510869,crosswalk,1.0,True
+76,17-2071,Electrical Engineers,198760.0,5.802100991768317,crosswalk,1.0,True
+77,17-2081,Environmental Engineers,38340.0,5.934314258005051,crosswalk,1.0,True
+78,17-2112,Industrial Engineers,365740.0,6.9085715360092,crosswalk,1.0,True
+78,17-2111,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",21450.0,5.677475533502642,crosswalk,1.0,True
+79,17-2121,Marine Engineers and Naval Architects,8260.0,5.596035614029761,crosswalk,1.0,True
+80,17-2131,Materials Engineers,22770.0,6.370019569287846,crosswalk,1.0,True
+81,17-2141,Mechanical Engineers,296810.0,6.151744805761354,crosswalk,1.0,True
+82,17-2171,Petroleum Engineers,18060.0,6.677859081354903,crosswalk,1.0,True
+83,17-2199,"Engineers, All Other",154070.0,6.063024657097704,crosswalk,1.0,True
+84,17-3013,Mechanical Drafters,39960.0,6.798368388623851,crosswalk,1.0,True
+84,17-3011,Architectural and Civil Drafters,103700.0,7.117591793871422,crosswalk,1.0,True
+84,17-3012,Electrical and Electronics Drafters,17920.0,7.125401948996863,crosswalk,1.0,True
+85,17-3022,Civil Engineering Technologists and Technicians,68520.0,7.4247608446053075,crosswalk,1.0,True
+85,17-3027,Mechanical Engineering Technologists and Technicians,36180.0,4.735123177856885,crosswalk,1.0,True
+85,17-3024,Electro-Mechanical and Mechatronics Technologists and Technicians,15520.0,3.4216060712453937,crosswalk,1.0,True
+85,17-3025,Environmental Engineering Technologists and Technicians,12190.0,5.000738086377671,crosswalk,1.0,True
+85,17-3023,Electrical and Electronic Engineering Technologists and Technicians,95130.0,4.248675293291577,crosswalk,1.0,True
+85,17-3026,Industrial Engineering Technologists and Technicians,75580.0,5.230534998228019,crosswalk,1.0,True
+85,17-3028,Calibration Technologists and Technicians,16540.0,4.254669259304247,crosswalk,1.0,True
+85,17-3029,"Engineering Technologists and Technicians, Except Drafters, All Other",59930.0,3.503008262051259,crosswalk,1.0,True
+85,17-3021,Aerospace Engineering and Operations Technologists and Technicians,11280.0,4.493611535685285,crosswalk,1.0,True
+86,17-3031,Surveying and Mapping Technicians,58010.0,6.516303009424004,crosswalk,1.0,True
+87,19-1011,Animal Scientists,3100.0,7.169032536642253,crosswalk,1.0,True
+87,19-1013,Soil and Plant Scientists,15730.0,7.337451818270512,crosswalk,1.0,True
+87,19-1012,Food Scientists and Technologists,13060.0,5.019086775496777,crosswalk,1.0,True
+88,19-1021,Biochemists and Biophysicists,33840.0,5.841999221692161,crosswalk,1.0,True
+88,19-1023,Zoologists and Wildlife Biologists,18120.0,5.742701386673704,crosswalk,1.0,True
+88,19-1022,Microbiologists,18930.0,4.86919471131684,crosswalk,1.0,True
+88,19-1029,"Biological Scientists, All Other",55850.0,6.470089324024672,crosswalk,1.0,True
+89,19-1031,Conservation Scientists,25950.0,5.704767842032498,crosswalk,1.0,True
+89,19-1032,Foresters,10430.0,5.686316005643668,crosswalk,1.0,True
+90,19-1041,Epidemiologists,12090.0,5.85754004709463,crosswalk,1.0,True
+90,19-1042,"Medical Scientists, Except Epidemiologists",172330.0,5.774586716661177,crosswalk,1.0,True
+91,19-2012,Physicists,20430.0,6.6417358087757865,crosswalk,1.0,True
+91,19-2011,Astronomers,2120.0,6.437763207879263,crosswalk,1.0,True
+92,19-2021,Atmospheric and Space Scientists,10000.0,7.070269691041863,crosswalk,1.0,True
+93,19-2032,Materials Scientists,8470.0,6.125162581104659,crosswalk,1.0,True
+93,19-2031,Chemists,82780.0,5.080262953029238,crosswalk,1.0,True
+94,19-2042,"Geoscientists, Except Hydrologists and Geographers",23460.0,6.340881712757934,crosswalk,1.0,True
+94,19-2043,Hydrologists,5850.0,6.658331642841911,crosswalk,1.0,True
+94,19-2041,"Environmental Scientists and Specialists, Including Health",89240.0,7.117478595744522,crosswalk,1.0,True
+95,19-2099,"Physical Scientists, All Other",22300.0,6.885797963896334,crosswalk,1.0,True
+96,19-3011,Economists,17790.0,7.014457809321652,crosswalk,1.0,True
+97,19-3092,Geographers,1400.0,6.84539367456658,crosswalk,1.0,True
+97,19-3091,Anthropologists and Archeologists,8990.0,6.673556123340255,crosswalk,1.0,True
+97,19-3099,"Social Scientists and Related Workers, All Other",37100.0,7.22572700907543,crosswalk,1.0,True
+97,19-3093,Historians,3450.0,6.629574089916638,crosswalk,1.0,True
+97,19-3094,Political Scientists,5550.0,7.043925534825996,crosswalk,1.0,True
+98,19-3032,Industrial-Organizational Psychologists,790.0,6.603203091778638,crosswalk,1.0,True
+98,19-3033,Clinical and Counseling Psychologists,75990.0,4.343379433706774,crosswalk,1.0,True
+98,19-3034,School Psychologists,63940.0,5.976967752381743,crosswalk,1.0,True
+98,19-3039,"Psychologists, All Other",18820.0,6.342082368407315,crosswalk,1.0,True
+99,19-3051,Urban and Regional Planners,44240.0,7.069179100689543,crosswalk,1.0,True
+100,19-4012,Agricultural Technicians,15130.0,4.905913168921824,crosswalk,1.0,True
+100,19-4013,Food Science Technicians,14600.0,2.768795483193408,crosswalk,1.0,True
+101,19-4021,Biological Technicians,69630.0,4.718983354509279,crosswalk,1.0,True
+102,19-4031,Chemical Technicians,57540.0,3.8669812800338224,crosswalk,1.0,True
+103,19-4043,"Geological Technicians, Except Hydrologic Technicians",6980.0,5.25659355818377,crosswalk,1.0,True
+103,19-4044,Hydrologic Technicians,2830.0,6.021808763767201,crosswalk,1.0,True
+104,19-4042,"Environmental Science and Protection Technicians, Including Health",34670.0,4.972681765510566,crosswalk,1.0,True
+104,19-4092,Forensic Science Technicians,19120.0,4.971083466818464,crosswalk,1.0,True
+104,19-4044,Hydrologic Technicians,2830.0,6.021808763767201,crosswalk,1.0,True
+104,19-4099,"Life, Physical, and Social Science Technicians, All Other",43380.0,6.609971744100054,crosswalk,1.0,True
+104,19-4071,Forest and Conservation Technicians,30410.0,3.336197934119717,crosswalk,1.0,True
+105,21-1015,Rehabilitation Counselors,94740.0,5.222946488053726,crosswalk,1.0,True
+105,21-1013,Marriage and Family Therapists,66750.0,1.040517416770962,crosswalk,1.0,True
+105,21-1012,"Educational, Guidance, and Career Counselors and Advisors",353310.0,4.297400200650235,crosswalk,1.0,True
+106,21-1023,Mental Health and Substance Abuse Social Workers,132810.0,3.663357537216944,crosswalk,1.0,True
+106,21-1022,Healthcare Social Workers,187630.0,4.856082074617466,crosswalk,1.0,True
+106,21-1021,"Child, Family, and School Social Workers",392550.0,3.31183769530868,crosswalk,1.0,True
+107,21-1094,Community Health Workers,61660.0,4.958410261024909,crosswalk,1.0,True
+107,21-1091,Health Education Specialists,65690.0,5.65294240907406,crosswalk,1.0,True
+107,21-1093,Social and Human Service Assistants,437860.0,4.791550306795608,crosswalk,1.0,True
+107,21-1092,Probation Officers and Correctional Treatment Specialists,89390.0,4.109658140421487,crosswalk,1.0,True
+108,21-1092,Probation Officers and Correctional Treatment Specialists,89390.0,4.109658140421487,crosswalk,1.0,True
+109,21-1093,Social and Human Service Assistants,437860.0,4.791550306795608,crosswalk,1.0,True
+110,21-2011,Clergy,57210.0,3.5935792090942096,crosswalk,1.0,True
+111,21-2021,"Directors, Religious Activities and Education",22160.0,5.258688723465391,crosswalk,1.0,True
+112,23-1011,Lawyers,754500.0,4.7030373489011,crosswalk,1.0,True
+113,23-1012,Judicial Law Clerks,13270.0,5.8201093080284725,crosswalk,1.0,True
+114,23-2011,Paralegals and Legal Assistants,392880.0,5.280400186829,crosswalk,1.0,True
+115,23-2093,"Title Examiners, Abstractors, and Searchers",48570.0,7.006125853301745,crosswalk,1.0,True
+115,27-3092,Court Reporters and Simultaneous Captioners,12870.0,6.716418515670439,crosswalk,1.0,True
+117,25-2011,"Preschool Teachers, Except Special Education",478770.0,1.8303536867375017,crosswalk,1.0,True
+117,25-2012,"Kindergarten Teachers, Except Special Education",108870.0,2.2664277204391534,crosswalk,1.0,True
+118,25-2023,"Career/Technical Education Teachers, Middle School",16870.0,2.773950289258471,crosswalk,1.0,True
+118,25-2021,"Elementary School Teachers, Except Special Education",1388380.0,3.535591816924678,crosswalk,1.0,True
+118,25-2022,"Middle School Teachers, Except Special and Career/Technical Education",620090.0,4.220521490265126,crosswalk,1.0,True
+119,25-2031,"Secondary School Teachers, Except Special and Career/Technical Education",1065200.0,4.201387048350074,crosswalk,1.0,True
+119,25-2032,"Career/Technical Education Teachers, Secondary School",111420.0,3.063530950790983,crosswalk,1.0,True
+120,25-2057,"Special Education Teachers, Middle School",95200.0,3.251484344444518,crosswalk,1.0,True
+120,25-2059,"Special Education Teachers, All Other",33930.0,2.2538576876883787,crosswalk,1.0,True
+120,25-2058,"Special Education Teachers, Secondary School",163930.0,3.1678205031618183,crosswalk,1.0,True
+120,25-2051,"Special Education Teachers, Preschool",29510.0,1.2779426751508365,crosswalk,1.0,True
+122,25-4012,Curators,12150.0,6.2319886803487625,crosswalk,1.0,True
+122,25-4013,Museum Technicians and Conservators,12310.0,4.168719705137904,crosswalk,1.0,True
+122,25-4011,Archivists,7970.0,7.180101717709936,crosswalk,1.0,True
+123,25-4022,Librarians and Media Collections Specialists,133790.0,7.074697613628067,crosswalk,1.0,True
+124,25-4031,Library Technicians,68690.0,5.620670457633173,crosswalk,1.0,True
+125,25-4022,Librarians and Media Collections Specialists,133790.0,7.074697613628067,crosswalk,1.0,True
+125,25-9021,Farm and Home Management Educators,8220.0,5.058560343601164,crosswalk,1.0,True
+125,25-9031,Instructional Coordinators,227760.0,5.499853666209519,crosswalk,1.0,True
+127,27-1014,Special Effects Artists and Animators,19970.0,7.404472749819405,crosswalk,1.0,True
+127,27-1011,Art Directors,53070.0,6.779824000707182,crosswalk,1.0,True
+127,27-1012,Craft Artists,4300.0,2.8409313271592627,crosswalk,1.0,True
+127,27-1013,"Fine Artists, Including Painters, Sculptors, and Illustrators",11230.0,6.175541207823736,crosswalk,1.0,True
+128,27-1022,Fashion Designers,21440.0,6.271581507882429,crosswalk,1.0,True
+128,27-1027,Set and Exhibit Designers,10640.0,6.013849829316471,crosswalk,1.0,True
+128,27-1026,Merchandise Displayers and Window Trimmers,165200.0,4.6318810101694,crosswalk,1.0,True
+128,27-1025,Interior Designers,71500.0,6.94061997445321,crosswalk,1.0,True
+128,27-1024,Graphic Designers,197830.0,6.546873647395754,crosswalk,1.0,True
+128,27-1023,Floral Designers,40570.0,2.2237602530709366,crosswalk,1.0,True
+128,27-1021,Commercial and Industrial Designers,33480.0,7.2382897149170065,crosswalk,1.0,True
+129,27-2011,Actors,55000.0,1.27194276442344,crosswalk,1.0,True
+130,27-2012,Producers and Directors,143120.0,6.210393169752152,crosswalk,1.0,True
+131,27-2021,Athletes and Sports Competitors,15070.0,0.0,crosswalk,1.0,True
+131,27-2023,"Umpires, Referees, and Other Sports Officials",15780.0,2.184735779339125,crosswalk,1.0,True
+131,27-2022,Coaches and Scouts,248950.0,4.311637936010018,crosswalk,1.0,True
+132,27-2032,Choreographers,2860.0,3.171244783504089,crosswalk,1.0,True
+132,27-2031,Dancers,8110.0,0.2465753619797802,crosswalk,1.0,True
+133,27-2042,Musicians and Singers,36190.0,3.715985983741392,crosswalk,1.0,True
+133,27-2041,Music Directors and Composers,12540.0,6.775368642520318,crosswalk,1.0,True
+134,27-3011,Broadcast Announcers and Radio Disc Jockeys,21240.0,6.6859500112706165,crosswalk,1.0,True
+135,27-3023,"News Analysts, Reporters, and Journalists",39250.0,7.416492579372842,crosswalk,1.0,True
+136,27-3031,Public Relations Specialists,283380.0,6.879951800501005,crosswalk,1.0,True
+137,27-3041,Editors,91690.0,6.340168937428338,crosswalk,1.0,True
+138,27-3042,Technical Writers,45510.0,7.108063795253513,crosswalk,1.0,True
+139,27-3043,Writers and Authors,47940.0,7.304129377496582,crosswalk,1.0,True
+140,27-3091,Interpreters and Translators,52070.0,6.269140496325434,crosswalk,1.0,True
+141,27-4014,Sound Engineering Technicians,13080.0,6.375465252259113,crosswalk,1.0,True
+141,27-4012,Broadcast Technicians,21110.0,5.718432107793173,crosswalk,1.0,True
+141,27-4011,Audio and Video Technicians,70230.0,5.701386165495897,crosswalk,1.0,True
+142,27-4021,Photographers,51770.0,5.953534379733714,crosswalk,1.0,True
+143,27-4032,Film and Video Editors,25610.0,7.067255831804362,crosswalk,1.0,True
+143,27-4031,"Camera Operators, Television, Video, and Film",21550.0,5.914520528403851,crosswalk,1.0,True
+144,29-1011,Chiropractors,39630.0,3.4448867689385856,crosswalk,1.0,True
+145,29-1022,Oral and Maxillofacial Surgeons,4920.0,0.8779531891823008,crosswalk,1.0,True
+145,29-1024,Prosthodontists,870.0,0.5198462749752921,crosswalk,1.0,True
+145,29-1023,Orthodontists,6200.0,3.181229091679611,crosswalk,1.0,True
+145,29-1021,"Dentists, General",124390.0,2.579106869892521,crosswalk,1.0,True
+146,29-1031,Dietitians and Nutritionists,77570.0,6.094247983969226,crosswalk,1.0,True
+147,29-1041,Optometrists,42790.0,3.608267659867518,crosswalk,1.0,True
+148,29-1051,Pharmacists,321960.0,4.039167819973515,crosswalk,1.0,True
+149,29-1223,Psychiatrists,27980.0,5.22959640707137,crosswalk,1.0,True
+149,29-1216,General Internal Medicine Physicians,67150.0,5.247111139911237,crosswalk,1.0,True
+149,29-1211,Anesthesiologists,38760.0,2.2997066316653227,crosswalk,1.0,True
+149,29-1215,Family Medicine Physicians,99020.0,5.064963444602005,crosswalk,1.0,True
+149,29-1218,Obstetricians and Gynecologists,21260.0,4.394558444998947,crosswalk,1.0,True
+149,29-1242,"Orthopedic Surgeons, Except Pediatric",13180.0,3.5942482669667064,crosswalk,1.0,True
+149,29-1243,Pediatric Surgeons,120.0,3.6608084200586815,crosswalk,1.0,True
+149,29-1221,"Pediatricians, General",39390.0,5.798843785579582,crosswalk,1.0,True
+149,29-1212,Cardiologists,16280.0,4.073481369228935,crosswalk,1.0,True
+149,29-1213,Dermatologists,11360.0,4.511814504871446,crosswalk,1.0,True
+149,29-1214,Emergency Medicine Physicians,32880.0,4.942094489201978,crosswalk,1.0,True
+149,29-1217,Neurologists,10590.0,4.944825536030447,crosswalk,1.0,True
+149,29-1222,"Physicians, Pathologists",11110.0,5.378617916564895,crosswalk,1.0,True
+149,29-1224,Radiologists,26770.0,5.657179298700264,crosswalk,1.0,True
+149,29-1229,"Physicians, All Other",342720.0,4.300494087138236,crosswalk,1.0,True
+149,29-1241,"Ophthalmologists, Except Pediatric",8960.0,4.718520733359793,crosswalk,1.0,True
+150,29-1071,Physician Assistants,162150.0,3.078267178460395,crosswalk,1.0,True
+151,29-1081,Podiatrists,9670.0,3.4076992655629508,crosswalk,1.0,True
+152,29-1122,Occupational Therapists,162450.0,2.38919317739681,crosswalk,1.0,True
+153,29-1123,Physical Therapists,267330.0,1.7489260401300124,crosswalk,1.0,True
+154,29-1124,Radiation Therapists,17070.0,2.910199353649804,crosswalk,1.0,True
+155,29-1125,Recreational Therapists,14940.0,2.986232791500058,crosswalk,1.0,True
+156,29-1126,Respiratory Therapists,139790.0,1.86266821187357,crosswalk,1.0,True
+157,29-1127,Speech-Language Pathologists,183390.0,4.339152242989775,crosswalk,1.0,True
+158,29-1129,"Therapists, All Other",22640.0,4.111072014594734,crosswalk,1.0,True
+159,29-1131,Veterinarians,83900.0,2.1750055068329903,crosswalk,1.0,True
+160,29-1141,Registered Nurses,3379720.0,3.960624587946846,crosswalk,1.0,True
+161,29-1151,Nurse Anesthetists,51840.0,1.7787745415679692,crosswalk,1.0,True
+162,29-1171,Nurse Practitioners,323040.0,5.230625875088074,crosswalk,1.0,True
+163,29-1181,Audiologists,13650.0,4.128621327297679,crosswalk,1.0,True
+164,29-1291,Acupuncturists,7830.0,1.0776097499076176,crosswalk,1.0,True
+164,29-1299,"Healthcare Diagnosing or Treating Practitioners, All Other",28630.0,5.020491741041246,crosswalk,1.0,True
+166,29-1292,Dental Hygienists,222740.0,2.190688590455599,crosswalk,1.0,True
+167,29-2031,Cardiovascular Technologists and Technicians,62960.0,5.098778464438729,crosswalk,1.0,True
+167,29-2032,Diagnostic Medical Sonographers,90160.0,3.805014356795072,crosswalk,1.0,True
+167,29-2033,Nuclear Medicine Technologists,17080.0,4.292155478428769,crosswalk,1.0,True
+167,29-2034,Radiologic Technologists and Technicians,230490.0,4.650884395073437,crosswalk,1.0,True
+167,29-2035,Magnetic Resonance Imaging Technologists,43390.0,3.7016644494481903,crosswalk,1.0,True
+168,29-2042,Emergency Medical Technicians,180510.0,1.8528642350052928,crosswalk,1.0,True
+168,29-2043,Paramedics,100610.0,1.336166773149746,crosswalk,1.0,True
+169,29-2055,Surgical Technologists,117460.0,0.2946243705715396,crosswalk,1.0,True
+169,29-2052,Pharmacy Technicians,471680.0,4.460929566745742,crosswalk,1.0,True
+169,29-2099,"Health Technologists and Technicians, All Other",182610.0,5.422109056073898,crosswalk,1.0,True
+169,29-2051,Dietetic Technicians,31550.0,5.902991409168858,crosswalk,1.0,True
+169,29-2056,Veterinary Technologists and Technicians,129130.0,1.813375745787608,crosswalk,1.0,True
+169,29-2057,Ophthalmic Medical Technicians,71010.0,5.0356701048285775,crosswalk,1.0,True
+169,29-2053,Psychiatric Technicians,156970.0,1.765356168603485,crosswalk,1.0,True
+170,29-2061,Licensed Practical and Licensed Vocational Nurses,648420.0,2.8185398169685816,crosswalk,1.0,True
+171,29-2072,Medical Records Specialists,194720.0,7.416492579372842,crosswalk,1.0,True
+171,29-9021,Health Information Technologists and Medical Registrars,38090.0,7.41145694002117,crosswalk,1.0,True
+172,29-2081,"Opticians, Dispensing",73530.0,3.911076765754843,crosswalk,1.0,True
+173,29-2091,Orthotists and Prosthetists,9390.0,1.7997054451082122,crosswalk,1.0,True
+173,29-2092,Hearing Aid Specialists,11260.0,2.779192131794048,crosswalk,1.0,True
+173,29-2036,Medical Dosimetrists,3410.0,6.183058381041483,crosswalk,1.0,True
+173,29-2099,"Health Technologists and Technicians, All Other",182610.0,5.422109056073898,crosswalk,1.0,True
+175,31-1132,Orderlies,52440.0,0.0,crosswalk,1.0,True
+175,31-1133,Psychiatric Aides,35520.0,1.0740014521974193,crosswalk,1.0,True
+175,31-1131,Nursing Assistants,1448910.0,0.7999394850481687,crosswalk,1.0,True
+176,31-2011,Occupational Therapy Assistants,51290.0,1.674340742423555,crosswalk,1.0,True
+176,31-2012,Occupational Therapy Aides,4310.0,1.659398358867785,crosswalk,1.0,True
+177,31-2021,Physical Therapist Assistants,112440.0,1.7838445155467946,crosswalk,1.0,True
+177,31-2022,Physical Therapist Aides,48150.0,1.4733294767418534,crosswalk,1.0,True
+178,31-9011,Massage Therapists,98790.0,0.606708456777917,crosswalk,1.0,True
+179,31-9091,Dental Assistants,387790.0,2.872051806352465,crosswalk,1.0,True
+180,31-9092,Medical Assistants,817870.0,4.266623629519056,crosswalk,1.0,True
+181,31-9091,Dental Assistants,387790.0,2.872051806352465,crosswalk,1.0,True
+181,31-9097,Phlebotomists,143540.0,1.1411315513390303,crosswalk,1.0,True
+181,31-9095,Pharmacy Aides,39520.0,4.712939831643961,crosswalk,1.0,True
+181,31-9092,Medical Assistants,817870.0,4.266623629519056,crosswalk,1.0,True
+181,31-9093,Medical Equipment Preparers,77420.0,1.11306195976157,crosswalk,1.0,True
+181,31-9099,"Healthcare Support Workers, All Other",109740.0,3.275360599698998,crosswalk,1.0,True
+181,31-9096,Veterinary Assistants and Laboratory Animal Caretakers,126580.0,2.613445645654223,crosswalk,1.0,True
+181,31-9094,Medical Transcriptionists,41550.0,7.052801000348147,crosswalk,1.0,True
+182,31-9094,Medical Transcriptionists,41550.0,7.052801000348147,crosswalk,1.0,True
+183,31-9095,Pharmacy Aides,39520.0,4.712939831643961,crosswalk,1.0,True
+184,31-9096,Veterinary Assistants and Laboratory Animal Caretakers,126580.0,2.613445645654223,crosswalk,1.0,True
+185,31-9097,Phlebotomists,143540.0,1.1411315513390303,crosswalk,1.0,True
+186,33-1011,First-Line Supervisors of Correctional Officers,53380.0,2.034674736825796,crosswalk,1.0,True
+187,33-1012,First-Line Supervisors of Police and Detectives,154610.0,3.6335150212818017,crosswalk,1.0,True
+188,33-1021,First-Line Supervisors of Firefighting and Prevention Workers,99140.0,3.042255900555601,crosswalk,1.0,True
+189,33-2011,Firefighters,345990.0,1.0196785573415448,crosswalk,1.0,True
+190,33-2022,Forest Fire Inspectors and Prevention Specialists,2430.0,2.443147199684942,crosswalk,1.0,True
+190,33-2021,Fire Inspectors and Investigators,13790.0,2.86999210116014,crosswalk,1.0,True
+191,33-3011,Bailiffs,17200.0,0.359496422964681,crosswalk,1.0,True
+191,33-3012,Correctional Officers and Jailers,380490.0,1.7329518918160127,crosswalk,1.0,True
+192,33-3021,Detectives and Criminal Investigators,114420.0,4.807967693612147,crosswalk,1.0,True
+193,33-3041,Parking Enforcement Workers,9050.0,3.6885701825345465,crosswalk,1.0,True
+194,33-3051,Police and Sheriff's Patrol Officers,670520.0,3.339548081375711,crosswalk,1.0,True
+195,33-9011,Animal Control Workers,12080.0,3.2185143206022278,crosswalk,1.0,True
+196,33-9021,Private Detectives and Investigators,35580.0,5.707075857348963,crosswalk,1.0,True
+197,33-9032,Security Guards,1283470.0,1.1601183665049075,crosswalk,1.0,True
+197,33-9031,Gambling Surveillance Officers and Gambling Investigators,9520.0,4.331425064270809,crosswalk,1.0,True
+198,33-9091,Crossing Guards and Flaggers,94360.0,0.6849879300567225,crosswalk,1.0,True
+199,33-9091,Crossing Guards and Flaggers,94360.0,0.6849879300567225,crosswalk,1.0,True
+199,33-9094,School Bus Monitors,78420.0,0.8884441735183161,crosswalk,1.0,True
+199,33-9099,"Protective Service Workers, All Other",81500.0,4.437623504748143,crosswalk,1.0,True
+199,33-9093,Transportation Security Screeners,50300.0,3.7667587302693457,crosswalk,1.0,True
+199,33-9092,"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",157550.0,0.5840703609728126,crosswalk,1.0,True
+200,33-9093,Transportation Security Screeners,50300.0,3.7667587302693457,crosswalk,1.0,True
+201,35-1011,Chefs and Head Cooks,200040.0,1.9764371733465425,crosswalk,1.0,True
+202,35-1012,First-Line Supervisors of Food Preparation and Serving Workers,1223240.0,5.668360034052123,crosswalk,1.0,True
+203,35-2015,"Cooks, Short Order",138650.0,0.0,crosswalk,1.0,True
+203,35-2011,"Cooks, Fast Food",641070.0,0.0,crosswalk,1.0,True
+203,35-2013,"Cooks, Private Household",1100.0,2.1467449718623124,crosswalk,1.0,True
+203,35-2014,"Cooks, Restaurant",1409880.0,0.5073232239830807,crosswalk,1.0,True
+203,35-2012,"Cooks, Institution and Cafeteria",441050.0,1.0186693238716928,crosswalk,1.0,True
+204,35-2021,Food Preparation Workers,893600.0,0.3976775187819865,crosswalk,1.0,True
+205,35-3011,Bartenders,756390.0,1.4029796779987342,crosswalk,1.0,True
+206,35-3023,Fast Food and Counter Workers,3854040.0,0.8448840338365105,crosswalk,1.0,True
+207,35-3023,Fast Food and Counter Workers,3854040.0,0.8448840338365105,crosswalk,1.0,True
+208,35-3031,Waiters and Waitresses,2270910.0,2.1209161501991853,crosswalk,1.0,True
+209,35-3041,"Food Servers, Nonrestaurant",293900.0,1.5371433025913703,crosswalk,1.0,True
+210,35-9011,Dining Room and Cafeteria Attendants and Bartender Helpers,542750.0,0.0,crosswalk,1.0,True
+211,35-9021,Dishwashers,477450.0,0.0,crosswalk,1.0,True
+212,35-9031,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",432690.0,2.1746305619984065,crosswalk,1.0,True
+213,37-1011,First-Line Supervisors of Housekeeping and Janitorial Workers,178760.0,1.8992330707348064,crosswalk,1.0,True
+214,37-1012,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",130750.0,3.217717072215408,crosswalk,1.0,True
+215,37-2011,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",2209760.0,0.0,crosswalk,1.0,True
+215,37-2012,Maids and Housekeeping Cleaners,860670.0,0.0,crosswalk,1.0,True
+216,37-2012,Maids and Housekeeping Cleaners,860670.0,0.0,crosswalk,1.0,True
+217,37-2021,Pest Control Workers,102620.0,3.550391501059595,crosswalk,1.0,True
+218,37-3012,"Pesticide Handlers, Sprayers, and Applicators, Vegetation",27060.0,0.5683743286098142,crosswalk,1.0,True
+218,37-3013,Tree Trimmers and Pruners,55160.0,0.4536287481492412,crosswalk,1.0,True
+218,37-3011,Landscaping and Groundskeeping Workers,952640.0,0.0,crosswalk,1.0,True
+219,39-1013,First-Line Supervisors of Gambling Services Workers,26010.0,4.037906071367124,crosswalk,1.0,True
+220,39-1014,"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services",103200.0,3.4595051491683395,crosswalk,1.0,True
+220,39-1022,First-Line Supervisors of Personal Service Workers,114110.0,4.553486758692305,crosswalk,1.0,True
+221,39-2011,Animal Trainers,18770.0,0.6757325449784344,crosswalk,1.0,True
+222,39-2021,Animal Caretakers,266910.0,2.8667728480735053,crosswalk,1.0,True
+223,39-3012,Gambling and Sports Book Writers and Runners,8960.0,3.1228441829162503,crosswalk,1.0,True
+223,39-3011,Gambling Dealers,83910.0,0.8143055002960097,crosswalk,1.0,True
+224,39-3021,Motion Picture Projectionists,1480.0,2.1792082699323734,crosswalk,1.0,True
+225,39-3031,"Ushers, Lobby Attendants, and Ticket Takers",121760.0,1.3867174798255368,crosswalk,1.0,True
+226,39-3091,Amusement and Recreation Attendants,397830.0,2.153743001713705,crosswalk,1.0,True
+226,39-3092,Costume Attendants,6510.0,2.697284101955006,crosswalk,1.0,True
+226,39-3093,"Locker Room, Coatroom, and Dressing Room Attendants",15560.0,0.278562538740908,crosswalk,1.0,True
+227,39-4021,Funeral Attendants,31090.0,1.289667316575292,crosswalk,1.0,True
+227,39-4031,"Morticians, Undertakers, and Funeral Arrangers",25090.0,1.8317276458939036,crosswalk,1.0,True
+227,39-4011,Embalmers,3890.0,0.4238779212145119,crosswalk,1.0,True
+228,39-4031,"Morticians, Undertakers, and Funeral Arrangers",25090.0,1.8317276458939036,crosswalk,1.0,True
+229,39-5011,Barbers,15000.0,0.9531597720593916,crosswalk,1.0,True
+230,39-5012,"Hairdressers, Hairstylists, and Cosmetologists",305710.0,1.0341303920334295,crosswalk,1.0,True
+231,39-5094,Skincare Specialists,72890.0,2.268567904604597,crosswalk,1.0,True
+231,39-5092,Manicurists and Pedicurists,152770.0,0.8536599233647822,crosswalk,1.0,True
+231,39-5091,"Makeup Artists, Theatrical and Performance",2340.0,3.635167069024976,crosswalk,1.0,True
+231,39-5093,Shampooers,8070.0,1.3807304113849088,crosswalk,1.0,True
+232,39-6011,Baggage Porters and Bellhops,28510.0,1.3958683571406627,crosswalk,1.0,True
+232,39-6012,Concierges,49250.0,5.70208547682784,crosswalk,1.0,True
+234,39-9011,Childcare Workers,518910.0,1.032660286665205,crosswalk,1.0,True
+236,39-9032,Recreation Workers,331490.0,3.018077864786944,crosswalk,1.0,True
+236,39-9031,Exercise Trainers and Group Fitness Instructors,322930.0,0.0841848382487695,crosswalk,1.0,True
+237,39-9041,Residential Advisors,84760.0,2.1783773617206887,crosswalk,1.0,True
+238,41-1011,First-Line Supervisors of Retail Sales Workers,1121810.0,6.702843370307051,crosswalk,1.0,True
+239,41-1012,First-Line Supervisors of Non-Retail Sales Workers,214390.0,7.125604113064702,crosswalk,1.0,True
+240,41-2011,Cashiers,3089410.0,2.369487825425542,crosswalk,1.0,True
+240,41-2012,Gambling Change Persons and Booth Cashiers,21530.0,2.0839984774359963,crosswalk,1.0,True
+241,41-2021,Counter and Rental Clerks,400810.0,6.367275342545946,crosswalk,1.0,True
+242,41-2022,Parts Salespersons,269930.0,4.225309349244006,crosswalk,1.0,True
+243,41-2031,Retail Salespersons,3897850.0,4.435072637009837,crosswalk,1.0,True
+244,41-3011,Advertising Sales Agents,91700.0,7.058333065299245,crosswalk,1.0,True
+245,41-3021,Insurance Sales Agents,479100.0,7.40447274981943,crosswalk,1.0,True
+246,41-3031,"Securities, Commodities, and Financial Services Sales Agents",489570.0,7.404472749819235,crosswalk,1.0,True
+247,41-3041,Travel Agents,55110.0,7.404472749819435,crosswalk,1.0,True
+248,41-3091,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",1256010.0,7.272262975830166,crosswalk,1.0,True
+249,41-4011,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",284770.0,6.870496842942892,crosswalk,1.0,True
+249,41-4012,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",1238190.0,7.4247608446053075,crosswalk,1.0,True
+250,41-9011,Demonstrators and Product Promoters,64520.0,0.9714447154433316,crosswalk,1.0,True
+250,41-9012,Models,3780.0,2.5790627314675465,crosswalk,1.0,True
+251,41-9021,Real Estate Brokers,46100.0,7.416492579372841,crosswalk,1.0,True
+251,41-9022,Real Estate Sales Agents,193380.0,6.870456195497497,crosswalk,1.0,True
+252,41-9031,Sales Engineers,51780.0,6.894744974619544,crosswalk,1.0,True
+253,41-9041,Telemarketers,58430.0,7.557218957472073,crosswalk,1.0,True
+254,41-9091,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",2760.0,2.690391818889405,crosswalk,1.0,True
+255,43-1011,First-Line Supervisors of Office and Administrative Support Workers,1436670.0,6.871825508079596,crosswalk,1.0,True
+256,43-2011,"Switchboard Operators, Including Answering Service",34280.0,5.711593897027933,crosswalk,1.0,True
+257,43-2021,Telephone Operators,2830.0,7.373717258715443,crosswalk,1.0,True
+258,43-3011,Bill and Account Collectors,158830.0,7.4247608446053075,crosswalk,1.0,True
+259,43-3021,Billing and Posting Clerks,404060.0,6.933498681287665,crosswalk,1.0,True
+260,43-3031,"Bookkeeping, Accounting, and Auditing Clerks",1373680.0,7.4247608446053075,crosswalk,1.0,True
+261,43-3041,Gambling Cage Workers,14430.0,2.801264914663871,crosswalk,1.0,True
+262,43-3051,Payroll and Timekeeping Clerks,153140.0,7.4247608446053075,crosswalk,1.0,True
+263,43-3061,Procurement Clerks,55810.0,7.354461155553987,crosswalk,1.0,True
+264,43-3071,Tellers,329480.0,5.879454238525765,crosswalk,1.0,True
+265,43-4011,Brokerage Clerks,35140.0,7.411456940021171,crosswalk,1.0,True
+266,43-4151,Order Clerks,75200.0,7.557218957472073,crosswalk,1.0,True
+267,43-4031,"Court, Municipal, and License Clerks",179740.0,7.198072312086976,crosswalk,1.0,True
+268,43-4041,"Credit Authorizers, Checkers, and Clerks",12030.0,7.323540474390275,crosswalk,1.0,True
+269,43-4051,Customer Service Representatives,2595750.0,7.557218957472073,crosswalk,1.0,True
+270,43-4061,"Eligibility Interviewers, Government Programs",154790.0,7.35215269318665,crosswalk,1.0,True
+271,43-4071,File Clerks,73450.0,6.849475391823964,crosswalk,1.0,True
+272,43-4081,"Hotel, Motel, and Resort Desk Clerks",261420.0,6.365296866062659,crosswalk,1.0,True
+273,43-4111,"Interviewers, Except Eligibility and Loan",148060.0,6.417465812980391,crosswalk,1.0,True
+274,43-4121,"Library Assistants, Clerical",85520.0,5.698552781299165,crosswalk,1.0,True
+275,43-4131,Loan Interviewers and Clerks,164790.0,7.404472749819413,crosswalk,1.0,True
+276,43-4141,New Accounts Clerks,36840.0,6.172903811784855,crosswalk,1.0,True
+277,43-4161,"Human Resources Assistants, Except Payroll and Timekeeping",90220.0,7.186987508121287,crosswalk,1.0,True
+278,43-4171,Receptionists and Information Clerks,910180.0,6.860146410096917,crosswalk,1.0,True
+279,43-4181,Reservation and Transportation Ticket Agents and Travel Clerks,118720.0,6.637453261318715,crosswalk,1.0,True
+280,43-5011,Cargo and Freight Agents,97680.0,7.051553355201263,crosswalk,1.0,True
+281,43-5021,Couriers and Messengers,68640.0,2.975434513773836,crosswalk,1.0,True
+282,43-5031,Public Safety Telecommunicators,102500.0,6.816539680256017,crosswalk,1.0,True
+282,43-5032,"Dispatchers, Except Police, Fire, and Ambulance",202810.0,6.648500466922588,crosswalk,1.0,True
+283,43-5041,"Meter Readers, Utilities",19430.0,3.563015935461083,crosswalk,1.0,True
+284,43-5051,Postal Service Clerks,73720.0,4.3544755137949736,crosswalk,1.0,True
+285,43-5052,Postal Service Mail Carriers,328820.0,1.994598609516324,crosswalk,1.0,True
+286,43-5053,"Postal Service Mail Sorters, Processors, and Processing Machine Operators",105200.0,0.7536708853760818,crosswalk,1.0,True
+287,43-5061,"Production, Planning, and Expediting Clerks",390160.0,6.718434318426249,crosswalk,1.0,True
+288,43-5071,"Shipping, Receiving, and Inventory Clerks",816880.0,4.604278105012077,crosswalk,1.0,True
+289,53-7065,Stockers and Order Fillers,2833810.0,1.6488850256591157,crosswalk,1.0,True
+290,43-5111,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",53300.0,2.56058401971266,crosswalk,1.0,True
+291,43-6014,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",1706790.0,6.879002242730669,crosswalk,1.0,True
+291,43-6011,Executive Secretaries and Executive Administrative Assistants,459910.0,6.8620590810513,crosswalk,1.0,True
+291,43-6013,Medical Secretaries and Administrative Assistants,961610.0,7.557218957472073,crosswalk,1.0,True
+291,43-6012,Legal Secretaries and Administrative Assistants,156290.0,7.4247608446053075,crosswalk,1.0,True
+292,15-1299,"Computer Occupations, All Other",435370.0,7.363503858731146,crosswalk,1.0,True
+293,43-9021,Data Entry Keyers,127080.0,7.04410970149178,crosswalk,1.0,True
+294,43-9022,Word Processors and Typists,35010.0,5.470799651296204,crosswalk,1.0,True
+296,43-9041,Insurance Claims and Policy Processing Clerks,214250.0,7.557218957472073,crosswalk,1.0,True
+297,43-9051,"Mail Clerks and Mail Machine Operators, Except Postal Service",55230.0,2.8201212857816502,crosswalk,1.0,True
+298,43-9061,"Office Clerks, General",2464940.0,5.549651567133883,crosswalk,1.0,True
+299,43-9071,"Office Machine Operators, Except Computer",25130.0,4.002151509363704,crosswalk,1.0,True
+300,43-9081,Proofreaders and Copy Markers,4580.0,7.416492579372842,crosswalk,1.0,True
+301,43-9111,Statistical Assistants,4720.0,6.422361085467107,crosswalk,1.0,True
+302,45-1011,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",27960.0,2.728288371475747,crosswalk,1.0,True
+303,45-2011,Agricultural Inspectors,14410.0,3.2362347845776758,crosswalk,1.0,True
+304,45-2091,Agricultural Equipment Operators,28500.0,0.0,crosswalk,1.0,True
+304,45-2093,"Farmworkers, Farm, Ranch, and Aquacultural Animals",32810.0,1.0096491980893836,crosswalk,1.0,True
+304,45-2092,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",265500.0,1.8019125530073128,crosswalk,1.0,True
+305,45-2041,"Graders and Sorters, Agricultural Products",25180.0,0.8533108436619141,crosswalk,1.0,True
+307,45-4011,Forest and Conservation Workers,6060.0,0.5307417186121621,crosswalk,1.0,True
+308,45-4022,Logging Equipment Operators,21050.0,0.5322136231314554,crosswalk,1.0,True
+308,45-4021,Fallers,3130.0,0.5717080473194275,crosswalk,1.0,True
+308,45-4023,Log Graders and Scalers,3050.0,3.8369828109758894,crosswalk,1.0,True
+309,47-1011,First-Line Supervisors of Construction Trades and Extraction Workers,812220.0,4.952143713132227,crosswalk,1.0,True
+310,47-2011,Boilermakers,10190.0,0.740989266347287,crosswalk,1.0,True
+311,47-2022,Stonemasons,7800.0,0.0,crosswalk,1.0,True
+311,47-2021,Brickmasons and Blockmasons,52550.0,0.580321242043344,crosswalk,1.0,True
+312,47-2031,Carpenters,670090.0,1.7049285490981243,crosswalk,1.0,True
+313,47-2041,Carpet Installers,13780.0,0.5606278219918812,crosswalk,1.0,True
+313,47-2043,Floor Sanders and Finishers,3710.0,1.4333136269153255,crosswalk,1.0,True
+313,47-2044,Tile and Stone Setters,35860.0,1.21888652543759,crosswalk,1.0,True
+313,47-2042,"Floor Layers, Except Carpet, Wood, and Hard Tiles",23640.0,0.0,crosswalk,1.0,True
+314,47-2053,Terrazzo Workers and Finishers,1180.0,0.0,crosswalk,1.0,True
+314,47-2051,Cement Masons and Concrete Finishers,206160.0,0.0,crosswalk,1.0,True
+315,47-2061,Construction Laborers,1096780.0,0.8939753680158681,crosswalk,1.0,True
+316,47-2071,"Paving, Surfacing, and Tamping Equipment Operators",41820.0,0.0,crosswalk,1.0,True
+317,47-2073,Operating Engineers and Other Construction Equipment Operators,478090.0,0.2462640208668524,crosswalk,1.0,True
+318,47-2082,Tapers,12840.0,0.0,crosswalk,1.0,True
+318,47-2081,Drywall and Ceiling Tile Installers,83080.0,0.9467733360065548,crosswalk,1.0,True
+319,47-2111,Electricians,757210.0,1.0861811901436238,crosswalk,1.0,True
+320,47-2121,Glaziers,58480.0,1.3176912834293188,crosswalk,1.0,True
+321,47-2132,"Insulation Workers, Mechanical",25670.0,0.5584442199522949,crosswalk,1.0,True
+321,47-2131,"Insulation Workers, Floor, Ceiling, and Wall",44440.0,0.5221645647703759,crosswalk,1.0,True
+322,47-2141,"Painters, Construction and Maintenance",225190.0,0.2329585978450793,crosswalk,1.0,True
+323,47-2152,"Plumbers, Pipefitters, and Steamfitters",465840.0,0.8720803669891354,crosswalk,1.0,True
+323,47-2151,Pipelayers,33050.0,0.5574337612477924,crosswalk,1.0,True
+324,47-2161,Plasterers and Stucco Masons,19310.0,0.4445037174812533,crosswalk,1.0,True
+325,47-2181,Roofers,135500.0,0.5296121409420014,crosswalk,1.0,True
+326,47-2211,Sheet Metal Workers,119770.0,0.8374146509760559,crosswalk,1.0,True
+327,47-2221,Structural Iron and Steel Workers,68380.0,0.6379844457913619,crosswalk,1.0,True
+329,47-3013,Helpers--Electricians,63620.0,0.1755963483817371,crosswalk,1.0,True
+329,47-3016,Helpers--Roofers,6020.0,0.0,crosswalk,1.0,True
+329,47-3014,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",7490.0,0.0,crosswalk,1.0,True
+329,47-3011,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",14140.0,0.0,crosswalk,1.0,True
+329,47-3015,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",44330.0,0.0,crosswalk,1.0,True
+329,47-3012,Helpers--Carpenters,21680.0,0.0,crosswalk,1.0,True
+330,47-4011,Construction and Building Inspectors,146720.0,5.233866896436936,crosswalk,1.0,True
+331,47-4021,Elevator and Escalator Installers and Repairers,23790.0,1.6411152243460605,crosswalk,1.0,True
+332,47-4031,Fence Erectors,24460.0,0.2370501290261924,crosswalk,1.0,True
+333,47-4041,Hazardous Materials Removal Workers,51720.0,1.10161038099896,crosswalk,1.0,True
+334,47-4051,Highway Maintenance Workers,154950.0,0.1584330650954066,crosswalk,1.0,True
+335,47-4061,Rail-Track Laying and Maintenance Equipment Operators,19580.0,0.0,crosswalk,1.0,True
+336,47-5013,"Service Unit Operators, Oil and Gas",43110.0,0.72144293766378,crosswalk,1.0,True
+336,47-5011,"Derrick Operators, Oil and Gas",10590.0,0.0,crosswalk,1.0,True
+336,47-5012,"Rotary Drill Operators, Oil and Gas",12580.0,0.494886875848372,crosswalk,1.0,True
+337,47-5023,"Earth Drillers, Except Oil and Gas",19450.0,1.1722031414135576,crosswalk,1.0,True
+337,47-5032,"Explosives Workers, Ordnance Handling Experts, and Blasters",5100.0,0.7810356870466773,crosswalk,1.0,True
+338,47-5032,"Explosives Workers, Ordnance Handling Experts, and Blasters",5100.0,0.7810356870466773,crosswalk,1.0,True
+339,47-5041,Continuous Mining Machine Operators,14000.0,0.0,crosswalk,1.0,True
+340,47-5023,"Earth Drillers, Except Oil and Gas",19450.0,1.1722031414135576,crosswalk,1.0,True
+340,47-5032,"Explosives Workers, Ordnance Handling Experts, and Blasters",5100.0,0.7810356870466773,crosswalk,1.0,True
+340,47-5043,"Roof Bolters, Mining",2160.0,0.0,crosswalk,1.0,True
+340,47-5013,"Service Unit Operators, Oil and Gas",43110.0,0.72144293766378,crosswalk,1.0,True
+340,47-5011,"Derrick Operators, Oil and Gas",10590.0,0.0,crosswalk,1.0,True
+340,47-5051,"Rock Splitters, Quarry",3300.0,0.9609040883804968,crosswalk,1.0,True
+340,47-5081,Helpers--Extraction Workers,6700.0,0.0,crosswalk,1.0,True
+340,47-5041,Continuous Mining Machine Operators,14000.0,0.0,crosswalk,1.0,True
+340,47-5012,"Rotary Drill Operators, Oil and Gas",12580.0,0.494886875848372,crosswalk,1.0,True
+340,47-5071,"Roustabouts, Oil and Gas",44970.0,0.0,crosswalk,1.0,True
+341,49-1011,"First-Line Supervisors of Mechanics, Installers, and Repairers",617500.0,4.891052962865117,crosswalk,1.0,True
+342,49-2011,"Computer, Automated Teller, and Office Machine Repairers",65600.0,3.4834175391390616,crosswalk,1.0,True
+343,49-2021,"Radio, Cellular, and Tower Equipment Installers and Repairers",11140.0,1.521321274691579,crosswalk,1.0,True
+343,49-2022,"Telecommunications Equipment Installers and Repairers, Except Line Installers",140920.0,2.0474388216582766,crosswalk,1.0,True
+344,49-2091,Avionics Technicians,18830.0,2.536637405480919,crosswalk,1.0,True
+345,49-2092,"Electric Motor, Power Tool, and Related Repairers",14450.0,1.0358261949887984,crosswalk,1.0,True
+346,49-2095,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",20720.0,2.7962424187871955,crosswalk,1.0,True
+346,49-2096,"Electronic Equipment Installers and Repairers, Motor Vehicles",8550.0,1.5029154512074143,crosswalk,1.0,True
+346,49-2091,Avionics Technicians,18830.0,2.536637405480919,crosswalk,1.0,True
+346,49-2092,"Electric Motor, Power Tool, and Related Repairers",14450.0,1.0358261949887984,crosswalk,1.0,True
+346,49-2097,Audiovisual Equipment Installers and Repairers,19780.0,1.5867054529298426,crosswalk,1.0,True
+346,49-2093,"Electrical and Electronics Installers and Repairers, Transportation Equipment",6940.0,2.0313482827976905,crosswalk,1.0,True
+346,49-2094,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",65010.0,2.9053476945795413,crosswalk,1.0,True
+346,49-2098,Security and Fire Alarm Systems Installers,86340.0,1.3027207138355483,crosswalk,1.0,True
+347,49-2096,"Electronic Equipment Installers and Repairers, Motor Vehicles",8550.0,1.5029154512074143,crosswalk,1.0,True
+348,49-2097,Audiovisual Equipment Installers and Repairers,19780.0,1.5867054529298426,crosswalk,1.0,True
+349,49-2098,Security and Fire Alarm Systems Installers,86340.0,1.3027207138355483,crosswalk,1.0,True
+350,49-3011,Aircraft Mechanics and Service Technicians,138090.0,1.611531861052728,crosswalk,1.0,True
+351,49-3021,Automotive Body and Related Repairers,149310.0,0.5461547508213332,crosswalk,1.0,True
+352,49-3022,Automotive Glass Installers and Repairers,20310.0,0.0,crosswalk,1.0,True
+353,49-3023,Automotive Service Technicians and Mechanics,704640.0,1.0637641923719938,crosswalk,1.0,True
+354,49-3031,Bus and Truck Mechanics and Diesel Engine Specialists,289960.0,0.0,crosswalk,1.0,True
+355,49-3043,Rail Car Repairers,21350.0,1.3894310362900737,crosswalk,1.0,True
+355,49-3041,Farm Equipment Mechanics and Service Technicians,37870.0,1.0191154421310946,crosswalk,1.0,True
+355,49-3042,"Mobile Heavy Equipment Mechanics, Except Engines",176590.0,0.8942349956819539,crosswalk,1.0,True
+356,49-3053,Outdoor Power Equipment and Other Small Engine Mechanics,36060.0,1.8096286838230755,crosswalk,1.0,True
+356,49-3052,Motorcycle Mechanics,13500.0,0.0,crosswalk,1.0,True
+356,49-3051,Motorboat Mechanics and Service Technicians,23220.0,0.7660985864946066,crosswalk,1.0,True
+357,49-3091,Bicycle Repairers,12150.0,1.2581336583477762,crosswalk,1.0,True
+357,49-3093,Tire Repairers and Changers,108410.0,0.0,crosswalk,1.0,True
+357,49-3092,Recreational Vehicle Service Technicians,17430.0,0.4428865791252477,crosswalk,1.0,True
+358,49-9011,Mechanical Door Repairers,27090.0,1.3457881770411553,crosswalk,1.0,True
+358,49-9012,"Control and Valve Installers and Repairers, Except Mechanical Door",48240.0,1.0122286128181563,crosswalk,1.0,True
+359,49-9021,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",409670.0,0.8958855809758998,crosswalk,1.0,True
+360,49-9031,Home Appliance Repairers,32140.0,2.3584288847487835,crosswalk,1.0,True
+361,49-9045,"Refractory Materials Repairers, Except Brickmasons",1080.0,0.0,crosswalk,1.0,True
+361,49-9041,Industrial Machinery Mechanics,439640.0,2.3828671849402885,crosswalk,1.0,True
+361,49-9044,Millwrights,40320.0,0.1320706610260466,crosswalk,1.0,True
+361,49-9043,"Maintenance Workers, Machinery",60020.0,1.252590513889296,crosswalk,1.0,True
+362,49-9043,"Maintenance Workers, Machinery",60020.0,1.252590513889296,crosswalk,1.0,True
+363,49-9044,Millwrights,40320.0,0.1320706610260466,crosswalk,1.0,True
+364,49-9051,Electrical Power-Line Installers and Repairers,131070.0,0.0,crosswalk,1.0,True
+365,49-9052,Telecommunications Line Installers and Repairers,97720.0,0.2676436984635761,crosswalk,1.0,True
+366,49-9063,Musical Instrument Repairers and Tuners,5390.0,0.5115414478584736,crosswalk,1.0,True
+366,49-9064,Watch and Clock Repairers,1300.0,1.688121968586767,crosswalk,1.0,True
+366,49-9061,Camera and Photographic Equipment Repairers,1650.0,2.389218631048551,crosswalk,1.0,True
+366,49-9062,Medical Equipment Repairers,65980.0,2.795256674938471,crosswalk,1.0,True
+367,49-9071,"Maintenance and Repair Workers, General",1529700.0,1.516478946112951,crosswalk,1.0,True
+368,49-9099,"Installation, Maintenance, and Repair Workers, All Other",176300.0,2.2457533799828684,crosswalk,1.0,True
+368,49-9094,Locksmiths and Safe Repairers,15040.0,0.5294095123179761,crosswalk,1.0,True
+368,49-9092,Commercial Divers,3460.0,0.7702283225806611,crosswalk,1.0,True
+368,49-9098,"Helpers--Installation, Maintenance, and Repair Workers",95570.0,0.3453434674304774,crosswalk,1.0,True
+368,49-9096,Riggers,22540.0,0.0,crosswalk,1.0,True
+368,49-9095,Manufactured Building and Mobile Home Installers,3020.0,0.8473445432328558,crosswalk,1.0,True
+368,49-9091,"Coin, Vending, and Amusement Machine Servicers and Repairers",26400.0,2.151825520539447,crosswalk,1.0,True
+368,49-9097,Signal and Track Switch Repairers,8720.0,0.5996391247035092,crosswalk,1.0,True
+369,49-9091,"Coin, Vending, and Amusement Machine Servicers and Repairers",26400.0,2.151825520539447,crosswalk,1.0,True
+370,49-9094,Locksmiths and Safe Repairers,15040.0,0.5294095123179761,crosswalk,1.0,True
+371,49-9096,Riggers,22540.0,0.0,crosswalk,1.0,True
+372,49-9098,"Helpers--Installation, Maintenance, and Repair Workers",95570.0,0.3453434674304774,crosswalk,1.0,True
+373,51-1011,First-Line Supervisors of Production and Operating Workers,673430.0,3.652807915261733,crosswalk,1.0,True
+374,51-2011,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",34020.0,0.5759704970309238,crosswalk,1.0,True
+375,51-2021,"Coil Winders, Tapers, and Finishers",12830.0,1.6991280974663363,crosswalk,1.0,True
+376,51-2031,Engine and Other Machine Assemblers,34000.0,1.470836294642831,crosswalk,1.0,True
+377,51-2041,Structural Metal Fabricators and Fitters,52330.0,0.5881840856727901,crosswalk,1.0,True
+378,51-2051,Fiberglass Laminators and Fabricators,16170.0,0.301451495855573,crosswalk,1.0,True
+378,51-2061,Timing Device Assemblers and Adjusters,250.0,1.0242988267684905,crosswalk,1.0,True
+379,51-3011,Bakers,236200.0,2.1209171917066927,crosswalk,1.0,True
+380,51-3021,Butchers and Meat Cutters,136440.0,0.7775725019959144,crosswalk,1.0,True
+380,51-3023,Slaughterers and Meat Packers,69950.0,0.0,crosswalk,1.0,True
+380,51-3022,"Meat, Poultry, and Fish Cutters and Trimmers",145700.0,0.0,crosswalk,1.0,True
+381,51-3091,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",20330.0,0.650282712144822,crosswalk,1.0,True
+382,51-3092,Food Batchmakers,174530.0,0.7832407247831359,crosswalk,1.0,True
+383,51-3093,Food Cooking Machine Operators and Tenders,31240.0,1.0398596782780638,crosswalk,1.0,True
+384,51-9162,Computer Numerically Controlled Tool Programmers,28490.0,6.859608102781116,crosswalk,1.0,True
+384,51-9161,Computer Numerically Controlled Tool Operators,169370.0,1.867628890263044,crosswalk,1.0,True
+385,51-4021,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",60840.0,0.4393657600707024,crosswalk,1.0,True
+386,51-4022,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",8920.0,1.0654332224561187,crosswalk,1.0,True
+387,51-4023,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",25250.0,1.5129001709025665,crosswalk,1.0,True
+388,51-4031,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",171180.0,0.1131260993368957,crosswalk,1.0,True
+389,51-4041,Machinists,287050.0,1.7194786322235145,crosswalk,1.0,True
+390,51-4052,"Pourers and Casters, Metal",4560.0,0.0,crosswalk,1.0,True
+390,51-4051,Metal-Refining Furnace Operators and Tenders,16780.0,0.8534407738781179,crosswalk,1.0,True
+391,51-4071,Foundry Mold and Coremakers,12790.0,0.0,crosswalk,1.0,True
+391,51-4072,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",150470.0,1.255359707800111,crosswalk,1.0,True
+393,51-4111,Tool and Die Makers,56930.0,2.305395093432696,crosswalk,1.0,True
+394,51-4122,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",31600.0,0.7988540445138852,crosswalk,1.0,True
+394,51-4121,"Welders, Cutters, Solderers, and Brazers",416200.0,0.669918560361398,crosswalk,1.0,True
+395,51-5111,Prepress Technicians and Workers,23840.0,6.546361068053291,crosswalk,1.0,True
+396,51-5112,Printing Press Operators,144260.0,2.876586152099547,crosswalk,1.0,True
+397,51-5113,Print Binding and Finishing Workers,33180.0,1.075601026945194,crosswalk,1.0,True
+398,51-6011,Laundry and Dry-Cleaning Workers,198040.0,0.7196222909201457,crosswalk,1.0,True
+399,51-6021,"Pressers, Textile, Garment, and Related Materials",26120.0,0.145044736892547,crosswalk,1.0,True
+400,51-6031,Sewing Machine Operators,104880.0,0.8117536925397206,crosswalk,1.0,True
+401,51-6041,Shoe and Leather Workers and Repairers,7450.0,0.9346833534376742,crosswalk,1.0,True
+402,51-6052,"Tailors, Dressmakers, and Custom Sewers",13920.0,0.6746173190427908,crosswalk,1.0,True
+402,51-6051,"Sewers, Hand",2180.0,0.1986879897875214,crosswalk,1.0,True
+403,51-6062,"Textile Cutting Machine Setters, Operators, and Tenders",8990.0,1.80156458970586,crosswalk,1.0,True
+404,51-6063,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",13030.0,1.4141260203504054,crosswalk,1.0,True
+405,51-6064,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",22020.0,0.5937004506073275,crosswalk,1.0,True
+407,51-6093,Upholsterers,20140.0,2.0911119161264966,crosswalk,1.0,True
+408,51-7011,Cabinetmakers and Bench Carpenters,77170.0,1.1776784003504095,crosswalk,1.0,True
+409,51-7021,Furniture Finishers,14480.0,0.502932311521817,crosswalk,1.0,True
+411,51-7041,"Sawing Machine Setters, Operators, and Tenders, Wood",40790.0,1.071131484567048,crosswalk,1.0,True
+412,51-7042,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",61410.0,0.9477403888624856,crosswalk,1.0,True
+413,51-8012,Power Distributors and Dispatchers,8520.0,4.154546496420196,crosswalk,1.0,True
+413,51-8011,Nuclear Power Reactor Operators,5150.0,2.3739052343685696,crosswalk,1.0,True
+413,51-8013,Power Plant Operators,29310.0,1.6193638714922451,crosswalk,1.0,True
+414,51-8021,Stationary Engineers and Boiler Operators,28250.0,0.8133692417128913,crosswalk,1.0,True
+415,51-8031,Water and Wastewater Treatment Plant and System Operators,128490.0,1.1966576564190403,crosswalk,1.0,True
+416,51-8099,"Plant and System Operators, All Other",14080.0,1.651565626809269,crosswalk,1.0,True
+416,51-8092,Gas Plant Operators,18020.0,0.8753226886500184,crosswalk,1.0,True
+416,51-8091,Chemical Plant and System Operators,16570.0,1.9019223834288104,crosswalk,1.0,True
+416,51-8093,"Petroleum Pump System Operators, Refinery Operators, and Gaugers",33160.0,2.173296613143348,crosswalk,1.0,True
+417,51-9011,Chemical Equipment Operators and Tenders,139610.0,1.0763135087028226,crosswalk,1.0,True
+417,51-9012,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",60100.0,1.131334133072049,crosswalk,1.0,True
+418,51-9023,"Mixing and Blending Machine Setters, Operators, and Tenders",94900.0,0.7323098855198598,crosswalk,1.0,True
+418,51-9021,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",26000.0,0.5221776762709762,crosswalk,1.0,True
+418,51-9022,"Grinding and Polishing Workers, Hand",10500.0,0.3168329979468591,crosswalk,1.0,True
+419,51-9031,"Cutters and Trimmers, Hand",6060.0,0.0,crosswalk,1.0,True
+419,51-9032,"Cutting and Slicing Machine Setters, Operators, and Tenders",44930.0,0.6674187420533073,crosswalk,1.0,True
+420,51-9041,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",58750.0,0.7130239321353213,crosswalk,1.0,True
+421,51-9051,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",14250.0,0.853535917902117,crosswalk,1.0,True
+422,51-9061,"Inspectors, Testers, Sorters, Samplers, and Weighers",597370.0,4.550864882391547,crosswalk,1.0,True
+423,51-9071,Jewelers and Precious Stone and Metal Workers,22440.0,2.8938178322302366,crosswalk,1.0,True
+424,51-9083,Ophthalmic Laboratory Technicians,18660.0,1.6634424228050777,crosswalk,1.0,True
+424,51-9081,Dental Laboratory Technicians,34410.0,0.8383183733295635,crosswalk,1.0,True
+424,51-9082,Medical Appliance Technicians,11290.0,1.5682769769752407,crosswalk,1.0,True
+425,51-9111,Packaging and Filling Machine Operators and Tenders,378920.0,0.0,crosswalk,1.0,True
+426,51-9123,"Painting, Coating, and Decorating Workers",7940.0,0.0,crosswalk,1.0,True
+426,51-9124,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",158740.0,0.490550271135532,crosswalk,1.0,True
+427,51-9161,Computer Numerically Controlled Tool Operators,169370.0,1.867628890263044,crosswalk,1.0,True
+427,51-9162,Computer Numerically Controlled Tool Programmers,28490.0,6.859608102781116,crosswalk,1.0,True
+428,51-9151,Photographic Process Workers and Processing Machine Operators,4810.0,5.505323404396638,crosswalk,1.0,True
+429,51-9191,Adhesive Bonding Machine Operators and Tenders,11500.0,0.534788027718012,crosswalk,1.0,True
+430,51-9194,Etchers and Engravers,7750.0,2.9534577064941323,crosswalk,1.0,True
+431,51-9195,"Molders, Shapers, and Casters, Except Metal and Plastic",33180.0,0.5945542275865616,crosswalk,1.0,True
+432,51-9196,"Paper Goods Machine Setters, Operators, and Tenders",96130.0,0.0,crosswalk,1.0,True
+433,51-9197,Tire Builders,20770.0,0.4013515095195848,crosswalk,1.0,True
+434,51-9198,Helpers--Production Workers,165700.0,1.304158418504207,crosswalk,1.0,True
+436,53-2012,Commercial Pilots,46310.0,2.274157290079538,crosswalk,1.0,True
+436,53-2011,"Airline Pilots, Copilots, and Flight Engineers",103560.0,3.254772681959216,crosswalk,1.0,True
+437,53-2021,Air Traffic Controllers,22510.0,3.683109124796501,crosswalk,1.0,True
+437,53-2022,Airfield Operations Specialists,15180.0,3.3508743358385917,crosswalk,1.0,True
+438,53-2031,Flight Attendants,131650.0,0.9642518023550344,crosswalk,1.0,True
+439,53-3011,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",12620.0,0.6236731025011907,crosswalk,1.0,True
+440,53-3051,"Bus Drivers, School",402930.0,2.0757928988294974,crosswalk,1.0,True
+440,53-3053,Shuttle Drivers and Chauffeurs,248520.0,2.112680388444841,crosswalk,1.0,True
+440,53-3052,"Bus Drivers, Transit and Intercity",159240.0,1.756023483349657,crosswalk,1.0,True
+441,53-3031,Driver/Sales Workers,409180.0,3.5277892508928805,crosswalk,1.0,True
+441,53-3033,Light Truck Drivers,983300.0,3.6256644327094736,crosswalk,1.0,True
+441,53-3032,Heavy and Tractor-Trailer Truck Drivers,2062040.0,3.115911630945576,crosswalk,1.0,True
+442,53-3053,Shuttle Drivers and Chauffeurs,248520.0,2.112680388444841,crosswalk,1.0,True
+442,53-3054,Taxi Drivers,41050.0,2.3202377639391583,crosswalk,1.0,True
+443,53-4011,Locomotive Engineers,33470.0,2.349138699359504,crosswalk,1.0,True
+443,53-4022,"Railroad Brake, Signal, and Switch Operators and Locomotive Firers",12400.0,1.4502580487286836,crosswalk,1.0,True
+443,53-4013,"Rail Yard Engineers, Dinkey Operators, and Hostlers",270.0,1.3137206306594436,crosswalk,1.0,True
+444,53-4011,Locomotive Engineers,33470.0,2.349138699359504,crosswalk,1.0,True
+444,53-4031,Railroad Conductors and Yardmasters,46440.0,3.1058009061118588,crosswalk,1.0,True
+444,53-4022,"Railroad Brake, Signal, and Switch Operators and Locomotive Firers",12400.0,1.4502580487286836,crosswalk,1.0,True
+444,53-4041,Subway and Streetcar Operators,10200.0,2.244393285346576,crosswalk,1.0,True
+444,53-4013,"Rail Yard Engineers, Dinkey Operators, and Hostlers",270.0,1.3137206306594436,crosswalk,1.0,True
+445,53-4031,Railroad Conductors and Yardmasters,46440.0,3.1058009061118588,crosswalk,1.0,True
+446,53-5011,Sailors and Marine Oilers,31670.0,0.5461591112780366,crosswalk,1.0,True
+447,53-5022,Motorboat Operators,2480.0,0.0,crosswalk,1.0,True
+447,53-5021,"Captains, Mates, and Pilots of Water Vessels",36850.0,1.6696541475015692,crosswalk,1.0,True
+448,53-6021,Parking Attendants,137880.0,1.4333103510619574,crosswalk,1.0,True
+448,53-6031,Automotive and Watercraft Service Attendants,102010.0,0.7955710759500636,crosswalk,1.0,True
+448,53-6032,Aircraft Service Attendants,31300.0,2.299759884020015,crosswalk,1.0,True
+448,53-6011,Bridge and Lock Tenders,3040.0,1.622481749116466,crosswalk,1.0,True
+448,53-6041,Traffic Technicians,7860.0,6.001081123559965,crosswalk,1.0,True
+448,53-6051,Transportation Inspectors,24500.0,4.01561880933598,crosswalk,1.0,True
+448,53-6061,Passenger Attendants,27100.0,2.2087968532654987,crosswalk,1.0,True
+449,53-6021,Parking Attendants,137880.0,1.4333103510619574,crosswalk,1.0,True
+450,53-6031,Automotive and Watercraft Service Attendants,102010.0,0.7955710759500636,crosswalk,1.0,True
+451,53-6051,Transportation Inspectors,24500.0,4.01561880933598,crosswalk,1.0,True
+452,53-6061,Passenger Attendants,27100.0,2.2087968532654987,crosswalk,1.0,True
+453,53-7041,Hoist and Winch Operators,2600.0,0.0,crosswalk,1.0,True
+454,53-7021,Crane and Tower Operators,42890.0,0.9669453783580806,crosswalk,1.0,True
+455,47-5022,"Excavating and Loading Machine and Dragline Operators, Surface Mining",34480.0,0.0,crosswalk,1.0,True
+455,47-5044,"Loading and Moving Machine Operators, Underground Mining",5930.0,0.1737814487127337,crosswalk,1.0,True
+455,53-7031,Dredge Operators,1030.0,0.0,crosswalk,1.0,True
+456,53-7051,Industrial Truck and Tractor Operators,774420.0,0.5775534667256454,crosswalk,1.0,True
+457,53-7061,Cleaners of Vehicles and Equipment,380430.0,0.8530519379453788,crosswalk,1.0,True
+458,53-7062,"Laborers and Freight, Stock, and Material Movers, Hand",2950280.0,0.501630892619161,crosswalk,1.0,True
+459,53-7063,Machine Feeders and Offbearers,42320.0,0.8034927684799347,crosswalk,1.0,True
+460,53-7064,"Packers and Packagers, Hand",559820.0,0.6722642710943474,crosswalk,1.0,True
+461,53-7071,Gas Compressor and Gas Pumping Station Operators,3510.0,1.874992083769312,crosswalk,1.0,True
+461,53-7072,"Pump Operators, Except Wellhead Pumpers",9780.0,2.309728155237716,crosswalk,1.0,True
+461,53-7073,Wellhead Pumpers,17990.0,0.0,crosswalk,1.0,True
+462,53-7081,Refuse and Recyclable Material Collectors,147240.0,1.1564886770222378,crosswalk,1.0,True
+116,25-1011,"Business Teachers, Postsecondary",82150.0,5.915357345171297,title,0.519437677794441,True
+116,25-1032,"Engineering Teachers, Postsecondary",40270.0,6.127800975374931,title,0.5440954025306128,True
+116,25-1052,"Chemistry Teachers, Postsecondary",19980.0,4.124963513763221,title,0.5092060302782144,True
+116,25-1054,"Physics Teachers, Postsecondary",13090.0,5.414449637992022,title,0.532550589488585,True
+116,25-1112,"Law Teachers, Postsecondary",20060.0,5.528222381080651,title,0.591108273563607,True
+116,25-1113,"Social Work Teachers, Postsecondary",12610.0,5.420407543777428,title,0.5094619270381333,True
+116,25-1125,"History Teachers, Postsecondary",18790.0,5.768201348280632,title,0.5174569066833332,True
+174,29-9099,"Healthcare Practitioners and Technical Workers, All Other",35000.0,4.419224398118853,title,0.7348349076444364,True
+295,43-9031,Desktop Publishers,3350.0,7.32976644998295,title,0.5346789469837546,True
+328,47-2231,Solar Photovoltaic Installers,31330.0,1.551970778379148,title,0.5100321887336429,True
+328,47-4071,Septic Tank Servicers and Sewer Pipe Cleaners,30650.0,0.7445678776185535,title,0.6569477832908901,True
+463,53-7121,"Tank Car, Truck, and Ship Loaders",10700.0,0.4405408967004727,title,0.6191001937233505,True

@@ -24,6 +24,8 @@ SOURCES = {
     "onet_history": "https://www.onetcenter.org/db_releases.html",
     "soc_crosswalk": "https://www.bls.gov/soc/2018/crosswalks.htm",
     "cex_quintiles": "https://www.bls.gov/cex/",
+    "census_occ_codes": "https://www.census.gov/topics/employment/industry-occupation/guidance/code-lists.html",
+    "bea_pce_product": "https://apps.bea.gov/iTable/",
     "delriochanona": "https://zenodo.org/record/4453162",
     "atus_history": "https://www.bls.gov/tus/",
     "oews_industry": "https://www.bls.gov/oes/tables.htm",
@@ -59,6 +61,10 @@ def identify(p: Path) -> dict:
         return {"kind": "atus_history", "years": [], "description": "ATUS multi-year Activity Summary file (Phase 9b)"}
     if nm == "online_repository.zip":
         return {"kind": "delriochanona", "years": [], "description": "del Rio-Chanona et al. 2021 archive (Phase 9b)"}
+    if nm.startswith("2010-occ-codes"):
+        return {"kind": "census_occ_codes", "years": [], "description": "Census 2010 occupation codes with SOC (Phase 9b network map)"}
+    if nm.startswith("bea table 2.4.5"):
+        return {"kind": "bea_pce_product", "years": [], "description": "BEA Table 2.4.5U PCE by type of product"}
     if nm.startswith("cu-income-quintiles"):
         return {"kind": "cex_quintiles", "years": [], "description": "CEX income-quintile table (Phase 9b)"}
     if zipfile.is_zipfile(p) and p.suffix.lower() != ".xlsx":

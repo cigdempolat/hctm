@@ -112,13 +112,60 @@ def map_soc(labs: pd.DataFrame, occ: pd.DataFrame) -> pd.DataFrame:
     return occ
 
 
+def census_soc_map(root: Path, labs: pd.DataFrame) -> pd.DataFrame | None:
+    """Their Census (ACS) occupation codes -> SOC 2010 (Census 2010 code list) -> SOC 2018 (BLS crosswalk).
+    Census SOC codes with X wildcards or broad-group codes match every SOC 2010 detailed code with that prefix."""
+    f = root / "data" / "raw" / "manual" / "2010-occ-codes-with-crosswalk-from-2002-2011.xls"
+    cwf = root / "data" / "raw" / "manual" / "soc_2010_to_2018_crosswalk.xlsx"
+    if not (f.exists() and cwf.exists()):
+        return None
+    from hctm.emerging.backtest import load_crosswalk
+    x = pd.read_excel(f, sheet_name="2010OccCodeList", header=None, dtype=str).iloc[:, 1:4].dropna()
+    x.columns = ["title", "census", "soc"]
+    x = x[x["census"].str.strip().str.fullmatch(r"\d{4}")]
+    x["census"] = x["census"].str.strip().astype(int)
+    x["soc"] = x["soc"].str.strip()
+    cw = load_crosswalk(cwf)
+    old = set(cw["old_code"])
+    rows = []
+    for _, r in x.iterrows():
+        code = r["soc"]
+        if code in old:
+            olds = [code]
+        else:
+            pre = code.rstrip("X")
+            pre = pre[:-1] if pre.endswith("0") and len(pre) == 7 else pre
+            olds = [o for o in old if o.startswith(pre)]
+        for o in olds:
+            for n in cw.loc[cw["old_code"] == o, "new_code"].unique():
+                rows.append({"census": r["census"], "soc2010": o, "soc2018": n})
+    m = pd.DataFrame(rows).drop_duplicates()
+    ids = labs[["id", "acs_occ_code"]].rename(columns={"acs_occ_code": "census"})
+    return ids.merge(m, on="census", how="left")
+
+
 def hctm_shock(root: Path, savings: pd.DataFrame, col: str = "ai_saved_v3_pct", years: float = 5.0,
                min_cos: float = 0.5) -> dict:
     repo = extract(root)
     lbn = load_labornet(repo)
     labs, emp, A = inputs(repo)
-    m = map_soc(labs, savings.dropna(subset=[col, "employment"]))
-    m["used"] = m["match_cos"] >= min_cos          # weak title matches are dropped, not forced (X threshold)
+    sv = savings.dropna(subset=[col, "employment"])
+    cmap = census_soc_map(root, labs)
+    if cmap is not None:
+        # official codes first (Census 2010 list + BLS crosswalk); title matching only for nodes left unmapped
+        j = cmap.dropna(subset=["soc2018"]).merge(sv, left_on="soc2018", right_on="soc")
+        j = j.drop_duplicates(["id", "soc"])
+        m = j.rename(columns={"id": "census_id"})[["census_id", "soc", "occupation", "employment", col]].copy()
+        m["match"], m["match_cos"], m["used"] = "crosswalk", 1.0, True
+        left = sorted(set(labs["id"]) - set(m["census_id"]))
+        if left:
+            t = map_soc(labs, sv)
+            t = t[t["census_id"].isin(left) & (t["match_cos"] >= min_cos)].assign(match="title", used=True)
+            m = pd.concat([m, t[m.columns.intersection(t.columns)]], ignore_index=True)
+    else:
+        m = map_soc(labs, sv)
+        m["match"] = "title"
+        m["used"] = m["match_cos"] >= min_cos      # weak title matches are dropped, not forced (X threshold)
     g = m[m["used"]].groupby("census_id").apply(lambda d: np.average(d[col], weights=d["employment"]) / 100, include_groups=False)
     p = np.full(len(labs), np.nan)
     p[g.index.to_numpy()] = g.to_numpy()
