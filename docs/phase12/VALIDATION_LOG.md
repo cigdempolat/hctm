@@ -14,3 +14,9 @@
 - Some occupations (e.g. accountants) lack O*NET education data: education years imputed from the job-zone median,
   flagged `edu_imputed` [X].
 - Not validated: the demand objective (HCTM conditional simulation), education-gap-to-time mapping, plans.
+
+## 2026-12-09 — dashboard screens for Phases 8-12
+- Five tabs added (`app/v3_tabs.py`): V3 audit (Ph. 8), Emerging work & needs (Ph. 9, four sub-tabs), Opportunities
+  (Ph. 10), Skills (Ph. 11), Career planner (Ph. 12, live engine cached; falls back to saved examples if raw data
+  are absent). All read saved outputs; tags follow the reports.
+- Checked headless (Streamlit AppTest: no exceptions, student and policymaker modes) and by browser screenshots.

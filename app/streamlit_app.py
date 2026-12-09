@@ -41,7 +41,8 @@ st.caption("Learning from past technology revolutions to explore AI and robotics
            "Scenario estimates, not predictions.")
 
 tabs = st.tabs(["Overview", "History", "AI capability", "Jobs", "Households & policy", "Backtests", "Simulator", "v2 validation",
-                "v2 jobs & economy", "v2 day in 2030"])
+                "v2 jobs & economy", "v2 day in 2030", "V3 audit (Ph. 8)", "Emerging work & needs (Ph. 9)",
+                "Opportunities (Ph. 10)", "Skills (Ph. 11)", "Career planner (Ph. 12)"])
 
 # ------------------------------------------------------------------ Overview
 with tabs[0]:
@@ -302,3 +303,12 @@ with tabs[9]:
         if (R / "phase6/report.md").exists():
             with st.expander("Narratives and modules (report)"):
                 st.markdown((R / "phase6/report.md").read_text(encoding="utf-8"))
+
+# ------------------------------------------------------------------ V3 screens (Phases 8-12)
+sys.path.insert(0, str(ROOT / "app"))
+import v3_tabs  # noqa: E402
+
+for _i, _fn in enumerate([v3_tabs.phase8, v3_tabs.phase9, v3_tabs.phase10, v3_tabs.phase11, v3_tabs.phase12]):
+    with tabs[10 + _i]:
+        _fn(R, csv, js, missing)
+

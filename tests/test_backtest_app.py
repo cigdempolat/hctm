@@ -38,4 +38,4 @@ def test_dashboard_renders_without_errors():
     from streamlit.testing.v1 import AppTest
     at = AppTest.from_file(str(ROOT / "app" / "streamlit_app.py"), default_timeout=120).run()
     assert not at.exception
-    assert len(at.tabs) == 10
+    assert len(at.tabs) == 19  # 15 top-level tabs + 4 sub-tabs in the Phase 9 screen
