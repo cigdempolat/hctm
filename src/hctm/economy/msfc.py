@@ -89,18 +89,33 @@ def prices(c: MCalib, S_sec: np.ndarray, dw_sec: np.ndarray, pass_through: np.nd
     return np.linalg.solve((np.eye(len(c.x0)) - A.T)[None, :, :], cost[:, :, None])[:, :, 0]
 
 
+def shifted_staff(staff_x0: np.ndarray, shift: np.ndarray) -> np.ndarray:
+    """Jobs per $M after a composition shift; each sector column keeps its 2025 total."""
+    sx = staff_x0 * shift
+    tot0, tot = staff_x0.sum(axis=0), sx.sum(axis=0)
+    return sx * np.where(tot > 0, tot0 / np.where(tot > 0, tot, 1), 1.0)[None, :]
+
+
 def run(c: MCalib, S_occ: np.ndarray, pass_through: np.ndarray, eps: np.ndarray, dw_occ: np.ndarray | None = None,
         ai_inv: np.ndarray | None = None, policy: str = "status_quo", G_real: np.ndarray | None = None,
-        k_mpc: float | None = None, check: bool = True, reinstatement: np.ndarray | None = None) -> dict:
+        k_mpc: float | None = None, check: bool = True, reinstatement: np.ndarray | None = None,
+        staff_shift: np.ndarray | None = None, sector_scale: np.ndarray | None = None) -> dict:
     """S_occ: (n, T, no) share of hours saved; ai_inv: (n, T, ns) real $M; eps: (n,) CES elasticity.
     reinstatement (n,): alternative mechanism (8.10, hypothesis H): a share rho of saved hours turns into new tasks
-    inside the same occupations, so labor needs fall by S (1 - rho) while prices still fall by S. Default 0."""
+    inside the same occupations, so labor needs fall by S (1 - rho) while prices still fall by S. Default 0.
+    staff_shift (T, no, ns): V4 dynamic staffing; multiplies 2025 jobs-per-output by occupation within each sector
+    (columns are rescaled so each sector's total labor per output is unchanged: composition only). Default None
+    (static 2025 staffing, identical to V3).
+    sector_scale (T, ns): V4 multiplier on each sector's jobs per output (calibrates the no-AI path to BLS industry
+    employment projections). Default None.
+    Returns also 'jobs_occ' (n, T, no) and 'f' (n, T, ns) real final demand (V4)."""
     n, T, no = S_occ.shape
     ns = len(c.x0)
     dw_occ = np.zeros_like(S_occ) if dw_occ is None else dw_occ
     ai_inv = np.zeros((n, T, ns)) if ai_inv is None else ai_inv
     L = c.L
-    staff_x = c.staff / c.x0[None, :]                                  # jobs per $M by occupation x sector
+    staff_x0 = c.staff / c.x0[None, :]                                 # jobs per $M by occupation x sector
+    staff_x = staff_x0
     gdp0 = float((c.c0 + c.i0 + c.g0 + c.nx0).sum())
     comp0 = float((c.l * c.x0).sum())
     gos_share0 = float((c.m * c.x0).sum()) / gdp0
@@ -114,12 +129,16 @@ def run(c: MCalib, S_occ: np.ndarray, pass_through: np.ndarray, eps: np.ndarray,
     out = {k: np.zeros((n, T)) for k in keys}
     out.update({"x": np.zeros((n, T, ns)), "p": np.zeros((n, T, ns)), "jobs_sec": np.zeros((n, T, ns)),
                 "YDreal_q": np.zeros((n, T, NQ)), "FA_q": np.zeros((n, T, NQ)), "U_q": np.zeros((n, T, NQ)),
-                "jobs_q": np.zeros((n, T, NQ)), "hours_q": np.zeros((n, T, NQ))})
+                "jobs_q": np.zeros((n, T, NQ)), "hours_q": np.zeros((n, T, NQ)), "jobs_occ": np.zeros((n, T, no)),
+                "f": np.zeros((n, T, ns))})
     G_solved = np.zeros(T)
     Yreal_prev = np.full(n, gdp0)
     for ti in range(T):
         yrs = c.years[ti] - c.years[0]
         decay = (1 + c.g_prod) ** -yrs
+        staff_x = shifted_staff(staff_x0, staff_shift[ti]) if staff_shift is not None else staff_x0
+        if sector_scale is not None:
+            staff_x = staff_x * sector_scale[ti][None, :]
         S = S_occ[:, ti, :]
         S_q = (S * c.staff.sum(axis=1)[None, :]) @ onehot / jobs_q0[None, :]
         h_q = 1 - (c.shorter_week_share * S_q if policy == "shorter_week" else 0) * np.ones((n, NQ))
@@ -237,6 +256,7 @@ def run(c: MCalib, S_occ: np.ndarray, pass_through: np.ndarray, eps: np.ndarray,
         for k, v in vals.items():
             out[k][:, ti] = v
         out["x"][:, ti], out["p"][:, ti] = x, p
+        out["jobs_occ"][:, ti], out["f"][:, ti] = jobs_o, f
         out["jobs_sec"][:, ti] = (jobs_os / h_q[:, c.qmap][:, :, None]).sum(axis=1)
         out["YDreal_q"][:, ti] = YD_q / ((p * f).sum(axis=1) / f.sum(axis=1))[:, None]
         out["FA_q"][:, ti], out["U_q"][:, ti], out["jobs_q"][:, ti], out["hours_q"][:, ti] = FA, U_q, jobs_q, h_q

@@ -140,31 +140,49 @@ def outlook(h, sc, mech):
 
 def work(h, sc, mech):
     st.header(f"Future of work {h}")
-    o = csv("phase15/occupation_outlook.csv", dtype={"soc": str})
+    v4 = (R / "phase16" / "occupation_outlook.csv").exists()
+    o = csv("phase16/occupation_outlook.csv" if v4 else "phase15/occupation_outlook.csv", dtype={"soc": str})
     if o is None:
-        return missing("Phase 15")
-    o = o[(o.horizon == h) & (o.mechanism == mech)]
+        return missing("Phase 15/16")
+    o = o[(o.horizon == h) & (o.mechanism == mech)].copy()
     col = f"change_{sc}_pct"
-    o = o.assign(main_driver=lambda d: (d.ai_hours_saved_pct > d.bls_change_pct.abs()).map({True: "AI", False: "pre-existing trend (BLS)"}))
+    if v4:
+        bs = csv("phase16/occupations_by_scenario.csv.gz", dtype={"soc": str})
+        if bs is not None:
+            o = o.merge(bs[(bs.horizon == h) & (bs.mechanism == mech) & (bs.scenario == sc)][["soc", "change_median_pct"]]
+                        .rename(columns={"change_median_pct": col}), on="soc", how="left")
+        o["bls_change_pct"] = o["bls_reference_pct"]
+        o["ai_demand_k"] = o[[c for c in o.columns if c.startswith(("product_demand", "new_activity"))]].sum(axis=1)
+    else:
+        o["main_driver"] = (o.ai_hours_saved_pct > o.bls_change_pct.abs()).map({True: "AI", False: "pre-existing trend (BLS)"})
     c1, c2, c3 = st.columns(3)
     for c, cat in zip((c1, c2, c3), ["significantly less", "significantly more", "mixed / stable"]):
         g = o[o.category == cat]
         c.metric(cat.capitalize(), f"{len(g)} occupations", help="categories use all scenarios pooled")
-        ai = (g.ai_hours_saved_pct > g.bls_change_pct.abs()).mean() if len(g) else 0
-        c.caption(f"{g.emp_2025.sum()/1e6:.1f}M workers today · AI is the main driver for {ai*100:.0f}%")
+        c.caption(f"{g.emp_2025.sum()/1e6:.1f}M workers today")
+    if v4:
+        st.caption("V4 unified model: jobs come from the economy model (displacement, new tasks, product demand, AI investment, "
+                   "supply chains) on the same draws as the outlook page. Columns in thousands of jobs vs the no-AI path.")
     provenance("occupations", None, mech, "categories require the whole 80% range on one side of zero; ranges pool slow/base/fast draws")
     t1, t2, t3 = st.tabs(["Significantly fewer jobs", "Significantly more jobs", "New kinds of work"])
-    cols = ["occupation", "emp_2025", "change_median_pct", "change_p10_pct", "change_p90_pct", col, "bls_change_pct", "ai_hours_saved_pct", "main_driver", "wage"]
-    cfg = {"emp_2025": st.column_config.NumberColumn("workers 2025", format="%d"), "change_median_pct": st.column_config.NumberColumn("median %", format="%.0f"),
+    cols = ["occupation", "emp_2025", "change_median_pct", "change_p10_pct", "change_p90_pct", col, "bls_change_pct", "ai_hours_saved_pct", "main_driver"]
+    if v4:
+        cols += ["vs_no_ai_median_pct", "displacement_k", "new_tasks_k", "ai_demand_k"]
+    cols = [c for c in cols if c in o.columns]
+    cfg = {"emp_2025": st.column_config.NumberColumn("workers 2025", format="%d"), "change_median_pct": st.column_config.NumberColumn("median % vs 2025", format="%.0f"),
            "change_p10_pct": st.column_config.NumberColumn("p10 %", format="%.0f"), "change_p90_pct": st.column_config.NumberColumn("p90 %", format="%.0f"),
-           col: st.column_config.NumberColumn(f"{sc} scenario %", format="%.0f"), "bls_change_pct": st.column_config.NumberColumn("BLS trend %", format="%.0f"),
-           "ai_hours_saved_pct": st.column_config.NumberColumn("net AI hours displaced %", format="%.0f"), "wage": st.column_config.NumberColumn("median wage $", format="%d")}
+           col: st.column_config.NumberColumn(f"{sc} scenario %", format="%.0f"), "bls_change_pct": st.column_config.NumberColumn("BLS reference %", format="%.0f"),
+           "ai_hours_saved_pct": st.column_config.NumberColumn("AI hours saved %", format="%.0f"),
+           "vs_no_ai_median_pct": st.column_config.NumberColumn("AI effect % (vs no-AI)", format="%.1f"),
+           "displacement_k": st.column_config.NumberColumn("displaced (k)", format="%.1f"), "new_tasks_k": st.column_config.NumberColumn("new tasks (k)", format="%.1f"),
+           "ai_demand_k": st.column_config.NumberColumn("AI demand (k)", format="%.1f")}
+    key = "change_median_pct"
     with t1:
         st.caption("[model] Median change <= -10% and even the optimistic end (p90) below zero.")
-        st.dataframe(o[o.category == "significantly less"].sort_values("jobs_change_k")[cols], hide_index=True, width="stretch", column_config=cfg)
+        st.dataframe(o[o.category == "significantly less"].sort_values(key)[cols], hide_index=True, width="stretch", column_config=cfg)
     with t2:
         st.caption("[model] Median change >= +5% and even the pessimistic end (p10) above zero.")
-        st.dataframe(o[o.category == "significantly more"].sort_values("jobs_change_k", ascending=False)[cols], hide_index=True, width="stretch", column_config=cfg)
+        st.dataframe(o[o.category == "significantly more"].sort_values(key, ascending=False)[cols], hide_index=True, width="stretch", column_config=cfg)
     with t3:
         c = csv("phase9/candidates.csv")
         if c is None:

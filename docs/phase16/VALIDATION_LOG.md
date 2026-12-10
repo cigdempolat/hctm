@@ -1,0 +1,17 @@
+# Phase 16 validation log
+
+| Check | Result | Status |
+|---|---|---|
+| V3 reproducibility after msfc change | Phase 15 tables byte-identical (sha256) | pass |
+| Accounting gate (a, b) | max relative error 4.9e-10 over all draws, years, scenarios, mechanisms | pass |
+| BLS calibration (c) | aggregate path exact; sector jobs follow BLS industry growth (fixed point < 1e-8) | pass |
+| Staffing drift (d) | occupation-level drift (lambda 0.2) error 7.07% vs static 7.47% of jobs; improvement 0.41 pp, 95% CI [0.24, 0.58] | promoted |
+| Raw cell-level drift | lambda chosen = 0 (noise); full drift error 96% | rejected (kept in table) |
+| 2021 start year | COVID-depressed hospitality (bartenders +56% 2021-25) would be extrapolated | excluded, documented |
+| Clip sensitivity (0.03-0.15/yr) | occupation drift wins at every clip; clip fixed at 0.15 before testing (not tuned on 2025) | recorded |
+| Comparison (e) | Spearman V4 vs V3 0.45-0.64, vs BLS 0.48-0.52 | recorded |
+| Negative finding | no occupation is 'significantly more' because of AI demand; AI demand gains are <= ~2% per occupation vs no-AI | kept |
+| Fast scenario 2035 with new tasks | unemployment 1.7%: AI-investment demand (+11M jobs) with no labour-supply constraint | flagged as upper bound |
+| Mobility | network friction adds ~1.15 pp unemployment vs complete network; AI reallocation shock adds ~0.03 pp | recorded |
+| Skills on unified draws | rank of durable value vs V3: Spearman 0.95 (2030), 0.98 (2035) | stable |
+| Occupational levels vs realised data | not possible yet (no post-2025 OEWS) | prospective P6 registered |

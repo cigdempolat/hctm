@@ -31,7 +31,9 @@ EXAMPLES = {
 }
 
 
-def build_world(paths: Paths, n: int = 20) -> EN.World:
+def build_world(paths: Paths, n: int = 20, unified: bool = True) -> EN.World:
+    """unified=True (V4): demand comes from the Phase 16 unified occupational model when its draws exist;
+    unified=False reproduces the V3 BLS x (1 - hours saved) shortcut."""
     man, proc = paths.root / "data" / "raw" / "manual", paths.raw / "processed"
     occ = skill_occ(paths)
     feats = SIM.features(man)
@@ -69,6 +71,10 @@ def build_world(paths: Paths, n: int = 20) -> EN.World:
                  skill_metrics=pd.read_csv(sm, index_col=0) if sm.exists() else None,
                  industries=pd.read_csv(ex, dtype={"sector": str}) if ex.exists() else None,
                  staff=inp["staff"].reindex(columns=SECTORS).fillna(0.0))
+    from hctm.unified import api as UA
+    if unified and UA.available(paths.root):
+        dd = UA.demand_draws(paths.root, list(w.occ.index), 2030)
+        w.D = np.vstack(list(dd["ai"].values()))
     return w
 
 

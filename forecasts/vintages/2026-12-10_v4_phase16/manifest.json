@@ -1,0 +1,52 @@
+{
+ "label": "v4_phase16",
+ "created_at": "2026-12-10T18:11:17+00:00",
+ "date": "2026-12-10",
+ "note": "V4 Phase 16 unified occupational model",
+ "outputs": {
+  "phase16/occupation_outlook.csv": "cbc6bcbc92508ad8",
+  "phase16/decomposition_aggregate.csv": "c0172ed6b1fad6b2",
+  "phase16/sector_jobs.csv": "52e71719761388fa",
+  "phase16/summary.json": "fbef91f6622b4441",
+  "phase16/unified_draws.npz": "aef6167b38bfc1f4",
+  "phase16/skills_2030.csv": "6a3ae9bf9c932c81",
+  "phase16/skills_2035.csv": "134f0ed8d3daa1e5"
+ },
+ "inputs": {
+  "metr_runs_th11": "609f904f4b6ae321",
+  "metr_release_dates": "317b92915df5bf93",
+  "eloundou_task_labels": "094378905e1f3349",
+  "tech_adoption_us": "9fdc051757df8068",
+  "fred_genai_adoption": "4a258c14430ae8c1",
+  "oews_national": "5fa368aa034ca784",
+  "ep_projections": "3c3dfeb1eb0b1518",
+  "bls_ai_exposure": "1d5daf9a5faa3792",
+  "onet_db": "55033fc68b4c13ec",
+  "bfs": "327cd7fb8877da4e",
+  "bds": "758a263b166167e9",
+  "bea_use_make": "54765e1b970eb6db",
+  "bea_pce_product": "9a0a89dbcb68b4e3",
+  "atus": "bf39ac14710ab485",
+  "cex": "0840fc77d70ecbf3",
+  "oecd_ai_exposure": "a73f209605532e59",
+  "robotics_ifr": "f9b3a478613f84ec",
+  "delriochanona": "c922c65e53aeeefb"
+ },
+ "params": {
+  "activity_parameters.yaml": "06a1a0b1d2c067c9",
+  "civilization_parameters.yaml": "414a47eef278d3f8",
+  "clock_parameters.yaml": "f9b3a478613f84ec",
+  "counterfactuals.yaml": "b0ba183e5153110a",
+  "emerging_signal_sources.yaml": "812d80987e8c2643",
+  "human_needs.yaml": "78e75f97f698efd1",
+  "revolutions.yaml": "1d9aa797a8d17ca7",
+  "society_parameters.yaml": "5bc6f7aeff1d5798",
+  "sources.yaml": "113f7c2c2f6ae196",
+  "task_capability/CHANGELOG.csv": "2b6f73ac716c3277",
+  "task_capability/v2026.12.csv.gz": "70947ae6072e1d61",
+  "technology_map.yaml": "c8d26a5b90813af2",
+  "update_schedule.yaml": "2fbb37da48e6f4be",
+  "parameter_registry.csv": "b0e590ca602e4289"
+ },
+ "code_commit": "446c24cc175b75651054fe75002323c5cbab15b2"
+}

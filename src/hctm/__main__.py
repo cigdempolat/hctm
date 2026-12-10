@@ -36,6 +36,9 @@ def main(argv: list[str] | None = None) -> int:
     p14.add_argument("--draws", type=int, default=20)
     p15 = sub.add_parser("phase15", help="Future Observatory outlooks (today, 2030, 2035) for app/observatory.py")
     p15.add_argument("--draws", type=int, default=200)
+    p16 = sub.add_parser("phase16", help="V4 unified occupational demand model")
+    p16.add_argument("--draws", type=int, default=200)
+    p16.add_argument("--vintage", action="store_true", help="save a forecast vintage after the run")
     up = sub.add_parser("update", help="continuous intelligence: status, quality, changes, drift, vintages, revisions")
     up.add_argument("--vintage", help="freeze current outputs as a new forecast vintage with this label")
     up.add_argument("--compare", nargs=2, metavar=("OLD", "NEW"), help="revision report between two vintage names")
@@ -94,6 +97,24 @@ def main(argv: list[str] | None = None) -> int:
         from hctm.scival.run import run as run14, write_report as write14
         write14(paths, run14(paths, n_draws=args.draws))
         print("report: reports/phase14/VALIDATION_REPORT.md")
+        return 0
+
+    if args.cmd == "phase16":
+        from hctm.unified import downstream as DS16
+        from hctm.unified import report as RP16
+        from hctm.unified import run as R16
+        b = R16.build(paths, n=args.draws)
+        print(R16.compare(paths.root).round(2).to_string())
+        R16.constrained(paths, n=args.draws)
+        R16.mobility(paths)
+        DS16.build(paths)
+        RP16.write(paths.root)
+        print("max reconciliation error", b["summary"]["max_reconciliation_error"])
+        if args.vintage:
+            from hctm.continuous import vintages as VV
+            files = [f"phase16/{f}" for f in ("occupation_outlook.csv", "decomposition_aggregate.csv", "sector_jobs.csv", "summary.json",
+                                              "unified_draws.npz", "skills_2030.csv", "skills_2035.csv")]
+            print("vintage", VV.create(paths.root, "v4_phase16", outputs=files, note="V4 Phase 16 unified occupational model"))
         return 0
 
     if args.cmd == "phase15":

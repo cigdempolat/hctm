@@ -46,12 +46,20 @@ class World:
     skill_metrics: pd.DataFrame | None = None
     industries: pd.DataFrame | None = None
     staff: pd.DataFrame | None = None
+    D: np.ndarray | None = None  # V4: unified forecast, (draws, n_occ) 2030 jobs / 2025 jobs (all scenarios, mechanisms)
 
 
 def demand_stats(w: World) -> pd.DataFrame:
-    e25 = w.occ["emp_2025"].to_numpy()
-    e30 = e25 * np.sqrt(1 + w.occ["bls_growth"].to_numpy())
-    d = e30[None, :] * (1 - w.S) / e25[None, :] - 1
+    if w.D is not None:      # V4 unified occupational model (Phase 16); occupations it does not cover fall back below
+        d = w.D - 1
+        if np.isnan(d).any():
+            e25 = w.occ["emp_2025"].to_numpy()
+            fb = (e25 * np.sqrt(1 + w.occ["bls_growth"].to_numpy()))[None, :] * (1 - w.S) / e25[None, :] - 1
+            d = np.where(np.isnan(d), np.median(fb, 0)[None, :], d)
+    else:                    # V3 shortcut: BLS path x (1 - hours saved)
+        e25 = w.occ["emp_2025"].to_numpy()
+        e30 = e25 * np.sqrt(1 + w.occ["bls_growth"].to_numpy())
+        d = e30[None, :] * (1 - w.S) / e25[None, :] - 1
     return pd.DataFrame({"demand_2030_median_pct": 100 * np.median(d, 0), "demand_2030_p10_pct": 100 * np.quantile(d, 0.1, 0),
                          "demand_2030_p90_pct": 100 * np.quantile(d, 0.9, 0), "demand_robust": (d > 0).mean(0),
                          "ai_saved_median_pct": 100 * np.median(w.S, 0)}, index=w.occ.index)

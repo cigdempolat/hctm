@@ -15,3 +15,4 @@
 {"at": "2026-12-09T08:05:42+00:00", "type": "upstream_check", "source": "metr_runs_th11", "repo": "METR/eval-analysis-public", "pinned": "52cb829", "upstream_head": "52cb829c7a2e", "upstream_moved": false, "error": null}
 {"at": "2026-12-09T08:05:42+00:00", "type": "upstream_check", "source": "metr_release_dates", "repo": "METR/eval-analysis-public", "pinned": "52cb829", "upstream_head": "52cb829c7a2e", "upstream_moved": false, "error": null}
 {"at": "2026-12-09T08:05:43+00:00", "type": "upstream_check", "source": "eloundou_task_labels", "repo": "openai/GPTs-are-GPTs", "pinned": "0471612", "upstream_head": "0471612fef3c", "upstream_moved": false, "error": null}
+{"at": "2026-12-10T18:11:17+00:00", "type": "vintage", "source": "2026-12-10_v4_phase16", "n_outputs": 7}

@@ -45,7 +45,8 @@ def test_narrative_is_tagged_and_numbers_come_from_outputs():
     for h in (2030, 2035):
         lines = NV.day(ROOT, "maya", h)
         assert all(t in {"data", "model", "assumption", "illustrative"} for t, _ in lines)
-        o = pd.read_csv(P15 / "occupation_outlook.csv", dtype={"soc": str})
+        v4 = ROOT / "reports" / "phase16" / "occupation_outlook.csv"
+        o = pd.read_csv(v4 if v4.exists() else P15 / "occupation_outlook.csv", dtype={"soc": str})
         r = o[(o.soc == "43-4051") & (o.horizon == h) & (o.mechanism == "with_new_tasks")].iloc[0]
         assert any(f"{r['change_median_pct']:+.0f}%" in s for t, s in lines if t == "model")
 

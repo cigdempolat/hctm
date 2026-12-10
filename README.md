@@ -1,5 +1,10 @@
 # HCTM: Human Civilization Transition Model
 
+> **V4 in progress (branch `v4-future-intelligence`).** Current results: `reports/phase16/report.md` (unified
+> occupational model) and `reports/phase15/report.md`; audit and plan in `docs/v4/`. Results quoted further down
+> this README from v1/v2 are superseded.
+
+
 [![tests](https://github.com/cigdempolat/hctm/actions/workflows/tests.yml/badge.svg)](https://github.com/cigdempolat/hctm/actions/workflows/tests.yml)
 
 A data-driven research model that learns from past technological revolutions, tracks today's AI and

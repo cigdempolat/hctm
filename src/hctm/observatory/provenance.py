@@ -12,7 +12,7 @@ FAMILY = {
     "capability": ("capability ensemble", "85% interval coverage on held-out METR points; 2 CUSUM drift alarms"),
     "adoption": ("adoption curves", "5-year MAE 4.9 pp (linear) - hierarchical model 6.9 pp; held-out coverage 82% after conformal"),
     "macro": ("macro SFC model", "UNVALIDATED - no historical episode of comparable AI substitution exists"),
-    "occupations": ("occupation outlook", "inputs validated separately (BLS projections, task exposure); the combination is unvalidated"),
+    "occupations": ("occupation outlook (V4 unified model)", "accounting exact (occupations = sectors = total, every draw); staffing drift beat static shares out of sample (2025); occupational levels not yet validated against realised data (prospective P6)"),
     "emergence": ("emerging occupations", "FAILED backtest 2015-18: precision@20 0.05, recall 0.16 vs null 0.17 - treat as exploratory"),
     "industries": ("industry growth", "Spearman 0.50 out of sample; top-quintile precision 0.35; sector formation 0.67"),
     "skills": ("skill outlook", "skill premia rank 0.79 (stable 0.96); skill momentum FAILED (0.08)"),

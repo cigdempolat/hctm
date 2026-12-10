@@ -19,7 +19,8 @@ def profiles(root: Path) -> list[dict]:
 def day(root: Path, pid: str, horizon: int, scenario: str = "base", mechanism: str = "with_new_tasks") -> list[tuple[str, str]]:
     p = next(x for x in profiles(root) if x["profile"]["id"] == pid)
     pr, out = p["profile"], []
-    occ = pd.read_csv(root / "reports" / "phase15" / "occupation_outlook.csv", dtype={"soc": str})
+    v4 = root / "reports" / "phase16" / "occupation_outlook.csv"
+    occ = pd.read_csv(v4 if v4.exists() else root / "reports" / "phase15" / "occupation_outlook.csv", dtype={"soc": str})
     mac = pd.read_csv(root / "reports" / "phase15" / "macro_outlook.csv")
     res = pd.read_csv(root / "reports" / "phase15" / "resources.csv")
     age = pr["age"] + (horizon - 2025)

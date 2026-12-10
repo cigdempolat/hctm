@@ -53,3 +53,17 @@
     on observed adoption
   status: pending
   hash: f5909cf81725a710
+- id: P6_unified_occupations_2028
+  component: Unified occupational model (V4 Phase 16)
+  made: '2026-12-10'
+  vintage: 2026-12-10_v4_phase16
+  prediction: 'Employment-weighted Spearman between modelled 2025->2028 occupational change (median, pooled scenarios, both
+    mechanisms interpolated) and realised OEWS May 2028 change is higher than for (a) BLS 2024-34 reference and (b) last-value
+    (no change). Also: these 10 largest significantly-less occupations decline 2025->2028: 43-4131, 15-1251, 43-4151, 33-9099,
+    41-9041, 51-2031, 43-2011, 49-9091, 27-4012, 27-1014'
+  resolve_after: '2029-06-30'
+  data: OEWS May 2028 national estimates
+  success: Spearman difference vs each baseline with bootstrap 95% CI > 0; share of the 10 listed occupations with realised
+    decline
+  status: pending
+  hash: 8e9a9296487d99d3

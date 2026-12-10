@@ -37,9 +37,11 @@ def weights(IM: pd.DataFrame) -> pd.DataFrame:
 
 
 def compute(IM: pd.DataFrame, LV: pd.DataFrame, occ: pd.DataFrame, S_draws: dict[str, np.ndarray],
-            edu: pd.Series) -> pd.DataFrame:
+            edu: pd.Series, unified: dict | None = None) -> pd.DataFrame:
     """occ: index soc with columns emp_2025, emp_2035_bls, wage; S_draws: scenario -> (n, n_occ) 2030 hours saved
-    aligned to occ.index."""
+    aligned to occ.index. unified (V4): {'ai': {scen: (n, n_occ)}, 'no_ai': {...}} jobs ratios vs 2025 from the
+    Phase 16 model (unified.api.demand_draws); when given, the AI effect is AI run vs no-AI run of the same draw
+    instead of BLS x (1 - S). Occupations missing from the unified model keep the V3 formula."""
     socs = occ.index.intersection(IM.index)
     o = occ.loc[socs]
     W = weights(IM.loc[socs]).fillna(0)
@@ -49,11 +51,21 @@ def compute(IM: pd.DataFrame, LV: pd.DataFrame, occ: pd.DataFrame, S_draws: dict
     idx = [occ.index.get_loc(s) for s in socs]
     eff, rel, grow = [], [], []
     sh25 = d25 / d25.sum()
+    if unified is not None:   # one entry per unified draw: pair each with an S row (S only feeds fallbacks)
+        S_draws = {sc: np.resize(S_draws[sc], (unified["ai"][sc].shape[0], S_draws[sc].shape[1])) for sc in unified["ai"]}
     for scen, S in S_draws.items():
         Ss = S[:, idx]
         for i in range(Ss.shape[0]):
-            dai = W.T @ (e30 * (1 - Ss[i]))
-            ef = dai / d30 - 1
+            if unified is not None:
+                ra, rn = unified["ai"][scen][i, idx], unified["no_ai"][scen][i, idx]
+                miss = np.isnan(ra) | np.isnan(rn)
+                ea = np.where(miss, e30 * (1 - Ss[i]), e25 * np.nan_to_num(ra))
+                en = np.where(miss, e30, e25 * np.nan_to_num(rn))
+                dai, dno = W.T @ ea, W.T @ en
+                ef = dai / dno - 1
+            else:
+                dai = W.T @ (e30 * (1 - Ss[i]))
+                ef = dai / d30 - 1
             eff.append(ef)
             rel.append(ef - ef.mean())
             grow.append(dai / dai.sum() > sh25)

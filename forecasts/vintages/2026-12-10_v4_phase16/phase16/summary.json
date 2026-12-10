@@ -1,0 +1,45 @@
+{
+ "n_draws_per_scenario": 200,
+ "seed": 16,
+ "staffing": {
+  "promoted": true,
+  "promoted_model": "occupation",
+  "lambda": 0.2
+ },
+ "reconciliation": {
+  "slow": {
+   "demand_only_occ_vs_total": 0.0,
+   "demand_only_sec_vs_total": 6.181654496135168e-16,
+   "demand_only_decomposition": 1.6098058583685334e-17,
+   "demand_only_stock_flow": 4.764243318730927e-10,
+   "with_new_tasks_occ_vs_total": 0.0,
+   "with_new_tasks_sec_vs_total": 5.998473704712044e-16,
+   "with_new_tasks_decomposition": 1.5621025272687616e-17,
+   "with_new_tasks_stock_flow": 4.634789857088832e-10,
+   "no_ai_occ_vs_total": 0.0
+  },
+  "base": {
+   "demand_only_occ_vs_total": 0.0,
+   "demand_only_sec_vs_total": 4.1045478900810653e-16,
+   "demand_only_decomposition": 1.9240068234754994e-17,
+   "demand_only_stock_flow": 4.913787636627153e-10,
+   "with_new_tasks_occ_vs_total": 0.0,
+   "with_new_tasks_sec_vs_total": 5.918349871711889e-16,
+   "with_new_tasks_decomposition": 1.5412369457583043e-17,
+   "with_new_tasks_stock_flow": 4.729382691294281e-10,
+   "no_ai_occ_vs_total": 0.0
+  },
+  "fast": {
+   "demand_only_occ_vs_total": 0.0,
+   "demand_only_sec_vs_total": 5.732289934647561e-16,
+   "demand_only_decomposition": 1.4927838371478022e-17,
+   "demand_only_stock_flow": 4.753282528706582e-10,
+   "with_new_tasks_occ_vs_total": 0.0,
+   "with_new_tasks_sec_vs_total": 5.461921257989629e-16,
+   "with_new_tasks_decomposition": 1.422375327601466e-17,
+   "with_new_tasks_stock_flow": 3.624208378013906e-10,
+   "no_ai_occ_vs_total": 0.0
+  }
+ },
+ "max_reconciliation_error": 4.913787636627153e-10
+}
