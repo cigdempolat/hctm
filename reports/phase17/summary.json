@@ -1,0 +1,58 @@
+{
+ "structural": {
+  "unknown_node_types": 0,
+  "duplicate_node_ids": 0,
+  "unknown_relations": 0,
+  "dangling_src": 0,
+  "dangling_dst": 0,
+  "wrong_endpoint_types": 0,
+  "missing_source_or_date": 0,
+  "unknown_evidence": 0,
+  "unknown_validation": 0,
+  "duplicate_edges": 0,
+  "values_out_of_range": 0,
+  "passed": true
+ },
+ "staffing_totals": {
+  "occupations": 830,
+  "median_abs_rel_diff": 0.0038485868330382367,
+  "share_within_5pct": 0.9144578313253012,
+  "total_ratio": 0.9981966317435925
+ },
+ "related_vs_random": {
+  "pairs_related": 11148,
+  "pairs_random": 19970,
+  "mean_jaccard_related": 0.11120692142871393,
+  "mean_jaccard_random": 0.011844754562046981,
+  "auc": 0.8471824708717185
+ },
+ "parts": {
+  "onet": [
+   28512,
+   82291
+  ],
+  "industries": [
+   850,
+   8148
+  ],
+  "needs": [
+   29,
+   41
+  ],
+  "capability": [
+   3,
+   10763
+  ],
+  "model": [
+   8,
+   1544
+  ],
+  "esco": [
+   17644,
+   150963
+  ]
+ },
+ "version": "2026.12.10",
+ "nodes": 46202,
+ "edges": 253750
+}

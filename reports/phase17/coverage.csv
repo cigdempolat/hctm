@@ -1,0 +1,30 @@
+kind,name,count,status
+node,technology,8748,populated
+node,capability,1,populated
+node,activity,0,interface only (no traceable data yet)
+node,need,8,populated
+node,bottleneck,8,populated
+node,product,0,interface only (no traceable data yet)
+node,industry,20,populated
+node,occupation,3918,populated
+node,task,18838,populated
+node,skill,14647,populated
+node,regulation,2,populated
+node,education,12,populated
+relation,performs,18838,populated
+relation,requires_skill,142390,populated
+relation,uses_technology,29416,populated
+relation,typical_education,1754,populated
+relation,related_to,15944,populated
+relation,same_as,4077,populated
+relation,employs,7963,populated
+relation,buys_from,185,populated
+relation,served_by,20,populated
+relation,time_saved_by,21,populated
+relation,exposed_to,10515,populated
+relation,broader,20819,populated
+relation,subject_to,264,populated
+relation,constrains,2,populated
+relation,changes_demand,1542,populated
+relation,enables,0,interface only (no traceable data yet)
+relation,produces,0,interface only (no traceable data yet)

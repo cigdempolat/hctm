@@ -36,6 +36,8 @@ def main(argv: list[str] | None = None) -> int:
     p14.add_argument("--draws", type=int, default=20)
     p15 = sub.add_parser("phase15", help="Future Observatory outlooks (today, 2030, 2035) for app/observatory.py")
     p15.add_argument("--draws", type=int, default=200)
+    p17 = sub.add_parser("phase17", help="V4 evidence and opportunity knowledge graph")
+    p17.add_argument("--version", default=None)
     p16 = sub.add_parser("phase16", help="V4 unified occupational demand model")
     p16.add_argument("--draws", type=int, default=200)
     p16.add_argument("--vintage", action="store_true", help="save a forecast vintage after the run")
@@ -97,6 +99,12 @@ def main(argv: list[str] | None = None) -> int:
         from hctm.scival.run import run as run14, write_report as write14
         write14(paths, run14(paths, n_draws=args.draws))
         print("report: reports/phase14/VALIDATION_REPORT.md")
+        return 0
+
+    if args.cmd == "phase17":
+        from hctm.kg import run as KR
+        r = KR.run(paths.root, args.version)
+        print("graph version", r["version"], "structural passed", r["structural"]["passed"], "related AUC", round(r["related_vs_random"]["auc"], 3))
         return 0
 
     if args.cmd == "phase16":

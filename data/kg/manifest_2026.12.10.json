@@ -1,0 +1,115 @@
+{
+ "version": "2026.12.10",
+ "created_at": "2026-12-10T18:36:46+00:00",
+ "nodes": 46202,
+ "edges": 253750,
+ "nodes_hash": "a987c947b94fc645",
+ "edges_hash": "9fc7926a0cd1d9d1",
+ "sources": [
+  {
+   "source": "BEA total requirements 2025 (summary)",
+   "source_date": "2025",
+   "edges": 185
+  },
+  {
+   "source": "BLS OEWS May 2025 (industry-specific)",
+   "source_date": "2026-03",
+   "edges": 7963
+  },
+  {
+   "source": "ESCO v1.2.1 (European Commission)",
+   "source_date": "2025-12",
+   "edges": 146886
+  },
+  {
+   "source": "ESCO-O*NET crosswalk v1 (ESCO Secretariat + US DOL/ETA, Sep-2022)",
+   "source_date": "2022-09",
+   "edges": 4077
+  },
+  {
+   "source": "Eloundou, Manning, Mishkin & Rock (2024) Science 384:1306",
+   "source_date": "2023",
+   "edges": 10515
+  },
+  {
+   "source": "HCTM Phase 10 (BLS EP, BEA)",
+   "source_date": "2026-12",
+   "edges": 2
+  },
+  {
+   "source": "HCTM Phase 16 unified model (vintage 2026-12-10_v4_phase16)",
+   "source_date": "2026-12-10",
+   "edges": 1542
+  },
+  {
+   "source": "O*NET 31.0 database",
+   "source_date": "2026-11",
+   "edges": 82291
+  },
+  {
+   "source": "human_needs.yaml",
+   "source_date": "2026-12",
+   "edges": 41
+  },
+  {
+   "source": "task_capability v2026.12 'regulated' flag",
+   "source_date": "2026-12",
+   "edges": 248
+  }
+ ],
+ "report": {
+  "structural": {
+   "unknown_node_types": 0,
+   "duplicate_node_ids": 0,
+   "unknown_relations": 0,
+   "dangling_src": 0,
+   "dangling_dst": 0,
+   "wrong_endpoint_types": 0,
+   "missing_source_or_date": 0,
+   "unknown_evidence": 0,
+   "unknown_validation": 0,
+   "duplicate_edges": 0,
+   "values_out_of_range": 0,
+   "passed": true
+  },
+  "staffing_totals": {
+   "occupations": 830,
+   "median_abs_rel_diff": 0.0038485868330382367,
+   "share_within_5pct": 0.9144578313253012,
+   "total_ratio": 0.9981966317435925
+  },
+  "related_vs_random": {
+   "pairs_related": 11148,
+   "pairs_random": 19970,
+   "mean_jaccard_related": 0.11120692142871393,
+   "mean_jaccard_random": 0.011844754562046981,
+   "auc": 0.8471824708717185
+  },
+  "parts": {
+   "onet": [
+    28512,
+    82291
+   ],
+   "industries": [
+    850,
+    8148
+   ],
+   "needs": [
+    29,
+    41
+   ],
+   "capability": [
+    3,
+    10763
+   ],
+   "model": [
+    8,
+    1544
+   ],
+   "esco": [
+    17644,
+    150963
+   ]
+  }
+ }
+}
