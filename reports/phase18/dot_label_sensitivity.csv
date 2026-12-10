@@ -1,0 +1,4 @@
+tau_quantile,tau,frequency,growth,host_past_emergence,permutation_null,poisson_gbm,poisson_glm,v3_text_novelty
+0.05,0.6357162067870776,0.133,0.1,0.267,0.05,0.2,0.233,0.05
+0.1,0.6764312466257242,0.15,0.067,0.283,0.033,0.217,0.233,0.05
+0.2,0.7324454019863043,0.167,0.083,0.25,0.033,0.15,0.25,0.067

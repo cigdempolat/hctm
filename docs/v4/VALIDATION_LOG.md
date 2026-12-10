@@ -17,3 +17,7 @@
 | Mobility | network friction adds ~1.15 pp unemployment vs complete network; AI reallocation shock adds ~0.03 pp | recorded |
 | Skills on unified draws | rank of durable value vs V3: Spearman 0.95 (2030), 0.98 (2035) | stable |
 | Occupational levels vs realised data | not possible yet (no post-2025 OEWS) | prospective P6 registered |
+
+## Phase 18
+See docs/phase18/VALIDATION_LOG.md. Summary: simple past-emergence rule validated on DOT 1949-1991 (p@20 0.28 vs
+null 0.03); supervised models and survival model not promoted; V3 novelty failed again; O*NET check inconclusive.

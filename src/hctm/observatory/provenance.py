@@ -13,7 +13,7 @@ FAMILY = {
     "adoption": ("adoption curves", "5-year MAE 4.9 pp (linear) - hierarchical model 6.9 pp; held-out coverage 82% after conformal"),
     "macro": ("macro SFC model", "UNVALIDATED - no historical episode of comparable AI substitution exists"),
     "occupations": ("occupation outlook (V4 unified model)", "accounting exact (occupations = sectors = total, every draw); staffing drift beat static shares out of sample (2025); occupational levels not yet validated against realised data (prospective P6)"),
-    "emergence": ("emerging occupations", "FAILED backtest 2015-18: precision@20 0.05, recall 0.16 vs null 0.17 - treat as exploratory"),
+    "emergence": ("emerging occupations (V4 Phase 18)", "past-emergence rule beats null, frequency and text novelty on DOT 1949-1991 (precision@20 0.28 vs 0.03 null); inconclusive on O*NET 2015-2026; learned models not promoted; V3 text novelty failed twice"),
     "industries": ("industry growth", "Spearman 0.50 out of sample; top-quintile precision 0.35; sector formation 0.67"),
     "skills": ("skill outlook", "skill premia rank 0.79 (stable 0.96); skill momentum FAILED (0.08)"),
     "recommendations": ("career recommendations", "precision@10 0.65 vs same-group 0.56, wage 0.40, base 0.33"),
@@ -21,7 +21,7 @@ FAMILY = {
     "narrative": ("daily-life narrative", "ILLUSTRATIVE - generated from model outputs, not a measurement"),
 }
 STATUS = {"capability": "validated", "adoption": "validated", "macro": "unvalidated", "occupations": "partial",
-          "emergence": "failed", "industries": "validated", "skills": "partial", "recommendations": "validated",
+          "emergence": "partial", "industries": "validated", "skills": "partial", "recommendations": "validated",
           "resources": "partial", "narrative": "illustrative"}
 SCENARIOS = {"slow": "AI capability grows at the slow end of the Phase 2 ensemble; adoption follows the lower adoption curve",
              "base": "median capability trend; median adoption curve",

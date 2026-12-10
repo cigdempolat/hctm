@@ -184,12 +184,21 @@ def work(h, sc, mech):
         st.caption("[model] Median change >= +5% and even the pessimistic end (p10) above zero.")
         st.dataframe(o[o.category == "significantly more"].sort_values(key, ascending=False)[cols], hide_index=True, width="stretch", column_config=cfg)
     with t3:
-        c = csv("phase9/candidates.csv")
-        if c is None:
-            return missing("Phase 9")
-        st.warning("Emerging-occupation detection FAILED its 2015-18 backtest (it did no better than chance). "
-                   "Treat this list as signals to investigate, not as forecasts.")
-        st.dataframe(c[["rank", "label", "host_occupations", "demand_outlook", "hot_technologies_in_hosts"]].head(25), hide_index=True, width="stretch")
+        fw = csv("phase18/emerging_hosts_2026.csv")
+        if fw is not None:
+            st.caption("[data] Job titles that first appear in O*NET between 2020 and 2026, by host occupation; technology-linked "
+                       "titles by keyword. [model] Phase 16 outlook alongside. Ranking rule (past emergence predicts next emergence) "
+                       "was validated on 1939-1991 DOT editions but is inconclusive on recent O*NET data: read as where new titles "
+                       "are appearing now, not as a forecast of new occupations.")
+            st.dataframe(fw.head(40)[[c for c in ["occupation", "new_titles_2026", "tech_titles", "tech_examples", "examples",
+                                                   "change_median_pct", "category", "hot_technologies"] if c in fw.columns]],
+                         hide_index=True, width="stretch")
+        else:
+            c = csv("phase9/candidates.csv")
+            if c is None:
+                return missing("Phase 9/18")
+            st.warning("Emerging-occupation detection FAILED its 2015-18 backtest. Treat this list as signals, not forecasts.")
+            st.dataframe(c[["rank", "label", "host_occupations", "demand_outlook", "hot_technologies_in_hosts"]].head(25), hide_index=True, width="stretch")
         provenance("emergence")
 
 

@@ -1,0 +1,70 @@
+{
+ "embedder": "lsa:tfidf12+svd200",
+ "tau": 0.6764312466257242,
+ "n_gender_renames": 620,
+ "dot_ci_models_vs_best_baseline": {
+  "poisson_glm": {
+   "vs": "host_past_emergence",
+   "diff_point": -0.05000000000000007,
+   "ci_low": -0.18333333333333335,
+   "ci_high": 0.06666666666666667
+  },
+  "poisson_gbm": {
+   "vs": "host_past_emergence",
+   "diff_point": -0.06666666666666671,
+   "ci_low": -0.1920833333333333,
+   "ci_high": 0.08333333333333333
+  }
+ },
+ "dot_best_baseline": "host_past_emergence",
+ "dot_promoted_models": [],
+ "dot_host_rule_ci": {
+  "permutation_null": [
+   0.13333333333333333,
+   0.35000000000000003
+  ],
+  "frequency": [
+   0.033333333333333326,
+   0.26666666666666666
+  ],
+  "v3_text_novelty": [
+   0.13333333333333333,
+   0.35000000000000003
+  ]
+ },
+ "survival": {
+  "n_train": 2096,
+  "n_test": 3305,
+  "base_rate_train": 0.5200381679389313,
+  "base_rate_test": 0.848714069591528,
+  "auc_model": 0.6919244206773619,
+  "auc_def_length": 0.6790741532976827,
+  "diff_ci": [
+   -0.004410562678623225,
+   0.028258464873473412
+  ],
+  "promoted": false
+ },
+ "survival_coef": {
+  "log_def_len": 0.576,
+  "tech_term": 0.056,
+  "any_industry": 0.062,
+  "n_industries": 0.072,
+  "sim_prev": 0.355,
+  "has_code": 0.093
+ },
+ "onet_host_ci": {
+  "frequency": [
+   0.0,
+   0.2
+  ],
+  "permutation_null": [
+   -0.15000000000000002,
+   0.15
+  ],
+  "growth": [
+   -0.2,
+   0.17624999999999888
+  ]
+ }
+}
