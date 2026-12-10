@@ -1,0 +1,52 @@
+"""Provenance card for every forecast shown in the Observatory: data cutoff, scenario assumptions,
+uncertainty, evidence class and validation status (from the Phase 14 scorecard, never hand-edited)."""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import pandas as pd
+
+# forecast family -> (Phase 14 component, how its validation is read)
+FAMILY = {
+    "capability": ("capability ensemble", "85% interval coverage on held-out METR points; 2 CUSUM drift alarms"),
+    "adoption": ("adoption curves", "5-year MAE 4.9 pp (linear) - hierarchical model 6.9 pp; held-out coverage 82% after conformal"),
+    "macro": ("macro SFC model", "UNVALIDATED - no historical episode of comparable AI substitution exists"),
+    "occupations": ("occupation outlook", "inputs validated separately (BLS projections, task exposure); the combination is unvalidated"),
+    "emergence": ("emerging occupations", "FAILED backtest 2015-18: precision@20 0.05, recall 0.16 vs null 0.17 - treat as exploratory"),
+    "industries": ("industry growth", "Spearman 0.50 out of sample; top-quintile precision 0.35; sector formation 0.67"),
+    "skills": ("skill outlook", "skill premia rank 0.79 (stable 0.96); skill momentum FAILED (0.08)"),
+    "recommendations": ("career recommendations", "precision@10 0.65 vs same-group 0.56, wage 0.40, base 0.33"),
+    "resources": ("resources", "measured trends for energy, infrastructure, attention, distribution; others unvalidated or no data"),
+    "narrative": ("daily-life narrative", "ILLUSTRATIVE - generated from model outputs, not a measurement"),
+}
+STATUS = {"capability": "validated", "adoption": "validated", "macro": "unvalidated", "occupations": "partial",
+          "emergence": "failed", "industries": "validated", "skills": "partial", "recommendations": "validated",
+          "resources": "partial", "narrative": "illustrative"}
+SCENARIOS = {"slow": "AI capability grows at the slow end of the Phase 2 ensemble; adoption follows the lower adoption curve",
+             "base": "median capability trend; median adoption curve",
+             "fast": "fast end of the capability ensemble; upper adoption curve"}
+MECHANISMS = {"demand_only": "hours saved by AI reduce labor demand; no new tasks are created (pessimistic bound)",
+              "with_new_tasks": "30-80% of saved hours become new tasks (Acemoglu-Restrepo reinstatement; class H hypothesis)"}
+
+
+def data_cutoff(root: Path) -> str:
+    log = root / "data" / "vintages" / "ingest_log.jsonl"
+    if log.exists():
+        lines = [json.loads(x) for x in log.read_text().splitlines() if x.strip()]
+        dates = [x.get("date") or x.get("ingested_at", "")[:10] for x in lines]
+        dates = [d for d in dates if d]
+        if dates:
+            return max(dates)
+    g = pd.read_csv(root / "data" / "snapshots" / "fred_genai_adoption.csv")
+    return str(g.iloc[-1, 0])
+
+
+def card(family: str, root: Path, scenario: str | None = None, mechanism: str | None = None, uncertainty: str = "") -> dict:
+    comp, val = FAMILY[family]
+    return {"forecast": comp, "data_cutoff": data_cutoff(root), "scenario": SCENARIOS.get(scenario, "all scenarios pooled") if scenario else "n/a",
+            "mechanism": MECHANISMS.get(mechanism, "") if mechanism else "", "uncertainty": uncertainty,
+            "validation_status": STATUS[family], "validation": val,
+            "type": "illustrative narrative" if family == "narrative" else "conditional simulation (not a prediction)"
+            if family in ("macro", "occupations", "resources") else "forecast with measured track record"
+            if STATUS[family] == "validated" else "exploratory model output"}

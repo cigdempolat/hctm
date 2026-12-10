@@ -1,0 +1,16 @@
+{
+ "genai_adoption": {
+  "value": 2.084485382,
+  "date": "2026-07-01",
+  "unit": "% of US adults using generative AI",
+  "source": "FRED / St. Louis Fed Real-Time Population Survey",
+  "evidence": "data"
+ },
+ "capability_horizon_median_hours_2030": {
+  "value": 10427.579321854537,
+  "p10": 32.40075740949202,
+  "p90": 194990.9698551269,
+  "source": "Phase 2 ensemble on METR task-horizon data",
+  "evidence": "model"
+ }
+}
