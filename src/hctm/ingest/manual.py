@@ -27,6 +27,10 @@ SOURCES = {
     "census_occ_codes": "https://www.census.gov/topics/employment/industry-occupation/guidance/code-lists.html",
     "bea_pce_product": "https://apps.bea.gov/iTable/",
     "delriochanona": "https://zenodo.org/record/4453162",
+    "esco_classification": "https://esco.ec.europa.eu/en/use-esco/download",
+    "esco_onet_crosswalk": "https://esco.ec.europa.eu/en/use-esco/other-crosswalks",
+    "dot_titles_1939_1991": "https://doi.org/10.7910/DVN/DQW8IP",
+    "new_frontiers_readme": "https://doi.org/10.7910/DVN/7RYD2E",
     "atus_history": "https://www.bls.gov/tus/",
     "oews_industry": "https://www.bls.gov/oes/tables.htm",
     "ep_occupation": "https://www.bls.gov/emp/data/occupational-data.htm",
@@ -57,6 +61,15 @@ def sha256(p: Path) -> str:
 def identify(p: Path) -> dict:
     """Return {'kind', 'description', 'years'} or kind='unknown'."""
     nm = p.name.lower()
+    if nm.startswith("esco dataset"):
+        return {"kind": "esco_classification", "years": [], "description": "ESCO v1.2.1 classification, English CSV (V4 Phase 19)"}
+    if nm.startswith("onet_(occupations)"):
+        return {"kind": "esco_onet_crosswalk", "years": [], "description": "ESCO-O*NET occupation crosswalk (ESCO Secretariat + US DOL, v1 Sep-2022)"}
+    if nm == "dataverse_files.zip":
+        return {"kind": "dot_titles_1939_1991", "years": [1939, 1949, 1965, 1977, 1991],
+                "description": "Dictionary of Occupational Titles text, editions 1939-1991 (Autor et al. 'Dictionary of Titles', Harvard Dataverse DQW8IP) (V4 Phase 18)"}
+    if nm == "new_frontiers_readme.docx":
+        return {"kind": "new_frontiers_readme", "years": [], "description": "README of the New Frontiers replication package (DVN/7RYD2E); data not included (>1 TB, hosted elsewhere)"}
     if nm.startswith("atussum"):
         return {"kind": "atus_history", "years": [], "description": "ATUS multi-year Activity Summary file (Phase 9b)"}
     if nm == "online_repository.zip":
