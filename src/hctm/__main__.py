@@ -35,7 +35,7 @@ def main(argv: list[str] | None = None) -> int:
     p14 = sub.add_parser("phase14", help="independent scientific validation, prospective registry, model card")
     p14.add_argument("--draws", type=int, default=20)
     p15 = sub.add_parser("phase15", help="Future Observatory outlooks (today, 2030, 2035) for app/observatory.py")
-    p15.add_argument("--draws", type=int, default=20)
+    p15.add_argument("--draws", type=int, default=200)
     up = sub.add_parser("update", help="continuous intelligence: status, quality, changes, drift, vintages, revisions")
     up.add_argument("--vintage", help="freeze current outputs as a new forecast vintage with this label")
     up.add_argument("--compare", nargs=2, metavar=("OLD", "NEW"), help="revision report between two vintage names")
@@ -99,6 +99,8 @@ def main(argv: list[str] | None = None) -> int:
     if args.cmd == "phase15":
         from hctm.observatory.outlook import build as build15
         b = build15(paths, n=args.draws)
+        from hctm.observatory.report import write as write15
+        write15(paths.root, args.draws)
         print(b["occ"].groupby(["horizon", "mechanism", "category"]).size())
         print("outputs: reports/phase15/  app: streamlit run app/observatory.py")
         return 0

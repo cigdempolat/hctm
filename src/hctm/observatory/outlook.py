@@ -27,7 +27,7 @@ def _q(a, axis=0):
     return np.median(a, axis), np.quantile(a, 0.1, axis), np.quantile(a, 0.9, axis)
 
 
-def run_models(paths: Paths, n: int = 20, seed: int = 0) -> dict:
+def run_models(paths: Paths, n: int = 200, seed: int = 0) -> dict:
     inp = load_inputs(paths)
     cal = mcalib.build(paths, inp)
     T, no = len(P8.YEARS), len(inp["base"])
@@ -84,8 +84,10 @@ def occupations(paths: Paths, S_all: dict, order: list[str], seed: int = 0) -> p
             allS = allS * (1 - rho)
         d = 100 * (bls[None, :] * (1 - allS) - 1)
         md, lo, hi = _q(d)
-        f = 1.0 if mech == "demand_only" else 0.45
-        per = {sc: 100 * (bls * (1 - f * np.median(S[:, t, :][:, idx], 0)) - 1) for sc, S in S_all.items()}
+        per, k0 = {}, 0
+        for sc, S in S_all.items():  # per-scenario median uses that scenario's own draws (and rho draws)
+            per[sc] = np.median(d[k0:k0 + S.shape[0]], 0)
+            k0 += S.shape[0]
         df = pd.DataFrame({"horizon": h, "mechanism": mech, "soc": occ.index, "occupation": occ["occupation"].to_numpy(), "emp_2025": occ["emp_2025"].to_numpy(),
                            "wage": occ["wage"].to_numpy(), "bls_change_pct": 100 * (bls - 1), "ai_hours_saved_pct": 100 * np.median(allS, 0),
                            "change_median_pct": md, "change_p10_pct": lo, "change_p90_pct": hi,
@@ -201,7 +203,7 @@ def today(paths: Paths) -> dict:
     return out
 
 
-def build(paths: Paths, n: int = 20) -> dict:
+def build(paths: Paths, n: int = 200) -> dict:
     out = paths.root / "reports" / "phase15"
     out.mkdir(parents=True, exist_ok=True)
     r = run_models(paths, n=n)

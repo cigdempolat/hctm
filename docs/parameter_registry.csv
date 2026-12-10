@@ -71,3 +71,6 @@ regulation_proxy_delay,2-5,years,X,SOC-prefix and safety proxy,labor_v3/task_cap
 reinstatement_rho_alt,0-0.8,share,H,structural alternative,economy/msfc.py,hypothesis
 copula_correlations,see sensitivity/structural.py,-,X,assumed,sensitivity/structural.py,assumption
 transfers_indexed,CPI,-,O,SSA COLA formula (CPI-W),economy/msfc.py,verified
+phase15_less_threshold,-10 % median and p90 < 0,%,X,Observatory label 'significantly less'; chosen to need the whole 80% range below zero,observatory/outlook.py,assumption
+phase15_more_threshold,+5 % median and p10 > 0,%,X,Observatory label 'significantly more' (lower bar because BLS growth paths are smaller than declines),observatory/outlook.py,assumption
+phase15_draws,200,draws per scenario,X,Monte Carlo size; demand-only medians stable to <0.1M across seeds,observatory/outlook.py,assumption

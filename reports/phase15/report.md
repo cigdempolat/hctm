@@ -1,40 +1,39 @@
 # Phase 15 report - Future Observatory
 
-Outputs: `reports/phase15/` (macro_outlook, sector_outlook, occupation_outlook, skills_2030/2035, resources, today).
-App: `streamlit run app/observatory.py` (11 pages). Rebuild: `python -m hctm phase15`. All numbers are conditional
-simulations from saved models (Phases 2-12), 20 draws per scenario; nothing is a probability-weighted prediction.
+Outputs: `reports/phase15/`. App: `streamlit run app/observatory.py` (11 pages). Rebuild: `python -m hctm phase15`.
+All numbers are conditional simulations from saved models (Phases 2-12), 200 draws per scenario; nothing is a
+probability-weighted prediction. Medians are reported (the Phase 8 table reports means; the jobs distribution is
+skewed, so the Phase 8 mean of -8.9M corresponds to a median of about -7M).
 
 ## Macro (base scenario; median and 80% range vs the no-AI path)
-| horizon | scenario | mechanism | jobs (M) | unemployment % | real GDP % | Q1 real income % |
-|---|---|---|---|---|---|---|
-| 2030 | base | demand_only | -6.2 (-11.0 to -4.6) | 8.3 (7.2 to 11.4) | 0.7 (0.2 to 1.0) | 0.3 (-0.2 to 0.8) |
-| 2030 | base | with_new_tasks | -1.0 (-3.7 to 1.2) | 4.9 (3.4 to 6.7) | 1.4 (1.0 to 2.1) | 1.0 (0.3 to 1.5) |
-| 2035 | base | demand_only | -13.3 (-20.7 to -10.4) | 12.8 (11.0 to 17.6) | 0.1 (-0.7 to 0.6) | -0.8 (-1.7 to 0.1) |
-| 2035 | base | with_new_tasks | -3.8 (-9.0 to 0.6) | 6.6 (3.8 to 10.0) | 1.2 (0.7 to 2.4) | 0.5 (-0.3 to 1.7) |
+| horizon | mechanism | jobs (M) | unemployment % | real GDP % | Q1 real income % |
+|---|---|---|---|---|---|
+| 2030 | demand_only | -6.9 (-13.7 to -4.3) | 8.8 (7.0 to 13.2) | 0.7 (0.2 to 1.1) | 0.5 (-0.2 to 1.3) |
+| 2030 | with_new_tasks | -1.0 (-4.6 to 0.8) | 4.9 (3.7 to 7.2) | 1.5 (1.0 to 2.1) | 1.0 (0.5 to 1.9) |
+| 2035 | demand_only | -13.1 (-23.8 to -9.4) | 12.7 (10.3 to 19.6) | 0.1 (-0.7 to 0.8) | -0.5 (-1.7 to 0.8) |
+| 2035 | with_new_tasks | -3.5 (-9.5 to -0.3) | 6.5 (4.4 to 10.3) | 1.4 (0.6 to 2.5) | 0.6 (-0.4 to 2.2) |
 
-Reading: by 2035 the mechanism (whether saved hours turn into new tasks, class H) matters far more than the
-capability scenario. The pessimistic bound gives 12.8% unemployment; with reinstatement 6.6%.
+By 2035 the mechanism (whether saved hours turn into new tasks, class H) matters more than the capability scenario.
 
 ## Occupations (all scenarios pooled)
-| horizon | mechanism | category | occupations | workers 2025 |
-|---|---|---|---|---|
-| 2030 | demand_only | mixed / stable | 712 | 140.4M |
-| 2030 | demand_only | significantly less | 48 | 1.9M |
-| 2030 | demand_only | significantly more | 11 | 1.4M |
-| 2030 | with_new_tasks | mixed / stable | 721 | 139.2M |
-| 2030 | with_new_tasks | significantly less | 23 | 0.7M |
-| 2030 | with_new_tasks | significantly more | 27 | 3.7M |
-| 2035 | demand_only | mixed / stable | 530 | 101.3M |
-| 2035 | demand_only | significantly less | 211 | 39.0M |
-| 2035 | demand_only | significantly more | 30 | 3.4M |
-| 2035 | with_new_tasks | mixed / stable | 606 | 119.8M |
-| 2035 | with_new_tasks | significantly less | 86 | 8.6M |
-| 2035 | with_new_tasks | significantly more | 79 | 15.3M |
+| horizon | mechanism | category | occupations | workers 2025 | AI main driver |
+|---|---|---|---|---|---|
+| 2030 | demand_only | mixed / stable | 699 | 131.2M | 86% |
+| 2030 | demand_only | significantly less | 63 | 11.4M | 43% |
+| 2030 | demand_only | significantly more | 9 | 1.0M | 0% |
+| 2030 | with_new_tasks | mixed / stable | 723 | 139.3M | 54% |
+| 2030 | with_new_tasks | significantly less | 23 | 0.7M | 0% |
+| 2030 | with_new_tasks | significantly more | 25 | 3.7M | 0% |
+| 2035 | demand_only | mixed / stable | 545 | 105.3M | 82% |
+| 2035 | demand_only | significantly less | 200 | 35.7M | 74% |
+| 2035 | demand_only | significantly more | 26 | 2.7M | 0% |
+| 2035 | with_new_tasks | mixed / stable | 606 | 119.9M | 52% |
+| 2035 | with_new_tasks | significantly less | 89 | 8.7M | 8% |
+| 2035 | with_new_tasks | significantly more | 76 | 15.1M | 0% |
 
 Negative finding: every 'significantly more' occupation is driven by the BLS trend (aging, energy transition), not by
-AI. The occupation model has no channel through which AI *raises* demand for a specific occupation; that channel exists
-only at sector level in the macro model. AI is the main driver for 23% of 'significantly less' occupations in 2030
-(pessimistic bound) and 76% in 2035.
+AI. The occupation layer has no channel through which AI raises demand for a specific occupation; that channel exists
+only at sector level in the macro model.
 
 ## Resources
 | resource | status | value | source |
@@ -57,7 +56,8 @@ only at sector level in the macro model. AI is the main driver for 23% of 'signi
 | free time | abundant | +4.3 (2.5 to 6.9) | Phase 9b needs engine |
 | household admin & shopping | abundant | -5.1 | Phase 9b needs engine |
 
-## Not done / limits
-- 2035 daily hours are not modelled (Phase 6 stops at 2030); 2035 narratives state this explicitly.
-- Career navigator stays at 2030 (its validated horizon).
-- Emerging occupations failed their backtest; shown with a warning.
+## Limits
+- 2035 daily hours are not modelled (Phase 6 stops at 2030); 2035 narratives say so.
+- Career navigator stays at 2030 (its validated horizon). Emerging occupations failed their backtest; shown with a warning.
+- Monte Carlo: with 200 draws the demand-only medians move by <0.1M across seeds; with-new-tasks medians move by about
+  0.6M because the reinstatement share is itself drawn.
