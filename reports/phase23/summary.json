@@ -1,0 +1,17 @@
+{
+  "n_insights": 10,
+  "n_statements": 88,
+  "n_facts": 154,
+  "traceability_problems": [],
+  "n_changepoint_series": 31,
+  "n_significant_fdr10": 10,
+  "changepoint_check": {
+    "n": 22,
+    "ar1_phi": 0.5,
+    "shift_sd": 1.5,
+    "false_positive_rate_at_5pct": 0.175,
+    "power_at_5pct": 0.515,
+    "reps": 200
+  },
+  "evidence_rows": 76
+}

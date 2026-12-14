@@ -37,6 +37,7 @@ def main(argv: list[str] | None = None) -> int:
     p15 = sub.add_parser("phase15", help="Future Observatory outlooks (today, 2030, 2035) for app/observatory.py")
     p15.add_argument("--draws", type=int, default=200)
     sub.add_parser("phase22", help="V4 scenario-conditioned life simulation")
+    sub.add_parser("phase23", help="V4 insight engine")
     sub.add_parser("phase21", help="V4 career recommendation V2")
     sub.add_parser("phase20", help="V4 business opportunity records")
     p19 = sub.add_parser("phase19", help="V4 dynamic skill intelligence V2")
@@ -109,6 +110,11 @@ def main(argv: list[str] | None = None) -> int:
         print("report: reports/phase14/VALIDATION_REPORT.md")
         return 0
 
+    if args.cmd == "phase23":
+        import json as _j
+        from hctm.insights.run import run as _r
+        print(_j.dumps(_r(paths.root), indent=1, default=str))
+        return 0
     if args.cmd == "phase22":
         from hctm.life import run as R22
         r = R22.run(paths.root)

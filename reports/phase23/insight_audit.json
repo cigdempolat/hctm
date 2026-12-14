@@ -1,0 +1,2040 @@
+[
+ {
+  "tag": "model",
+  "template": "In 2030 the base scenario with new tasks gives a net jobs change of {t} million relative to no AI; without new tasks it is {t0} million.",
+  "text": "In 2030 the base scenario with new tasks gives a net jobs change of -1.4 million relative to no AI; without new tasks it is -7.2 million.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/scenario_comparison.csv",
+    "col": "total_base_m",
+    "where": {
+     "horizon": 2030,
+     "mechanism": "with_new_tasks"
+    },
+    "value": -1.3988708459427803
+   },
+   "t0": {
+    "file": "reports/phase23/scenario_comparison.csv",
+    "col": "total_base_m",
+    "where": {
+     "horizon": 2030,
+     "mechanism": "demand_only"
+    },
+    "value": -7.178613675399244
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "Displacement alone is {d} million in the base scenario for 2030; the new-tasks channel adds {n} million.",
+  "text": "Displacement alone is -8.4 million in the base scenario for 2030; the new-tasks channel adds +4.7 million.",
+  "facts": {
+   "d": {
+    "file": "reports/phase23/decomposition.csv",
+    "col": "displacement_m",
+    "where": {
+     "horizon": 2030,
+     "scenario": "base",
+     "mechanism": "with_new_tasks"
+    },
+    "value": -8.41653212513302
+   },
+   "n": {
+    "file": "reports/phase23/decomposition.csv",
+    "col": "new_tasks_m",
+    "where": {
+     "horizon": 2030,
+     "scenario": "base",
+     "mechanism": "with_new_tasks"
+    },
+    "value": 4.668619039870562
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "By 2035 the base total is {t} million with new tasks, so the effect continues beyond 2030.",
+  "text": "By 2035 the base total is -3.8 million with new tasks, so the effect continues beyond 2030.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/scenario_comparison.csv",
+    "col": "total_base_m",
+    "where": {
+     "horizon": 2035,
+     "mechanism": "with_new_tasks"
+    },
+    "value": -3.847961088403359
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "Product-demand and new-activity channels add {p} and {a} million jobs in the base 2030 case.",
+  "text": "Product-demand and new-activity channels add +0.6 and +1.0 million jobs in the base 2030 case.",
+  "facts": {
+   "p": {
+    "file": "reports/phase23/decomposition.csv",
+    "col": "product_demand_direct_m",
+    "where": {
+     "horizon": 2030,
+     "scenario": "base",
+     "mechanism": "with_new_tasks"
+    },
+    "value": 0.5513375949771304
+   },
+   "a": {
+    "file": "reports/phase23/decomposition.csv",
+    "col": "new_activity_direct_m",
+    "where": {
+     "horizon": 2030,
+     "scenario": "base",
+     "mechanism": "with_new_tasks"
+    },
+    "value": 1.0308985307319405
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "Occupations most exposed are listed in the occupation insight; at the aggregate level the slow-to-fast spread in 2030 with new tasks is {s} million jobs.",
+  "text": "Occupations most exposed are listed in the occupation insight; at the aggregate level the slow-to-fast spread in 2030 with new tasks is 2.7 million jobs.",
+  "facts": {
+   "s": {
+    "file": "reports/phase23/scenario_comparison.csv",
+    "col": "total_spread_m",
+    "where": {
+     "horizon": 2030,
+     "mechanism": "with_new_tasks"
+    },
+    "value": 2.730948101044327
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "See the opportunity table: records are unscored hypotheses; market size is unknown.",
+  "text": "See the opportunity table: records are unscored hypotheses; market size is unknown.",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "Treat the range between scenarios, not a single number, as the planning input: the 2030 unemployment rate spans {a} to {b} percent across scenarios with new tasks.",
+  "text": "Treat the range between scenarios, not a single number, as the planning input: the 2030 unemployment rate spans 5.57 to 3.77 percent across scenarios with new tasks.",
+  "facts": {
+   "a": {
+    "file": "reports/phase23/scenario_comparison.csv",
+    "col": "u_slow",
+    "where": {
+     "horizon": 2030,
+     "mechanism": "with_new_tasks"
+    },
+    "value": 5.56580895626904
+   },
+   "b": {
+    "file": "reports/phase23/scenario_comparison.csv",
+    "col": "u_fast",
+    "where": {
+     "horizon": 2030,
+     "mechanism": "with_new_tasks"
+    },
+    "value": 3.769594567287272
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "The reinstatement assumption alone moves the 2030 base total by {r} million jobs (with versus without new tasks).",
+  "text": "The reinstatement assumption alone moves the 2030 base total by +5.8 million jobs (with versus without new tasks).",
+  "facts": {
+   "r": {
+    "file": "reports/phase23/mechanism_sensitivity.csv",
+    "col": "reinstatement_effect_m",
+    "where": {
+     "horizon": 2030,
+     "scenario": "base"
+    },
+    "value": 5.779742829456464
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Macro projections are unvalidated against realised outcomes; aggregates are conditional simulations.",
+  "text": "Macro projections are unvalidated against realised outcomes; aggregates are conditional simulations.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Task-level exposure to AI changes demand for specific occupations relative to a no-AI baseline.",
+  "text": "Task-level exposure to AI changes demand for specific occupations relative to a no-AI baseline.",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "{n}: main driver is {d}.",
+  "text": "Real Estate Brokers: main driver is displacement.",
+  "facts": {
+   "n": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "occupation",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "41-9021"
+    },
+    "value": "Real Estate Brokers"
+   },
+   "d": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "main_driver",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "41-9021"
+    },
+    "value": "displacement"
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "{n}: main driver is {d}.",
+  "text": "Court, Municipal, and License Clerks: main driver is displacement.",
+  "facts": {
+   "n": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "occupation",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "43-4031"
+    },
+    "value": "Court, Municipal, and License Clerks"
+   },
+   "d": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "main_driver",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "43-4031"
+    },
+    "value": "displacement"
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "{n}: main driver is {d}.",
+  "text": "Tax Examiners and Collectors, and Revenue Agents: main driver is displacement.",
+  "facts": {
+   "n": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "occupation",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "13-2081"
+    },
+    "value": "Tax Examiners and Collectors, and Revenue Agents"
+   },
+   "d": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "main_driver",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "13-2081"
+    },
+    "value": "displacement"
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Horizon: 2030 (2035 available in the same file).",
+  "text": "Horizon: 2030 (2035 available in the same file).",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "{n}: {v} percent versus no AI in 2030 (interval {a} to {b}).",
+  "text": "Tapers: +2.3 percent versus no AI in 2030 (interval -3.3 to +3.6).",
+  "facts": {
+   "n": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "occupation",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "47-2082"
+    },
+    "value": "Tapers"
+   },
+   "v": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "vs_no_ai_median_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "47-2082"
+    },
+    "value": 2.349259896517641
+   },
+   "a": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "change_p10_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "47-2082"
+    },
+    "value": -3.301161389745931
+   },
+   "b": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "change_p90_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "47-2082"
+    },
+    "value": 3.6281705783293448
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "{n}: {v} percent versus no AI in 2030 (interval {a} to {b}).",
+  "text": "Fiberglass Laminators and Fabricators: +2.3 percent versus no AI in 2030 (interval -9.5 to -3.6).",
+  "facts": {
+   "n": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "occupation",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "51-2051"
+    },
+    "value": "Fiberglass Laminators and Fabricators"
+   },
+   "v": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "vs_no_ai_median_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "51-2051"
+    },
+    "value": 2.2759081900731397
+   },
+   "a": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "change_p10_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "51-2051"
+    },
+    "value": -9.456204552024111
+   },
+   "b": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "change_p90_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "51-2051"
+    },
+    "value": -3.571415799025025
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "{n}: {v} percent versus no AI in 2030 (interval {a} to {b}).",
+  "text": "Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders: +2.3 percent versus no AI in 2030 (interval -3.0 to +3.6).",
+  "facts": {
+   "n": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "occupation",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "51-6064"
+    },
+    "value": "Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders"
+   },
+   "v": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "vs_no_ai_median_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "51-6064"
+    },
+    "value": 2.2611142355483005
+   },
+   "a": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "change_p10_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "51-6064"
+    },
+    "value": -2.9549887522115723
+   },
+   "b": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "change_p90_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "51-6064"
+    },
+    "value": 3.597945154538622
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "{n}: {v} percent versus no AI in 2030 (interval {a} to {b}).",
+  "text": "Real Estate Brokers: -3.1 percent versus no AI in 2030 (interval -13.1 to -5.1).",
+  "facts": {
+   "n": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "occupation",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "41-9021"
+    },
+    "value": "Real Estate Brokers"
+   },
+   "v": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "vs_no_ai_median_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "41-9021"
+    },
+    "value": -3.0710228699025066
+   },
+   "a": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "change_p10_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "41-9021"
+    },
+    "value": -13.105809518126952
+   },
+   "b": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "change_p90_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "41-9021"
+    },
+    "value": -5.11825370776458
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "{n}: {v} percent versus no AI in 2030 (interval {a} to {b}).",
+  "text": "Court, Municipal, and License Clerks: -2.9 percent versus no AI in 2030 (interval -6.5 to +0.5).",
+  "facts": {
+   "n": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "occupation",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "43-4031"
+    },
+    "value": "Court, Municipal, and License Clerks"
+   },
+   "v": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "vs_no_ai_median_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "43-4031"
+    },
+    "value": -2.92123350917336
+   },
+   "a": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "change_p10_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "43-4031"
+    },
+    "value": -6.522757496458878
+   },
+   "b": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "change_p90_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "43-4031"
+    },
+    "value": 0.4595726072248252
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "{n}: {v} percent versus no AI in 2030 (interval {a} to {b}).",
+  "text": "Tax Examiners and Collectors, and Revenue Agents: -2.9 percent versus no AI in 2030 (interval -6.6 to +0.2).",
+  "facts": {
+   "n": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "occupation",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "13-2081"
+    },
+    "value": "Tax Examiners and Collectors, and Revenue Agents"
+   },
+   "v": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "vs_no_ai_median_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "13-2081"
+    },
+    "value": -2.896369055224329
+   },
+   "a": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "change_p10_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "13-2081"
+    },
+    "value": -6.609368454076017
+   },
+   "b": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "change_p90_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "13-2081"
+    },
+    "value": 0.1999218270201464
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Roles that gain relative to no AI are candidates for pathways; see career insights.",
+  "text": "Roles that gain relative to no AI are candidates for pathways; see career insights.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "People in the vulnerable occupations should compare adjacent pathways under all three scenarios (career pathway analysis).",
+  "text": "People in the vulnerable occupations should compare adjacent pathways under all three scenarios (career pathway analysis).",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Occupation-level outlook has no outcome validation; the intervals reflect parameter uncertainty only.",
+  "text": "Occupation-level outlook has no outcome validation; the intervals reflect parameter uncertainty only.",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "Required growth in {r} is {q} percent a year versus {c} percent of measured capacity at the upper-percentile historical rate.",
+  "text": "Required growth in energy is 2.99 percent a year versus 2.01 percent of measured capacity at the upper-percentile historical rate.",
+  "facts": {
+   "r": {
+    "file": "reports/phase23/bottlenecks.csv",
+    "col": "resource",
+    "where": {
+     "resource": "energy",
+     "case": "BLS + HCTM AI median"
+    },
+    "value": "energy"
+   },
+   "q": {
+    "file": "reports/phase23/bottlenecks.csv",
+    "col": "required_pct",
+    "where": {
+     "resource": "energy",
+     "case": "BLS + HCTM AI median"
+    },
+    "value": 2.98739136981938
+   },
+   "c": {
+    "file": "reports/phase23/bottlenecks.csv",
+    "col": "capacity_p90_pct",
+    "where": {
+     "resource": "energy",
+     "case": "BLS + HCTM AI median"
+    },
+    "value": 2.01253501443602
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "Required growth in {r} is {q} percent a year versus {c} percent of measured capacity at the upper-percentile historical rate.",
+  "text": "Required growth in energy is 3.35 percent a year versus 2.01 percent of measured capacity at the upper-percentile historical rate.",
+  "facts": {
+   "r": {
+    "file": "reports/phase23/bottlenecks.csv",
+    "col": "resource",
+    "where": {
+     "resource": "energy",
+     "case": "BLS + HCTM AI p90"
+    },
+    "value": "energy"
+   },
+   "q": {
+    "file": "reports/phase23/bottlenecks.csv",
+    "col": "required_pct",
+    "where": {
+     "resource": "energy",
+     "case": "BLS + HCTM AI p90"
+    },
+    "value": 3.34560914013641
+   },
+   "c": {
+    "file": "reports/phase23/bottlenecks.csv",
+    "col": "capacity_p90_pct",
+    "where": {
+     "resource": "energy",
+     "case": "BLS + HCTM AI p90"
+    },
+    "value": 2.01253501443602
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Pressure is required growth divided by the upper-percentile historical capacity growth; values above one mean binding.",
+  "text": "Pressure is required growth divided by the upper-percentile historical capacity growth; values above one mean binding.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Applies to the 2025 to 2030 projection window.",
+  "text": "Applies to the 2025 to 2030 projection window.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Providers of the constrained resource gain pricing power; this is not modelled.",
+  "text": "Providers of the constrained resource gain pricing power; this is not modelled.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Sectors depending on constrained resources face slower growth.",
+  "text": "Sectors depending on constrained resources face slower growth.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Efficiency and alternative supply in the binding resource are candidate opportunities (unscored).",
+  "text": "Efficiency and alternative supply in the binding resource are candidate opportunities (unscored).",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Check whether the binding resource affects your sector before relying on high-growth scenarios.",
+  "text": "Check whether the binding resource affects your sector before relying on high-growth scenarios.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Capacity is extrapolated from 2015 to 2025 history; supply shocks or new technology could break it.",
+  "text": "Capacity is extrapolated from 2015 to 2025 history; supply shocks or new technology could break it.",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "Employment-group shares shift with scenario unemployment; unemployed share is {u} in the base 2030 case.",
+  "text": "Employment-group shares shift with scenario unemployment; unemployed share is 0.034 in the base 2030 case.",
+  "facts": {
+   "u": {
+    "file": "reports/phase22/life_days_scenarios.csv",
+    "col": "share",
+    "where": {
+     "horizon": 2030,
+     "scenario": "base",
+     "mechanism": "with_new_tasks",
+     "tech": "none",
+     "group": "unemployed"
+    },
+    "value": 0.0344433684426522
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Group-level ATUS time use is reweighted by scenario shares (composition effect only).",
+  "text": "Group-level ATUS time use is reweighted by scenario shares (composition effect only).",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "2030 only; 2035 technology time savings are not modelled.",
+  "text": "2030 only; 2035 technology time savings are not modelled.",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "Observed association: unemployed people report more leisure minutes ({l}) than full-time workers ({w}) per day, not a causal benefit.",
+  "text": "Observed association: unemployed people report more leisure minutes (356) than full-time workers (239) per day, not a causal benefit.",
+  "facts": {
+   "l": {
+    "file": "reports/phase22/life_days_scenarios.csv",
+    "col": "leisure",
+    "where": {
+     "horizon": 2030,
+     "scenario": "base",
+     "mechanism": "with_new_tasks",
+     "tech": "none",
+     "group": "unemployed"
+    },
+    "value": 355.5511130620303
+   },
+   "w": {
+    "file": "reports/phase22/life_days_scenarios.csv",
+    "col": "leisure",
+    "where": {
+     "horizon": 2030,
+     "scenario": "base",
+     "mechanism": "with_new_tasks",
+     "tech": "none",
+     "group": "employed_full_time"
+    },
+    "value": 239.02653139638755
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "Unemployed people have fewer work minutes ({a}) than full-time workers ({b}) per day.",
+  "text": "Unemployed people have fewer work minutes (31) than full-time workers (365) per day.",
+  "facts": {
+   "a": {
+    "file": "reports/phase22/life_days_scenarios.csv",
+    "col": "work",
+    "where": {
+     "horizon": 2030,
+     "scenario": "base",
+     "mechanism": "with_new_tasks",
+     "tech": "none",
+     "group": "unemployed"
+    },
+    "value": 31.297272638683037
+   },
+   "b": {
+    "file": "reports/phase22/life_days_scenarios.csv",
+    "col": "work",
+    "where": {
+     "horizon": 2030,
+     "scenario": "base",
+     "mechanism": "with_new_tasks",
+     "tech": "none",
+     "group": "employed_full_time"
+    },
+    "value": 365.1385429982885
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Not modelled.",
+  "text": "Not modelled.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Use for scenario thinking only; the composition model did not beat a last-value baseline in hindcast.",
+  "text": "Use for scenario thinking only; the composition model did not beat a last-value baseline in hindcast.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "ATUS hindcast gain over last value was negative; self-employed people are unavailable in the data.",
+  "text": "ATUS hindcast gain over last value was negative; self-employed people are unavailable in the data.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Demand for the current occupation differs by scenario (occupational demand model).",
+  "text": "Demand for the current occupation differs by scenario (occupational demand model).",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "It ranks at the {p} level (share of feasible options at or below it) on wage and {q} on demand.",
+  "text": "It ranks at the 98% level (share of feasible options at or below it) on wage and 88% on demand.",
+  "facts": {
+   "p": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "wage_pct_among_feasible",
+    "where": {
+     "profile": "accountant",
+     "path_type": "adjacent"
+    },
+    "value": 0.9767441860465116
+   },
+   "q": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "demand_pct_among_feasible",
+    "where": {
+     "profile": "accountant",
+     "path_type": "adjacent"
+    },
+    "value": 0.8837209302325582
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Demand shown for 2030.",
+  "text": "Demand shown for 2030.",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "Lowest-regret move: {t} ({p}); wage ratio {w}, worst-scenario demand {d} percent, feasibility {f}, education gap {e} years.",
+  "text": "Lowest-regret move: Computer and Information Systems Managers (adjacent); wage ratio 2.08, worst-scenario demand +3.7 percent, feasibility 0.97, education gap 0.0 years.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "title",
+    "where": {
+     "profile": "accountant",
+     "path_type": "adjacent"
+    },
+    "value": "Computer and Information Systems Managers"
+   },
+   "p": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "path_type",
+    "where": {
+     "profile": "accountant",
+     "path_type": "adjacent"
+    },
+    "value": "adjacent"
+   },
+   "w": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "wage_ratio",
+    "where": {
+     "profile": "accountant",
+     "path_type": "adjacent"
+    },
+    "value": 2.0829044976534017
+   },
+   "d": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "worst_scenario_demand_pct",
+    "where": {
+     "profile": "accountant",
+     "path_type": "adjacent"
+    },
+    "value": 3.70910577791147
+   },
+   "f": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "feasibility",
+    "where": {
+     "profile": "accountant",
+     "path_type": "adjacent"
+    },
+    "value": 0.968181818181818
+   },
+   "e": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "edu_gap_years",
+    "where": {
+     "profile": "accountant",
+     "path_type": "adjacent"
+    },
+    "value": 0.0
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "Staying in {t}: worst-scenario 2030 demand change is {w} percent; label: {l}.",
+  "text": "Staying in Accountants and Auditors: worst-scenario 2030 demand change is -3.3 percent; label: not stable: declining in at least one scenario.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "title",
+    "where": {
+     "profile": "accountant",
+     "path_type": "stay"
+    },
+    "value": "Accountants and Auditors"
+   },
+   "w": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "worst_scenario_demand_pct",
+    "where": {
+     "profile": "accountant",
+     "path_type": "stay"
+    },
+    "value": -3.2884677527116937
+   },
+   "l": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "stability_label",
+    "where": {
+     "profile": "accountant",
+     "path_type": "stay"
+    },
+    "value": "not stable: declining in at least one scenario"
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "Lowest-regret move: {t} ({p}); wage ratio {w}, worst-scenario demand {d} percent, feasibility {f}, education gap {e} years.",
+  "text": "Lowest-regret move: Computer and Information Systems Managers (adjacent); wage ratio 2.08, worst-scenario demand +3.7 percent, feasibility 0.97, education gap 0.0 years.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "title",
+    "where": {
+     "profile": "accountant",
+     "path_type": "adjacent"
+    },
+    "value": "Computer and Information Systems Managers"
+   },
+   "p": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "path_type",
+    "where": {
+     "profile": "accountant",
+     "path_type": "adjacent"
+    },
+    "value": "adjacent"
+   },
+   "w": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "wage_ratio",
+    "where": {
+     "profile": "accountant",
+     "path_type": "adjacent"
+    },
+    "value": 2.0829044976534017
+   },
+   "d": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "worst_scenario_demand_pct",
+    "where": {
+     "profile": "accountant",
+     "path_type": "adjacent"
+    },
+    "value": 3.70910577791147
+   },
+   "f": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "feasibility",
+    "where": {
+     "profile": "accountant",
+     "path_type": "adjacent"
+    },
+    "value": 0.968181818181818
+   },
+   "e": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "edu_gap_years",
+    "where": {
+     "profile": "accountant",
+     "path_type": "adjacent"
+    },
+    "value": 0.0
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Compare the lowest-regret move with staying; check the learning plan (ESCO prerequisites, no durations).",
+  "text": "Compare the lowest-regret move with staying; check the learning plan (ESCO prerequisites, no durations).",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Feasibility is Census-level; outcomes after a move are not validated; profile is a worked example.",
+  "text": "Feasibility is Census-level; outcomes after a move are not validated; profile is a worked example.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Demand for the current occupation differs by scenario (occupational demand model).",
+  "text": "Demand for the current occupation differs by scenario (occupational demand model).",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "It ranks at the {p} level (share of feasible options at or below it) on wage and {q} on demand.",
+  "text": "It ranks at the 97% level (share of feasible options at or below it) on wage and 86% on demand.",
+  "facts": {
+   "p": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "wage_pct_among_feasible",
+    "where": {
+     "profile": "data_scientist",
+     "path_type": "multi_step"
+    },
+    "value": 0.9655172413793104
+   },
+   "q": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "demand_pct_among_feasible",
+    "where": {
+     "profile": "data_scientist",
+     "path_type": "multi_step"
+    },
+    "value": 0.8620689655172413
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Demand shown for 2030.",
+  "text": "Demand shown for 2030.",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "Lowest-regret move: {t} ({p}); wage ratio {w}, worst-scenario demand {d} percent, feasibility {f}, education gap {e} years.",
+  "text": "Lowest-regret move: Computer and Information Systems Managers (multi_step); wage ratio 1.44, worst-scenario demand +3.7 percent, feasibility 0.95, education gap 0.0 years.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "title",
+    "where": {
+     "profile": "data_scientist",
+     "path_type": "multi_step"
+    },
+    "value": "Computer and Information Systems Managers"
+   },
+   "p": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "path_type",
+    "where": {
+     "profile": "data_scientist",
+     "path_type": "multi_step"
+    },
+    "value": "multi_step"
+   },
+   "w": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "wage_ratio",
+    "where": {
+     "profile": "data_scientist",
+     "path_type": "multi_step"
+    },
+    "value": 1.4395113055467843
+   },
+   "d": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "worst_scenario_demand_pct",
+    "where": {
+     "profile": "data_scientist",
+     "path_type": "multi_step"
+    },
+    "value": 3.70910577791147
+   },
+   "f": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "feasibility",
+    "where": {
+     "profile": "data_scientist",
+     "path_type": "multi_step"
+    },
+    "value": 0.9545454545454546
+   },
+   "e": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "edu_gap_years",
+    "where": {
+     "profile": "data_scientist",
+     "path_type": "multi_step"
+    },
+    "value": 0.0
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "Staying in {t}: worst-scenario 2030 demand change is {w} percent; label: {l}.",
+  "text": "Staying in Data Scientists: worst-scenario 2030 demand change is +12.4 percent; label: stable or growing.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "title",
+    "where": {
+     "profile": "data_scientist",
+     "path_type": "stay"
+    },
+    "value": "Data Scientists"
+   },
+   "w": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "worst_scenario_demand_pct",
+    "where": {
+     "profile": "data_scientist",
+     "path_type": "stay"
+    },
+    "value": 12.39254128594546
+   },
+   "l": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "stability_label",
+    "where": {
+     "profile": "data_scientist",
+     "path_type": "stay"
+    },
+    "value": "stable or growing"
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "Lowest-regret move: {t} ({p}); wage ratio {w}, worst-scenario demand {d} percent, feasibility {f}, education gap {e} years.",
+  "text": "Lowest-regret move: Computer and Information Systems Managers (multi_step); wage ratio 1.44, worst-scenario demand +3.7 percent, feasibility 0.95, education gap 0.0 years.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "title",
+    "where": {
+     "profile": "data_scientist",
+     "path_type": "multi_step"
+    },
+    "value": "Computer and Information Systems Managers"
+   },
+   "p": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "path_type",
+    "where": {
+     "profile": "data_scientist",
+     "path_type": "multi_step"
+    },
+    "value": "multi_step"
+   },
+   "w": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "wage_ratio",
+    "where": {
+     "profile": "data_scientist",
+     "path_type": "multi_step"
+    },
+    "value": 1.4395113055467843
+   },
+   "d": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "worst_scenario_demand_pct",
+    "where": {
+     "profile": "data_scientist",
+     "path_type": "multi_step"
+    },
+    "value": 3.70910577791147
+   },
+   "f": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "feasibility",
+    "where": {
+     "profile": "data_scientist",
+     "path_type": "multi_step"
+    },
+    "value": 0.9545454545454546
+   },
+   "e": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "edu_gap_years",
+    "where": {
+     "profile": "data_scientist",
+     "path_type": "multi_step"
+    },
+    "value": 0.0
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Compare the lowest-regret move with staying; check the learning plan (ESCO prerequisites, no durations).",
+  "text": "Compare the lowest-regret move with staying; check the learning plan (ESCO prerequisites, no durations).",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Feasibility is Census-level; outcomes after a move are not validated; profile is a worked example.",
+  "text": "Feasibility is Census-level; outcomes after a move are not validated; profile is a worked example.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Demand for the current occupation differs by scenario (occupational demand model).",
+  "text": "Demand for the current occupation differs by scenario (occupational demand model).",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "It ranks at the {p} level (share of feasible options at or below it) on wage and {q} on demand.",
+  "text": "It ranks at the 97% level (share of feasible options at or below it) on wage and 86% on demand.",
+  "facts": {
+   "p": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "wage_pct_among_feasible",
+    "where": {
+     "profile": "data_scientist_income_first",
+     "path_type": "multi_step"
+    },
+    "value": 0.9655172413793104
+   },
+   "q": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "demand_pct_among_feasible",
+    "where": {
+     "profile": "data_scientist_income_first",
+     "path_type": "multi_step"
+    },
+    "value": 0.8620689655172413
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Demand shown for 2030.",
+  "text": "Demand shown for 2030.",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "Lowest-regret move: {t} ({p}); wage ratio {w}, worst-scenario demand {d} percent, feasibility {f}, education gap {e} years.",
+  "text": "Lowest-regret move: Computer and Information Systems Managers (multi_step); wage ratio 1.44, worst-scenario demand +3.7 percent, feasibility 0.95, education gap 0.0 years.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "title",
+    "where": {
+     "profile": "data_scientist_income_first",
+     "path_type": "multi_step"
+    },
+    "value": "Computer and Information Systems Managers"
+   },
+   "p": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "path_type",
+    "where": {
+     "profile": "data_scientist_income_first",
+     "path_type": "multi_step"
+    },
+    "value": "multi_step"
+   },
+   "w": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "wage_ratio",
+    "where": {
+     "profile": "data_scientist_income_first",
+     "path_type": "multi_step"
+    },
+    "value": 1.4395113055467843
+   },
+   "d": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "worst_scenario_demand_pct",
+    "where": {
+     "profile": "data_scientist_income_first",
+     "path_type": "multi_step"
+    },
+    "value": 3.70910577791147
+   },
+   "f": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "feasibility",
+    "where": {
+     "profile": "data_scientist_income_first",
+     "path_type": "multi_step"
+    },
+    "value": 0.9545454545454546
+   },
+   "e": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "edu_gap_years",
+    "where": {
+     "profile": "data_scientist_income_first",
+     "path_type": "multi_step"
+    },
+    "value": 0.0
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "Staying in {t}: worst-scenario 2030 demand change is {w} percent; label: {l}.",
+  "text": "Staying in Data Scientists: worst-scenario 2030 demand change is +12.4 percent; label: stable or growing.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "title",
+    "where": {
+     "profile": "data_scientist_income_first",
+     "path_type": "stay"
+    },
+    "value": "Data Scientists"
+   },
+   "w": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "worst_scenario_demand_pct",
+    "where": {
+     "profile": "data_scientist_income_first",
+     "path_type": "stay"
+    },
+    "value": 12.39254128594546
+   },
+   "l": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "stability_label",
+    "where": {
+     "profile": "data_scientist_income_first",
+     "path_type": "stay"
+    },
+    "value": "stable or growing"
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "Lowest-regret move: {t} ({p}); wage ratio {w}, worst-scenario demand {d} percent, feasibility {f}, education gap {e} years.",
+  "text": "Lowest-regret move: Computer and Information Systems Managers (multi_step); wage ratio 1.44, worst-scenario demand +3.7 percent, feasibility 0.95, education gap 0.0 years.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "title",
+    "where": {
+     "profile": "data_scientist_income_first",
+     "path_type": "multi_step"
+    },
+    "value": "Computer and Information Systems Managers"
+   },
+   "p": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "path_type",
+    "where": {
+     "profile": "data_scientist_income_first",
+     "path_type": "multi_step"
+    },
+    "value": "multi_step"
+   },
+   "w": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "wage_ratio",
+    "where": {
+     "profile": "data_scientist_income_first",
+     "path_type": "multi_step"
+    },
+    "value": 1.4395113055467843
+   },
+   "d": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "worst_scenario_demand_pct",
+    "where": {
+     "profile": "data_scientist_income_first",
+     "path_type": "multi_step"
+    },
+    "value": 3.70910577791147
+   },
+   "f": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "feasibility",
+    "where": {
+     "profile": "data_scientist_income_first",
+     "path_type": "multi_step"
+    },
+    "value": 0.9545454545454546
+   },
+   "e": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "edu_gap_years",
+    "where": {
+     "profile": "data_scientist_income_first",
+     "path_type": "multi_step"
+    },
+    "value": 0.0
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Compare the lowest-regret move with staying; check the learning plan (ESCO prerequisites, no durations).",
+  "text": "Compare the lowest-regret move with staying; check the learning plan (ESCO prerequisites, no durations).",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Feasibility is Census-level; outcomes after a move are not validated; profile is a worked example.",
+  "text": "Feasibility is Census-level; outcomes after a move are not validated; profile is a worked example.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Demand for the current occupation differs by scenario (occupational demand model).",
+  "text": "Demand for the current occupation differs by scenario (occupational demand model).",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "It ranks at the {p} level (share of feasible options at or below it) on wage and {q} on demand.",
+  "text": "It ranks at the 17% level (share of feasible options at or below it) on wage and 95% on demand.",
+  "facts": {
+   "p": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "wage_pct_among_feasible",
+    "where": {
+     "profile": "secretary",
+     "path_type": "adjacent"
+    },
+    "value": 0.1694915254237288
+   },
+   "q": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "demand_pct_among_feasible",
+    "where": {
+     "profile": "secretary",
+     "path_type": "adjacent"
+    },
+    "value": 0.9491525423728814
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Demand shown for 2030.",
+  "text": "Demand shown for 2030.",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "Lowest-regret move: {t} ({p}); wage ratio {w}, worst-scenario demand {d} percent, feasibility {f}, education gap {e} years.",
+  "text": "Lowest-regret move: Medical Secretaries and Administrative Assistants (adjacent); wage ratio 0.97, worst-scenario demand +7.3 percent, feasibility 1.00, education gap 0.0 years.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "title",
+    "where": {
+     "profile": "secretary",
+     "path_type": "adjacent"
+    },
+    "value": "Medical Secretaries and Administrative Assistants"
+   },
+   "p": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "path_type",
+    "where": {
+     "profile": "secretary",
+     "path_type": "adjacent"
+    },
+    "value": "adjacent"
+   },
+   "w": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "wage_ratio",
+    "where": {
+     "profile": "secretary",
+     "path_type": "adjacent"
+    },
+    "value": 0.9674703159949364
+   },
+   "d": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "worst_scenario_demand_pct",
+    "where": {
+     "profile": "secretary",
+     "path_type": "adjacent"
+    },
+    "value": 7.278592340888057
+   },
+   "f": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "feasibility",
+    "where": {
+     "profile": "secretary",
+     "path_type": "adjacent"
+    },
+    "value": 1.0
+   },
+   "e": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "edu_gap_years",
+    "where": {
+     "profile": "secretary",
+     "path_type": "adjacent"
+    },
+    "value": 0.0
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "Staying in {t}: worst-scenario 2030 demand change is {w} percent; label: {l}.",
+  "text": "Staying in Secretaries and Administrative Assistants, Except Legal, Medical, and Executive: worst-scenario 2030 demand change is -7.5 percent; label: not stable: declining in at least one scenario.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "title",
+    "where": {
+     "profile": "secretary",
+     "path_type": "stay"
+    },
+    "value": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+   },
+   "w": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "worst_scenario_demand_pct",
+    "where": {
+     "profile": "secretary",
+     "path_type": "stay"
+    },
+    "value": -7.48858419295943
+   },
+   "l": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "stability_label",
+    "where": {
+     "profile": "secretary",
+     "path_type": "stay"
+    },
+    "value": "not stable: declining in at least one scenario"
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "Lowest-regret move: {t} ({p}); wage ratio {w}, worst-scenario demand {d} percent, feasibility {f}, education gap {e} years.",
+  "text": "Lowest-regret move: Medical Secretaries and Administrative Assistants (adjacent); wage ratio 0.97, worst-scenario demand +7.3 percent, feasibility 1.00, education gap 0.0 years.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "title",
+    "where": {
+     "profile": "secretary",
+     "path_type": "adjacent"
+    },
+    "value": "Medical Secretaries and Administrative Assistants"
+   },
+   "p": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "path_type",
+    "where": {
+     "profile": "secretary",
+     "path_type": "adjacent"
+    },
+    "value": "adjacent"
+   },
+   "w": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "wage_ratio",
+    "where": {
+     "profile": "secretary",
+     "path_type": "adjacent"
+    },
+    "value": 0.9674703159949364
+   },
+   "d": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "worst_scenario_demand_pct",
+    "where": {
+     "profile": "secretary",
+     "path_type": "adjacent"
+    },
+    "value": 7.278592340888057
+   },
+   "f": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "feasibility",
+    "where": {
+     "profile": "secretary",
+     "path_type": "adjacent"
+    },
+    "value": 1.0
+   },
+   "e": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "edu_gap_years",
+    "where": {
+     "profile": "secretary",
+     "path_type": "adjacent"
+    },
+    "value": 0.0
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Compare the lowest-regret move with staying; check the learning plan (ESCO prerequisites, no durations).",
+  "text": "Compare the lowest-regret move with staying; check the learning plan (ESCO prerequisites, no durations).",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Feasibility is Census-level; outcomes after a move are not validated; profile is a worked example.",
+  "text": "Feasibility is Census-level; outcomes after a move are not validated; profile is a worked example.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Demand for the current occupation differs by scenario (occupational demand model).",
+  "text": "Demand for the current occupation differs by scenario (occupational demand model).",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "It ranks at the {p} level (share of feasible options at or below it) on wage and {q} on demand.",
+  "text": "It ranks at the 95% level (share of feasible options at or below it) on wage and 91% on demand.",
+  "facts": {
+   "p": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "wage_pct_among_feasible",
+    "where": {
+     "profile": "software_developer",
+     "path_type": "adjacent"
+    },
+    "value": 0.9545454545454546
+   },
+   "q": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "demand_pct_among_feasible",
+    "where": {
+     "profile": "software_developer",
+     "path_type": "adjacent"
+    },
+    "value": 0.9090909090909092
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Demand shown for 2030.",
+  "text": "Demand shown for 2030.",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "Lowest-regret move: {t} ({p}); wage ratio {w}, worst-scenario demand {d} percent, feasibility {f}, education gap {e} years.",
+  "text": "Lowest-regret move: Computer and Information Systems Managers (adjacent); wage ratio 1.28, worst-scenario demand +3.7 percent, feasibility 0.96, education gap 0.0 years.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "title",
+    "where": {
+     "profile": "software_developer",
+     "path_type": "adjacent"
+    },
+    "value": "Computer and Information Systems Managers"
+   },
+   "p": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "path_type",
+    "where": {
+     "profile": "software_developer",
+     "path_type": "adjacent"
+    },
+    "value": "adjacent"
+   },
+   "w": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "wage_ratio",
+    "where": {
+     "profile": "software_developer",
+     "path_type": "adjacent"
+    },
+    "value": 1.283966469527298
+   },
+   "d": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "worst_scenario_demand_pct",
+    "where": {
+     "profile": "software_developer",
+     "path_type": "adjacent"
+    },
+    "value": 3.70910577791147
+   },
+   "f": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "feasibility",
+    "where": {
+     "profile": "software_developer",
+     "path_type": "adjacent"
+    },
+    "value": 0.9636363636363636
+   },
+   "e": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "edu_gap_years",
+    "where": {
+     "profile": "software_developer",
+     "path_type": "adjacent"
+    },
+    "value": 0.0
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "Staying in {t}: worst-scenario 2030 demand change is {w} percent; label: {l}.",
+  "text": "Staying in Software Developers: worst-scenario 2030 demand change is -1.1 percent; label: stable or growing.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "title",
+    "where": {
+     "profile": "software_developer",
+     "path_type": "stay"
+    },
+    "value": "Software Developers"
+   },
+   "w": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "worst_scenario_demand_pct",
+    "where": {
+     "profile": "software_developer",
+     "path_type": "stay"
+    },
+    "value": -1.0748488495959552
+   },
+   "l": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "stability_label",
+    "where": {
+     "profile": "software_developer",
+     "path_type": "stay"
+    },
+    "value": "stable or growing"
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "Lowest-regret move: {t} ({p}); wage ratio {w}, worst-scenario demand {d} percent, feasibility {f}, education gap {e} years.",
+  "text": "Lowest-regret move: Computer and Information Systems Managers (adjacent); wage ratio 1.28, worst-scenario demand +3.7 percent, feasibility 0.96, education gap 0.0 years.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "title",
+    "where": {
+     "profile": "software_developer",
+     "path_type": "adjacent"
+    },
+    "value": "Computer and Information Systems Managers"
+   },
+   "p": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "path_type",
+    "where": {
+     "profile": "software_developer",
+     "path_type": "adjacent"
+    },
+    "value": "adjacent"
+   },
+   "w": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "wage_ratio",
+    "where": {
+     "profile": "software_developer",
+     "path_type": "adjacent"
+    },
+    "value": 1.283966469527298
+   },
+   "d": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "worst_scenario_demand_pct",
+    "where": {
+     "profile": "software_developer",
+     "path_type": "adjacent"
+    },
+    "value": 3.70910577791147
+   },
+   "f": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "feasibility",
+    "where": {
+     "profile": "software_developer",
+     "path_type": "adjacent"
+    },
+    "value": 0.9636363636363636
+   },
+   "e": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "edu_gap_years",
+    "where": {
+     "profile": "software_developer",
+     "path_type": "adjacent"
+    },
+    "value": 0.0
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Compare the lowest-regret move with staying; check the learning plan (ESCO prerequisites, no durations).",
+  "text": "Compare the lowest-regret move with staying; check the learning plan (ESCO prerequisites, no durations).",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Feasibility is Census-level; outcomes after a move are not validated; profile is a worked example.",
+  "text": "Feasibility is Census-level; outcomes after a move are not validated; profile is a worked example.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Demand for the current occupation differs by scenario (occupational demand model).",
+  "text": "Demand for the current occupation differs by scenario (occupational demand model).",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "It ranks at the {p} level (share of feasible options at or below it) on wage and {q} on demand.",
+  "text": "It ranks at the 89% level (share of feasible options at or below it) on wage and 87% on demand.",
+  "facts": {
+   "p": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "wage_pct_among_feasible",
+    "where": {
+     "profile": "warehouse_laborer",
+     "path_type": "multi_step"
+    },
+    "value": 0.8888888888888888
+   },
+   "q": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "demand_pct_among_feasible",
+    "where": {
+     "profile": "warehouse_laborer",
+     "path_type": "multi_step"
+    },
+    "value": 0.8666666666666667
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Demand shown for 2030.",
+  "text": "Demand shown for 2030.",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "Lowest-regret move: {t} ({p}); wage ratio {w}, worst-scenario demand {d} percent, feasibility {f}, education gap {e} years.",
+  "text": "Lowest-regret move: Operating Engineers and Other Construction Equipment Operators (multi_step); wage ratio 1.47, worst-scenario demand +2.2 percent, feasibility 0.98, education gap 0.0 years.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "title",
+    "where": {
+     "profile": "warehouse_laborer",
+     "path_type": "multi_step"
+    },
+    "value": "Operating Engineers and Other Construction Equipment Operators"
+   },
+   "p": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "path_type",
+    "where": {
+     "profile": "warehouse_laborer",
+     "path_type": "multi_step"
+    },
+    "value": "multi_step"
+   },
+   "w": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "wage_ratio",
+    "where": {
+     "profile": "warehouse_laborer",
+     "path_type": "multi_step"
+    },
+    "value": 1.4722476328736265
+   },
+   "d": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "worst_scenario_demand_pct",
+    "where": {
+     "profile": "warehouse_laborer",
+     "path_type": "multi_step"
+    },
+    "value": 2.1907578678245776
+   },
+   "f": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "feasibility",
+    "where": {
+     "profile": "warehouse_laborer",
+     "path_type": "multi_step"
+    },
+    "value": 0.9795454545454544
+   },
+   "e": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "edu_gap_years",
+    "where": {
+     "profile": "warehouse_laborer",
+     "path_type": "multi_step"
+    },
+    "value": 0.0
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "Staying in {t}: worst-scenario 2030 demand change is {w} percent; label: {l}.",
+  "text": "Staying in Laborers and Freight, Stock, and Material Movers, Hand: worst-scenario 2030 demand change is -5.2 percent; label: not stable: declining in at least one scenario.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "title",
+    "where": {
+     "profile": "warehouse_laborer",
+     "path_type": "stay"
+    },
+    "value": "Laborers and Freight, Stock, and Material Movers, Hand"
+   },
+   "w": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "worst_scenario_demand_pct",
+    "where": {
+     "profile": "warehouse_laborer",
+     "path_type": "stay"
+    },
+    "value": -5.233911952925152
+   },
+   "l": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "stability_label",
+    "where": {
+     "profile": "warehouse_laborer",
+     "path_type": "stay"
+    },
+    "value": "not stable: declining in at least one scenario"
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "Lowest-regret move: {t} ({p}); wage ratio {w}, worst-scenario demand {d} percent, feasibility {f}, education gap {e} years.",
+  "text": "Lowest-regret move: Operating Engineers and Other Construction Equipment Operators (multi_step); wage ratio 1.47, worst-scenario demand +2.2 percent, feasibility 0.98, education gap 0.0 years.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "title",
+    "where": {
+     "profile": "warehouse_laborer",
+     "path_type": "multi_step"
+    },
+    "value": "Operating Engineers and Other Construction Equipment Operators"
+   },
+   "p": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "path_type",
+    "where": {
+     "profile": "warehouse_laborer",
+     "path_type": "multi_step"
+    },
+    "value": "multi_step"
+   },
+   "w": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "wage_ratio",
+    "where": {
+     "profile": "warehouse_laborer",
+     "path_type": "multi_step"
+    },
+    "value": 1.4722476328736265
+   },
+   "d": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "worst_scenario_demand_pct",
+    "where": {
+     "profile": "warehouse_laborer",
+     "path_type": "multi_step"
+    },
+    "value": 2.1907578678245776
+   },
+   "f": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "feasibility",
+    "where": {
+     "profile": "warehouse_laborer",
+     "path_type": "multi_step"
+    },
+    "value": 0.9795454545454544
+   },
+   "e": {
+    "file": "reports/phase23/explanations.csv",
+    "col": "edu_gap_years",
+    "where": {
+     "profile": "warehouse_laborer",
+     "path_type": "multi_step"
+    },
+    "value": 0.0
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Compare the lowest-regret move with staying; check the learning plan (ESCO prerequisites, no durations).",
+  "text": "Compare the lowest-regret move with staying; check the learning plan (ESCO prerequisites, no durations).",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Feasibility is Census-level; outcomes after a move are not validated; profile is a worked example.",
+  "text": "Feasibility is Census-level; outcomes after a move are not validated; profile is a worked example.",
+  "facts": {}
+ }
+]

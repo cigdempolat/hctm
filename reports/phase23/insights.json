@@ -1,0 +1,670 @@
+[
+ {
+  "id": "aggregate_employment",
+  "title": "Employment under AI by 2030 and 2035 (conditional simulation, not a prediction)",
+  "answers": {
+   "what_is_changing": [
+    {
+     "text": "In 2030 the base scenario with new tasks gives a net jobs change of -1.4 million relative to no AI; without new tasks it is -7.2 million.",
+     "tag": "model"
+    }
+   ],
+   "why": [
+    {
+     "text": "Displacement alone is -8.4 million in the base scenario for 2030; the new-tasks channel adds +4.7 million.",
+     "tag": "model"
+    }
+   ],
+   "when": [
+    {
+     "text": "By 2035 the base total is -3.8 million with new tasks, so the effect continues beyond 2030.",
+     "tag": "model"
+    }
+   ],
+   "who_benefits": [
+    {
+     "text": "Product-demand and new-activity channels add +0.6 and +1.0 million jobs in the base 2030 case.",
+     "tag": "model"
+    }
+   ],
+   "who_is_vulnerable": [
+    {
+     "text": "Occupations most exposed are listed in the occupation insight; at the aggregate level the slow-to-fast spread in 2030 with new tasks is 2.7 million jobs.",
+     "tag": "model"
+    }
+   ],
+   "opportunities": [
+    {
+     "text": "See the opportunity table: records are unscored hypotheses; market size is unknown.",
+     "tag": "assumption"
+    }
+   ],
+   "what_people_should_do": [
+    {
+     "text": "Treat the range between scenarios, not a single number, as the planning input: the 2030 unemployment rate spans 5.57 to 3.77 percent across scenarios with new tasks.",
+     "tag": "model"
+    }
+   ],
+   "what_could_invalidate_it": [
+    {
+     "text": "The reinstatement assumption alone moves the 2030 base total by +5.8 million jobs (with versus without new tasks).",
+     "tag": "model"
+    },
+    {
+     "text": "Macro projections are unvalidated against realised outcomes; aggregates are conditional simulations.",
+     "tag": "assumption"
+    }
+   ],
+   "evidence": [
+    {
+     "file": "reports/phase16/decomposition_aggregate.csv",
+     "exists": true
+    },
+    {
+     "file": "reports/phase8/structural_sobol_unemployment_rate.csv",
+     "exists": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "occupations",
+  "title": "Occupations most and least affected by AI (2030, pooled scenarios, with new tasks; larger occupations only)",
+  "answers": {
+   "what_is_changing": [
+    {
+     "text": "Task-level exposure to AI changes demand for specific occupations relative to a no-AI baseline.",
+     "tag": "assumption"
+    }
+   ],
+   "why": [
+    {
+     "text": "Real Estate Brokers: main driver is displacement.",
+     "tag": "model"
+    },
+    {
+     "text": "Court, Municipal, and License Clerks: main driver is displacement.",
+     "tag": "model"
+    },
+    {
+     "text": "Tax Examiners and Collectors, and Revenue Agents: main driver is displacement.",
+     "tag": "model"
+    }
+   ],
+   "when": [
+    {
+     "text": "Horizon: 2030 (2035 available in the same file).",
+     "tag": "assumption"
+    }
+   ],
+   "who_benefits": [
+    {
+     "text": "Tapers: +2.3 percent versus no AI in 2030 (interval -3.3 to +3.6).",
+     "tag": "model"
+    },
+    {
+     "text": "Fiberglass Laminators and Fabricators: +2.3 percent versus no AI in 2030 (interval -9.5 to -3.6).",
+     "tag": "model"
+    },
+    {
+     "text": "Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders: +2.3 percent versus no AI in 2030 (interval -3.0 to +3.6).",
+     "tag": "model"
+    }
+   ],
+   "who_is_vulnerable": [
+    {
+     "text": "Real Estate Brokers: -3.1 percent versus no AI in 2030 (interval -13.1 to -5.1).",
+     "tag": "model"
+    },
+    {
+     "text": "Court, Municipal, and License Clerks: -2.9 percent versus no AI in 2030 (interval -6.5 to +0.5).",
+     "tag": "model"
+    },
+    {
+     "text": "Tax Examiners and Collectors, and Revenue Agents: -2.9 percent versus no AI in 2030 (interval -6.6 to +0.2).",
+     "tag": "model"
+    }
+   ],
+   "opportunities": [
+    {
+     "text": "Roles that gain relative to no AI are candidates for pathways; see career insights.",
+     "tag": "assumption"
+    }
+   ],
+   "what_people_should_do": [
+    {
+     "text": "People in the vulnerable occupations should compare adjacent pathways under all three scenarios (career pathway analysis).",
+     "tag": "assumption"
+    }
+   ],
+   "what_could_invalidate_it": [
+    {
+     "text": "Occupation-level outlook has no outcome validation; the intervals reflect parameter uncertainty only.",
+     "tag": "assumption"
+    }
+   ],
+   "evidence": [
+    {
+     "file": "reports/phase16/occupation_outlook.csv",
+     "exists": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "bottlenecks",
+  "title": "Resource bottlenecks that could limit AI-driven growth",
+  "answers": {
+   "what_is_changing": [
+    {
+     "text": "Required growth in energy is 2.99 percent a year versus 2.01 percent of measured capacity at the upper-percentile historical rate.",
+     "tag": "model"
+    },
+    {
+     "text": "Required growth in energy is 3.35 percent a year versus 2.01 percent of measured capacity at the upper-percentile historical rate.",
+     "tag": "model"
+    }
+   ],
+   "why": [
+    {
+     "text": "Pressure is required growth divided by the upper-percentile historical capacity growth; values above one mean binding.",
+     "tag": "assumption"
+    }
+   ],
+   "when": [
+    {
+     "text": "Applies to the 2025 to 2030 projection window.",
+     "tag": "assumption"
+    }
+   ],
+   "who_benefits": [
+    {
+     "text": "Providers of the constrained resource gain pricing power; this is not modelled.",
+     "tag": "assumption"
+    }
+   ],
+   "who_is_vulnerable": [
+    {
+     "text": "Sectors depending on constrained resources face slower growth.",
+     "tag": "assumption"
+    }
+   ],
+   "opportunities": [
+    {
+     "text": "Efficiency and alternative supply in the binding resource are candidate opportunities (unscored).",
+     "tag": "assumption"
+    }
+   ],
+   "what_people_should_do": [
+    {
+     "text": "Check whether the binding resource affects your sector before relying on high-growth scenarios.",
+     "tag": "assumption"
+    }
+   ],
+   "what_could_invalidate_it": [
+    {
+     "text": "Capacity is extrapolated from 2015 to 2025 history; supply shocks or new technology could break it.",
+     "tag": "assumption"
+    }
+   ],
+   "evidence": [
+    {
+     "file": "reports/phase10/bottlenecks_measured.csv",
+     "exists": true
+    },
+    {
+     "file": "reports/phase16/infrastructure_constrained.csv",
+     "exists": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "daily_life",
+  "title": "Daily life in 2030 (time use, conditional on scenarios)",
+  "answers": {
+   "what_is_changing": [
+    {
+     "text": "Employment-group shares shift with scenario unemployment; unemployed share is 0.034 in the base 2030 case.",
+     "tag": "model"
+    }
+   ],
+   "why": [
+    {
+     "text": "Group-level ATUS time use is reweighted by scenario shares (composition effect only).",
+     "tag": "assumption"
+    }
+   ],
+   "when": [
+    {
+     "text": "2030 only; 2035 technology time savings are not modelled.",
+     "tag": "assumption"
+    }
+   ],
+   "who_benefits": [
+    {
+     "text": "Observed association: unemployed people report more leisure minutes (356) than full-time workers (239) per day, not a causal benefit.",
+     "tag": "model"
+    }
+   ],
+   "who_is_vulnerable": [
+    {
+     "text": "Unemployed people have fewer work minutes (31) than full-time workers (365) per day.",
+     "tag": "model"
+    }
+   ],
+   "opportunities": [
+    {
+     "text": "Not modelled.",
+     "tag": "assumption"
+    }
+   ],
+   "what_people_should_do": [
+    {
+     "text": "Use for scenario thinking only; the composition model did not beat a last-value baseline in hindcast.",
+     "tag": "assumption"
+    }
+   ],
+   "what_could_invalidate_it": [
+    {
+     "text": "ATUS hindcast gain over last value was negative; self-employed people are unavailable in the data.",
+     "tag": "assumption"
+    }
+   ],
+   "evidence": [
+    {
+     "file": "reports/phase22/life_days_scenarios.csv",
+     "exists": true
+    },
+    {
+     "file": "reports/phase22/hindcast_atus_2019_2023.csv",
+     "exists": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "career_accountant",
+  "title": "Career insight for example profile: accountant",
+  "answers": {
+   "what_is_changing": [
+    {
+     "text": "Demand for the current occupation differs by scenario (occupational demand model).",
+     "tag": "assumption"
+    }
+   ],
+   "why": [
+    {
+     "text": "It ranks at the 98% level (share of feasible options at or below it) on wage and 88% on demand.",
+     "tag": "model"
+    }
+   ],
+   "when": [
+    {
+     "text": "Demand shown for 2030.",
+     "tag": "assumption"
+    }
+   ],
+   "who_benefits": [
+    {
+     "text": "Lowest-regret move: Computer and Information Systems Managers (adjacent); wage ratio 2.08, worst-scenario demand +3.7 percent, feasibility 0.97, education gap 0.0 years.",
+     "tag": "model"
+    }
+   ],
+   "who_is_vulnerable": [
+    {
+     "text": "Staying in Accountants and Auditors: worst-scenario 2030 demand change is -3.3 percent; label: not stable: declining in at least one scenario.",
+     "tag": "model"
+    }
+   ],
+   "opportunities": [
+    {
+     "text": "Lowest-regret move: Computer and Information Systems Managers (adjacent); wage ratio 2.08, worst-scenario demand +3.7 percent, feasibility 0.97, education gap 0.0 years.",
+     "tag": "model"
+    }
+   ],
+   "what_people_should_do": [
+    {
+     "text": "Compare the lowest-regret move with staying; check the learning plan (ESCO prerequisites, no durations).",
+     "tag": "assumption"
+    }
+   ],
+   "what_could_invalidate_it": [
+    {
+     "text": "Feasibility is Census-level; outcomes after a move are not validated; profile is a worked example.",
+     "tag": "assumption"
+    }
+   ],
+   "evidence": [
+    {
+     "file": "reports/phase21/pathways_examples.csv",
+     "exists": true
+    },
+    {
+     "file": "reports/phase21/feasibility_backtest.csv",
+     "exists": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "career_data_scientist",
+  "title": "Career insight for example profile: data_scientist",
+  "answers": {
+   "what_is_changing": [
+    {
+     "text": "Demand for the current occupation differs by scenario (occupational demand model).",
+     "tag": "assumption"
+    }
+   ],
+   "why": [
+    {
+     "text": "It ranks at the 97% level (share of feasible options at or below it) on wage and 86% on demand.",
+     "tag": "model"
+    }
+   ],
+   "when": [
+    {
+     "text": "Demand shown for 2030.",
+     "tag": "assumption"
+    }
+   ],
+   "who_benefits": [
+    {
+     "text": "Lowest-regret move: Computer and Information Systems Managers (multi_step); wage ratio 1.44, worst-scenario demand +3.7 percent, feasibility 0.95, education gap 0.0 years.",
+     "tag": "model"
+    }
+   ],
+   "who_is_vulnerable": [
+    {
+     "text": "Staying in Data Scientists: worst-scenario 2030 demand change is +12.4 percent; label: stable or growing.",
+     "tag": "model"
+    }
+   ],
+   "opportunities": [
+    {
+     "text": "Lowest-regret move: Computer and Information Systems Managers (multi_step); wage ratio 1.44, worst-scenario demand +3.7 percent, feasibility 0.95, education gap 0.0 years.",
+     "tag": "model"
+    }
+   ],
+   "what_people_should_do": [
+    {
+     "text": "Compare the lowest-regret move with staying; check the learning plan (ESCO prerequisites, no durations).",
+     "tag": "assumption"
+    }
+   ],
+   "what_could_invalidate_it": [
+    {
+     "text": "Feasibility is Census-level; outcomes after a move are not validated; profile is a worked example.",
+     "tag": "assumption"
+    }
+   ],
+   "evidence": [
+    {
+     "file": "reports/phase21/pathways_examples.csv",
+     "exists": true
+    },
+    {
+     "file": "reports/phase21/feasibility_backtest.csv",
+     "exists": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "career_data_scientist_income_first",
+  "title": "Career insight for example profile: data_scientist_income_first",
+  "answers": {
+   "what_is_changing": [
+    {
+     "text": "Demand for the current occupation differs by scenario (occupational demand model).",
+     "tag": "assumption"
+    }
+   ],
+   "why": [
+    {
+     "text": "It ranks at the 97% level (share of feasible options at or below it) on wage and 86% on demand.",
+     "tag": "model"
+    }
+   ],
+   "when": [
+    {
+     "text": "Demand shown for 2030.",
+     "tag": "assumption"
+    }
+   ],
+   "who_benefits": [
+    {
+     "text": "Lowest-regret move: Computer and Information Systems Managers (multi_step); wage ratio 1.44, worst-scenario demand +3.7 percent, feasibility 0.95, education gap 0.0 years.",
+     "tag": "model"
+    }
+   ],
+   "who_is_vulnerable": [
+    {
+     "text": "Staying in Data Scientists: worst-scenario 2030 demand change is +12.4 percent; label: stable or growing.",
+     "tag": "model"
+    }
+   ],
+   "opportunities": [
+    {
+     "text": "Lowest-regret move: Computer and Information Systems Managers (multi_step); wage ratio 1.44, worst-scenario demand +3.7 percent, feasibility 0.95, education gap 0.0 years.",
+     "tag": "model"
+    }
+   ],
+   "what_people_should_do": [
+    {
+     "text": "Compare the lowest-regret move with staying; check the learning plan (ESCO prerequisites, no durations).",
+     "tag": "assumption"
+    }
+   ],
+   "what_could_invalidate_it": [
+    {
+     "text": "Feasibility is Census-level; outcomes after a move are not validated; profile is a worked example.",
+     "tag": "assumption"
+    }
+   ],
+   "evidence": [
+    {
+     "file": "reports/phase21/pathways_examples.csv",
+     "exists": true
+    },
+    {
+     "file": "reports/phase21/feasibility_backtest.csv",
+     "exists": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "career_secretary",
+  "title": "Career insight for example profile: secretary",
+  "answers": {
+   "what_is_changing": [
+    {
+     "text": "Demand for the current occupation differs by scenario (occupational demand model).",
+     "tag": "assumption"
+    }
+   ],
+   "why": [
+    {
+     "text": "It ranks at the 17% level (share of feasible options at or below it) on wage and 95% on demand.",
+     "tag": "model"
+    }
+   ],
+   "when": [
+    {
+     "text": "Demand shown for 2030.",
+     "tag": "assumption"
+    }
+   ],
+   "who_benefits": [
+    {
+     "text": "Lowest-regret move: Medical Secretaries and Administrative Assistants (adjacent); wage ratio 0.97, worst-scenario demand +7.3 percent, feasibility 1.00, education gap 0.0 years.",
+     "tag": "model"
+    }
+   ],
+   "who_is_vulnerable": [
+    {
+     "text": "Staying in Secretaries and Administrative Assistants, Except Legal, Medical, and Executive: worst-scenario 2030 demand change is -7.5 percent; label: not stable: declining in at least one scenario.",
+     "tag": "model"
+    }
+   ],
+   "opportunities": [
+    {
+     "text": "Lowest-regret move: Medical Secretaries and Administrative Assistants (adjacent); wage ratio 0.97, worst-scenario demand +7.3 percent, feasibility 1.00, education gap 0.0 years.",
+     "tag": "model"
+    }
+   ],
+   "what_people_should_do": [
+    {
+     "text": "Compare the lowest-regret move with staying; check the learning plan (ESCO prerequisites, no durations).",
+     "tag": "assumption"
+    }
+   ],
+   "what_could_invalidate_it": [
+    {
+     "text": "Feasibility is Census-level; outcomes after a move are not validated; profile is a worked example.",
+     "tag": "assumption"
+    }
+   ],
+   "evidence": [
+    {
+     "file": "reports/phase21/pathways_examples.csv",
+     "exists": true
+    },
+    {
+     "file": "reports/phase21/feasibility_backtest.csv",
+     "exists": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "career_software_developer",
+  "title": "Career insight for example profile: software_developer",
+  "answers": {
+   "what_is_changing": [
+    {
+     "text": "Demand for the current occupation differs by scenario (occupational demand model).",
+     "tag": "assumption"
+    }
+   ],
+   "why": [
+    {
+     "text": "It ranks at the 95% level (share of feasible options at or below it) on wage and 91% on demand.",
+     "tag": "model"
+    }
+   ],
+   "when": [
+    {
+     "text": "Demand shown for 2030.",
+     "tag": "assumption"
+    }
+   ],
+   "who_benefits": [
+    {
+     "text": "Lowest-regret move: Computer and Information Systems Managers (adjacent); wage ratio 1.28, worst-scenario demand +3.7 percent, feasibility 0.96, education gap 0.0 years.",
+     "tag": "model"
+    }
+   ],
+   "who_is_vulnerable": [
+    {
+     "text": "Staying in Software Developers: worst-scenario 2030 demand change is -1.1 percent; label: stable or growing.",
+     "tag": "model"
+    }
+   ],
+   "opportunities": [
+    {
+     "text": "Lowest-regret move: Computer and Information Systems Managers (adjacent); wage ratio 1.28, worst-scenario demand +3.7 percent, feasibility 0.96, education gap 0.0 years.",
+     "tag": "model"
+    }
+   ],
+   "what_people_should_do": [
+    {
+     "text": "Compare the lowest-regret move with staying; check the learning plan (ESCO prerequisites, no durations).",
+     "tag": "assumption"
+    }
+   ],
+   "what_could_invalidate_it": [
+    {
+     "text": "Feasibility is Census-level; outcomes after a move are not validated; profile is a worked example.",
+     "tag": "assumption"
+    }
+   ],
+   "evidence": [
+    {
+     "file": "reports/phase21/pathways_examples.csv",
+     "exists": true
+    },
+    {
+     "file": "reports/phase21/feasibility_backtest.csv",
+     "exists": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "career_warehouse_laborer",
+  "title": "Career insight for example profile: warehouse_laborer",
+  "answers": {
+   "what_is_changing": [
+    {
+     "text": "Demand for the current occupation differs by scenario (occupational demand model).",
+     "tag": "assumption"
+    }
+   ],
+   "why": [
+    {
+     "text": "It ranks at the 89% level (share of feasible options at or below it) on wage and 87% on demand.",
+     "tag": "model"
+    }
+   ],
+   "when": [
+    {
+     "text": "Demand shown for 2030.",
+     "tag": "assumption"
+    }
+   ],
+   "who_benefits": [
+    {
+     "text": "Lowest-regret move: Operating Engineers and Other Construction Equipment Operators (multi_step); wage ratio 1.47, worst-scenario demand +2.2 percent, feasibility 0.98, education gap 0.0 years.",
+     "tag": "model"
+    }
+   ],
+   "who_is_vulnerable": [
+    {
+     "text": "Staying in Laborers and Freight, Stock, and Material Movers, Hand: worst-scenario 2030 demand change is -5.2 percent; label: not stable: declining in at least one scenario.",
+     "tag": "model"
+    }
+   ],
+   "opportunities": [
+    {
+     "text": "Lowest-regret move: Operating Engineers and Other Construction Equipment Operators (multi_step); wage ratio 1.47, worst-scenario demand +2.2 percent, feasibility 0.98, education gap 0.0 years.",
+     "tag": "model"
+    }
+   ],
+   "what_people_should_do": [
+    {
+     "text": "Compare the lowest-regret move with staying; check the learning plan (ESCO prerequisites, no durations).",
+     "tag": "assumption"
+    }
+   ],
+   "what_could_invalidate_it": [
+    {
+     "text": "Feasibility is Census-level; outcomes after a move are not validated; profile is a worked example.",
+     "tag": "assumption"
+    }
+   ],
+   "evidence": [
+    {
+     "file": "reports/phase21/pathways_examples.csv",
+     "exists": true
+    },
+    {
+     "file": "reports/phase21/feasibility_backtest.csv",
+     "exists": true
+    }
+   ]
+  }
+ }
+]

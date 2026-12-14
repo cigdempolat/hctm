@@ -32,3 +32,6 @@ See docs/phase21/VALIDATION_LOG.md. Feasibility model beats similarity-only and 
 
 ## Phase 22
 See docs/phase22/VALIDATION_LOG.md. Identities hold; composition model and Engel curves do not beat last-value/proportional baselines in hindcasts (accounting only); 2035 has no technology inputs; self-employed unavailable.
+
+## Phase 23
+Insights traceable (154 facts, no mismatches). Change-point detector anti-conservative (FP 0.17); results exploratory. See docs/phase23/VALIDATION_LOG.md.
