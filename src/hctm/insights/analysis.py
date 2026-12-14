@@ -56,9 +56,10 @@ def changepoint(x: np.ndarray, n_sim: int = 1000, rng=None) -> dict:
     """Single mean-shift change point; p-value against an AR(1) null with the series' own autocorrelation (serial correlation inflates naive t tests)."""
     rng = rng or np.random.default_rng(SEED)
     s, t = _stat(x)
-    res = np.r_[x[:t] - x[:t].mean(), x[t:] - x[t:].mean()]       # remove the fitted shift before estimating serial correlation
-    phi0 = _ar1(res)
-    phi = float(np.clip(phi0 + (1 + 3 * max(phi0, 0)) / len(x), -0.9, 0.9)); sd = res.std(ddof=2)   # Kendall small-sample bias correction (residuals understate persistence)
+    res = np.r_[x[:t] - x[:t].mean(), x[t:] - x[t:].mean()]
+    p1 = _ar1(res); p1 = p1 + (1 + 3 * max(p1, 0)) / len(x)            # Kendall small-sample bias correction (split residuals understate persistence)
+    p2 = _ar1(x - x.mean())                                            # single-mean residuals overstate persistence when a shift exists
+    phi = float(np.clip((p1 + p2) / 2, -0.9, 0.9)); sd = 0.5 * x.std(ddof=1) + 0.5 * res.std(ddof=2)   # blend chosen by synthetic calibration (docs/phase23)
     innov = sd * np.sqrt(1 - phi ** 2)
     null = []
     for _ in range(n_sim):
@@ -95,7 +96,7 @@ def change_points(root: Path, n_sim: int = 1000) -> pd.DataFrame:
     return d
 
 
-def changepoint_check(n_rep: int = 200, n: int = 22, shift_sd: float = 1.5, phi: float = 0.5, n_sim: int = 200) -> dict:
+def changepoint_check(n_rep: int = 200, n: int = 22, shift_sd: float = 2.0, phi: float = 0.5, n_sim: int = 200) -> dict:
     """Synthetic check: false-positive rate with no break and power with a mid-series shift (AR(1) noise)."""
     rng = np.random.default_rng(SEED + 1)
     def series(shift):

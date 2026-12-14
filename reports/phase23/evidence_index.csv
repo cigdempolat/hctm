@@ -75,3 +75,10 @@ validation_row,phase22: Protocol deviation,recorded,"Protocol deviation CEX tabl
 validation_row,phase22: 2035,by design,2035 composition only; no adoption / time-saving inputs beyond 2030 by design,docs/phase22/VALIDATION_LOG.md
 validation_row,phase22: Self-employed,"unavailable, not imputed","Self-employed not identifiable in ATUS summary file unavailable, not imputed",docs/phase22/VALIDATION_LOG.md
 validation_row,phase22: Not modelled,stated,"Not modelled ageing and participation, hours reduction, displaced households' income, healthcare/education outcomes, self-employed stated",docs/phase22/VALIDATION_LOG.md
+validation_row,phase23: Traceability: every number re-read from its saved file,passed,"Traceability: every number re-read from its saved file 154 facts, 0 mismatches passed",docs/phase23/VALIDATION_LOG.md
+validation_row,phase23: No typed numbers in templates (years allowed),passed,No typed numbers in templates (years allowed) enforced at render passed,docs/phase23/VALIDATION_LOG.md
+validation_row,phase23: Nine questions answered per insight,passed,"Nine questions answered per insight 10 insights, 88 statements passed",docs/phase23/VALIDATION_LOG.md
+validation_row,"phase23: Change-point detector, synthetic AR(1) length 22, no break",anti-conservative,"Change-point detector, synthetic AR(1) length 22, no break false-positive rate 0.17 at nominal 0.05 anti-conservative",docs/phase23/VALIDATION_LOG.md
+validation_row,"phase23: Change-point detector, 1.5 sd shift",low,"Change-point detector, 1.5 sd shift power 0.52 low",docs/phase23/VALIDATION_LOG.md
+validation_row,phase23: Change points on real series,exploratory only,Change points on real series 10 of 31 at BH 10 percent exploratory only,docs/phase23/VALIDATION_LOG.md
+validation_row,phase23: Evidence retrieval,not validation of insight quality,Evidence retrieval TF-IDF smoke test not validation of insight quality,docs/phase23/VALIDATION_LOG.md

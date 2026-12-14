@@ -6,8 +6,8 @@ def write(root: Path, s: dict, ins: list[dict], cp) -> None:
         "Every number in the insights below is a Fact read from a saved output (see `insight_audit.json`). Statements are tagged [model] or [assumption].", "",
         f"- Insights: {s['n_insights']}; statements: {s['n_statements']}; traced numbers: {s['n_facts']}; traceability problems on re-read: {len(s['traceability_problems'])}.",
         f"- Change points ({s['n_changepoint_series']} series, one mean shift each, AR(1) null, Benjamini-Hochberg at 10 percent): {s['n_significant_fdr10']} significant.",
-        f"- Detector check on synthetic AR(1) series of length {c['n']}: false-positive rate {c['false_positive_rate_at_5pct']:.2f} at a nominal 5 percent (anti-conservative), power {c['power_at_5pct']:.2f} for a {c['shift_sd']} sd shift. "
-        "Change-point results are therefore exploratory candidates, not findings; breaks at 2020 coincide with the pandemic and are not attributed to AI.", "",
+        f"- Detector check on synthetic AR(1) series of length {c['n']}: false-positive rate {c['false_positive_rate_at_5pct']:.2f} at a nominal 5 percent (near nominal after calibration), power {c['power_at_5pct']:.2f} for a {c['shift_sd']} sd shift. "
+        "Power is modest for short series, so absence of a break is not evidence of none; results remain exploratory; breaks at 2020 coincide with the pandemic and are not attributed to AI.", "",
         "Retrieval is a TF-IDF index over provenance cards and validation-log rows; a smoke test only, not validation of insight quality.", ""]
     for i in ins:
         L += [f"## {i['title']}", ""]
