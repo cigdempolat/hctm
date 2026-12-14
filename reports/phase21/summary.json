@@ -1,0 +1,11 @@
+{
+ "feasibility_meta": {
+  "n_occupations": 441,
+  "share_pairs_observed": 0.3291640898783756,
+  "origins_scored": 441
+ },
+ "rule_violations": [],
+ "n_profiles": 6,
+ "candidates_covered": 651,
+ "emerging_specialties": "excluded: no Phase 18 model passed out-of-sample promotion"
+}

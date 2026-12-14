@@ -27,3 +27,6 @@ See docs/phase19/VALIDATION_LOG.md. Competency momentum validated (0.51); techno
 
 ## Phase 20
 See docs/phase20/VALIDATION_LOG.md. Records audited (no invented market fields); BDS business-formation signals do not beat the mean; new-market emergence cannot be validated with available data.
+
+## Phase 21
+See docs/phase21/VALIDATION_LOG.md. Feasibility model beats similarity-only and destination-size baselines leave-family-out (AUC 0.80 vs 0.67/0.75); outcomes not evaluable; no rule violations.

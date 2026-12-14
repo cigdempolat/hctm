@@ -36,6 +36,7 @@ def main(argv: list[str] | None = None) -> int:
     p14.add_argument("--draws", type=int, default=20)
     p15 = sub.add_parser("phase15", help="Future Observatory outlooks (today, 2030, 2035) for app/observatory.py")
     p15.add_argument("--draws", type=int, default=200)
+    sub.add_parser("phase21", help="V4 career recommendation V2")
     sub.add_parser("phase20", help="V4 business opportunity records")
     p19 = sub.add_parser("phase19", help="V4 dynamic skill intelligence V2")
     p19.add_argument("--boot", type=int, default=1000)
@@ -105,6 +106,13 @@ def main(argv: list[str] | None = None) -> int:
         from hctm.scival.run import run as run14, write_report as write14
         write14(paths, run14(paths, n_draws=args.draws))
         print("report: reports/phase14/VALIDATION_REPORT.md")
+        return 0
+
+    if args.cmd == "phase21":
+        from hctm.careers_v2 import run as R21
+        r = R21.run(paths)
+        print(r["res"].round(3).T.to_string())
+        print(r["summ"])
         return 0
 
     if args.cmd == "phase20":
