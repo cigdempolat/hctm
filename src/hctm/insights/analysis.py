@@ -205,3 +205,10 @@ def retrieve(idx: pd.DataFrame, query: str, k: int = 5) -> pd.DataFrame:
     s = (v.transform(idx.text) @ v.transform([query]).T).toarray().ravel()
     o = np.argsort(-s)[:k]
     return idx.iloc[o].assign(score=s[o])
+
+
+def sector_jobs_named(root: Path) -> pd.DataFrame:
+    from hctm.needs.run import SECTOR_NAMES
+    d = pd.read_csv(root / "reports/phase16/sector_jobs.csv", dtype={"sector": str})
+    d["sector_name"] = d.sector.map(SECTOR_NAMES)
+    return d

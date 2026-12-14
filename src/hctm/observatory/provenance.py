@@ -16,12 +16,12 @@ FAMILY = {
     "emergence": ("emerging occupations (V4 Phase 18)", "past-emergence ranking NOT validated on the primary metric once sentence embeddings are used (precision@20 0.13 = null; an earlier LSA run had 0.28, so not robust); positive rank correlation only; learned models not promoted; survival model small gain over definition length; inconclusive on O*NET 2015-2026; V3 text novelty failed twice"),
     "industries": ("industry growth", "Spearman 0.50 out of sample; top-quintile precision 0.35; sector formation 0.67"),
     "skills": ("skill outlook (V4 Phase 19)", "competency momentum validated 2020-25 (Spearman 0.51, beats composition-only momentum and 'no change'); technology adoption momentum weak (0.19) but above null; AI effects by skill unvalidated"),
-    "recommendations": ("career recommendations", "precision@10 0.65 vs same-group 0.56, wage 0.40, base 0.33"),
+    "recommendations": ("career recommendations (V4 Phase 21)", "move feasibility validated leave-one-family-out (AUC 0.80 vs similarity 0.67 and destination size 0.75, CIs above zero; precision@10 0.85); scenario regret ranking and outcomes after a move are not validated (no panel data)"),
     "resources": ("resources", "measured trends for energy, infrastructure, attention, distribution; others unvalidated or no data"),
     "narrative": ("daily-life narrative", "ILLUSTRATIVE - generated from model outputs, not a measurement"),
 }
 STATUS = {"capability": "validated", "adoption": "validated", "macro": "unvalidated", "occupations": "partial",
-          "emergence": "unvalidated", "industries": "validated", "skills": "partial", "recommendations": "validated",
+          "emergence": "unvalidated", "industries": "validated", "skills": "partial", "recommendations": "partial",
           "resources": "partial", "narrative": "illustrative"}
 SCENARIOS = {"slow": "AI capability grows at the slow end of the Phase 2 ensemble; adoption follows the lower adoption curve",
              "base": "median capability trend; median adoption curve",

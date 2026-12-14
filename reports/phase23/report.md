@@ -2,7 +2,7 @@
 
 Every number in the insights below is a Fact read from a saved output (see `insight_audit.json`). Statements are tagged [model] or [assumption].
 
-- Insights: 10; statements: 88; traced numbers: 154; traceability problems on re-read: 0.
+- Insights: 14; statements: 120; traced numbers: 181; traceability problems on re-read: 0.
 - Change points (31 series, one mean shift each, AR(1) null, Benjamini-Hochberg at 10 percent): 8 significant.
 - Detector check on synthetic AR(1) series of length 22: false-positive rate 0.12 at a nominal 5 percent (approximately nominal; replicate noise is large), power 0.54 for a 2.0 sd shift. Power is modest for short series, so absence of a break is not evidence of none; results remain exploratory; breaks at 2020 coincide with the pandemic and are not attributed to AI.
 
@@ -134,6 +134,126 @@ Retrieval is a TF-IDF index over provenance cards and validation-log rows; a smo
 **evidence**
 - reports/phase22/life_days_scenarios.csv (exists: True)
 - reports/phase22/hindcast_atus_2019_2023.csv (exists: True)
+
+## Industries: where AI adds or removes jobs (2030, base, with new tasks)
+
+**what is changing**
+- [model] Jobs versus the no-AI path differ by sector; the largest gain is Manufacturing (+63 thousand) and the largest loss is Retail (-204 thousand).
+
+**why**
+- [assumption] Sector effects come from displacement, new tasks, product demand and AI-investment demand on shared draws that close to the economy total.
+
+**when**
+- [assumption] Horizon 2030; the 2035 table is in the same file.
+
+**who benefits**
+- [model] Workers and firms in Manufacturing: range -214 to +249 thousand jobs.
+
+**who is vulnerable**
+- [model] Workers in Retail: range -600 to +17 thousand jobs.
+
+**opportunities**
+- [assumption] Sector-level demand gains point to where services are likely needed; they do not size any market.
+
+**what people should do**
+- [assumption] Check the sector you work in against the range, not the median alone.
+
+**what could invalidate it**
+- [assumption] Sector growth models did not beat an expanding-mean baseline in backtests (BDS 1992 to 2018 origins); this is a conditional simulation.
+
+**evidence**
+- reports/phase16/sector_jobs.csv (exists: True)
+- reports/phase20/bds_growth_backtest.csv (exists: True)
+
+## Skills: which competencies are rising or declining to 2030
+
+**what is changing**
+- [model] The competency with the largest forecast rise in employment-weighted importance is Staffing Organizational Units (+0.018); the largest decline is Speed of Limb Movement (-0.015).
+
+**why**
+- [assumption] Direction is half of the 2020 to 2025 change in importance (half momentum), a rule that beat the no-change baseline out of sample.
+
+**when**
+- [assumption] Horizon 2030.
+
+**who benefits**
+- [model] People whose work already uses Staffing Organizational Units.
+
+**who is vulnerable**
+- [model] People whose value rests mainly on Speed of Limb Movement.
+
+**opportunities**
+- [assumption] Rising competencies with high transferability are the learning targets in the career pathway plans.
+
+**what people should do**
+- [assumption] Prefer building rising competencies that your occupation already touches.
+
+**what could invalidate it**
+- [model] Momentum rank correlation on the held-out period is 0.51; effects specific to AI are unvalidated.
+
+**evidence**
+- reports/phase19/element_outlook_2030.csv (exists: True)
+- reports/phase19/element_backtest.csv (exists: True)
+
+## Emerging occupations: where new job titles are appearing
+
+**what is changing**
+- [model] The occupation with the most job titles first appearing in O*NET since 2020 is Computer Occupations, All Other (109 new titles).
+
+**why**
+- [assumption] New titles cluster where technology changes tasks; titles are observed data, not a forecast of new occupations.
+
+**when**
+- [assumption] Observed through 2026.
+
+**who benefits**
+- [assumption] Workers in hosts with many new titles have visible specialisation routes.
+
+**who is vulnerable**
+- [assumption] Occupations without new titles show no sign of renewal in this data.
+
+**opportunities**
+- [assumption] New titles are early signals of services or roles that employers are starting to name.
+
+**what people should do**
+- [assumption] Treat these as signals to read job postings for, not as a ranking of future occupations.
+
+**what could invalidate it**
+- [model] The past-emergence ranking reached top-k precision of 0.13 against 0.13 for a permutation null, so it does not predict new titles.
+
+**evidence**
+- reports/phase18/emerging_hosts_2026.csv (exists: True)
+- reports/phase18/dot_backtest_mean.csv (exists: True)
+
+## Business opportunity records (unscored hypotheses)
+
+**what is changing**
+- [model] The largest exposed labour cost in the records is Registered Nurses in industry 62 (about 111 billion dollars a year of labour cost, an upper bound on spend, not a market size); that occupation changes by -0.02 percent versus no AI by 2030.
+
+**why**
+- [assumption] Tasks rated exposed to language models are performed by many workers, so assisted delivery is a candidate service.
+
+**when**
+- [assumption] Exposure is today; adoption timing follows the scenarios.
+
+**who benefits**
+- [assumption] Employers who buy assisted delivery and entrepreneurs who build it, if demand exists (unknown).
+
+**who is vulnerable**
+- [assumption] Incumbent providers of the same task.
+
+**opportunities**
+- [model] Market size, revenue, profitability and acquisition cost are unknown for every record: unknown.
+
+**what people should do**
+- [assumption] Use records as a starting list for customer discovery; validate demand before investing.
+
+**what could invalidate it**
+- [model] Records carry the status unvalidated hypothesis; sector growth models did not beat a baseline.
+
+**evidence**
+- reports/phase20/opportunity_records.json (exists: True)
+- reports/phase23/opportunities.csv (exists: True)
 
 ## Career insight for example profile: accountant
 

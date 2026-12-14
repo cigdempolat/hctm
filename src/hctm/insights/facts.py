@@ -11,7 +11,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-YEARS = {str(y) for y in range(2000, 2041)}   # calendar years are labels, not results
+YEARS = {str(y) for y in range(1900, 2041)}   # calendar years are labels, not results
 
 
 @lru_cache(maxsize=None)

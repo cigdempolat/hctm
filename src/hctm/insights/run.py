@@ -86,6 +86,59 @@ def build_insights(root: Path) -> list[dict]:
         "opportunities": [_S("Not modelled.", "assumption")], "what_people_should_do": [_S("Use for scenario thinking only; the composition model did not beat a last-value baseline in hindcast.", "assumption")],
         "what_could_invalidate_it": [_S("ATUS hindcast gain over last value was negative; self-employed people are unavailable in the data.", "assumption")],
         "evidence": ["reports/phase22/life_days_scenarios.csv", "reports/phase22/hindcast_atus_2019_2023.csv"]}})
+    # ---- V4 observatory pages -------------------------------------------------------------------------------------------------------
+    SJ = "reports/phase23/sector_jobs_named.csv"
+    sj = pd.read_csv(root / SJ, dtype={"sector": str}); sj = sj[(sj.horizon == 2030) & (sj.scenario == "base") & (sj.mechanism == "with_new_tasks")]
+    up, dn = sj.loc[sj.jobs_vs_no_ai_k_median.idxmax()], sj.loc[sj.jobs_vs_no_ai_k_median.idxmin()]
+    ks = lambda r: {"horizon": 2030, "scenario": "base", "mechanism": "with_new_tasks", "sector": r.sector}
+    ins.append({"id": "industries", "title": "Industries: where AI adds or removes jobs (2030, base, with new tasks)", "answers": {
+        "what_is_changing": [_S("Jobs versus the no-AI path differ by sector; the largest gain is {u} ({a} thousand) and the largest loss is {d} ({b} thousand).", u=Fact(SJ, "sector_name", ks(up)), a=Fact(SJ, "jobs_vs_no_ai_k_median", ks(up), "{:+,.0f}"), d=Fact(SJ, "sector_name", ks(dn)), b=Fact(SJ, "jobs_vs_no_ai_k_median", ks(dn), "{:+,.0f}"))],
+        "why": [_S("Sector effects come from displacement, new tasks, product demand and AI-investment demand on shared draws that close to the economy total.", "assumption")],
+        "when": [_S("Horizon 2030; the 2035 table is in the same file.", "assumption")],
+        "who_benefits": [_S("Workers and firms in {u}: range {lo} to {hi} thousand jobs.", u=Fact(SJ, "sector_name", ks(up)), lo=Fact(SJ, "jobs_vs_no_ai_k_p10", ks(up), "{:+,.0f}"), hi=Fact(SJ, "jobs_vs_no_ai_k_p90", ks(up), "{:+,.0f}"))],
+        "who_is_vulnerable": [_S("Workers in {d}: range {lo} to {hi} thousand jobs.", d=Fact(SJ, "sector_name", ks(dn)), lo=Fact(SJ, "jobs_vs_no_ai_k_p10", ks(dn), "{:+,.0f}"), hi=Fact(SJ, "jobs_vs_no_ai_k_p90", ks(dn), "{:+,.0f}"))],
+        "opportunities": [_S("Sector-level demand gains point to where services are likely needed; they do not size any market.", "assumption")],
+        "what_people_should_do": [_S("Check the sector you work in against the range, not the median alone.", "assumption")],
+        "what_could_invalidate_it": [_S("Sector growth models did not beat an expanding-mean baseline in backtests (BDS 1992 to 2018 origins); this is a conditional simulation.", "assumption")],
+        "evidence": ["reports/phase16/sector_jobs.csv", "reports/phase20/bds_growth_backtest.csv"]}})
+    EL = "reports/phase19/element_outlook_2030.csv"
+    el = pd.read_csv(root / EL); r_up, r_dn = el.loc[el.forecast_change_2025_30.idxmax()], el.loc[el.forecast_change_2025_30.idxmin()]
+    ke = lambda r: {"Element ID": r["Element ID"]}
+    ins.append({"id": "skills", "title": "Skills: which competencies are rising or declining to 2030", "answers": {
+        "what_is_changing": [_S("The competency with the largest forecast rise in employment-weighted importance is {u} ({a}); the largest decline is {d} ({b}).", u=Fact(EL, "element_name", ke(r_up)), a=Fact(EL, "forecast_change_2025_30", ke(r_up), "{:+.3f}"), d=Fact(EL, "element_name", ke(r_dn)), b=Fact(EL, "forecast_change_2025_30", ke(r_dn), "{:+.3f}"))],
+        "why": [_S("Direction is half of the 2020 to 2025 change in importance (half momentum), a rule that beat the no-change baseline out of sample.", "assumption")],
+        "when": [_S("Horizon 2030.", "assumption")],
+        "who_benefits": [_S("People whose work already uses {u}.", u=Fact(EL, "element_name", ke(r_up)))],
+        "who_is_vulnerable": [_S("People whose value rests mainly on {d}.", d=Fact(EL, "element_name", ke(r_dn)))],
+        "opportunities": [_S("Rising competencies with high transferability are the learning targets in the career pathway plans.", "assumption")],
+        "what_people_should_do": [_S("Prefer building rising competencies that your occupation already touches.", "assumption")],
+        "what_could_invalidate_it": [_S("Momentum rank correlation on the held-out period is {s}; effects specific to AI are unvalidated.", s=Fact("reports/phase19/element_backtest.csv", "spearman", {"method": "momentum"}, "{:.2f}"))],
+        "evidence": ["reports/phase19/element_outlook_2030.csv", "reports/phase19/element_backtest.csv"]}})
+    HO = "reports/phase18/emerging_hosts_2026.csv"
+    ho = pd.read_csv(root / HO, dtype={"soc": str}).sort_values("new_titles_2026", ascending=False).iloc[0]; kh = {"soc": ho.soc}
+    DB = "reports/phase18/dot_backtest_mean.csv"
+    ins.append({"id": "emerging_occupations", "title": "Emerging occupations: where new job titles are appearing", "answers": {
+        "what_is_changing": [_S("The occupation with the most job titles first appearing in O*NET since 2020 is {o} ({n} new titles).", o=Fact(HO, "occupation", kh), n=Fact(HO, "new_titles_2026", kh, "{:.0f}"))],
+        "why": [_S("New titles cluster where technology changes tasks; titles are observed data, not a forecast of new occupations.", "assumption")],
+        "when": [_S("Observed through 2026.", "assumption")],
+        "who_benefits": [_S("Workers in hosts with many new titles have visible specialisation routes.", "assumption")],
+        "who_is_vulnerable": [_S("Occupations without new titles show no sign of renewal in this data.", "assumption")],
+        "opportunities": [_S("New titles are early signals of services or roles that employers are starting to name.", "assumption")],
+        "what_people_should_do": [_S("Treat these as signals to read job postings for, not as a ranking of future occupations.", "assumption")],
+        "what_could_invalidate_it": [_S("The past-emergence ranking reached top-k precision of {a} against {b} for a permutation null, so it does not predict new titles.", a=Fact(DB, "precision_at_20", {"method": "host_past_emergence"}, "{:.2f}"), b=Fact(DB, "precision_at_20", {"method": "permutation_null"}, "{:.2f}"))],
+        "evidence": [HO, DB]}})
+    OP = "reports/phase23/opportunities.csv"
+    op = pd.read_csv(root / OP).iloc[0]; ko = {"id": op["id"]}
+    ins.append({"id": "opportunities", "title": "Business opportunity records (unscored hypotheses)", "answers": {
+        "what_is_changing": [_S("The largest exposed labour cost in the records is {t} in industry {i} (about {c} billion dollars a year of labour cost, an upper bound on spend, not a market size); that occupation changes by {j} percent versus no AI by 2030.", t=Fact(OP, "occupation_title", ko), i=Fact(OP, "industry", ko), c=Fact(OP, "labor_cost_busd", ko, "{:.0f}"), j=Fact(OP, "occupation_jobs_vs_no_ai_pct", ko, "{:+.2f}"))],
+        "why": [_S("Tasks rated exposed to language models are performed by many workers, so assisted delivery is a candidate service.", "assumption")],
+        "when": [_S("Exposure is today; adoption timing follows the scenarios.", "assumption")],
+        "who_benefits": [_S("Employers who buy assisted delivery and entrepreneurs who build it, if demand exists (unknown).", "assumption")],
+        "who_is_vulnerable": [_S("Incumbent providers of the same task.", "assumption")],
+        "opportunities": [_S("Market size, revenue, profitability and acquisition cost are unknown for every record: {m}.", m=Fact(OP, "market_size", ko))],
+        "what_people_should_do": [_S("Use records as a starting list for customer discovery; validate demand before investing.", "assumption")],
+        "what_could_invalidate_it": [_S("Records carry the status {v}; sector growth models did not beat a baseline.", v=Fact(OP, "validation_status", ko))],
+        "evidence": ["reports/phase20/opportunity_records.json", OP]}})
     # 5 career
     E = "reports/phase23/explanations.csv"
     ex = pd.read_csv(root / E)
@@ -137,6 +190,7 @@ def run(root: Path = Path("."), n_sim: int = 1000, n_rep: int = 200) -> dict:
     b = b.rename(columns={"required_cagr": "required_raw", "capacity_cagr_p90": "capacity_raw"}); b["required_pct"] = b.required_raw * 100; b["capacity_p90_pct"] = b.capacity_raw * 100
     b.to_csv(o / "bottlenecks.csv", index=False); ic.to_csv(o / "infrastructure_effect.csv", index=False)
     A.opportunities(root).to_csv(o / "opportunities.csv", index=False)
+    A.sector_jobs_named(root).to_csv(o / "sector_jobs_named.csv", index=False)
     A.explanations(root).to_csv(o / "explanations.csv", index=False)
     cp = A.change_points(root, n_sim); cp.to_csv(o / "change_points.csv", index=False)
     chk = A.changepoint_check(n_rep=n_rep, n_sim=300); json.dump(chk, open(o / "changepoint_check.json", "w"), indent=2)

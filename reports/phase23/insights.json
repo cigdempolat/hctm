@@ -284,6 +284,262 @@
   }
  },
  {
+  "id": "industries",
+  "title": "Industries: where AI adds or removes jobs (2030, base, with new tasks)",
+  "answers": {
+   "what_is_changing": [
+    {
+     "text": "Jobs versus the no-AI path differ by sector; the largest gain is Manufacturing (+63 thousand) and the largest loss is Retail (-204 thousand).",
+     "tag": "model"
+    }
+   ],
+   "why": [
+    {
+     "text": "Sector effects come from displacement, new tasks, product demand and AI-investment demand on shared draws that close to the economy total.",
+     "tag": "assumption"
+    }
+   ],
+   "when": [
+    {
+     "text": "Horizon 2030; the 2035 table is in the same file.",
+     "tag": "assumption"
+    }
+   ],
+   "who_benefits": [
+    {
+     "text": "Workers and firms in Manufacturing: range -214 to +249 thousand jobs.",
+     "tag": "model"
+    }
+   ],
+   "who_is_vulnerable": [
+    {
+     "text": "Workers in Retail: range -600 to +17 thousand jobs.",
+     "tag": "model"
+    }
+   ],
+   "opportunities": [
+    {
+     "text": "Sector-level demand gains point to where services are likely needed; they do not size any market.",
+     "tag": "assumption"
+    }
+   ],
+   "what_people_should_do": [
+    {
+     "text": "Check the sector you work in against the range, not the median alone.",
+     "tag": "assumption"
+    }
+   ],
+   "what_could_invalidate_it": [
+    {
+     "text": "Sector growth models did not beat an expanding-mean baseline in backtests (BDS 1992 to 2018 origins); this is a conditional simulation.",
+     "tag": "assumption"
+    }
+   ],
+   "evidence": [
+    {
+     "file": "reports/phase16/sector_jobs.csv",
+     "exists": true
+    },
+    {
+     "file": "reports/phase20/bds_growth_backtest.csv",
+     "exists": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "skills",
+  "title": "Skills: which competencies are rising or declining to 2030",
+  "answers": {
+   "what_is_changing": [
+    {
+     "text": "The competency with the largest forecast rise in employment-weighted importance is Staffing Organizational Units (+0.018); the largest decline is Speed of Limb Movement (-0.015).",
+     "tag": "model"
+    }
+   ],
+   "why": [
+    {
+     "text": "Direction is half of the 2020 to 2025 change in importance (half momentum), a rule that beat the no-change baseline out of sample.",
+     "tag": "assumption"
+    }
+   ],
+   "when": [
+    {
+     "text": "Horizon 2030.",
+     "tag": "assumption"
+    }
+   ],
+   "who_benefits": [
+    {
+     "text": "People whose work already uses Staffing Organizational Units.",
+     "tag": "model"
+    }
+   ],
+   "who_is_vulnerable": [
+    {
+     "text": "People whose value rests mainly on Speed of Limb Movement.",
+     "tag": "model"
+    }
+   ],
+   "opportunities": [
+    {
+     "text": "Rising competencies with high transferability are the learning targets in the career pathway plans.",
+     "tag": "assumption"
+    }
+   ],
+   "what_people_should_do": [
+    {
+     "text": "Prefer building rising competencies that your occupation already touches.",
+     "tag": "assumption"
+    }
+   ],
+   "what_could_invalidate_it": [
+    {
+     "text": "Momentum rank correlation on the held-out period is 0.51; effects specific to AI are unvalidated.",
+     "tag": "model"
+    }
+   ],
+   "evidence": [
+    {
+     "file": "reports/phase19/element_outlook_2030.csv",
+     "exists": true
+    },
+    {
+     "file": "reports/phase19/element_backtest.csv",
+     "exists": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "emerging_occupations",
+  "title": "Emerging occupations: where new job titles are appearing",
+  "answers": {
+   "what_is_changing": [
+    {
+     "text": "The occupation with the most job titles first appearing in O*NET since 2020 is Computer Occupations, All Other (109 new titles).",
+     "tag": "model"
+    }
+   ],
+   "why": [
+    {
+     "text": "New titles cluster where technology changes tasks; titles are observed data, not a forecast of new occupations.",
+     "tag": "assumption"
+    }
+   ],
+   "when": [
+    {
+     "text": "Observed through 2026.",
+     "tag": "assumption"
+    }
+   ],
+   "who_benefits": [
+    {
+     "text": "Workers in hosts with many new titles have visible specialisation routes.",
+     "tag": "assumption"
+    }
+   ],
+   "who_is_vulnerable": [
+    {
+     "text": "Occupations without new titles show no sign of renewal in this data.",
+     "tag": "assumption"
+    }
+   ],
+   "opportunities": [
+    {
+     "text": "New titles are early signals of services or roles that employers are starting to name.",
+     "tag": "assumption"
+    }
+   ],
+   "what_people_should_do": [
+    {
+     "text": "Treat these as signals to read job postings for, not as a ranking of future occupations.",
+     "tag": "assumption"
+    }
+   ],
+   "what_could_invalidate_it": [
+    {
+     "text": "The past-emergence ranking reached top-k precision of 0.13 against 0.13 for a permutation null, so it does not predict new titles.",
+     "tag": "model"
+    }
+   ],
+   "evidence": [
+    {
+     "file": "reports/phase18/emerging_hosts_2026.csv",
+     "exists": true
+    },
+    {
+     "file": "reports/phase18/dot_backtest_mean.csv",
+     "exists": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "opportunities",
+  "title": "Business opportunity records (unscored hypotheses)",
+  "answers": {
+   "what_is_changing": [
+    {
+     "text": "The largest exposed labour cost in the records is Registered Nurses in industry 62 (about 111 billion dollars a year of labour cost, an upper bound on spend, not a market size); that occupation changes by -0.02 percent versus no AI by 2030.",
+     "tag": "model"
+    }
+   ],
+   "why": [
+    {
+     "text": "Tasks rated exposed to language models are performed by many workers, so assisted delivery is a candidate service.",
+     "tag": "assumption"
+    }
+   ],
+   "when": [
+    {
+     "text": "Exposure is today; adoption timing follows the scenarios.",
+     "tag": "assumption"
+    }
+   ],
+   "who_benefits": [
+    {
+     "text": "Employers who buy assisted delivery and entrepreneurs who build it, if demand exists (unknown).",
+     "tag": "assumption"
+    }
+   ],
+   "who_is_vulnerable": [
+    {
+     "text": "Incumbent providers of the same task.",
+     "tag": "assumption"
+    }
+   ],
+   "opportunities": [
+    {
+     "text": "Market size, revenue, profitability and acquisition cost are unknown for every record: unknown.",
+     "tag": "model"
+    }
+   ],
+   "what_people_should_do": [
+    {
+     "text": "Use records as a starting list for customer discovery; validate demand before investing.",
+     "tag": "assumption"
+    }
+   ],
+   "what_could_invalidate_it": [
+    {
+     "text": "Records carry the status unvalidated hypothesis; sector growth models did not beat a baseline.",
+     "tag": "model"
+    }
+   ],
+   "evidence": [
+    {
+     "file": "reports/phase20/opportunity_records.json",
+     "exists": true
+    },
+    {
+     "file": "reports/phase23/opportunities.csv",
+     "exists": true
+    }
+   ]
+  }
+ },
+ {
   "id": "career_accountant",
   "title": "Career insight for example profile: accountant",
   "answers": {

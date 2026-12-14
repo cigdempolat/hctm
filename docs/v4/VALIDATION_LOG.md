@@ -38,3 +38,6 @@ Insights traceable (154 facts, no mismatches). Change-point detector anti-conser
 
 ## Phase 24
 7 of 19 tested models beat their baselines with CI above zero; the rest are experimental and excluded from production recommendations. Prospective P7 to P9 registered. See docs/phase24/VALIDATION_LOG.md.
+
+## Phase 25
+Observatory V4 (ten decision pages) renders on all pages and horizons; summaries trace to Phase 23; no composite score is shown as a probability; recommendations provenance lowered to partial. See docs/phase25/VALIDATION_LOG.md.

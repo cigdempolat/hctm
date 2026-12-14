@@ -1,7 +1,7 @@
 {
-  "n_insights": 10,
-  "n_statements": 88,
-  "n_facts": 154,
+  "n_insights": 14,
+  "n_statements": 120,
+  "n_facts": 181,
   "traceability_problems": [],
   "n_changepoint_series": 31,
   "n_significant_fdr10": 8,
@@ -13,5 +13,5 @@
     "power_at_5pct": 0.54,
     "reps": 200
   },
-  "evidence_rows": 83
+  "evidence_rows": 91
 }

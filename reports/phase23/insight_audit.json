@@ -808,6 +808,456 @@
   "facts": {}
  },
  {
+  "tag": "model",
+  "template": "Jobs versus the no-AI path differ by sector; the largest gain is {u} ({a} thousand) and the largest loss is {d} ({b} thousand).",
+  "text": "Jobs versus the no-AI path differ by sector; the largest gain is Manufacturing (+63 thousand) and the largest loss is Retail (-204 thousand).",
+  "facts": {
+   "u": {
+    "file": "reports/phase23/sector_jobs_named.csv",
+    "col": "sector_name",
+    "where": {
+     "horizon": 2030,
+     "scenario": "base",
+     "mechanism": "with_new_tasks",
+     "sector": "31-33"
+    },
+    "value": "Manufacturing"
+   },
+   "a": {
+    "file": "reports/phase23/sector_jobs_named.csv",
+    "col": "jobs_vs_no_ai_k_median",
+    "where": {
+     "horizon": 2030,
+     "scenario": "base",
+     "mechanism": "with_new_tasks",
+     "sector": "31-33"
+    },
+    "value": 62.66132963511255
+   },
+   "d": {
+    "file": "reports/phase23/sector_jobs_named.csv",
+    "col": "sector_name",
+    "where": {
+     "horizon": 2030,
+     "scenario": "base",
+     "mechanism": "with_new_tasks",
+     "sector": "44-45"
+    },
+    "value": "Retail"
+   },
+   "b": {
+    "file": "reports/phase23/sector_jobs_named.csv",
+    "col": "jobs_vs_no_ai_k_median",
+    "where": {
+     "horizon": 2030,
+     "scenario": "base",
+     "mechanism": "with_new_tasks",
+     "sector": "44-45"
+    },
+    "value": -204.24941830348223
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Sector effects come from displacement, new tasks, product demand and AI-investment demand on shared draws that close to the economy total.",
+  "text": "Sector effects come from displacement, new tasks, product demand and AI-investment demand on shared draws that close to the economy total.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Horizon 2030; the 2035 table is in the same file.",
+  "text": "Horizon 2030; the 2035 table is in the same file.",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "Workers and firms in {u}: range {lo} to {hi} thousand jobs.",
+  "text": "Workers and firms in Manufacturing: range -214 to +249 thousand jobs.",
+  "facts": {
+   "u": {
+    "file": "reports/phase23/sector_jobs_named.csv",
+    "col": "sector_name",
+    "where": {
+     "horizon": 2030,
+     "scenario": "base",
+     "mechanism": "with_new_tasks",
+     "sector": "31-33"
+    },
+    "value": "Manufacturing"
+   },
+   "lo": {
+    "file": "reports/phase23/sector_jobs_named.csv",
+    "col": "jobs_vs_no_ai_k_p10",
+    "where": {
+     "horizon": 2030,
+     "scenario": "base",
+     "mechanism": "with_new_tasks",
+     "sector": "31-33"
+    },
+    "value": -214.00492472256207
+   },
+   "hi": {
+    "file": "reports/phase23/sector_jobs_named.csv",
+    "col": "jobs_vs_no_ai_k_p90",
+    "where": {
+     "horizon": 2030,
+     "scenario": "base",
+     "mechanism": "with_new_tasks",
+     "sector": "31-33"
+    },
+    "value": 248.80492949674576
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "Workers in {d}: range {lo} to {hi} thousand jobs.",
+  "text": "Workers in Retail: range -600 to +17 thousand jobs.",
+  "facts": {
+   "d": {
+    "file": "reports/phase23/sector_jobs_named.csv",
+    "col": "sector_name",
+    "where": {
+     "horizon": 2030,
+     "scenario": "base",
+     "mechanism": "with_new_tasks",
+     "sector": "44-45"
+    },
+    "value": "Retail"
+   },
+   "lo": {
+    "file": "reports/phase23/sector_jobs_named.csv",
+    "col": "jobs_vs_no_ai_k_p10",
+    "where": {
+     "horizon": 2030,
+     "scenario": "base",
+     "mechanism": "with_new_tasks",
+     "sector": "44-45"
+    },
+    "value": -599.859434512954
+   },
+   "hi": {
+    "file": "reports/phase23/sector_jobs_named.csv",
+    "col": "jobs_vs_no_ai_k_p90",
+    "where": {
+     "horizon": 2030,
+     "scenario": "base",
+     "mechanism": "with_new_tasks",
+     "sector": "44-45"
+    },
+    "value": 16.779664947121216
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Sector-level demand gains point to where services are likely needed; they do not size any market.",
+  "text": "Sector-level demand gains point to where services are likely needed; they do not size any market.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Check the sector you work in against the range, not the median alone.",
+  "text": "Check the sector you work in against the range, not the median alone.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Sector growth models did not beat an expanding-mean baseline in backtests (BDS 1992 to 2018 origins); this is a conditional simulation.",
+  "text": "Sector growth models did not beat an expanding-mean baseline in backtests (BDS 1992 to 2018 origins); this is a conditional simulation.",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "The competency with the largest forecast rise in employment-weighted importance is {u} ({a}); the largest decline is {d} ({b}).",
+  "text": "The competency with the largest forecast rise in employment-weighted importance is Staffing Organizational Units (+0.018); the largest decline is Speed of Limb Movement (-0.015).",
+  "facts": {
+   "u": {
+    "file": "reports/phase19/element_outlook_2030.csv",
+    "col": "element_name",
+    "where": {
+     "Element ID": "4.A.4.c.2"
+    },
+    "value": "Staffing Organizational Units"
+   },
+   "a": {
+    "file": "reports/phase19/element_outlook_2030.csv",
+    "col": "forecast_change_2025_30",
+    "where": {
+     "Element ID": "4.A.4.c.2"
+    },
+    "value": 0.0177430516066153
+   },
+   "d": {
+    "file": "reports/phase19/element_outlook_2030.csv",
+    "col": "element_name",
+    "where": {
+     "Element ID": "1.A.2.c.3"
+    },
+    "value": "Speed of Limb Movement"
+   },
+   "b": {
+    "file": "reports/phase19/element_outlook_2030.csv",
+    "col": "forecast_change_2025_30",
+    "where": {
+     "Element ID": "1.A.2.c.3"
+    },
+    "value": -0.014624138418576
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Direction is half of the 2020 to 2025 change in importance (half momentum), a rule that beat the no-change baseline out of sample.",
+  "text": "Direction is half of the 2020 to 2025 change in importance (half momentum), a rule that beat the no-change baseline out of sample.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Horizon 2030.",
+  "text": "Horizon 2030.",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "People whose work already uses {u}.",
+  "text": "People whose work already uses Staffing Organizational Units.",
+  "facts": {
+   "u": {
+    "file": "reports/phase19/element_outlook_2030.csv",
+    "col": "element_name",
+    "where": {
+     "Element ID": "4.A.4.c.2"
+    },
+    "value": "Staffing Organizational Units"
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "People whose value rests mainly on {d}.",
+  "text": "People whose value rests mainly on Speed of Limb Movement.",
+  "facts": {
+   "d": {
+    "file": "reports/phase19/element_outlook_2030.csv",
+    "col": "element_name",
+    "where": {
+     "Element ID": "1.A.2.c.3"
+    },
+    "value": "Speed of Limb Movement"
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Rising competencies with high transferability are the learning targets in the career pathway plans.",
+  "text": "Rising competencies with high transferability are the learning targets in the career pathway plans.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Prefer building rising competencies that your occupation already touches.",
+  "text": "Prefer building rising competencies that your occupation already touches.",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "Momentum rank correlation on the held-out period is {s}; effects specific to AI are unvalidated.",
+  "text": "Momentum rank correlation on the held-out period is 0.51; effects specific to AI are unvalidated.",
+  "facts": {
+   "s": {
+    "file": "reports/phase19/element_backtest.csv",
+    "col": "spearman",
+    "where": {
+     "method": "momentum"
+    },
+    "value": 0.5059955141476881
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "The occupation with the most job titles first appearing in O*NET since 2020 is {o} ({n} new titles).",
+  "text": "The occupation with the most job titles first appearing in O*NET since 2020 is Computer Occupations, All Other (109 new titles).",
+  "facts": {
+   "o": {
+    "file": "reports/phase18/emerging_hosts_2026.csv",
+    "col": "occupation",
+    "where": {
+     "soc": "15-1299"
+    },
+    "value": "Computer Occupations, All Other"
+   },
+   "n": {
+    "file": "reports/phase18/emerging_hosts_2026.csv",
+    "col": "new_titles_2026",
+    "where": {
+     "soc": "15-1299"
+    },
+    "value": 109
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "New titles cluster where technology changes tasks; titles are observed data, not a forecast of new occupations.",
+  "text": "New titles cluster where technology changes tasks; titles are observed data, not a forecast of new occupations.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Observed through 2026.",
+  "text": "Observed through 2026.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Workers in hosts with many new titles have visible specialisation routes.",
+  "text": "Workers in hosts with many new titles have visible specialisation routes.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Occupations without new titles show no sign of renewal in this data.",
+  "text": "Occupations without new titles show no sign of renewal in this data.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "New titles are early signals of services or roles that employers are starting to name.",
+  "text": "New titles are early signals of services or roles that employers are starting to name.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Treat these as signals to read job postings for, not as a ranking of future occupations.",
+  "text": "Treat these as signals to read job postings for, not as a ranking of future occupations.",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "The past-emergence ranking reached top-k precision of {a} against {b} for a permutation null, so it does not predict new titles.",
+  "text": "The past-emergence ranking reached top-k precision of 0.13 against 0.13 for a permutation null, so it does not predict new titles.",
+  "facts": {
+   "a": {
+    "file": "reports/phase18/dot_backtest_mean.csv",
+    "col": "precision_at_20",
+    "where": {
+     "method": "host_past_emergence"
+    },
+    "value": 0.1333333333333333
+   },
+   "b": {
+    "file": "reports/phase18/dot_backtest_mean.csv",
+    "col": "precision_at_20",
+    "where": {
+     "method": "permutation_null"
+    },
+    "value": 0.1333333333333333
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "The largest exposed labour cost in the records is {t} in industry {i} (about {c} billion dollars a year of labour cost, an upper bound on spend, not a market size); that occupation changes by {j} percent versus no AI by 2030.",
+  "text": "The largest exposed labour cost in the records is Registered Nurses in industry 62 (about 111 billion dollars a year of labour cost, an upper bound on spend, not a market size); that occupation changes by -0.02 percent versus no AI by 2030.",
+  "facts": {
+   "t": {
+    "file": "reports/phase23/opportunities.csv",
+    "col": "occupation_title",
+    "where": {
+     "id": "opp:62:29-1141"
+    },
+    "value": "Registered Nurses"
+   },
+   "i": {
+    "file": "reports/phase23/opportunities.csv",
+    "col": "industry",
+    "where": {
+     "id": "opp:62:29-1141"
+    },
+    "value": "62"
+   },
+   "c": {
+    "file": "reports/phase23/opportunities.csv",
+    "col": "labor_cost_busd",
+    "where": {
+     "id": "opp:62:29-1141"
+    },
+    "value": 111.467
+   },
+   "j": {
+    "file": "reports/phase23/opportunities.csv",
+    "col": "occupation_jobs_vs_no_ai_pct",
+    "where": {
+     "id": "opp:62:29-1141"
+    },
+    "value": -0.0243490656183897
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Tasks rated exposed to language models are performed by many workers, so assisted delivery is a candidate service.",
+  "text": "Tasks rated exposed to language models are performed by many workers, so assisted delivery is a candidate service.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Exposure is today; adoption timing follows the scenarios.",
+  "text": "Exposure is today; adoption timing follows the scenarios.",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Employers who buy assisted delivery and entrepreneurs who build it, if demand exists (unknown).",
+  "text": "Employers who buy assisted delivery and entrepreneurs who build it, if demand exists (unknown).",
+  "facts": {}
+ },
+ {
+  "tag": "assumption",
+  "template": "Incumbent providers of the same task.",
+  "text": "Incumbent providers of the same task.",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "Market size, revenue, profitability and acquisition cost are unknown for every record: {m}.",
+  "text": "Market size, revenue, profitability and acquisition cost are unknown for every record: unknown.",
+  "facts": {
+   "m": {
+    "file": "reports/phase23/opportunities.csv",
+    "col": "market_size",
+    "where": {
+     "id": "opp:62:29-1141"
+    },
+    "value": "unknown"
+   }
+  }
+ },
+ {
+  "tag": "assumption",
+  "template": "Use records as a starting list for customer discovery; validate demand before investing.",
+  "text": "Use records as a starting list for customer discovery; validate demand before investing.",
+  "facts": {}
+ },
+ {
+  "tag": "model",
+  "template": "Records carry the status {v}; sector growth models did not beat a baseline.",
+  "text": "Records carry the status unvalidated hypothesis; sector growth models did not beat a baseline.",
+  "facts": {
+   "v": {
+    "file": "reports/phase23/opportunities.csv",
+    "col": "validation_status",
+    "where": {
+     "id": "opp:62:29-1141"
+    },
+    "value": "unvalidated hypothesis"
+   }
+  }
+ },
+ {
   "tag": "assumption",
   "template": "Demand for the current occupation differs by scenario (occupational demand model).",
   "text": "Demand for the current occupation differs by scenario (occupational demand model).",
