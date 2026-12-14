@@ -1,0 +1,10 @@
+component,n_tests,n_beat_baseline,production_models
+career move feasibility (P21),2,2,"logistic, all features"
+emerging occupation survival (P18),1,1,survival logistic
+"emerging occupations, DOT editions (P18)",5,0,
+"household budget shares (P22, CEX 2024 to 2025)",1,0,
+occupation staffing drift (P16),1,1,"occupation-level drift, lambda 0.2"
+"sector growth (P20, BDS 1992-2018 origins)",3,0,
+skill element outlook (P19),3,2,"half momentum, momentum"
+technology outlook (P19),2,1,momentum
+"time-use composition (P22, ATUS 2019 to 2023)",1,0,

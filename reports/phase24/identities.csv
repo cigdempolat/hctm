@@ -1,0 +1,6 @@
+identity,max_error,source,tolerance,passed
+"occupation, sector and total employment reconcile (P16, every draw)",4.913787636627153e-10,reports/phase16/summary.json,1e-08,True
+24-hour day sums to 1440 (P22),4.547473508864641e-13,reports/phase22/summary.json,1e-08,True
+time-use shares sum to one (P22),2.220446049250313e-16,reports/phase22/summary.json,1e-08,True
+household budgets close (P22),1.4551915228366852e-11,reports/phase22/summary.json,1e-06,True
+"untraceable numbers in insights (P23, count)",0.0,reports/phase23/summary.json,0.5,True

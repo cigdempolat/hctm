@@ -1,0 +1,12 @@
+{
+ "n_tests": 19,
+ "n_production": 7,
+ "n_experimental": 12,
+ "n_worse": 1,
+ "identities_passed": true,
+ "n_failures_preserved": 45,
+ "prospective_entries": 9,
+ "prospective_intact": true,
+ "n_origins": 80,
+ "recommendation_outcomes": "modelled scenario outcomes, not observed outcomes after a move"
+}

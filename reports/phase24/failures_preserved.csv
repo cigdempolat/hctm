@@ -1,0 +1,46 @@
+log,item,detail
+docs/phase16/VALIDATION_LOG.md,Raw cell-level drift,lambda chosen = 0 (noise); full drift error 96% | rejected (kept in table)
+docs/phase16/VALIDATION_LOG.md,2021 start year,"COVID-depressed hospitality (bartenders +56% 2021-25) would be extrapolated | excluded, documented"
+docs/phase16/VALIDATION_LOG.md,Clip sensitivity (0.03-0.15/yr),occupation drift wins at every clip; clip fixed at 0.15 before testing (not tuned on 2025) | recorded
+docs/phase16/VALIDATION_LOG.md,Negative finding,no occupation is 'significantly more' because of AI demand; AI demand gains are <= ~2% per occupation vs no-AI | kept
+docs/phase16/VALIDATION_LOG.md,Fast scenario 2035 with new tasks,unemployment 1.7%: AI-investment demand (+11M jobs) with no labour-supply constraint | flagged as upper bound
+docs/phase16/VALIDATION_LOG.md,Occupational levels vs realised data,not possible yet (no post-2025 OEWS) | prospective P6 registered
+docs/phase17/VALIDATION_LOG.md,Crosswalk v1.1 concepts missing from ESCO 1.2.1,dropped and counted (not re-linked by guessing) | recorded
+docs/phase17/VALIDATION_LOG.md,LLM extraction,not used; interface enforces verbatim quotes and rejects invented numbers (tests) | n/a
+docs/phase18/VALIDATION_LOG.md,HDBSCAN (leaf),LSA: 76-83% noise; sentence embeddings: 78-87% noise (39-88 clusters) | not used; k-means (entries/40)
+docs/phase18/VALIDATION_LOG.md,"DOT rolling origin, LSA embedding (earlier run)","past-emergence rule p@20 0.28 vs null 0.03, frequency 0.15, V3 novelty 0.05; CIs exclude 0 | validated under LSA only"
+docs/phase18/VALIDATION_LOG.md,"DOT rolling origin, sentence embeddings (final)","past-emergence rule p@20 0.133 = null 0.133, frequency 0.133, V3 novelty 0.083; CIs vs each include 0 (null [-0.13, 0.10]); mean Spearman 0.28 vs null 0.02 | **not validated on the primary metric; finding is not robust to the embedder**"
+docs/phase18/VALIDATION_LOG.md,"Poisson GLM / GBM (size, growth, acceleration, industry diversity, tech terms, drift, past emergence)","do not beat the rule (CI includes 0, point estimate lower) | experimental, not promoted"
+docs/phase18/VALIDATION_LOG.md,V3 text novelty (centroid drift),~ chance (p@20 0.05) | failed (second time; kept as baseline)
+docs/phase18/VALIDATION_LOG.md,"Survival, sentence embeddings (final)","AUC 0.716 vs definition length 0.681, CI of difference [0.027, 0.043]; test base rate 0.81 vs train 0.52 so calibration not claimed | promoted (small gain)"
+docs/phase18/VALIDATION_LOG.md,O*NET 20.1 -> 25.1 -> 31.0 titles,'new' titles mostly curation; rule inconclusive (CI vs null includes 0) | inconclusive; needs job postings
+docs/phase18/VALIDATION_LOG.md,Protocol deviation,"VALIDATION_PROTOCOL named the SOC 2010->2018 revision / Autor new-title data; the full Autor package (>1 TB, confidential Census) is unavailable, so DOT editions from the same authors' dataset were used; SOC-revision backtest remains the V3 Phase 9 result | recorded"
+docs/phase19/VALIDATION_LOG.md,Half momentum vs 'no change' (MAE),improvement CI excludes 0 | validated
+docs/phase19/VALIDATION_LOG.md,Ridge on origin features (trained 2015->20),"Spearman 0.22, worse than momentum (CI < 0) | not promoted"
+docs/phase19/VALIDATION_LOG.md,Technology momentum (20.1->25.1 -> 25.1->31.0 reach),"Spearman 0.19 vs null p95 0.02; beats frequency CI [0.004, 0.077] | validated, weak"
+docs/phase19/VALIDATION_LOG.md,O*NET 'hot' flag (postings),does not beat frequency | not promoted
+docs/phase19/VALIDATION_LOG.md,AI substitution/complementarity,"labels from 2023, after any usable origin | scenario-conditioned, unvalidated"
+docs/phase19/VALIDATION_LOG.md,Learning durations,not inferred from O*NET level gaps or ESCO links | rule respected
+docs/phase20/VALIDATION_LOG.md,Records built,"74 labour-substitution, 21 household-time, 8 emerging-activity signals | hypotheses, unvalidated"
+docs/phase20/VALIDATION_LOG.md,"Growth layer vs BDS (origins 1992-2018, 5-yr CAGR by sector)","births+momentum MAE 1.65 pp, entry+momentum 1.64, mean 1.70, momentum 1.99. Gain vs mean 0.05 / 0.06 pp, CI [-0.25, 0.30] | **not promoted** (no gain over mean)"
+docs/phase20/VALIDATION_LOG.md,Raw momentum,worse than the mean (MAE 1.99); business formation repairs it (CI of gain over momentum excludes 0) but only to mean level | recorded
+docs/phase20/VALIDATION_LOG.md,New-market emergence,BDS has no product dimension; BFS is county totals only | **cannot be validated**; signals only
+docs/phase20/VALIDATION_LOG.md,Market-size proxy,"exposed labour cost is a labour-cost upper bound, labelled as such | not a market size"
+docs/phase21/VALIDATION_LOG.md,Outcomes after moves (wage/employment),no panel data in the repository | **not evaluated**
+docs/phase21/VALIDATION_LOG.md,Declining-occupation rule,"0 violations across 6 example profiles; threshold -2% (set after seeing a -7% secretary example; reasoning, not tuned) | pass"
+docs/phase21/VALIDATION_LOG.md,Learning plans,from ESCO requirements and prerequisite links; no durations; O*NET level gaps not converted to time | pass
+docs/phase21/VALIDATION_LOG.md,Emerging specialties,not offered (no Phase 18 model promoted) | by design
+docs/phase21/VALIDATION_LOG.md,Entrepreneurship,outcomes unknown; Phase 20 records matched by skill overlap | unvalidated
+docs/phase21/VALIDATION_LOG.md,Scenario regret,"computed on a user-weighted rank utility; preference aggregation, not a forecast | documented"
+docs/phase22/VALIDATION_LOG.md,ATUS hindcast 2019 -> 2023 (composition model vs last value),"MAE 4.36 vs 3.83 min; gain -0.53 min, CI [-1.18, 0.08] | **not promoted** (group composition explains almost none of the change)"
+docs/phase22/VALIDATION_LOG.md,CEX hindcast 2024 -> 2025 (Engel from 2023-24 vs proportional vs last value),share MAE 0.40 / 0.39 / 0.39 pp | **Engel not promoted**; category shifts illustrative
+docs/phase22/VALIDATION_LOG.md,Self-employed,"not identifiable in ATUS summary file | unavailable, not imputed"
+docs/phase22/VALIDATION_LOG.md,Not modelled,"ageing and participation, hours reduction, displaced households' income, healthcare/education outcomes, self-employed | stated"
+docs/phase23/VALIDATION_LOG.md,"Change-point detector, synthetic AR(1) length 22, no break","false-positive rate 0.17 at nominal 0.05 (calibration runs of 150 to 200 replicates gave 0.06 to 0.13 depending on seed and noise level; still somewhat liberal at phi 0.5) | approximately nominal, noisy"
+docs/phase23/VALIDATION_LOG.md,Evidence retrieval,TF-IDF smoke test | not validation of insight quality
+docs/v4/VALIDATION_LOG.md,Raw cell-level drift,lambda chosen = 0 (noise); full drift error 96% | rejected (kept in table)
+docs/v4/VALIDATION_LOG.md,2021 start year,"COVID-depressed hospitality (bartenders +56% 2021-25) would be extrapolated | excluded, documented"
+docs/v4/VALIDATION_LOG.md,Clip sensitivity (0.03-0.15/yr),occupation drift wins at every clip; clip fixed at 0.15 before testing (not tuned on 2025) | recorded
+docs/v4/VALIDATION_LOG.md,Negative finding,no occupation is 'significantly more' because of AI demand; AI demand gains are <= ~2% per occupation vs no-AI | kept
+docs/v4/VALIDATION_LOG.md,Fast scenario 2035 with new tasks,unemployment 1.7%: AI-investment demand (+11M jobs) with no labour-supply constraint | flagged as upper bound
+docs/v4/VALIDATION_LOG.md,Occupational levels vs realised data,not possible yet (no post-2025 OEWS) | prospective P6 registered

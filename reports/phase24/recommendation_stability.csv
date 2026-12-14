@@ -1,0 +1,6 @@
+policy,share_stable_label
+highest feasibility,0.4125
+highest wage,0.0125
+minimax regret,1.0
+random feasible,0.65
+stay,0.5125

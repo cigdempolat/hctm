@@ -67,3 +67,39 @@
     decline
   status: pending
   hash: 8e9a9296487d99d3
+- id: P7_unemployment_2030
+  component: Unified occupational model aggregate (V4 Phase 16, conditional)
+  made: '2026-12-14'
+  vintage: 2026-12-14_v4_phase24
+  prediction: Conditional on the base AI scenario with new tasks, 2030 unemployment rate is 5.12% (10th to 90th percentile
+    3.65 to 7.55%) in the model's closed economy
+  resolve_after: '2031-06-30'
+  data: BLS CPS annual average 2030
+  success: evaluate only if realised AI adoption stays within the base band; report whether the realised rate is inside the
+    interval; macro model is unvalidated so no skill is claimed
+  status: pending
+  hash: d0edb11d243b7bb7
+- id: P8_bds_sector_growth_2028
+  component: Sector growth baseline (V4 Phase 20, expanding mean)
+  made: '2026-12-14'
+  vintage: 2026-12-14_v4_phase24
+  prediction: BDS 5-year employment CAGR 2023 to 2028 is highest for NAICS sectors ['56', '54', '62'] and lowest for ['21',
+    '31-33', '11'] (expanding-mean baseline; the learned models did not beat it)
+  resolve_after: '2030-12-31'
+  data: Census BDS 2028 release
+  success: Spearman of baseline forecast vs realised by sector with bootstrap CI; MAE vs last-5-year growth
+  status: pending
+  hash: bb0b04d36dae84be
+- id: P9_skill_elements_2030
+  component: Skill element outlook (V4 Phase 19, half momentum)
+  made: '2026-12-14'
+  vintage: 2026-12-14_v4_phase24
+  prediction: Employment-weighted importance rises 2025 to 2030 for ['Staffing Organizational Units', 'Explosive Strength',
+    'Providing Consultation and Advice to Others', 'Developing Objectives and Strategies', 'Working with Computers'] and falls
+    for ['Performing for or Working Directly with the Public', 'Establishing and Maintaining Interpersonal Relationships',
+    'Controlling Machines and Processes', 'Finger Dexterity', 'Speed of Limb Movement']
+  resolve_after: '2031-06-30'
+  data: OEWS May 2030 with O*NET profiles held fixed
+  success: sign accuracy at least 7 of 10; Spearman over all elements vs half-momentum and static baselines
+  status: pending
+  hash: 8c3d9ab95ac88dc4

@@ -38,6 +38,7 @@ def main(argv: list[str] | None = None) -> int:
     p15.add_argument("--draws", type=int, default=200)
     sub.add_parser("phase22", help="V4 scenario-conditioned life simulation")
     sub.add_parser("phase23", help="V4 insight engine")
+    sub.add_parser("phase24", help="V4 independent validation")
     sub.add_parser("phase21", help="V4 career recommendation V2")
     sub.add_parser("phase20", help="V4 business opportunity records")
     p19 = sub.add_parser("phase19", help="V4 dynamic skill intelligence V2")
@@ -110,6 +111,11 @@ def main(argv: list[str] | None = None) -> int:
         print("report: reports/phase14/VALIDATION_REPORT.md")
         return 0
 
+    if args.cmd == "phase24":
+        import json as _j2
+        from hctm.final_validation.run import run as _r24
+        print(_j2.dumps(_r24(paths), indent=1, default=str))
+        return 0
     if args.cmd == "phase23":
         import json as _j
         from hctm.insights.run import run as _r

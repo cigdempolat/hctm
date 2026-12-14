@@ -35,3 +35,6 @@ See docs/phase22/VALIDATION_LOG.md. Identities hold; composition model and Engel
 
 ## Phase 23
 Insights traceable (154 facts, no mismatches). Change-point detector anti-conservative (FP 0.17); results exploratory. See docs/phase23/VALIDATION_LOG.md.
+
+## Phase 24
+7 of 19 tested models beat their baselines with CI above zero; the rest are experimental and excluded from production recommendations. Prospective P7 to P9 registered. See docs/phase24/VALIDATION_LOG.md.
