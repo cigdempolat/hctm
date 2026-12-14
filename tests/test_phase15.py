@@ -56,7 +56,7 @@ def test_every_family_has_validation_status():
     for k in PV.FAMILY:
         c = PV.card(k, ROOT, "base", "with_new_tasks")
         assert c["data_cutoff"] and c["validation_status"] in {"validated", "partial", "unvalidated", "failed", "illustrative"}
-    assert PV.card("emergence", ROOT)["validation_status"] in ("failed", "partial")  # V4 Phase 18 status
+    assert PV.card("emergence", ROOT)["validation_status"] in ("failed", "partial", "unvalidated")  # V4 Phase 18 status
     assert PV.card("macro", ROOT)["type"].startswith("conditional simulation")
 
 

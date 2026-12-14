@@ -188,7 +188,7 @@ def work(h, sc, mech):
         if fw is not None:
             st.caption("[data] Job titles that first appear in O*NET between 2020 and 2026, by host occupation; technology-linked "
                        "titles by keyword. [model] Phase 16 outlook alongside. Ranking rule (past emergence predicts next emergence) "
-                       "was validated on 1939-1991 DOT editions but is inconclusive on recent O*NET data: read as where new titles "
+                       "did not validate on its primary metric with sentence embeddings (an earlier run did: not robust) and is inconclusive on recent O*NET data: read as where new titles "
                        "are appearing now, not as a forecast of new occupations.")
             st.dataframe(fw.head(40)[[c for c in ["occupation", "new_titles_2026", "tech_titles", "tech_examples", "examples",
                                                    "change_median_pct", "category", "hot_technologies"] if c in fw.columns]],

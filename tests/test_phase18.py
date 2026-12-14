@@ -49,7 +49,8 @@ def test_promotion_rule_respected_and_failures_kept():
     s = json.loads((P18 / "summary.json").read_text())
     for m, c in s["dot_ci_models_vs_best_baseline"].items():
         assert (m in s["dot_promoted_models"]) == (c["ci_low"] > 0)
-    assert s["dot_host_rule_ci"]["permutation_null"][0] > 0
+    # the host rule is reported with its CIs whatever they are (it validated under LSA embeddings, not under sentence embeddings)
+    assert set(s["dot_host_rule_ci"]) >= {"permutation_null", "frequency", "v3_text_novelty"}
     b = pd.read_csv(P18 / "dot_backtest.csv")
     assert {"v3_text_novelty", "permutation_null", "frequency", "growth", "host_past_emergence"} <= set(b.method)
 

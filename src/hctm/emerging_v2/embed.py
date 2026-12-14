@@ -11,15 +11,20 @@ from sklearn.preprocessing import normalize
 
 class Embedder:
     _sbert_failed = False
+    _cache: dict = {}      # model -> {text: vector}; the backtest re-encodes the same definitions per fold
     def __init__(self, kind: str = "auto", dim: int = 200, model: str = "sentence-transformers/all-MiniLM-L6-v2", seed: int = 0):
         self.kind, self.dim, self.model_name, self.seed = kind, dim, model, seed
         self._m = None
         if kind == "auto" and Embedder._sbert_failed:
             kind = self.kind = "lsa"
+        from pathlib import Path
+        local = Path("data/raw/manual/all-MiniLM-L6-v2")      # user-supplied copy (huggingface.co is blocked in the workspace)
+        if local.exists() and model.endswith("all-MiniLM-L6-v2"):
+            model = self.model_name = str(local)
         if kind in ("auto", "sbert"):
             try:
                 from sentence_transformers import SentenceTransformer
-                self._m = SentenceTransformer(model)
+                self._m = SentenceTransformer(model, device="cpu")
                 self.kind = "sbert"
             except Exception:
                 if kind == "sbert":
@@ -36,12 +41,20 @@ class Embedder:
 
     def encode(self, texts: list[str]) -> np.ndarray:
         if self.kind == "sbert":
-            return self._m.encode(list(texts), batch_size=256, normalize_embeddings=True, show_progress_bar=False)
+            texts = list(texts)
+            cache = Embedder._cache.setdefault(self.model_name, {})
+            todo = list(dict.fromkeys(t for t in texts if t not in cache))
+            if todo:
+                order = np.argsort([len(t) for t in todo])      # length-sorted batches: far less padding on CPU
+                todo = [todo[i] for i in order]
+                M = self._m.encode(todo, batch_size=128, normalize_embeddings=True, show_progress_bar=False)
+                cache.update(zip(todo, M))
+            return np.vstack([cache[t] for t in texts])
         return normalize(self.svd.transform(self.tf.transform(texts)))
 
     @property
     def name(self) -> str:
-        return f"sbert:{self.model_name}" if self.kind == "sbert" else f"lsa:tfidf12+svd{self.dim}"
+        return f"sbert:{self.model_name.split(chr(47))[-1]}" if self.kind == "sbert" else f"lsa:tfidf12+svd{self.dim}"
 
 
 def max_sim(A: np.ndarray, B: np.ndarray, chunk: int = 2000) -> tuple[np.ndarray, np.ndarray]:
