@@ -1,0 +1,30 @@
+{
+ "audit": {
+  "records": 103,
+  "by_kind": {
+   "task_substitution": 74,
+   "household_time": 21,
+   "emerging_activity_signal": 8
+  },
+  "field_status_counts": {
+   "unknown": 684,
+   "derived": 481,
+   "sourced": 148,
+   "hypothesis": 95,
+   "model_output": 74,
+   "assumption": 63
+  },
+  "numeric_market_fields_not_unknown": [],
+  "fields_without_source": [],
+  "passed": true
+ },
+ "backtest": {
+  "origins": [
+   1992,
+   2018
+  ],
+  "n_origins": 27,
+  "horizon": 5
+ },
+ "kg_version": "2026.12.10"
+}

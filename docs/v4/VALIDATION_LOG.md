@@ -24,3 +24,6 @@ null 0.03); supervised models and survival model not promoted; V3 novelty failed
 
 ## Phase 19
 See docs/phase19/VALIDATION_LOG.md. Competency momentum validated (0.51); technology momentum weak but above null; feature models and hot flag not promoted.
+
+## Phase 20
+See docs/phase20/VALIDATION_LOG.md. Records audited (no invented market fields); BDS business-formation signals do not beat the mean; new-market emergence cannot be validated with available data.
