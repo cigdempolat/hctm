@@ -36,6 +36,8 @@ def main(argv: list[str] | None = None) -> int:
     p14.add_argument("--draws", type=int, default=20)
     p15 = sub.add_parser("phase15", help="Future Observatory outlooks (today, 2030, 2035) for app/observatory.py")
     p15.add_argument("--draws", type=int, default=200)
+    p19 = sub.add_parser("phase19", help="V4 dynamic skill intelligence V2")
+    p19.add_argument("--boot", type=int, default=1000)
     p18 = sub.add_parser("phase18", help="V4 emerging occupation discovery V2 (DOT 1939-1991, O*NET titles)")
     p18.add_argument("--embedder", default="auto", choices=["auto", "sbert", "lsa"])
     p18.add_argument("--boot", type=int, default=1000)
@@ -102,6 +104,14 @@ def main(argv: list[str] | None = None) -> int:
         from hctm.scival.run import run as run14, write_report as write14
         write14(paths, run14(paths, n_draws=args.draws))
         print("report: reports/phase14/VALIDATION_REPORT.md")
+        return 0
+
+    if args.cmd == "phase19":
+        from hctm.skills_v2 import report as RP19
+        from hctm.skills_v2 import run as R19
+        r = R19.run(paths.root, n_boot=args.boot)
+        RP19.write(paths.root)
+        print(r["el"]["table"].round(4).to_string())
         return 0
 
     if args.cmd == "phase18":

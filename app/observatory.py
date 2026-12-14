@@ -230,23 +230,35 @@ def industries(h, sc, mech):
 
 def skills(h, sc, mech):
     st.header(f"Skills that matter in {h}")
+    fc = csv("phase19/element_outlook_2030.csv")
+    if fc is not None:
+        st.caption("[data + validated rule] Direction to 2030 = half of the 2020-2025 change in employment-weighted importance "
+                   "(beat 'no change' and composition-only momentum out of sample). [model] AI columns: relative effect from the Phase 16 "
+                   "economy draws, scenario-conditioned and unvalidated.")
+        c1, c2 = st.columns(2)
+        cols = [c for c in ["element_name", "domain", "change_2020_25", "forecast_change_2025_30", "ai_relative_pp_median",
+                            "ai_relative_pp_p10", "ai_relative_pp_p90"] if c in fc.columns]
+        c1.markdown("**Rising competencies**")
+        c1.dataframe(fc.sort_values("forecast_change_2025_30", ascending=False).head(15)[cols], hide_index=True, width="stretch")
+        c2.markdown("**Declining competencies**")
+        c2.dataframe(fc.sort_values("forecast_change_2025_30").head(15)[cols], hide_index=True, width="stretch")
+        tech = csv("phase19/technology_outlook.csv")
+        lk = csv("phase19/element_specific_competencies.csv")
+        if tech is not None:
+            st.markdown("**Specific technologies gaining users** (in demand in job postings, not ubiquitous office tools)")
+            t = tech[tech["specific"] & tech["in_demand31"].fillna(False).astype(bool) & (tech["status"] == "listed both")]
+            st.dataframe(t.sort_values("momentum_25_31", ascending=False).head(25)[["label", "r25", "r31", "momentum_25_31", "hot31"]],
+                         hide_index=True, width="stretch")
+        if lk is not None:
+            el = st.selectbox("Specific competencies behind a broad skill", sorted(lk["element_name"].unique()))
+            st.dataframe(lk[lk["element_name"] == el][["technology", "lift", "occupations"]], hide_index=True, width="stretch")
+        provenance("skills", None, None, "AI columns: 10th-90th percentile over pooled scenario draws")
+        return
     s = csv(f"phase15/skills_{h}.csv", index_col=0)
     if s is None:
-        return missing("Phase 15")
-    s = s.reset_index().rename(columns={s.index.name or "index": "element"})
-    s["name"] = s["element"].str.split(" ", n=1).str[1]
-    typ = st.radio("Type", ["skill", "knowledge"], horizontal=True)
-    v = s[s["type"] == typ]
-    c1, c2 = st.columns(2)
-    c1.markdown("**Most durable** (demand held up, high wage link, transferable)")
-    c1.dataframe(v.sort_values("durable_value", ascending=False)[["name", "durable_value", "rel_ai_effect_median_pp", "wage_corr", "transfer_emp_share"]].head(15),
-                 hide_index=True, width="stretch")
-    c2.markdown("**Most exposed to AI substitution**")
-    c2.dataframe(v.sort_values("ai_substitution_pct", ascending=False)[["name", "ai_substitution_pct", "rel_ai_effect_median_pp", "complementarity"]].head(15),
-                 hide_index=True, width="stretch")
-    provenance("skills", None, None, "rel_ai_effect = skill's AI effect minus the average skill's, percentage points; 80% range in CSV")
-    st.caption("All skills lose some demand in absolute terms as AI saves hours; what matters is *relative* position. Skill momentum (which skills will "
-               "rise fastest) failed its backtest, so this page ranks durability, not momentum.")
+        return missing("Phase 15/19")
+    st.dataframe(s.head(30), width="stretch")
+    provenance("skills")
 
 
 def resources(h, sc, mech):

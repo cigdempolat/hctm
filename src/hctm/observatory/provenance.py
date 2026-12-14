@@ -15,7 +15,7 @@ FAMILY = {
     "occupations": ("occupation outlook (V4 unified model)", "accounting exact (occupations = sectors = total, every draw); staffing drift beat static shares out of sample (2025); occupational levels not yet validated against realised data (prospective P6)"),
     "emergence": ("emerging occupations (V4 Phase 18)", "past-emergence rule beats null, frequency and text novelty on DOT 1949-1991 (precision@20 0.28 vs 0.03 null); inconclusive on O*NET 2015-2026; learned models not promoted; V3 text novelty failed twice"),
     "industries": ("industry growth", "Spearman 0.50 out of sample; top-quintile precision 0.35; sector formation 0.67"),
-    "skills": ("skill outlook", "skill premia rank 0.79 (stable 0.96); skill momentum FAILED (0.08)"),
+    "skills": ("skill outlook (V4 Phase 19)", "competency momentum validated 2020-25 (Spearman 0.51, beats composition-only momentum and 'no change'); technology adoption momentum weak (0.19) but above null; AI effects by skill unvalidated"),
     "recommendations": ("career recommendations", "precision@10 0.65 vs same-group 0.56, wage 0.40, base 0.33"),
     "resources": ("resources", "measured trends for energy, infrastructure, attention, distribution; others unvalidated or no data"),
     "narrative": ("daily-life narrative", "ILLUSTRATIVE - generated from model outputs, not a measurement"),

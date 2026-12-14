@@ -1,0 +1,91 @@
+{
+ "elements": 161,
+ "occupations_frame": 701,
+ "element_ci": {
+  "momentum_vs_composition_momentum": [
+   0.07086432237894066,
+   0.41403943486200867
+  ],
+  "rank_avg_momentum_ridge_vs_momentum": [
+   -0.17900934728625786,
+   0.004893413497857345
+  ],
+  "ridge_origin_features_vs_momentum": [
+   -0.46476397355276633,
+   -0.10545399893456786
+  ],
+  "momentum_vs_permutation_p95": 0.1492832700713136,
+  "mae_static_minus_half_momentum": [
+   0.0006391838771511413,
+   0.00257865006198675
+  ]
+ },
+ "element_ridge_coef": {
+  "level": 0.0003,
+  "wage_assoc": 0.0055,
+  "transferability": -0.0001,
+  "dispersion": 0.0026,
+  "comp_mom": 0.0021
+ },
+ "technology_ci": {
+  "hot_flag_vs_frequency": [
+   -0.04027259880013805,
+   0.030355431485012453
+  ],
+  "rank_avg_hot_momentum_vs_frequency": [
+   -0.008694164167082442,
+   0.051124915709864466
+  ],
+  "rank_avg_hot_momentum_vs_hot_flag": [
+   0.0004173203073838447,
+   0.05307425297165298
+  ],
+  "momentum_vs_frequency": [
+   0.01402575816185357,
+   0.07741019977393965
+  ],
+  "permutation_p95": 0.018700005313738326,
+  "base_rate_growing": 0.053232926512594134
+ },
+ "taxonomy_counts": [
+  {
+   "level": 1,
+   "source": "ESCO 1.2.1",
+   "n": 454
+  },
+  {
+   "level": 1,
+   "source": "O*NET 31.0",
+   "n": 62
+  },
+  {
+   "level": 2,
+   "source": "ESCO 1.2.1",
+   "n": 3787
+  },
+  {
+   "level": 2,
+   "source": "O*NET 31.0",
+   "n": 99
+  },
+  {
+   "level": 3,
+   "source": "ESCO 1.2.1",
+   "n": 9719
+  },
+  {
+   "level": 3,
+   "source": "O*NET 31.0 Technology Skills",
+   "n": 8753
+  }
+ ],
+ "esco_prerequisite_links": 5818,
+ "promoted": {
+  "elements": "half_momentum",
+  "technologies": "momentum"
+ },
+ "promotion_basis": {
+  "elements": "momentum Spearman 0.51 > permutation p95, beats composition momentum (CI>0); half momentum beats static in MAE (CI)",
+  "technologies": "momentum Spearman 0.18 > permutation p95, beats frequency (CI>0); weak"
+ }
+}

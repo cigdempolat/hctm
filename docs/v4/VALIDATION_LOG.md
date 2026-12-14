@@ -21,3 +21,6 @@
 ## Phase 18
 See docs/phase18/VALIDATION_LOG.md. Summary: simple past-emergence rule validated on DOT 1949-1991 (p@20 0.28 vs
 null 0.03); supervised models and survival model not promoted; V3 novelty failed again; O*NET check inconclusive.
+
+## Phase 19
+See docs/phase19/VALIDATION_LOG.md. Competency momentum validated (0.51); technology momentum weak but above null; feature models and hot flag not promoted.

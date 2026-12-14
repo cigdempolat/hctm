@@ -1,0 +1,1289 @@
+element,element_name,tech,technology,lift,occupations
+1.A.1.a.1,Oral Comprehension,google_gmail,Google Gmail,0.18572030285201646,5
+1.A.1.a.1,Oral Comprehension,student_information_systems_sis,Student information systems SIS software,0.15022941916922938,6
+1.A.1.a.1,Oral Comprehension,thomson_reuters_westlaw,Thomson Reuters Westlaw,0.1408831694431486,8
+1.A.1.a.1,Oral Comprehension,patient_electronic_medical_record_emr,Patient electronic medical record EMR software,0.13861055447883064,7
+1.A.1.a.1,Oral Comprehension,bloomz,Bloomz,0.13628959887473246,6
+1.A.1.a.1,Oral Comprehension,microfocus_groupwise,MicroFocus GroupWise,0.13267503186146024,6
+1.A.1.a.1,Oral Comprehension,law_enforcement_information_databases,Law enforcement information databases,0.12403499732084633,5
+1.A.1.a.1,Oral Comprehension,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.12168008413660047,5
+1.A.1.a.2,Written Comprehension,google_gmail,Google Gmail,0.2546993332080346,5
+1.A.1.a.2,Written Comprehension,thomson_reuters_westlaw,Thomson Reuters Westlaw,0.22770772611114865,8
+1.A.1.a.2,Written Comprehension,avid_technology_media_composer,Avid Technology Media Composer,0.2220375589601794,5
+1.A.1.a.2,Written Comprehension,microfocus_groupwise,MicroFocus GroupWise,0.2074161096794217,6
+1.A.1.a.2,Written Comprehension,aptech_systems_gauss,Aptech Systems GAUSS,0.20360353912071627,5
+1.A.1.a.2,Written Comprehension,audacity,Audacity,0.20314004648794015,5
+1.A.1.a.2,Written Comprehension,adobe_captivate,Adobe Captivate,0.20158281774636488,6
+1.A.1.a.2,Written Comprehension,acd_systems_canvas,ACD Systems Canvas,0.19379856831307096,5
+1.A.1.a.3,Oral Expression,google_gmail,Google Gmail,0.21982292699596473,5
+1.A.1.a.3,Oral Expression,edpuzzle,Edpuzzle,0.21457048962521796,6
+1.A.1.a.3,Oral Expression,pear_deck,Pear Deck,0.19686483738823501,5
+1.A.1.a.3,Oral Expression,easycbm,EasyCBM,0.1916347958715794,5
+1.A.1.a.3,Oral Expression,kahoot,Kahoot!,0.18173410000818824,7
+1.A.1.a.3,Oral Expression,student_information_systems_sis,Student information systems SIS software,0.1749871642605112,6
+1.A.1.a.3,Oral Expression,thomson_reuters_westlaw,Thomson Reuters Westlaw,0.17267824673460064,8
+1.A.1.a.3,Oral Expression,image_scanning,Image scanning software,0.16922385820236496,37
+1.A.1.a.4,Written Expression,avid_technology_media_composer,Avid Technology Media Composer,0.2925997452175345,5
+1.A.1.a.4,Written Expression,adobe_captivate,Adobe Captivate,0.24768262089226922,6
+1.A.1.a.4,Written Expression,social_media,Social media software,0.23918109945289134,8
+1.A.1.a.4,Written Expression,thomson_reuters_westlaw,Thomson Reuters Westlaw,0.23044532355187142,8
+1.A.1.a.4,Written Expression,google_gmail,Google Gmail,0.23016989168077562,5
+1.A.1.a.4,Written Expression,microfocus_groupwise,MicroFocus GroupWise,0.22790590289499324,6
+1.A.1.a.4,Written Expression,audacity,Audacity,0.22424617520520285,5
+1.A.1.a.4,Written Expression,aptech_systems_gauss,Aptech Systems GAUSS,0.22353154367169814,5
+1.A.1.b.1,Fluency of Ideas,figma,Figma,0.3200794227443584,6
+1.A.1.b.1,Fluency of Ideas,maxon_cinema_4d,Maxon Cinema 4D,0.3011564281891941,6
+1.A.1.b.1,Fluency of Ideas,tiktok,TikTok,0.2879129600756516,7
+1.A.1.b.1,Fluency of Ideas,instagram,Instagram,0.2775408402771712,10
+1.A.1.b.1,Fluency of Ideas,insightful_s_plus,Insightful S-PLUS,0.2726575915765731,14
+1.A.1.b.1,Fluency of Ideas,social_media,Social media software,0.2646346720251025,8
+1.A.1.b.1,Fluency of Ideas,mentimeter,Mentimeter,0.2626972270017034,10
+1.A.1.b.1,Fluency of Ideas,edpuzzle,Edpuzzle,0.26263632797117986,6
+1.A.1.b.2,Originality,maxon_cinema_4d,Maxon Cinema 4D,0.35037820425910043,6
+1.A.1.b.2,Originality,figma,Figma,0.33002196543143264,6
+1.A.1.b.2,Originality,social_media,Social media software,0.3076101310867541,8
+1.A.1.b.2,Originality,autodesk_3ds_max_design,Autodesk 3ds Max Design,0.2906203189835998,5
+1.A.1.b.2,Originality,edpuzzle,Edpuzzle,0.27637290114901697,6
+1.A.1.b.2,Originality,autodessys_form_z,AutoDesSys form Z,0.2709986402661588,5
+1.A.1.b.2,Originality,adobe_premiere_pro,Adobe Premiere Pro,0.2576327587514185,15
+1.A.1.b.2,Originality,easycbm,EasyCBM,0.2562808571085003,5
+1.A.1.b.3,Problem Sensitivity,allscripts_ehr,Allscripts Professional EHR,0.18449504450194765,9
+1.A.1.b.3,Problem Sensitivity,e_mds,e-MDs software,0.18449504450194765,9
+1.A.1.b.3,Problem Sensitivity,chartware_emr,ChartWare EMR,0.18422451442876486,9
+1.A.1.b.3,Problem Sensitivity,soapware_emr,SOAPware EMR,0.1835721298822367,8
+1.A.1.b.3,Problem Sensitivity,amkai_amkaicharts,Amkai AmkaiCharts,0.17833137394045806,5
+1.A.1.b.3,Problem Sensitivity,cerner_millennium,Cerner Millennium,0.17833137394045806,5
+1.A.1.b.3,Problem Sensitivity,medscribbler,Medscribbler Enterprise,0.17833137394045806,5
+1.A.1.b.3,Problem Sensitivity,nextgen_healthcare_information_systems_emr,NextGen Healthcare Information Systems EMR,0.17833137394045806,5
+1.A.1.b.4,Deductive Reasoning,google_gmail,Google Gmail,0.19327415516850832,5
+1.A.1.b.4,Deductive Reasoning,allscripts_ehr,Allscripts Professional EHR,0.18839586633320238,9
+1.A.1.b.4,Deductive Reasoning,e_mds,e-MDs software,0.18839586633320238,9
+1.A.1.b.4,Deductive Reasoning,soapware_emr,SOAPware EMR,0.1881935701010824,8
+1.A.1.b.4,Deductive Reasoning,chartware_emr,ChartWare EMR,0.1880183889477226,9
+1.A.1.b.4,Deductive Reasoning,texas_medical_springcharts_emr,Texas Medical Software SpringCharts EMR,0.18701826617166062,6
+1.A.1.b.4,Deductive Reasoning,amkai_amkaicharts,Amkai AmkaiCharts,0.18694260763879722,5
+1.A.1.b.4,Deductive Reasoning,cerner_millennium,Cerner Millennium,0.18694260763879722,5
+1.A.1.b.5,Inductive Reasoning,systat_sigmaplot,Systat Software SigmaPlot,0.21715562305319336,6
+1.A.1.b.5,Inductive Reasoning,aptech_systems_gauss,Aptech Systems GAUSS,0.2158918504727093,5
+1.A.1.b.5,Inductive Reasoning,golden_surfer,Golden Software Surfer,0.21477833667600144,6
+1.A.1.b.5,Inductive Reasoning,allscripts_ehr,Allscripts Professional EHR,0.20961372592917538,9
+1.A.1.b.5,Inductive Reasoning,e_mds,e-MDs software,0.20961372592917538,9
+1.A.1.b.5,Inductive Reasoning,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.20908976062603768,5
+1.A.1.b.5,Inductive Reasoning,soapware_emr,SOAPware EMR,0.20907395528274297,8
+1.A.1.b.5,Inductive Reasoning,chartware_emr,ChartWare EMR,0.2064983898367082,9
+1.A.1.b.6,Information Ordering,systat_sigmaplot,Systat Software SigmaPlot,0.16695222445992108,6
+1.A.1.b.6,Information Ordering,requirements_management,Requirements management software,0.1528534262544089,5
+1.A.1.b.6,Information Ordering,amkai_amkaicharts,Amkai AmkaiCharts,0.15061661430298867,5
+1.A.1.b.6,Information Ordering,cerner_millennium,Cerner Millennium,0.15061661430298867,5
+1.A.1.b.6,Information Ordering,medscribbler,Medscribbler Enterprise,0.15061661430298867,5
+1.A.1.b.6,Information Ordering,nextgen_healthcare_information_systems_emr,NextGen Healthcare Information Systems EMR,0.15061661430298867,5
+1.A.1.b.6,Information Ordering,statcom_patient_flow_logistics,StatCom Patient Flow Logistics Enterprise Suite,0.15061661430298867,5
+1.A.1.b.6,Information Ordering,synamed_emr,SynaMed EMR,0.15061661430298867,5
+1.A.1.b.7,Category Flexibility,finite_element_analysis_fea,Finite element analysis FEA software,0.18209712642290043,5
+1.A.1.b.7,Category Flexibility,dassault_systemes_abaqus,Dassault Systemes Abaqus,0.18185808313850393,6
+1.A.1.b.7,Category Flexibility,user_interface_design,User interface design software,0.17352645321221627,6
+1.A.1.b.7,Category Flexibility,maya_nastran,MAYA Nastran,0.17173899881539656,5
+1.A.1.b.7,Category Flexibility,sas_jmp,SAS JMP,0.1659215540973381,5
+1.A.1.b.7,Category Flexibility,finite_element_method_fem,Finite element method FEM software,0.1628101946616055,9
+1.A.1.b.7,Category Flexibility,optimization,Optimization software,0.16084451866448413,5
+1.A.1.b.7,Category Flexibility,laboratory_information_management_system_lims,Laboratory information management system LIMS,0.1605666802336465,17
+1.A.1.c.1,Mathematical Reasoning,aptech_systems_gauss,Aptech Systems GAUSS,0.4579046823855501,5
+1.A.1.c.1,Mathematical Reasoning,maya_nastran,MAYA Nastran,0.3372990399134503,5
+1.A.1.c.1,Mathematical Reasoning,finite_element_analysis_fea,Finite element analysis FEA software,0.32883180303875986,5
+1.A.1.c.1,Mathematical Reasoning,sas_jmp,SAS JMP,0.32432571600501586,5
+1.A.1.c.1,Mathematical Reasoning,object_oriented_development_environment,Object oriented development environment software,0.32351969426961186,6
+1.A.1.c.1,Mathematical Reasoning,computational_fluid_dynamics_cfd,Computational fluid dynamics CFD software,0.32295716019452686,5
+1.A.1.c.1,Mathematical Reasoning,siemens_solid_edge,Siemens Solid Edge,0.30268058920418833,5
+1.A.1.c.1,Mathematical Reasoning,mathsoft_mathcad,Mathsoft Mathcad,0.3021629295103065,19
+1.A.1.c.2,Number Facility,aptech_systems_gauss,Aptech Systems GAUSS,0.3626253841675114,5
+1.A.1.c.2,Number Facility,corel_quattropro,Corel QuattroPro,0.28436603443954883,5
+1.A.1.c.2,Number Facility,cpr_visual_estimator,CPR Visual Estimator,0.2738943005163989,5
+1.A.1.c.2,Number Facility,finite_element_analysis_fea,Finite element analysis FEA software,0.2723172076686698,5
+1.A.1.c.2,Number Facility,maya_nastran,MAYA Nastran,0.2718958496205432,5
+1.A.1.c.2,Number Facility,esri,ESRI software,0.2575843736771733,6
+1.A.1.c.2,Number Facility,dassault_systemes_abaqus,Dassault Systemes Abaqus,0.24920609006163214,6
+1.A.1.c.2,Number Facility,sas_jmp,SAS JMP,0.24818956310262136,5
+1.A.1.d.1,Memorization,audacity,Audacity,0.17624013091199447,5
+1.A.1.d.1,Memorization,kahoot,Kahoot!,0.1359054177644965,7
+1.A.1.d.1,Memorization,desmos,Desmos,0.131065469122856,5
+1.A.1.d.1,Memorization,adobe_captivate,Adobe Captivate,0.13076096444436408,6
+1.A.1.d.1,Memorization,aptech_systems_gauss,Aptech Systems GAUSS,0.12818314024249428,5
+1.A.1.d.1,Memorization,patient_management,Patient management software,0.1275650241345313,10
+1.A.1.d.1,Memorization,prognosis_innovation_healthcare_chartaccess,Prognosis Innovation Healthcare ChartAccess,0.12499814286038052,5
+1.A.1.d.1,Memorization,law_enforcement_information_databases,Law enforcement information databases,0.12336531429739983,5
+1.A.1.e.1,Speed of Closure,amkai_amkaicharts,Amkai AmkaiCharts,0.16709320599782257,5
+1.A.1.e.1,Speed of Closure,cerner_millennium,Cerner Millennium,0.16709320599782257,5
+1.A.1.e.1,Speed of Closure,medscribbler,Medscribbler Enterprise,0.16709320599782257,5
+1.A.1.e.1,Speed of Closure,nextgen_healthcare_information_systems_emr,NextGen Healthcare Information Systems EMR,0.16709320599782257,5
+1.A.1.e.1,Speed of Closure,statcom_patient_flow_logistics,StatCom Patient Flow Logistics Enterprise Suite,0.16709320599782257,5
+1.A.1.e.1,Speed of Closure,synamed_emr,SynaMed EMR,0.16709320599782257,5
+1.A.1.e.1,Speed of Closure,microfour_practicestudio.net_emr,MicroFour PracticeStudio.NET EMR,0.1669374187215013,6
+1.A.1.e.1,Speed of Closure,texas_medical_springcharts_emr,Texas Medical Software SpringCharts EMR,0.16678816305561522,6
+1.A.1.e.2,Flexibility of Closure,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.1928081562950738,5
+1.A.1.e.2,Flexibility of Closure,law_enforcement_information_databases,Law enforcement information databases,0.17861448667010887,5
+1.A.1.e.2,Flexibility of Closure,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.17309111023273333,8
+1.A.1.e.2,Flexibility of Closure,operational_data_store_ods,Operational Data Store ODS software,0.1667101109245634,5
+1.A.1.e.2,Flexibility of Closure,litchi,Litchi,0.16157776601977764,5
+1.A.1.e.2,Flexibility of Closure,esri_arcview,ESRI ArcView,0.14476533279042275,35
+1.A.1.e.2,Flexibility of Closure,golden_surfer,Golden Software Surfer,0.14083725721153112,6
+1.A.1.e.2,Flexibility of Closure,sas_jmp,SAS JMP,0.14010422050519683,5
+1.A.1.e.3,Perceptual Speed,litchi,Litchi,0.18207499865784077,5
+1.A.1.e.3,Perceptual Speed,distributed_control_system_dcs,Distributed control system DCS,0.1803953465372054,5
+1.A.1.e.3,Perceptual Speed,mastercam_computer_aided_design_and_manufacturing,Mastercam computer-aided design and manufacturing software,0.13911806968407808,9
+1.A.1.e.3,Perceptual Speed,operational_data_store_ods,Operational Data Store ODS software,0.13085017487464284,5
+1.A.1.e.3,Perceptual Speed,operational_databases,Operational databases,0.1208160097293905,11
+1.A.1.e.3,Perceptual Speed,pyxis_medstation,Pyxis MedStation software,0.11757734267641623,5
+1.A.1.e.3,Perceptual Speed,chartware_emr,ChartWare EMR,0.11572766800008233,9
+1.A.1.e.3,Perceptual Speed,statistical_process_control_spc,Statistical process control SPC software,0.11434609167572879,5
+1.A.1.f.1,Spatial Orientation,maintenance_record,Maintenance record software,0.26637442828823155,7
+1.A.1.f.1,Spatial Orientation,route_mapping,Route mapping software,0.2579621689663185,7
+1.A.1.f.1,Spatial Orientation,estimating,Estimating software,0.2344302341988742,5
+1.A.1.f.1,Spatial Orientation,litchi,Litchi,0.19748380966625362,5
+1.A.1.f.1,Spatial Orientation,insight_direct_serviceceo,Insight Direct ServiceCEO,0.17882799261456817,5
+1.A.1.f.1,Spatial Orientation,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.17850828290395093,5
+1.A.1.f.1,Spatial Orientation,recordkeeping,Recordkeeping software,0.1656887357505304,13
+1.A.1.f.1,Spatial Orientation,turtle_creek_goldenseal,Turtle Creek Software Goldenseal,0.16040413385757762,14
+1.A.1.f.2,Visualization,autodessys_form_z,AutoDesSys form Z,0.353898792484531,5
+1.A.1.f.2,Visualization,autodesk_3ds_max_design,Autodesk 3ds Max Design,0.32749575750632437,5
+1.A.1.f.2,Visualization,mcneel_rhinoceros_3d,McNeel Rhinoceros 3D,0.323216169108759,11
+1.A.1.f.2,Visualization,autodesk_3ds_max,Autodesk 3ds Max,0.31786218822581386,7
+1.A.1.f.2,Visualization,estimating,Estimating software,0.2526611109774641,5
+1.A.1.f.2,Visualization,finite_element_analysis_fea,Finite element analysis FEA software,0.2517420638921765,5
+1.A.1.f.2,Visualization,maya_nastran,MAYA Nastran,0.24984725968732174,5
+1.A.1.f.2,Visualization,mapinfo,MapInfo,0.2491412707303779,9
+1.A.1.g.1,Selective Attention,litchi,Litchi,0.11343683119518255,5
+1.A.1.g.1,Selective Attention,prognosis_innovation_healthcare_chartaccess,Prognosis Innovation Healthcare ChartAccess,0.08623757116864117,5
+1.A.1.g.1,Selective Attention,chartware_emr,ChartWare EMR,0.07817000168629795,9
+1.A.1.g.1,Selective Attention,law_enforcement_information_databases,Law enforcement information databases,0.07701791457026896,5
+1.A.1.g.1,Selective Attention,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.07628838364415924,8
+1.A.1.g.1,Selective Attention,amkai_amkaicharts,Amkai AmkaiCharts,0.07257086250893774,5
+1.A.1.g.1,Selective Attention,cerner_millennium,Cerner Millennium,0.07257086250893774,5
+1.A.1.g.1,Selective Attention,medscribbler,Medscribbler Enterprise,0.07257086250893774,5
+1.A.1.g.2,Time Sharing,law_enforcement_information_databases,Law enforcement information databases,0.08945139926659562,5
+1.A.1.g.2,Time Sharing,computer_aided_dispatch,Computer aided dispatch software,0.08930253996159643,8
+1.A.1.g.2,Time Sharing,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.0859183901938978,8
+1.A.1.g.2,Time Sharing,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.08194533800849813,5
+1.A.1.g.2,Time Sharing,intuit_quickbooks_point_of_sale,Intuit QuickBooks Point of Sale,0.081300421908164,6
+1.A.1.g.2,Time Sharing,pyxis_medstation,Pyxis MedStation software,0.08057011588362628,5
+1.A.1.g.2,Time Sharing,litchi,Litchi,0.07917293085653204,5
+1.A.1.g.2,Time Sharing,patient_management,Patient management software,0.07511750627822572,10
+1.A.2.a.1,Arm-Hand Steadiness,on_center_quick_bid,On Center Quick Bid,0.30210130504931204,6
+1.A.2.a.1,Arm-Hand Steadiness,construction_center_easyest,Construction Software Center EasyEst,0.2717596297269998,5
+1.A.2.a.1,Arm-Hand Steadiness,insight_direct_serviceceo,Insight Direct ServiceCEO,0.2543353430823571,5
+1.A.2.a.1,Arm-Hand Steadiness,estimating,Estimating software,0.25152890337813355,5
+1.A.2.a.1,Arm-Hand Steadiness,maintenance_management,Maintenance management software,0.22766809984839703,9
+1.A.2.a.1,Arm-Hand Steadiness,computerized_numerical_control_cnc,Computerized numerical control CNC software,0.21909618818465687,6
+1.A.2.a.1,Arm-Hand Steadiness,maintenance_record,Maintenance record software,0.2147276348917873,7
+1.A.2.a.1,Arm-Hand Steadiness,computerized_maintenance_management_system_cmms,Computerized maintenance management system CMMS,0.21298571162047247,28
+1.A.2.a.2,Manual Dexterity,estimating,Estimating software,0.29332298167841836,5
+1.A.2.a.2,Manual Dexterity,construction_center_easyest,Construction Software Center EasyEst,0.28252445471762816,5
+1.A.2.a.2,Manual Dexterity,maintenance_management,Maintenance management software,0.24383014785964946,9
+1.A.2.a.2,Manual Dexterity,maintenance_record,Maintenance record software,0.23832242611301752,7
+1.A.2.a.2,Manual Dexterity,operational_data_store_ods,Operational Data Store ODS software,0.23533216611734026,5
+1.A.2.a.2,Manual Dexterity,route_mapping,Route mapping software,0.2336989765172624,7
+1.A.2.a.2,Manual Dexterity,computerized_maintenance_management_system_cmms,Computerized maintenance management system CMMS,0.2288919431505751,28
+1.A.2.a.2,Manual Dexterity,insight_direct_serviceceo,Insight Direct ServiceCEO,0.2062409402949799,5
+1.A.2.a.3,Finger Dexterity,estimating,Estimating software,0.2783658388938196,5
+1.A.2.a.3,Finger Dexterity,insight_direct_serviceceo,Insight Direct ServiceCEO,0.2362066067543277,5
+1.A.2.a.3,Finger Dexterity,operational_data_store_ods,Operational Data Store ODS software,0.22279535047064258,5
+1.A.2.a.3,Finger Dexterity,maintenance_management,Maintenance management software,0.2218875039800663,9
+1.A.2.a.3,Finger Dexterity,mastercam_computer_aided_design_and_manufacturing,Mastercam computer-aided design and manufacturing software,0.17412732405207842,9
+1.A.2.a.3,Finger Dexterity,maintenance_record,Maintenance record software,0.17307277015555633,7
+1.A.2.a.3,Finger Dexterity,turtle_creek_goldenseal,Turtle Creek Software Goldenseal,0.16870968315317625,14
+1.A.2.a.3,Finger Dexterity,route_mapping,Route mapping software,0.16245415907205385,7
+1.A.2.b.1,Control Precision,maintenance_record,Maintenance record software,0.38691300687873764,7
+1.A.2.b.1,Control Precision,operational_data_store_ods,Operational Data Store ODS software,0.30393461436453106,5
+1.A.2.b.1,Control Precision,computerized_numerical_control_cnc,Computerized numerical control CNC software,0.2929802816795736,6
+1.A.2.b.1,Control Precision,maintenance_management,Maintenance management software,0.27301884906796425,9
+1.A.2.b.1,Control Precision,estimating,Estimating software,0.263106454392955,5
+1.A.2.b.1,Control Precision,route_mapping,Route mapping software,0.25322125508130033,7
+1.A.2.b.1,Control Precision,litchi,Litchi,0.2448309218743686,5
+1.A.2.b.1,Control Precision,operational_databases,Operational databases,0.22405421668675085,11
+1.A.2.b.2,Multilimb Coordination,maintenance_record,Maintenance record software,0.377695050656101,7
+1.A.2.b.2,Multilimb Coordination,route_mapping,Route mapping software,0.2624702492401719,7
+1.A.2.b.2,Multilimb Coordination,inventory_tracking,Inventory tracking software,0.24243231688328315,40
+1.A.2.b.2,Multilimb Coordination,estimating,Estimating software,0.24175553797387173,5
+1.A.2.b.2,Multilimb Coordination,operational_data_store_ods,Operational Data Store ODS software,0.23897077197383187,5
+1.A.2.b.2,Multilimb Coordination,construction_center_easyest,Construction Software Center EasyEst,0.2328307788897337,5
+1.A.2.b.2,Multilimb Coordination,maintenance_management,Maintenance management software,0.2303412283159194,9
+1.A.2.b.2,Multilimb Coordination,on_center_quick_bid,On Center Quick Bid,0.20712855548328524,6
+1.A.2.b.3,Response Orientation,maintenance_record,Maintenance record software,0.34279911096873183,7
+1.A.2.b.3,Response Orientation,route_mapping,Route mapping software,0.2910008043610176,7
+1.A.2.b.3,Response Orientation,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.25164314894203443,5
+1.A.2.b.3,Response Orientation,operational_data_store_ods,Operational Data Store ODS software,0.25129123542718257,5
+1.A.2.b.3,Response Orientation,estimating,Estimating software,0.24225835494529932,5
+1.A.2.b.3,Response Orientation,law_enforcement_information_databases,Law enforcement information databases,0.2405785384244223,5
+1.A.2.b.3,Response Orientation,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.2316360707548162,8
+1.A.2.b.3,Response Orientation,litchi,Litchi,0.20486986284317074,5
+1.A.2.b.4,Rate Control,maintenance_record,Maintenance record software,0.3544466863263013,7
+1.A.2.b.4,Rate Control,computerized_numerical_control_cnc,Computerized numerical control CNC software,0.2898815538862709,6
+1.A.2.b.4,Rate Control,route_mapping,Route mapping software,0.24847045268213844,7
+1.A.2.b.4,Rate Control,operational_data_store_ods,Operational Data Store ODS software,0.240935673719924,5
+1.A.2.b.4,Rate Control,operational_databases,Operational databases,0.2320384319059162,11
+1.A.2.b.4,Rate Control,mastercam_computer_aided_design_and_manufacturing,Mastercam computer-aided design and manufacturing software,0.22097911461743255,9
+1.A.2.b.4,Rate Control,litchi,Litchi,0.21685035250427268,5
+1.A.2.b.4,Rate Control,inventory_tracking,Inventory tracking software,0.21345212123553028,40
+1.A.2.c.1,Reaction Time,maintenance_record,Maintenance record software,0.3281212195772044,7
+1.A.2.c.1,Reaction Time,computerized_numerical_control_cnc,Computerized numerical control CNC software,0.31003340447451866,6
+1.A.2.c.1,Reaction Time,maintenance_management,Maintenance management software,0.2961293054700932,9
+1.A.2.c.1,Reaction Time,route_mapping,Route mapping software,0.26344684451073475,7
+1.A.2.c.1,Reaction Time,operational_data_store_ods,Operational Data Store ODS software,0.2551283506483286,5
+1.A.2.c.1,Reaction Time,operational_databases,Operational databases,0.25440819680515836,11
+1.A.2.c.1,Reaction Time,mastercam_computer_aided_design_and_manufacturing,Mastercam computer-aided design and manufacturing software,0.24466637421770218,9
+1.A.2.c.1,Reaction Time,estimating,Estimating software,0.24169765493858356,5
+1.A.2.c.2,Wrist-Finger Speed,estimating,Estimating software,0.19545236631081114,5
+1.A.2.c.2,Wrist-Finger Speed,maintenance_management,Maintenance management software,0.16665404356994223,9
+1.A.2.c.2,Wrist-Finger Speed,insight_direct_serviceceo,Insight Direct ServiceCEO,0.16651937953793156,5
+1.A.2.c.2,Wrist-Finger Speed,turtle_creek_goldenseal,Turtle Creek Software Goldenseal,0.13603661698893676,14
+1.A.2.c.2,Wrist-Finger Speed,programmable_logic_controller_plc,Programmable logic controller PLC software,0.12679463575130528,17
+1.A.2.c.2,Wrist-Finger Speed,g_code,G-code,0.12531530406819313,7
+1.A.2.c.2,Wrist-Finger Speed,mastercam_computer_aided_design_and_manufacturing,Mastercam computer-aided design and manufacturing software,0.125037423383639,9
+1.A.2.c.2,Wrist-Finger Speed,aveva_intouch_hmi,AVEVA InTouch HMI,0.11905070195280804,8
+1.A.2.c.3,Speed of Limb Movement,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.18559332072448137,5
+1.A.2.c.3,Speed of Limb Movement,construction_center_easyest,Construction Software Center EasyEst,0.17539877721806985,5
+1.A.2.c.3,Speed of Limb Movement,law_enforcement_information_databases,Law enforcement information databases,0.16669705203701507,5
+1.A.2.c.3,Speed of Limb Movement,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.16208316806964018,8
+1.A.2.c.3,Speed of Limb Movement,maintenance_record,Maintenance record software,0.13855160928964183,7
+1.A.2.c.3,Speed of Limb Movement,insight_direct_serviceceo,Insight Direct ServiceCEO,0.13683459571760187,5
+1.A.2.c.3,Speed of Limb Movement,route_mapping,Route mapping software,0.13563668140351898,7
+1.A.2.c.3,Speed of Limb Movement,inventory_tracking,Inventory tracking software,0.13186781225980293,40
+1.A.3.a.1,Static Strength,construction_center_easyest,Construction Software Center EasyEst,0.26828409908576095,5
+1.A.3.a.1,Static Strength,estimating,Estimating software,0.26334793056140043,5
+1.A.3.a.1,Static Strength,maintenance_record,Maintenance record software,0.2331421063394879,7
+1.A.3.a.1,Static Strength,inventory_tracking,Inventory tracking software,0.22929052644619746,40
+1.A.3.a.1,Static Strength,on_center_quick_bid,On Center Quick Bid,0.21934789616558137,6
+1.A.3.a.1,Static Strength,route_mapping,Route mapping software,0.20654015001090215,7
+1.A.3.a.1,Static Strength,insight_direct_serviceceo,Insight Direct ServiceCEO,0.19805938232790832,5
+1.A.3.a.1,Static Strength,warehouse_management_system_wms,Warehouse management system WMS,0.197877913487356,13
+1.A.3.a.2,Explosive Strength,estimating,Estimating software,0.281685681343626,5
+1.A.3.a.2,Explosive Strength,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.2279784156337747,5
+1.A.3.a.2,Explosive Strength,law_enforcement_information_databases,Law enforcement information databases,0.20670198096958725,5
+1.A.3.a.2,Explosive Strength,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.19922646647235936,8
+1.A.3.a.2,Explosive Strength,computer_aided_dispatch,Computer aided dispatch software,0.17315430824331646,8
+1.A.3.a.2,Explosive Strength,insight_direct_serviceceo,Insight Direct ServiceCEO,0.16904326926940583,5
+1.A.3.a.2,Explosive Strength,turtle_creek_goldenseal,Turtle Creek Software Goldenseal,0.16068071498394382,14
+1.A.3.a.2,Explosive Strength,construction_center_easyest,Construction Software Center EasyEst,0.14281081909330817,5
+1.A.3.a.3,Dynamic Strength,construction_center_easyest,Construction Software Center EasyEst,0.25959001666178705,5
+1.A.3.a.3,Dynamic Strength,estimating,Estimating software,0.2561354551087641,5
+1.A.3.a.3,Dynamic Strength,on_center_quick_bid,On Center Quick Bid,0.2523165093121643,6
+1.A.3.a.3,Dynamic Strength,insight_direct_serviceceo,Insight Direct ServiceCEO,0.21031749628459176,5
+1.A.3.a.3,Dynamic Strength,turtle_creek_goldenseal,Turtle Creek Software Goldenseal,0.15059273838078688,14
+1.A.3.a.3,Dynamic Strength,maintenance_management,Maintenance management software,0.15008945099320678,9
+1.A.3.a.3,Dynamic Strength,inventory_tracking,Inventory tracking software,0.14610550824841437,40
+1.A.3.a.3,Dynamic Strength,route_mapping,Route mapping software,0.13406894267490763,7
+1.A.3.a.4,Trunk Strength,construction_center_easyest,Construction Software Center EasyEst,0.25929528257163537,5
+1.A.3.a.4,Trunk Strength,insight_direct_serviceceo,Insight Direct ServiceCEO,0.20939774268639066,5
+1.A.3.a.4,Trunk Strength,estimating,Estimating software,0.1995774068975158,5
+1.A.3.a.4,Trunk Strength,on_center_quick_bid,On Center Quick Bid,0.1899455164691516,6
+1.A.3.a.4,Trunk Strength,turtle_creek_goldenseal,Turtle Creek Software Goldenseal,0.17143814360089826,14
+1.A.3.a.4,Trunk Strength,inventory_tracking,Inventory tracking software,0.14274097586979084,40
+1.A.3.a.4,Trunk Strength,maintenance_management,Maintenance management software,0.13433044568393893,9
+1.A.3.a.4,Trunk Strength,route_mapping,Route mapping software,0.13191320792477812,7
+1.A.3.b.1,Stamina,construction_center_easyest,Construction Software Center EasyEst,0.2736993216459915,5
+1.A.3.b.1,Stamina,on_center_quick_bid,On Center Quick Bid,0.23670814922780198,6
+1.A.3.b.1,Stamina,insight_direct_serviceceo,Insight Direct ServiceCEO,0.1964819830581736,5
+1.A.3.b.1,Stamina,route_mapping,Route mapping software,0.16374064622556223,7
+1.A.3.b.1,Stamina,inventory_tracking,Inventory tracking software,0.15978271561719415,40
+1.A.3.b.1,Stamina,computerized_maintenance_management_system_cmms,Computerized maintenance management system CMMS,0.15176570192023858,28
+1.A.3.b.1,Stamina,turtle_creek_goldenseal,Turtle Creek Software Goldenseal,0.12378771893231161,14
+1.A.3.b.1,Stamina,estimating,Estimating software,0.12329180571663134,5
+1.A.3.c.1,Extent Flexibility,construction_center_easyest,Construction Software Center EasyEst,0.3684957150471872,5
+1.A.3.c.1,Extent Flexibility,insight_direct_serviceceo,Insight Direct ServiceCEO,0.33215447498653333,5
+1.A.3.c.1,Extent Flexibility,estimating,Estimating software,0.29188821339275456,5
+1.A.3.c.1,Extent Flexibility,on_center_quick_bid,On Center Quick Bid,0.2782803908530211,6
+1.A.3.c.1,Extent Flexibility,maintenance_record,Maintenance record software,0.2590281830710059,7
+1.A.3.c.1,Extent Flexibility,maintenance_management,Maintenance management software,0.20615873584707123,9
+1.A.3.c.1,Extent Flexibility,route_mapping,Route mapping software,0.20282051056408484,7
+1.A.3.c.1,Extent Flexibility,computerized_maintenance_management_system_cmms,Computerized maintenance management system CMMS,0.20232326688600388,28
+1.A.3.c.2,Dynamic Flexibility,estimating,Estimating software,0.1297361762142883,5
+1.A.3.c.2,Dynamic Flexibility,warehouse_management_system_wms,Warehouse management system WMS,0.09916603595621612,13
+1.A.3.c.2,Dynamic Flexibility,inventory_tracking,Inventory tracking software,0.09109553246731258,40
+1.A.3.c.2,Dynamic Flexibility,work_scheduling,Work scheduling software,0.08689449366044177,17
+1.A.3.c.2,Dynamic Flexibility,construction_center_easyest,Construction Software Center EasyEst,0.08437005752160423,5
+1.A.3.c.2,Dynamic Flexibility,route_mapping,Route mapping software,0.06373471634953104,7
+1.A.3.c.2,Dynamic Flexibility,insight_direct_serviceceo,Insight Direct ServiceCEO,0.058741543551953844,5
+1.A.3.c.2,Dynamic Flexibility,computerized_maintenance_management_system_cmms,Computerized maintenance management system CMMS,0.05848769929182165,28
+1.A.3.c.3,Gross Body Coordination,on_center_quick_bid,On Center Quick Bid,0.27125411380999026,6
+1.A.3.c.3,Gross Body Coordination,construction_center_easyest,Construction Software Center EasyEst,0.2537988917833392,5
+1.A.3.c.3,Gross Body Coordination,insight_direct_serviceceo,Insight Direct ServiceCEO,0.2501620689239313,5
+1.A.3.c.3,Gross Body Coordination,route_mapping,Route mapping software,0.16341781324096366,7
+1.A.3.c.3,Gross Body Coordination,computerized_maintenance_management_system_cmms,Computerized maintenance management system CMMS,0.15734058502558906,28
+1.A.3.c.3,Gross Body Coordination,inventory_tracking,Inventory tracking software,0.1552709863946221,40
+1.A.3.c.3,Gross Body Coordination,turtle_creek_goldenseal,Turtle Creek Software Goldenseal,0.150083884547284,14
+1.A.3.c.3,Gross Body Coordination,maintenance_management,Maintenance management software,0.1471000082478462,9
+1.A.3.c.4,Gross Body Equilibrium,construction_center_easyest,Construction Software Center EasyEst,0.40686289822159893,5
+1.A.3.c.4,Gross Body Equilibrium,on_center_quick_bid,On Center Quick Bid,0.34224616316924195,6
+1.A.3.c.4,Gross Body Equilibrium,insight_direct_serviceceo,Insight Direct ServiceCEO,0.3259619447172438,5
+1.A.3.c.4,Gross Body Equilibrium,turtle_creek_goldenseal,Turtle Creek Software Goldenseal,0.22464618612530066,14
+1.A.3.c.4,Gross Body Equilibrium,estimating,Estimating software,0.19782062744362414,5
+1.A.3.c.4,Gross Body Equilibrium,maintenance_record,Maintenance record software,0.1889486972149165,7
+1.A.3.c.4,Gross Body Equilibrium,maintenance_management,Maintenance management software,0.1797032410575091,9
+1.A.3.c.4,Gross Body Equilibrium,computerized_maintenance_management_system_cmms,Computerized maintenance management system CMMS,0.17914854444809966,28
+1.A.4.a.1,Near Vision,pyxis_medstation,Pyxis MedStation software,0.1201613218176979,5
+1.A.4.a.1,Near Vision,autodesk_3ds_max_design,Autodesk 3ds Max Design,0.11162436506531503,5
+1.A.4.a.1,Near Vision,litchi,Litchi,0.10939821745228306,5
+1.A.4.a.1,Near Vision,maxon_cinema_4d,Maxon Cinema 4D,0.10327362832701081,6
+1.A.4.a.1,Near Vision,systat_sigmaplot,Systat Software SigmaPlot,0.10298573377207187,6
+1.A.4.a.1,Near Vision,autodessys_form_z,AutoDesSys form Z,0.09972023915534156,5
+1.A.4.a.1,Near Vision,mcneel_rhinoceros_3d,McNeel Rhinoceros 3D,0.09921480482610079,11
+1.A.4.a.1,Near Vision,operational_data_store_ods,Operational Data Store ODS software,0.09695105023651085,5
+1.A.4.a.2,Far Vision,litchi,Litchi,0.1563442087924511,5
+1.A.4.a.2,Far Vision,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.15540584916915529,5
+1.A.4.a.2,Far Vision,maintenance_record,Maintenance record software,0.14626316029016379,7
+1.A.4.a.2,Far Vision,law_enforcement_information_databases,Law enforcement information databases,0.13388221350027102,5
+1.A.4.a.2,Far Vision,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.13042326763085504,8
+1.A.4.a.2,Far Vision,autodesk_3ds_max_design,Autodesk 3ds Max Design,0.12902166325494607,5
+1.A.4.a.2,Far Vision,computer_aided_dispatch,Computer aided dispatch software,0.1126789751871578,8
+1.A.4.a.2,Far Vision,avid_technology_audio_visual_editing,Avid Technology audio visual editing software,0.11140972668327237,5
+1.A.4.a.3,Visual Color Discrimination,maxon_cinema_4d,Maxon Cinema 4D,0.25678806676341326,6
+1.A.4.a.3,Visual Color Discrimination,insight_direct_serviceceo,Insight Direct ServiceCEO,0.22178460232943142,5
+1.A.4.a.3,Visual Color Discrimination,aveva_intouch_hmi,AVEVA InTouch HMI,0.2104734419871639,8
+1.A.4.a.3,Visual Color Discrimination,data_logging,Data logging software,0.20341300956371589,7
+1.A.4.a.3,Visual Color Discrimination,autodesk_3ds_max,Autodesk 3ds Max,0.1918560382845479,7
+1.A.4.a.3,Visual Color Discrimination,operational_data_store_ods,Operational Data Store ODS software,0.17569971925527705,5
+1.A.4.a.3,Visual Color Discrimination,autodesk_3ds_max_design,Autodesk 3ds Max Design,0.16659135947307968,5
+1.A.4.a.3,Visual Color Discrimination,autodessys_form_z,AutoDesSys form Z,0.1614534034025885,5
+1.A.4.a.4,Night Vision,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.2071090679577844,5
+1.A.4.a.4,Night Vision,route_mapping,Route mapping software,0.18178830393853385,7
+1.A.4.a.4,Night Vision,law_enforcement_information_databases,Law enforcement information databases,0.1811167608716472,5
+1.A.4.a.4,Night Vision,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.1747387179582407,8
+1.A.4.a.4,Night Vision,maintenance_record,Maintenance record software,0.16920491012091804,7
+1.A.4.a.4,Night Vision,inventory_tracking,Inventory tracking software,0.15935208374580506,40
+1.A.4.a.4,Night Vision,computer_aided_dispatch,Computer aided dispatch software,0.14434120549931578,8
+1.A.4.a.4,Night Vision,insight_direct_serviceceo,Insight Direct ServiceCEO,0.14343671319386497,5
+1.A.4.a.5,Peripheral Vision,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.20836237625772108,5
+1.A.4.a.5,Peripheral Vision,maintenance_record,Maintenance record software,0.20686967519986577,7
+1.A.4.a.5,Peripheral Vision,route_mapping,Route mapping software,0.20056700843704361,7
+1.A.4.a.5,Peripheral Vision,law_enforcement_information_databases,Law enforcement information databases,0.18013870138787685,5
+1.A.4.a.5,Peripheral Vision,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.17397153168080143,8
+1.A.4.a.5,Peripheral Vision,estimating,Estimating software,0.16478437051354,5
+1.A.4.a.5,Peripheral Vision,inventory_tracking,Inventory tracking software,0.1584286441197466,40
+1.A.4.a.5,Peripheral Vision,maintenance_management,Maintenance management software,0.15327053219391812,9
+1.A.4.a.6,Depth Perception,maintenance_record,Maintenance record software,0.3808658477858768,7
+1.A.4.a.6,Depth Perception,route_mapping,Route mapping software,0.25861726400670765,7
+1.A.4.a.6,Depth Perception,litchi,Litchi,0.20540051482762972,5
+1.A.4.a.6,Depth Perception,computerized_numerical_control_cnc,Computerized numerical control CNC software,0.20268948471027431,6
+1.A.4.a.6,Depth Perception,maintenance_management,Maintenance management software,0.2017981009073443,9
+1.A.4.a.6,Depth Perception,insight_direct_serviceceo,Insight Direct ServiceCEO,0.19637430777436587,5
+1.A.4.a.6,Depth Perception,estimating,Estimating software,0.1846155014035979,5
+1.A.4.a.6,Depth Perception,operational_data_store_ods,Operational Data Store ODS software,0.16942382056313088,5
+1.A.4.a.7,Glare Sensitivity,route_mapping,Route mapping software,0.2682163456108817,7
+1.A.4.a.7,Glare Sensitivity,maintenance_record,Maintenance record software,0.21726448715751803,7
+1.A.4.a.7,Glare Sensitivity,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.1982167822771783,5
+1.A.4.a.7,Glare Sensitivity,insight_direct_serviceceo,Insight Direct ServiceCEO,0.189193458843208,5
+1.A.4.a.7,Glare Sensitivity,law_enforcement_information_databases,Law enforcement information databases,0.17359003798671854,5
+1.A.4.a.7,Glare Sensitivity,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.16799659569783912,8
+1.A.4.a.7,Glare Sensitivity,maintenance_management,Maintenance management software,0.1651900814711809,9
+1.A.4.a.7,Glare Sensitivity,construction_center_easyest,Construction Software Center EasyEst,0.15767307255347968,5
+1.A.4.b.1,Hearing Sensitivity,maintenance_management,Maintenance management software,0.20727934071541843,9
+1.A.4.b.1,Hearing Sensitivity,maintenance_record,Maintenance record software,0.19337587497368386,7
+1.A.4.b.1,Hearing Sensitivity,operational_data_store_ods,Operational Data Store ODS software,0.17303877236400395,5
+1.A.4.b.1,Hearing Sensitivity,computerized_maintenance_management_system_cmms,Computerized maintenance management system CMMS,0.15920549380809307,28
+1.A.4.b.1,Hearing Sensitivity,estimating,Estimating software,0.14929695483032207,5
+1.A.4.b.1,Hearing Sensitivity,programmable_logic_controller_plc,Programmable logic controller PLC software,0.14636836287540683,17
+1.A.4.b.1,Hearing Sensitivity,adobe_audition,Adobe Audition,0.13944065874831896,9
+1.A.4.b.1,Hearing Sensitivity,delcam_powermill,Delcam PowerMILL,0.13474531796733424,5
+1.A.4.b.2,Auditory Attention,maintenance_record,Maintenance record software,0.14858708719864622,7
+1.A.4.b.2,Auditory Attention,maintenance_management,Maintenance management software,0.14840475575660317,9
+1.A.4.b.2,Auditory Attention,operational_data_store_ods,Operational Data Store ODS software,0.1381556543375081,5
+1.A.4.b.2,Auditory Attention,estimating,Estimating software,0.13225086093709415,5
+1.A.4.b.2,Auditory Attention,computer_aided_dispatch,Computer aided dispatch software,0.1293518177897927,8
+1.A.4.b.2,Auditory Attention,route_mapping,Route mapping software,0.12875725343657918,7
+1.A.4.b.2,Auditory Attention,law_enforcement_information_databases,Law enforcement information databases,0.12735708650807287,5
+1.A.4.b.2,Auditory Attention,data_logging,Data logging software,0.12084384310569352,7
+1.A.4.b.3,Sound Localization,maintenance_management,Maintenance management software,0.24184761678677635,9
+1.A.4.b.3,Sound Localization,estimating,Estimating software,0.20494132198366388,5
+1.A.4.b.3,Sound Localization,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.19988380170552839,5
+1.A.4.b.3,Sound Localization,route_mapping,Route mapping software,0.1911916740162911,7
+1.A.4.b.3,Sound Localization,maintenance_record,Maintenance record software,0.17810739330585706,7
+1.A.4.b.3,Sound Localization,law_enforcement_information_databases,Law enforcement information databases,0.17357378446710503,5
+1.A.4.b.3,Sound Localization,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.1675009338516556,8
+1.A.4.b.3,Sound Localization,programmable_logic_controller_plc,Programmable logic controller PLC software,0.1541235332675449,17
+1.A.4.b.4,Speech Recognition,edpuzzle,Edpuzzle,0.14604585900921074,6
+1.A.4.b.4,Speech Recognition,kahoot,Kahoot!,0.1345521866045054,7
+1.A.4.b.4,Speech Recognition,mentimeter,Mentimeter,0.13408507568729977,10
+1.A.4.b.4,Speech Recognition,pear_deck,Pear Deck,0.13271432087832413,5
+1.A.4.b.4,Speech Recognition,adobe_captivate,Adobe Captivate,0.12821502545833607,6
+1.A.4.b.4,Speech Recognition,audacity,Audacity,0.12773228742504883,5
+1.A.4.b.4,Speech Recognition,prognosis_innovation_healthcare_chartaccess,Prognosis Innovation Healthcare ChartAccess,0.1275949610440359,5
+1.A.4.b.4,Speech Recognition,desmos,Desmos,0.12721045884207083,5
+1.A.4.b.5,Speech Clarity,google_gmail,Google Gmail,0.20399793240299025,5
+1.A.4.b.5,Speech Clarity,desmos,Desmos,0.15829442670856286,5
+1.A.4.b.5,Speech Clarity,bloomz,Bloomz,0.15568750480785298,6
+1.A.4.b.5,Speech Clarity,audacity,Audacity,0.1554517810441095,5
+1.A.4.b.5,Speech Clarity,edpuzzle,Edpuzzle,0.1453847695916768,6
+1.A.4.b.5,Speech Clarity,student_information_systems_sis,Student information systems SIS software,0.1453361313062057,6
+1.A.4.b.5,Speech Clarity,easycbm,EasyCBM,0.14367549385534284,5
+1.A.4.b.5,Speech Clarity,common_curriculum,Common Curriculum,0.14258726464072158,13
+2.A.1.a,Reading Comprehension,google_gmail,Google Gmail,0.24302508028580905,5
+2.A.1.a,Reading Comprehension,avid_technology_media_composer,Avid Technology Media Composer,0.2380016742806117,5
+2.A.1.a,Reading Comprehension,microfocus_groupwise,MicroFocus GroupWise,0.20576483502019172,6
+2.A.1.a,Reading Comprehension,acd_systems_canvas,ACD Systems Canvas,0.19966165186794815,5
+2.A.1.a,Reading Comprehension,thomson_reuters_westlaw,Thomson Reuters Westlaw,0.1989614742627709,8
+2.A.1.a,Reading Comprehension,aptech_systems_gauss,Aptech Systems GAUSS,0.19755614769605911,5
+2.A.1.a,Reading Comprehension,golden_surfer,Golden Software Surfer,0.19231298838906152,6
+2.A.1.a,Reading Comprehension,web_content_management_system_cms,Web content management system CMS software,0.18846080623130979,5
+2.A.1.b,Active Listening,student_information_systems_sis,Student information systems SIS software,0.22400179551302823,6
+2.A.1.b,Active Listening,google_gmail,Google Gmail,0.21734594542425656,5
+2.A.1.b,Active Listening,patient_electronic_medical_record_emr,Patient electronic medical record EMR software,0.1979062113633271,7
+2.A.1.b,Active Listening,bloomz,Bloomz,0.1668581594232148,6
+2.A.1.b,Active Listening,thomson_reuters_westlaw,Thomson Reuters Westlaw,0.1662680203480703,8
+2.A.1.b,Active Listening,desmos,Desmos,0.14431850269053736,5
+2.A.1.b,Active Listening,microfocus_groupwise,MicroFocus GroupWise,0.14397070878714358,6
+2.A.1.b,Active Listening,easycbm,EasyCBM,0.13729822603699537,5
+2.A.1.c,Writing,google_gmail,Google Gmail,0.27501085463604413,5
+2.A.1.c,Writing,adobe_captivate,Adobe Captivate,0.25390641098794997,6
+2.A.1.c,Writing,avid_technology_media_composer,Avid Technology Media Composer,0.25178103024341403,5
+2.A.1.c,Writing,aptech_systems_gauss,Aptech Systems GAUSS,0.2508985854202548,5
+2.A.1.c,Writing,thomson_reuters_westlaw,Thomson Reuters Westlaw,0.24620684406111115,8
+2.A.1.c,Writing,golden_surfer,Golden Software Surfer,0.24042193958511626,6
+2.A.1.c,Writing,statistica,STATISTICA,0.22657834027421198,10
+2.A.1.c,Writing,audacity,Audacity,0.22556913638982712,5
+2.A.1.d,Speaking,google_gmail,Google Gmail,0.22383714159843038,5
+2.A.1.d,Speaking,student_information_systems_sis,Student information systems SIS software,0.1946585581651188,6
+2.A.1.d,Speaking,bloomz,Bloomz,0.18520674885274468,6
+2.A.1.d,Speaking,adobe_captivate,Adobe Captivate,0.17830039717764123,6
+2.A.1.d,Speaking,patient_electronic_medical_record_emr,Patient electronic medical record EMR software,0.16987134088959321,7
+2.A.1.d,Speaking,desmos,Desmos,0.16791263982830207,5
+2.A.1.d,Speaking,thomson_reuters_westlaw,Thomson Reuters Westlaw,0.16586116851764698,8
+2.A.1.d,Speaking,kahoot,Kahoot!,0.16425625521478382,7
+2.A.1.e,Mathematics,aptech_systems_gauss,Aptech Systems GAUSS,0.47360743159820495,5
+2.A.1.e,Mathematics,finite_element_analysis_fea,Finite element analysis FEA software,0.3433015021555451,5
+2.A.1.e,Mathematics,sas_jmp,SAS JMP,0.3394286516166428,5
+2.A.1.e,Mathematics,maya_nastran,MAYA Nastran,0.33726142117948366,5
+2.A.1.e,Mathematics,computational_fluid_dynamics_cfd,Computational fluid dynamics CFD software,0.3153568127854839,5
+2.A.1.e,Mathematics,dassault_systemes_abaqus,Dassault Systemes Abaqus,0.31437574614548147,6
+2.A.1.e,Mathematics,cpr_visual_estimator,CPR Visual Estimator,0.31411709740002425,5
+2.A.1.e,Mathematics,mathsoft_mathcad,Mathsoft Mathcad,0.311118143538209,19
+2.A.1.f,Science,systat_sigmaplot,Systat Software SigmaPlot,0.6053057218166074,6
+2.A.1.f,Science,sas_jmp,SAS JMP,0.5765558508341564,5
+2.A.1.f,Science,computational_fluid_dynamics_cfd,Computational fluid dynamics CFD software,0.5195491294100769,5
+2.A.1.f,Science,golden_surfer,Golden Software Surfer,0.5158763791590102,6
+2.A.1.f,Science,object_oriented_development_environment,Object oriented development environment software,0.5118822032778969,6
+2.A.1.f,Science,laboratory_information_management_system_lims,Laboratory information management system LIMS,0.5026198291019099,17
+2.A.1.f,Science,maya_nastran,MAYA Nastran,0.5024136453436685,5
+2.A.1.f,Science,finite_element_analysis_fea,Finite element analysis FEA software,0.4979673148226817,5
+2.A.2.a,Critical Thinking,google_gmail,Google Gmail,0.23021424554029812,5
+2.A.2.a,Critical Thinking,aptech_systems_gauss,Aptech Systems GAUSS,0.20516168134088897,5
+2.A.2.a,Critical Thinking,microfocus_groupwise,MicroFocus GroupWise,0.1877544629657405,6
+2.A.2.a,Critical Thinking,canu,Canu,0.17643682919798975,6
+2.A.2.a,Critical Thinking,microsoft_dynamics_ax,Microsoft Dynamics AX,0.17385667543384264,5
+2.A.2.a,Critical Thinking,student_information_systems_sis,Student information systems SIS software,0.17371450439136904,6
+2.A.2.a,Critical Thinking,allscripts_ehr,Allscripts Professional EHR,0.17273979037567322,9
+2.A.2.a,Critical Thinking,e_mds,e-MDs software,0.17273979037567322,9
+2.A.2.b,Active Learning,aptech_systems_gauss,Aptech Systems GAUSS,0.26173313223097977,5
+2.A.2.b,Active Learning,allscripts_ehr,Allscripts Professional EHR,0.22335894304218157,9
+2.A.2.b,Active Learning,e_mds,e-MDs software,0.22335894304218157,9
+2.A.2.b,Active Learning,soapware_emr,SOAPware EMR,0.22304099426985807,8
+2.A.2.b,Active Learning,texas_medical_springcharts_emr,Texas Medical Software SpringCharts EMR,0.2217714086093689,6
+2.A.2.b,Active Learning,amkai_amkaicharts,Amkai AmkaiCharts,0.22171455474248808,5
+2.A.2.b,Active Learning,cerner_millennium,Cerner Millennium,0.22171455474248808,5
+2.A.2.b,Active Learning,medscribbler,Medscribbler Enterprise,0.22171455474248808,5
+2.A.2.c,Learning Strategies,kahoot,Kahoot!,0.39467655621322745,7
+2.A.2.c,Learning Strategies,edpuzzle,Edpuzzle,0.39331673740715617,6
+2.A.2.c,Learning Strategies,desmos,Desmos,0.3931520659638072,5
+2.A.2.c,Learning Strategies,pear_deck,Pear Deck,0.38984475305859395,5
+2.A.2.c,Learning Strategies,google_gmail,Google Gmail,0.37591765773086067,5
+2.A.2.c,Learning Strategies,common_curriculum,Common Curriculum,0.3749230493893763,13
+2.A.2.c,Learning Strategies,bloomz,Bloomz,0.3664505336269627,6
+2.A.2.c,Learning Strategies,edmodo,Edmodo,0.36632760881872534,9
+2.A.2.d,Monitoring,edpuzzle,Edpuzzle,0.1833297723286157,6
+2.A.2.d,Monitoring,pear_deck,Pear Deck,0.18297023398072365,5
+2.A.2.d,Monitoring,prognosis_innovation_healthcare_chartaccess,Prognosis Innovation Healthcare ChartAccess,0.17653836623995267,5
+2.A.2.d,Monitoring,kahoot,Kahoot!,0.17433031141775146,7
+2.A.2.d,Monitoring,easycbm,EasyCBM,0.1712197364285285,5
+2.A.2.d,Monitoring,bizmatics_prognocis_emr,Bizmatics PrognoCIS EMR,0.16801591144903716,8
+2.A.2.d,Monitoring,allscripts_ehr,Allscripts Professional EHR,0.16764373604573446,9
+2.A.2.d,Monitoring,e_mds,e-MDs software,0.16764373604573446,9
+2.B.1.a,Social Perceptiveness,prognosis_innovation_healthcare_chartaccess,Prognosis Innovation Healthcare ChartAccess,0.2152186330501209,5
+2.B.1.a,Social Perceptiveness,patient_electronic_medical_record_emr,Patient electronic medical record EMR software,0.2102582825805145,7
+2.B.1.a,Social Perceptiveness,patient_management,Patient management software,0.20979038492730095,10
+2.B.1.a,Social Perceptiveness,diagnostic_and_procedural_coding,Diagnostic and procedural coding software,0.2035032726942264,5
+2.B.1.a,Social Perceptiveness,edpuzzle,Edpuzzle,0.1952898876327882,6
+2.B.1.a,Social Perceptiveness,easycbm,EasyCBM,0.19209407689850277,5
+2.B.1.a,Social Perceptiveness,bloomz,Bloomz,0.1916788450320822,6
+2.B.1.a,Social Perceptiveness,kahoot,Kahoot!,0.19112391246898297,7
+2.B.1.b,Coordination,edpuzzle,Edpuzzle,0.17301243527899457,6
+2.B.1.b,Coordination,mentimeter,Mentimeter,0.17045296265057075,10
+2.B.1.b,Coordination,prognosis_innovation_healthcare_chartaccess,Prognosis Innovation Healthcare ChartAccess,0.16859165311677726,5
+2.B.1.b,Coordination,easycbm,EasyCBM,0.16685029606457125,5
+2.B.1.b,Coordination,pear_deck,Pear Deck,0.16520468701008373,5
+2.B.1.b,Coordination,kahoot,Kahoot!,0.16374960072101297,7
+2.B.1.b,Coordination,amkai_amkaicharts,Amkai AmkaiCharts,0.1620996653606952,5
+2.B.1.b,Coordination,cerner_millennium,Cerner Millennium,0.1620996653606952,5
+2.B.1.c,Persuasion,heat_goldmine,HEAT Software GoldMine,0.23502685797077932,5
+2.B.1.c,Persuasion,hubspot,HubSpot software,0.22221488788820604,11
+2.B.1.c,Persuasion,mentimeter,Mentimeter,0.2050544993651146,10
+2.B.1.c,Persuasion,adobe_acrobat_reader,Adobe Acrobat Reader,0.1995213724304235,7
+2.B.1.c,Persuasion,student_information_systems_sis,Student information systems SIS software,0.19487506888051337,6
+2.B.1.c,Persuasion,google_gmail,Google Gmail,0.19057578477315257,5
+2.B.1.c,Persuasion,google_ads,Google Ads,0.1885323319133056,18
+2.B.1.c,Persuasion,graphics_creation,Graphics creation software,0.18584918012169055,6
+2.B.1.d,Negotiation,heat_goldmine,HEAT Software GoldMine,0.24656856716256037,5
+2.B.1.d,Negotiation,hubspot,HubSpot software,0.21876655356801533,11
+2.B.1.d,Negotiation,google_gmail,Google Gmail,0.2123885242352015,5
+2.B.1.d,Negotiation,student_information_systems_sis,Student information systems SIS software,0.21215216632588685,6
+2.B.1.d,Negotiation,google_ads,Google Ads,0.1977042037053075,18
+2.B.1.d,Negotiation,screencastify,Screencastify,0.18915746986789495,13
+2.B.1.d,Negotiation,graphics_creation,Graphics creation software,0.18756423963440472,6
+2.B.1.d,Negotiation,bloomz,Bloomz,0.18430720955035218,6
+2.B.1.e,Instructing,edpuzzle,Edpuzzle,0.3892336477187376,6
+2.B.1.e,Instructing,pear_deck,Pear Deck,0.38796132430115315,5
+2.B.1.e,Instructing,kahoot,Kahoot!,0.38615377513197635,7
+2.B.1.e,Instructing,edmodo,Edmodo,0.3796367628440922,9
+2.B.1.e,Instructing,common_curriculum,Common Curriculum,0.3505234179333846,13
+2.B.1.e,Instructing,desmos,Desmos,0.34839015896812076,5
+2.B.1.e,Instructing,desire2learn_lms,Desire2Learn LMS software,0.3474005023773692,39
+2.B.1.e,Instructing,course_management_system,Course management system software,0.3471797964499942,38
+2.B.1.f,Service Orientation,pointclickcare_healthcare,PointClickCare healthcare software,0.22043316287875248,5
+2.B.1.f,Service Orientation,prognosis_innovation_healthcare_chartaccess,Prognosis Innovation Healthcare ChartAccess,0.21148770200649414,5
+2.B.1.f,Service Orientation,patient_electronic_medical_record_emr,Patient electronic medical record EMR software,0.19189488364859808,7
+2.B.1.f,Service Orientation,patient_management,Patient management software,0.1902342386166037,10
+2.B.1.f,Service Orientation,diagnostic_and_procedural_coding,Diagnostic and procedural coding software,0.1898928840590952,5
+2.B.1.f,Service Orientation,texas_medical_springcharts_emr,Texas Medical Software SpringCharts EMR,0.18690049008353582,6
+2.B.1.f,Service Orientation,amkai_amkaicharts,Amkai AmkaiCharts,0.18666467987191415,5
+2.B.1.f,Service Orientation,cerner_millennium,Cerner Millennium,0.18666467987191415,5
+2.B.2.i,Complex Problem Solving,aptech_systems_gauss,Aptech Systems GAUSS,0.22875820703605115,5
+2.B.2.i,Complex Problem Solving,rockwell_automation_arena,Rockwell Automation Arena,0.22725266666022853,5
+2.B.2.i,Complex Problem Solving,dassault_systemes_abaqus,Dassault Systemes Abaqus,0.2268610346803271,6
+2.B.2.i,Complex Problem Solving,microsoft_power_bi,Microsoft Power BI,0.2267500763177716,13
+2.B.2.i,Complex Problem Solving,optimization,Optimization software,0.22309116160371317,5
+2.B.2.i,Complex Problem Solving,user_interface_design,User interface design software,0.2214525076358132,6
+2.B.2.i,Complex Problem Solving,finite_element_analysis_fea,Finite element analysis FEA software,0.22076708295220043,5
+2.B.2.i,Complex Problem Solving,microfocus_groupwise,MicroFocus GroupWise,0.21997532128600256,6
+2.B.3.a,Operations Analysis,autodesk_3ds_max_design,Autodesk 3ds Max Design,0.4122840224747466,5
+2.B.3.a,Operations Analysis,maya_nastran,MAYA Nastran,0.40359913202791486,5
+2.B.3.a,Operations Analysis,computational_fluid_dynamics_cfd,Computational fluid dynamics CFD software,0.39984097919760553,5
+2.B.3.a,Operations Analysis,finite_element_analysis_fea,Finite element analysis FEA software,0.3980022226446933,5
+2.B.3.a,Operations Analysis,dassault_systemes_abaqus,Dassault Systemes Abaqus,0.36355319832022903,6
+2.B.3.a,Operations Analysis,ansys_simulation,ANSYS simulation software,0.36242282391892555,10
+2.B.3.a,Operations Analysis,esri,ESRI software,0.35804726032639567,6
+2.B.3.a,Operations Analysis,siemens_solid_edge,Siemens Solid Edge,0.35645083483906503,5
+2.B.3.b,Technology Design,computational_fluid_dynamics_cfd,Computational fluid dynamics CFD software,0.3462131938410453,5
+2.B.3.b,Technology Design,siemens_solid_edge,Siemens Solid Edge,0.3164262923518807,5
+2.B.3.b,Technology Design,maya_nastran,MAYA Nastran,0.31003233092265503,5
+2.B.3.b,Technology Design,object_oriented_development_environment,Object oriented development environment software,0.3093067817256885,6
+2.B.3.b,Technology Design,ansys_simulation,ANSYS simulation software,0.30846194081527645,10
+2.B.3.b,Technology Design,ansys_fluent,Ansys Fluent,0.30197832421997317,6
+2.B.3.b,Technology Design,maplesoft_maple,Maplesoft Maple,0.2917274684857416,14
+2.B.3.b,Technology Design,data_acquisition,Data acquisition software,0.2909789465428213,7
+2.B.3.c,Equipment Selection,maintenance_management,Maintenance management software,0.3614324102532868,9
+2.B.3.c,Equipment Selection,estimating,Estimating software,0.34242500348738836,5
+2.B.3.c,Equipment Selection,operational_data_store_ods,Operational Data Store ODS software,0.3068775207714062,5
+2.B.3.c,Equipment Selection,insight_direct_serviceceo,Insight Direct ServiceCEO,0.3011389750366693,5
+2.B.3.c,Equipment Selection,programmable_logic_controller_plc,Programmable logic controller PLC software,0.2923761979985827,17
+2.B.3.c,Equipment Selection,root_cause_analysis,Root cause analysis software,0.28841337706346076,6
+2.B.3.c,Equipment Selection,data_logging,Data logging software,0.28806772197514974,7
+2.B.3.c,Equipment Selection,aveva_intouch_hmi,AVEVA InTouch HMI,0.27567093784922,8
+2.B.3.d,Installation,insight_direct_serviceceo,Insight Direct ServiceCEO,0.4455065469598569,5
+2.B.3.d,Installation,estimating,Estimating software,0.441843897412766,5
+2.B.3.d,Installation,maintenance_management,Maintenance management software,0.32012410989218404,9
+2.B.3.d,Installation,1cadcam_unigraphics,1CadCam Unigraphics,0.30719331593390004,9
+2.B.3.d,Installation,root_cause_analysis,Root cause analysis software,0.2897949747122488,6
+2.B.3.d,Installation,aveva_intouch_hmi,AVEVA InTouch HMI,0.27171586321638425,8
+2.B.3.d,Installation,encryption,Encryption software,0.25057081658649927,6
+2.B.3.d,Installation,programmable_logic_controller_plc,Programmable logic controller PLC software,0.25036019055622916,17
+2.B.3.e,Programming,network_intrusion_prevention_systems_nips,Network intrusion prevention systems NIPS,0.4250668122657684,6
+2.B.3.e,Programming,interface_definition_language_idl,Interface definition language IDL,0.42099150283441605,6
+2.B.3.e,Programming,ibm_db2,IBM DB2,0.4153546604966935,5
+2.B.3.e,Programming,snort,Snort,0.39881114940657564,7
+2.B.3.e,Programming,ibm_rational_clearcase,IBM Rational ClearCase,0.39751282127722837,6
+2.B.3.e,Programming,amazon_simple_storage_service_s3,Amazon Simple Storage Service S3,0.39484333190486215,9
+2.B.3.e,Programming,requirements_management,Requirements management software,0.39022079906836243,5
+2.B.3.e,Programming,patch_and_update_management,Patch and update management software,0.38804563660919794,5
+2.B.3.g,Operations Monitoring,operational_data_store_ods,Operational Data Store ODS software,0.3712486574619934,5
+2.B.3.g,Operations Monitoring,distributed_control_system_dcs,Distributed control system DCS,0.30402056956179735,5
+2.B.3.g,Operations Monitoring,maintenance_management,Maintenance management software,0.2964941047447315,9
+2.B.3.g,Operations Monitoring,data_logging,Data logging software,0.2928029660708491,7
+2.B.3.g,Operations Monitoring,computerized_numerical_control_cnc,Computerized numerical control CNC software,0.2726428370789944,6
+2.B.3.g,Operations Monitoring,litchi,Litchi,0.27076423304205377,5
+2.B.3.g,Operations Monitoring,maintenance_record,Maintenance record software,0.2473398999293801,7
+2.B.3.g,Operations Monitoring,delcam_powermill,Delcam PowerMILL,0.24615612366261808,5
+2.B.3.h,Operation and Control,maintenance_record,Maintenance record software,0.4274418738881025,7
+2.B.3.h,Operation and Control,operational_data_store_ods,Operational Data Store ODS software,0.40845884372889507,5
+2.B.3.h,Operation and Control,litchi,Litchi,0.32218349107781064,5
+2.B.3.h,Operation and Control,maintenance_management,Maintenance management software,0.3182708969718824,9
+2.B.3.h,Operation and Control,distributed_control_system_dcs,Distributed control system DCS,0.30620972036847816,5
+2.B.3.h,Operation and Control,computerized_numerical_control_cnc,Computerized numerical control CNC software,0.3012215880838738,6
+2.B.3.h,Operation and Control,mastercam_computer_aided_design_and_manufacturing,Mastercam computer-aided design and manufacturing software,0.2915942523135636,9
+2.B.3.h,Operation and Control,route_mapping,Route mapping software,0.2915043870852597,7
+2.B.3.j,Equipment Maintenance,operational_data_store_ods,Operational Data Store ODS software,0.5161466993456326,5
+2.B.3.j,Equipment Maintenance,maintenance_record,Maintenance record software,0.44555983336342403,7
+2.B.3.j,Equipment Maintenance,maintenance_management,Maintenance management software,0.4422960304223617,9
+2.B.3.j,Equipment Maintenance,estimating,Estimating software,0.35902085973052106,5
+2.B.3.j,Equipment Maintenance,computerized_maintenance_management_system_cmms,Computerized maintenance management system CMMS,0.356403187042737,28
+2.B.3.j,Equipment Maintenance,data_logging,Data logging software,0.33784957091870554,7
+2.B.3.j,Equipment Maintenance,programmable_logic_controller_plc,Programmable logic controller PLC software,0.3281706948530055,17
+2.B.3.j,Equipment Maintenance,computerized_numerical_control_cnc,Computerized numerical control CNC software,0.32205734989411505,6
+2.B.3.k,Troubleshooting,operational_data_store_ods,Operational Data Store ODS software,0.4108967493919632,5
+2.B.3.k,Troubleshooting,maintenance_management,Maintenance management software,0.3907526789045662,9
+2.B.3.k,Troubleshooting,root_cause_analysis,Root cause analysis software,0.3805326683255782,6
+2.B.3.k,Troubleshooting,aveva_intouch_hmi,AVEVA InTouch HMI,0.37808550841950805,8
+2.B.3.k,Troubleshooting,programmable_logic_controller_plc,Programmable logic controller PLC software,0.3698677289734562,17
+2.B.3.k,Troubleshooting,insight_direct_serviceceo,Insight Direct ServiceCEO,0.35600978657163496,5
+2.B.3.k,Troubleshooting,data_logging,Data logging software,0.33320042909200587,7
+2.B.3.k,Troubleshooting,computerized_maintenance_management_system_cmms,Computerized maintenance management system CMMS,0.32189977507954215,28
+2.B.3.l,Repairing,operational_data_store_ods,Operational Data Store ODS software,0.5176234938461113,5
+2.B.3.l,Repairing,maintenance_management,Maintenance management software,0.46692916012669894,9
+2.B.3.l,Repairing,maintenance_record,Maintenance record software,0.4110839958057253,7
+2.B.3.l,Repairing,estimating,Estimating software,0.4042517636227624,5
+2.B.3.l,Repairing,insight_direct_serviceceo,Insight Direct ServiceCEO,0.3779171120571135,5
+2.B.3.l,Repairing,programmable_logic_controller_plc,Programmable logic controller PLC software,0.36992627154679825,17
+2.B.3.l,Repairing,computerized_maintenance_management_system_cmms,Computerized maintenance management system CMMS,0.3679610310327238,28
+2.B.3.l,Repairing,aveva_intouch_hmi,AVEVA InTouch HMI,0.35345257291764626,8
+2.B.3.m,Quality Control Analysis,maintenance_management,Maintenance management software,0.31584133089581307,9
+2.B.3.m,Quality Control Analysis,mastercam_computer_aided_design_and_manufacturing,Mastercam computer-aided design and manufacturing software,0.3115693916845324,9
+2.B.3.m,Quality Control Analysis,programmable_logic_controller_plc,Programmable logic controller PLC software,0.27862496118461916,17
+2.B.3.m,Quality Control Analysis,operational_data_store_ods,Operational Data Store ODS software,0.2720078390305825,5
+2.B.3.m,Quality Control Analysis,distributed_control_system_dcs,Distributed control system DCS,0.25817122441513735,5
+2.B.3.m,Quality Control Analysis,delcam_powermill,Delcam PowerMILL,0.25679001770102855,5
+2.B.3.m,Quality Control Analysis,root_cause_analysis,Root cause analysis software,0.25504282284209606,6
+2.B.3.m,Quality Control Analysis,aveva_intouch_hmi,AVEVA InTouch HMI,0.2456143200009397,8
+2.B.4.e,Judgment and Decision Making,google_gmail,Google Gmail,0.27812224053198453,5
+2.B.4.e,Judgment and Decision Making,allscripts_ehr,Allscripts Professional EHR,0.2105636859314003,9
+2.B.4.e,Judgment and Decision Making,e_mds,e-MDs software,0.2105636859314003,9
+2.B.4.e,Judgment and Decision Making,soapware_emr,SOAPware EMR,0.21048902248617407,8
+2.B.4.e,Judgment and Decision Making,texas_medical_springcharts_emr,Texas Medical Software SpringCharts EMR,0.20926540730992316,6
+2.B.4.e,Judgment and Decision Making,amkai_amkaicharts,Amkai AmkaiCharts,0.20915394332615145,5
+2.B.4.e,Judgment and Decision Making,cerner_millennium,Cerner Millennium,0.20915394332615145,5
+2.B.4.e,Judgment and Decision Making,medscribbler,Medscribbler Enterprise,0.20915394332615145,5
+2.B.4.g,Systems Analysis,requirements_management,Requirements management software,0.29184482344739937,5
+2.B.4.g,Systems Analysis,finite_element_analysis_fea,Finite element analysis FEA software,0.2847064006502439,5
+2.B.4.g,Systems Analysis,patch_and_update_management,Patch and update management software,0.28187921408227523,5
+2.B.4.g,Systems Analysis,cisco_systems_ciscoworks,Cisco Systems CiscoWorks,0.2815608893173258,6
+2.B.4.g,Systems Analysis,jupyter_notebook,Jupyter Notebook,0.2804351673051293,8
+2.B.4.g,Systems Analysis,esri,ESRI software,0.28012886493122546,6
+2.B.4.g,Systems Analysis,maya_nastran,MAYA Nastran,0.27642750856771403,5
+2.B.4.g,Systems Analysis,microsoft_dynamics_ax,Microsoft Dynamics AX,0.275747274944079,5
+2.B.4.h,Systems Evaluation,jupyter_notebook,Jupyter Notebook,0.31599322485973147,8
+2.B.4.h,Systems Evaluation,requirements_management,Requirements management software,0.2994316574010235,5
+2.B.4.h,Systems Evaluation,mentimeter,Mentimeter,0.2894110377721667,10
+2.B.4.h,Systems Evaluation,microsoft_dynamics_ax,Microsoft Dynamics AX,0.2837436227371677,5
+2.B.4.h,Systems Evaluation,root_cause_analysis,Root cause analysis software,0.2816745838656094,6
+2.B.4.h,Systems Evaluation,microsoft_power_bi,Microsoft Power BI,0.28033744956482254,13
+2.B.4.h,Systems Evaluation,backbone.js,Backbone.js,0.2766670516428572,8
+2.B.4.h,Systems Evaluation,amazon_elastic_compute_ec2,Amazon Elastic Compute Cloud EC2,0.27582054513679255,15
+2.B.5.a,Time Management,pear_deck,Pear Deck,0.1773452851232833,5
+2.B.5.a,Time Management,edpuzzle,Edpuzzle,0.16312350906542172,6
+2.B.5.a,Time Management,kahoot,Kahoot!,0.15870684404145707,7
+2.B.5.a,Time Management,google_gmail,Google Gmail,0.14786216111110706,5
+2.B.5.a,Time Management,graphics_creation,Graphics creation software,0.14512185305528447,6
+2.B.5.a,Time Management,mentimeter,Mentimeter,0.13388583483075567,10
+2.B.5.a,Time Management,epicor_vantage_erp,Epicor Vantage ERP,0.1327495175639799,5
+2.B.5.a,Time Management,easycbm,EasyCBM,0.1320737894056656,5
+2.B.5.b,Management of Financial Resources,corel_quattropro,Corel QuattroPro,0.30725730234362086,5
+2.B.5.b,Management of Financial Resources,google_gmail,Google Gmail,0.2746184004840408,5
+2.B.5.b,Management of Financial Resources,financial_accounting,Financial accounting software,0.2677356781381735,9
+2.B.5.b,Management of Financial Resources,microsoft_dynamics_ax,Microsoft Dynamics AX,0.2665244402482982,5
+2.B.5.b,Management of Financial Resources,microsoft_frontpage,Microsoft FrontPage,0.24504187469337912,7
+2.B.5.b,Management of Financial Resources,statistical_analysis,Statistical analysis software,0.2288570982790601,8
+2.B.5.b,Management of Financial Resources,cpr_visual_estimator,CPR Visual Estimator,0.22487141653272452,5
+2.B.5.b,Management of Financial Resources,sage_hrms,Sage HRMS,0.21146219087804463,5
+2.B.5.c,Management of Material Resources,microsoft_frontpage,Microsoft FrontPage,0.23370569961127394,7
+2.B.5.c,Management of Material Resources,siemens_nx,Siemens NX,0.2227082313064572,10
+2.B.5.c,Management of Material Resources,microsoft_dynamics_ax,Microsoft Dynamics AX,0.21631130263389012,5
+2.B.5.c,Management of Material Resources,cnc_mastercam,CNC Mastercam,0.21591527809590458,10
+2.B.5.c,Management of Material Resources,google_gmail,Google Gmail,0.21317295766053032,5
+2.B.5.c,Management of Material Resources,heat_goldmine,HEAT Software GoldMine,0.19491639239321337,5
+2.B.5.c,Management of Material Resources,optimization,Optimization software,0.16551031418415998,5
+2.B.5.c,Management of Material Resources,inventory_control,Inventory control software,0.16072477507395558,10
+2.B.5.d,Management of Personnel Resources,google_gmail,Google Gmail,0.2775606254527406,5
+2.B.5.d,Management of Personnel Resources,microsoft_frontpage,Microsoft FrontPage,0.2618041496643749,7
+2.B.5.d,Management of Personnel Resources,microsoft_dynamics_ax,Microsoft Dynamics AX,0.2363122698046582,5
+2.B.5.d,Management of Personnel Resources,siemens_nx,Siemens NX,0.22970941468296974,10
+2.B.5.d,Management of Personnel Resources,prolog,Prolog,0.22910879125271372,5
+2.B.5.d,Management of Personnel Resources,graphics_creation,Graphics creation software,0.22581775029169787,6
+2.B.5.d,Management of Personnel Resources,cnc_mastercam,CNC Mastercam,0.2212544023236505,10
+2.B.5.d,Management of Personnel Resources,hcss_heavyjob,HCSS HeavyJob,0.20590819332247162,8
+2.C.1.a,Administration and Management,mentimeter,Mentimeter,0.22990636165067624,10
+2.C.1.a,Administration and Management,microsoft_frontpage,Microsoft FrontPage,0.22513146761780434,7
+2.C.1.a,Administration and Management,job_control_language_jcl,Job control language JCL,0.19910532930004887,12
+2.C.1.a,Administration and Management,payroll,Payroll software,0.1970366611538974,15
+2.C.1.a,Administration and Management,google_gmail,Google Gmail,0.1967907126916526,5
+2.C.1.a,Administration and Management,siemens_nx,Siemens NX,0.19525709358456456,10
+2.C.1.a,Administration and Management,statacorp_stata,StataCorp Stata,0.1942523364762262,36
+2.C.1.a,Administration and Management,human_resource_information_system_hris,Human resource information system (HRIS),0.19134734625375027,8
+2.C.1.b,Administrative,web_conferencing,Web conferencing software,0.3940604678630119,5
+2.C.1.b,Administrative,ibm_maximo_asset_management,IBM Maximo Asset Management,0.35760800414710897,7
+2.C.1.b,Administrative,appointment_scheduling,Appointment scheduling software,0.2966655294716026,18
+2.C.1.b,Administrative,google_workspace,Google Workspace software,0.2963556882921357,18
+2.C.1.b,Administrative,sap_concur,SAP Concur,0.288648791857065,5
+2.C.1.b,Administrative,timekeeping,Timekeeping software,0.2845394815998577,8
+2.C.1.b,Administrative,records_management,Records management software,0.2725330922677602,7
+2.C.1.b,Administrative,intrado_schoolmessenger,Intrado SchoolMessenger,0.2664293413646868,10
+2.C.1.c,Economics and Accounting,sage_hrms,Sage HRMS,0.4557644620533091,5
+2.C.1.c,Economics and Accounting,corel_quattropro,Corel QuattroPro,0.4549044228869519,5
+2.C.1.c,Economics and Accounting,accounts_receivable,Accounts receivable software,0.36674836605937344,5
+2.C.1.c,Economics and Accounting,financial_accounting,Financial accounting software,0.3450900511673689,9
+2.C.1.c,Economics and Accounting,statistical_analysis,Statistical analysis software,0.33435316801309534,8
+2.C.1.c,Economics and Accounting,workday,Workday software,0.3061719482178715,11
+2.C.1.c,Economics and Accounting,google_sheets,Google Sheets,0.29725339715345833,5
+2.C.1.c,Economics and Accounting,practice_management_pms,Practice management software PMS,0.2946235755376829,14
+2.C.1.d,Sales and Marketing,figma,Figma,0.43799448159990423,6
+2.C.1.d,Sales and Marketing,tiktok,TikTok,0.40702182992583363,7
+2.C.1.d,Sales and Marketing,instagram,Instagram,0.4031096449165818,10
+2.C.1.d,Sales and Marketing,customer_information_databases,Customer information databases,0.37389118170554386,7
+2.C.1.d,Sales and Marketing,hubspot,HubSpot software,0.34965797235553336,11
+2.C.1.d,Sales and Marketing,wordpress,WordPress,0.3248137428268692,15
+2.C.1.d,Sales and Marketing,heat_goldmine,HEAT Software GoldMine,0.3197742617957204,5
+2.C.1.d,Sales and Marketing,the_general_store,The General Store,0.30330716242220396,6
+2.C.1.e,Customer and Personal Service,poll_everywhere,Poll Everywhere,0.17204817210897427,6
+2.C.1.e,Customer and Personal Service,patterson_dental_supply_patterson_eaglesoft,Patterson Dental Supply Patterson EagleSoft,0.16413879788753605,5
+2.C.1.e,Customer and Personal Service,heat_goldmine,HEAT Software GoldMine,0.15222645700490178,5
+2.C.1.e,Customer and Personal Service,voice_over_internet_protocol_voip_system,Voice over internet protocol VoIP system software,0.14220665086437678,16
+2.C.1.e,Customer and Personal Service,plexis_plexis_pos,Plexis Software Plexis POS,0.13663903101250885,6
+2.C.1.e,Customer and Personal Service,the_general_store,The General Store,0.1306050383060282,6
+2.C.1.e,Customer and Personal Service,electronic_health_record_ehr,Electronic health record EHR software,0.12966984889136834,7
+2.C.1.e,Customer and Personal Service,business_applications,Business software applications,0.12929320274186828,6
+2.C.1.f,Personnel and Human Resources,oracle_hris,Oracle HRIS,0.5123993419703157,8
+2.C.1.f,Personnel and Human Resources,applicant_tracking,Applicant tracking software,0.4740995745614933,5
+2.C.1.f,Personnel and Human Resources,ultimate_ultipro_workplace,Ultimate Software UltiPro Workplace,0.44917663039449107,5
+2.C.1.f,Personnel and Human Resources,human_resource_information_system_hris,Human resource information system (HRIS),0.3650003370751187,8
+2.C.1.f,Personnel and Human Resources,workday,Workday software,0.2522183675062005,11
+2.C.1.f,Personnel and Human Resources,mentimeter,Mentimeter,0.23093811042102252,10
+2.C.1.f,Personnel and Human Resources,adobe_captivate,Adobe Captivate,0.22794960520128393,6
+2.C.1.f,Personnel and Human Resources,sage_hrms,Sage HRMS,0.22002151635966316,5
+2.C.10,Transportation,route_mapping,Route mapping software,0.29184812472777377,7
+2.C.10,Transportation,optimization,Optimization software,0.25290300766264284,5
+2.C.10,Transportation,computer_aided_dispatch,Computer aided dispatch software,0.22291013912507568,8
+2.C.10,Transportation,prolog,Prolog,0.22147440921744949,5
+2.C.10,Transportation,mapinfo,MapInfo,0.21970138615718837,9
+2.C.10,Transportation,inventory_control,Inventory control software,0.21395242282592064,10
+2.C.10,Transportation,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.18435539739531925,5
+2.C.10,Transportation,law_enforcement_information_databases,Law enforcement information databases,0.17740860630948646,5
+2.C.2.a,Production and Processing,operational_databases,Operational databases,0.4005914254438795,11
+2.C.2.a,Production and Processing,mastercam_computer_aided_design_and_manufacturing,Mastercam computer-aided design and manufacturing software,0.39018793697064824,9
+2.C.2.a,Production and Processing,rockwell_automation_arena,Rockwell Automation Arena,0.34751448089369363,5
+2.C.2.a,Production and Processing,ugs_solid_edge,UGS Solid Edge,0.3371631930634603,5
+2.C.2.a,Production and Processing,distributed_control_system_dcs,Distributed control system DCS,0.3284497653505517,5
+2.C.2.a,Production and Processing,statistical_process_control_spc,Statistical process control SPC software,0.32711623905104614,5
+2.C.2.a,Production and Processing,human_machine_interface_hmi,Human machine interface HMI software,0.32083184774921814,9
+2.C.2.a,Production and Processing,delcam_powermill,Delcam PowerMILL,0.31772318873963634,5
+2.C.2.b,Food Production,quizlet,Quizlet,0.40066383969876085,5
+2.C.2.b,Food Production,intuit_quickbooks_point_of_sale,Intuit QuickBooks Point of Sale,0.2995355152723881,6
+2.C.2.b,Food Production,the_general_store,The General Store,0.2175427807416173,6
+2.C.2.b,Food Production,plexis_plexis_pos,Plexis Software Plexis POS,0.21292706496162536,6
+2.C.2.b,Food Production,inventory_control,Inventory control software,0.06363613153497483,10
+2.C.2.b,Food Production,geographic_resources_analysis_support_system_grass,Geographic resources analysis support system GRASS,0.06342639305775208,5
+2.C.2.b,Food Production,operational_databases,Operational databases,0.046645936557187906,11
+2.C.2.b,Food Production,facebook,Facebook,0.04046144154112505,113
+2.C.3.a,Computers and Electronics,solarwinds,SolarWinds,0.4878165502974173,5
+2.C.3.a,Computers and Electronics,automated_installation,Automated installation software,0.45565140841622126,6
+2.C.3.a,Computers and Electronics,oracle_fusion_middleware,Oracle Fusion Middleware,0.4503773641285989,8
+2.C.3.a,Computers and Electronics,spring_boot,Spring Boot,0.4480452993496938,6
+2.C.3.a,Computers and Electronics,microsoft_active_directory,Microsoft Active Directory,0.4475860990769091,8
+2.C.3.a,Computers and Electronics,canu,Canu,0.4412907696784148,6
+2.C.3.a,Computers and Electronics,active_directory,Active directory software,0.43963782783149846,5
+2.C.3.a,Computers and Electronics,firewall,Firewall software,0.43556708521968196,11
+2.C.3.b,Engineering and Technology,finite_element_analysis_fea,Finite element analysis FEA software,0.6735645344586376,5
+2.C.3.b,Engineering and Technology,maya_nastran,MAYA Nastran,0.666447296145778,5
+2.C.3.b,Engineering and Technology,circuit_simulation,Circuit simulation software,0.6539178303788128,5
+2.C.3.b,Engineering and Technology,computational_fluid_dynamics_cfd,Computational fluid dynamics CFD software,0.6509969641189677,5
+2.C.3.b,Engineering and Technology,ansys_simulation,ANSYS simulation software,0.6491361094260627,10
+2.C.3.b,Engineering and Technology,rapid_prototyping,Rapid prototyping software,0.6456850247370061,7
+2.C.3.b,Engineering and Technology,cadence_pspice,Cadence PSpice,0.6365607830752175,6
+2.C.3.b,Engineering and Technology,ansys_fluent,Ansys Fluent,0.6330886394234541,6
+2.C.3.c,Design,autodessys_form_z,AutoDesSys form Z,0.7273015059780201,5
+2.C.3.c,Design,autodesk_3ds_max,Autodesk 3ds Max,0.7259352628960392,7
+2.C.3.c,Design,maxon_cinema_4d,Maxon Cinema 4D,0.697989421821162,6
+2.C.3.c,Design,mcneel_rhinoceros_3d,McNeel Rhinoceros 3D,0.6489528607412476,11
+2.C.3.c,Design,finite_element_analysis_fea,Finite element analysis FEA software,0.6420758333176841,5
+2.C.3.c,Design,maya_nastran,MAYA Nastran,0.6203084201940914,5
+2.C.3.c,Design,navisworks_jetstream,NavisWorks Jetstream,0.6015196030855074,5
+2.C.3.c,Design,microsoft_paint,Microsoft Paint,0.5906006752842659,5
+2.C.3.d,Building and Construction,construction_center_easyest,Construction Software Center EasyEst,0.6213504415505656,5
+2.C.3.d,Building and Construction,autodessys_form_z,AutoDesSys form Z,0.6108033384899343,5
+2.C.3.d,Building and Construction,turtle_creek_goldenseal,Turtle Creek Software Goldenseal,0.5603842329680656,14
+2.C.3.d,Building and Construction,insight_direct_serviceceo,Insight Direct ServiceCEO,0.5565180330744168,5
+2.C.3.d,Building and Construction,autodesk_3ds_max,Autodesk 3ds Max,0.501074173954255,7
+2.C.3.d,Building and Construction,cpr_visual_estimator,CPR Visual Estimator,0.49176864379699814,5
+2.C.3.d,Building and Construction,bentley_systems_inroads,Bentley Systems InRoads Suite,0.47358546472012475,5
+2.C.3.d,Building and Construction,data_logging,Data logging software,0.4702022932477161,7
+2.C.3.e,Mechanical,1cadcam_unigraphics,1CadCam Unigraphics,0.5239669213334037,9
+2.C.3.e,Mechanical,maintenance_management,Maintenance management software,0.5092087531805167,9
+2.C.3.e,Mechanical,estimating,Estimating software,0.49670315091444067,5
+2.C.3.e,Mechanical,distributed_control_system_dcs,Distributed control system DCS,0.4829022893633034,5
+2.C.3.e,Mechanical,data_logging,Data logging software,0.45515585162232713,7
+2.C.3.e,Mechanical,siemens_solid_edge,Siemens Solid Edge,0.4524925617347895,5
+2.C.3.e,Mechanical,operational_data_store_ods,Operational Data Store ODS software,0.4521458866547607,5
+2.C.3.e,Mechanical,maintenance_record,Maintenance record software,0.44360209113855914,7
+2.C.4.a,Mathematics,aptech_systems_gauss,Aptech Systems GAUSS,0.4382752656777806,5
+2.C.4.a,Mathematics,finite_element_analysis_fea,Finite element analysis FEA software,0.3278776035288677,5
+2.C.4.a,Mathematics,maya_nastran,MAYA Nastran,0.3072803909677215,5
+2.C.4.a,Mathematics,cpr_visual_estimator,CPR Visual Estimator,0.3049223427098369,5
+2.C.4.a,Mathematics,mathsoft_mathcad,Mathsoft Mathcad,0.2879821261302124,19
+2.C.4.a,Mathematics,computational_fluid_dynamics_cfd,Computational fluid dynamics CFD software,0.28765500838510366,5
+2.C.4.a,Mathematics,sas_jmp,SAS JMP,0.2875328302608185,5
+2.C.4.a,Mathematics,mapinfo,MapInfo,0.28485838142418923,9
+2.C.4.b,Physics,computational_fluid_dynamics_cfd,Computational fluid dynamics CFD software,0.5408850514429526,5
+2.C.4.b,Physics,maya_nastran,MAYA Nastran,0.5187268192991137,5
+2.C.4.b,Physics,finite_element_analysis_fea,Finite element analysis FEA software,0.5167936474268413,5
+2.C.4.b,Physics,ansys_simulation,ANSYS simulation software,0.5075287965140165,10
+2.C.4.b,Physics,rapid_prototyping,Rapid prototyping software,0.49095582914695096,7
+2.C.4.b,Physics,ansys_fluent,Ansys Fluent,0.4867554883598944,6
+2.C.4.b,Physics,siemens_solid_edge,Siemens Solid Edge,0.46956060180029807,5
+2.C.4.b,Physics,finite_element_method_fem,Finite element method FEM software,0.462545239867679,9
+2.C.4.c,Chemistry,image_analysis,Image analysis software,0.4250501934047416,6
+2.C.4.c,Chemistry,pyxis_medstation,Pyxis MedStation software,0.39867890503295644,5
+2.C.4.c,Chemistry,sas_jmp,SAS JMP,0.38896230042229496,5
+2.C.4.c,Chemistry,material_safety_data_sheet_msds,Material safety data sheet MSDS software,0.376908287264785,6
+2.C.4.c,Chemistry,distributed_control_system_dcs,Distributed control system DCS,0.3697969403085799,5
+2.C.4.c,Chemistry,geographic_resources_analysis_support_system_grass,Geographic resources analysis support system GRASS,0.36085167324412326,5
+2.C.4.c,Chemistry,operational_data_store_ods,Operational Data Store ODS software,0.34507307728511205,5
+2.C.4.c,Chemistry,laboratory_information_management_system_lims,Laboratory information management system LIMS,0.3422643518740296,17
+2.C.4.d,Biology,material_safety_data_sheet_msds,Material safety data sheet MSDS software,0.5352687940071958,6
+2.C.4.d,Biology,prognosis_innovation_healthcare_chartaccess,Prognosis Innovation Healthcare ChartAccess,0.5308452526263544,5
+2.C.4.d,Biology,allscripts_ehr,Allscripts Professional EHR,0.5064816293105328,9
+2.C.4.d,Biology,e_mds,e-MDs software,0.5064816293105328,9
+2.C.4.d,Biology,soapware_emr,SOAPware EMR,0.5051501200971787,8
+2.C.4.d,Biology,chartware_emr,ChartWare EMR,0.5044828870110072,9
+2.C.4.d,Biology,texas_medical_springcharts_emr,Texas Medical Software SpringCharts EMR,0.49632705222069573,6
+2.C.4.d,Biology,bizmatics_prognocis_emr,Bizmatics PrognoCIS EMR,0.4958296394949411,8
+2.C.4.e,Psychology,prognosis_innovation_healthcare_chartaccess,Prognosis Innovation Healthcare ChartAccess,0.4891630786791334,5
+2.C.4.e,Psychology,patient_electronic_medical_record_emr,Patient electronic medical record EMR software,0.46772176734918086,7
+2.C.4.e,Psychology,allscripts_ehr,Allscripts Professional EHR,0.438169429669694,9
+2.C.4.e,Psychology,e_mds,e-MDs software,0.438169429669694,9
+2.C.4.e,Psychology,soapware_emr,SOAPware EMR,0.43802291470778115,8
+2.C.4.e,Psychology,texas_medical_springcharts_emr,Texas Medical Software SpringCharts EMR,0.4353104777706885,6
+2.C.4.e,Psychology,amkai_amkaicharts,Amkai AmkaiCharts,0.43422392506296087,5
+2.C.4.e,Psychology,cerner_millennium,Cerner Millennium,0.43422392506296087,5
+2.C.4.f,Sociology and Anthropology,patient_electronic_medical_record_emr,Patient electronic medical record EMR software,0.39337191638368885,7
+2.C.4.f,Sociology and Anthropology,prognosis_innovation_healthcare_chartaccess,Prognosis Innovation Healthcare ChartAccess,0.36145201513230685,5
+2.C.4.f,Sociology and Anthropology,texas_medical_springcharts_emr,Texas Medical Software SpringCharts EMR,0.33895286962680127,6
+2.C.4.f,Sociology and Anthropology,amkai_amkaicharts,Amkai AmkaiCharts,0.338613784078855,5
+2.C.4.f,Sociology and Anthropology,cerner_millennium,Cerner Millennium,0.338613784078855,5
+2.C.4.f,Sociology and Anthropology,medscribbler,Medscribbler Enterprise,0.338613784078855,5
+2.C.4.f,Sociology and Anthropology,nextgen_healthcare_information_systems_emr,NextGen Healthcare Information Systems EMR,0.338613784078855,5
+2.C.4.f,Sociology and Anthropology,statcom_patient_flow_logistics,StatCom Patient Flow Logistics Enterprise Suite,0.338613784078855,5
+2.C.4.g,Geography,geographic_resources_analysis_support_system_grass,Geographic resources analysis support system GRASS,0.5223895725895755,5
+2.C.4.g,Geography,golden_surfer,Golden Software Surfer,0.4260943649463336,6
+2.C.4.g,Geography,bentley_systems_inroads,Bentley Systems InRoads Suite,0.3968453158848643,5
+2.C.4.g,Geography,litchi,Litchi,0.37782433334850946,5
+2.C.4.g,Geography,interface_definition_language_idl,Interface definition language IDL,0.35849271340582384,6
+2.C.4.g,Geography,law_enforcement_information_databases,Law enforcement information databases,0.3565891390848848,5
+2.C.4.g,Geography,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.3446649791586632,8
+2.C.4.g,Geography,acd_systems_canvas,ACD Systems Canvas,0.33852484007348,5
+2.C.5.a,Medicine and Dentistry,prognosis_innovation_healthcare_chartaccess,Prognosis Innovation Healthcare ChartAccess,0.7071597709809715,5
+2.C.5.a,Medicine and Dentistry,patient_management,Patient management software,0.7020719455502034,10
+2.C.5.a,Medicine and Dentistry,allscripts_ehr,Allscripts Professional EHR,0.6584761267248687,9
+2.C.5.a,Medicine and Dentistry,e_mds,e-MDs software,0.6584761267248687,9
+2.C.5.a,Medicine and Dentistry,soapware_emr,SOAPware EMR,0.6577745365312767,8
+2.C.5.a,Medicine and Dentistry,chartware_emr,ChartWare EMR,0.6559673115760826,9
+2.C.5.a,Medicine and Dentistry,microfour_practicestudio.net_emr,MicroFour PracticeStudio.NET EMR,0.6520214652508616,6
+2.C.5.a,Medicine and Dentistry,texas_medical_springcharts_emr,Texas Medical Software SpringCharts EMR,0.651994502900756,6
+2.C.5.b,Therapy and Counseling,patient_electronic_medical_record_emr,Patient electronic medical record EMR software,0.5970316364394397,7
+2.C.5.b,Therapy and Counseling,prognosis_innovation_healthcare_chartaccess,Prognosis Innovation Healthcare ChartAccess,0.5307036455103098,5
+2.C.5.b,Therapy and Counseling,patient_management,Patient management software,0.4810276641025032,10
+2.C.5.b,Therapy and Counseling,allscripts_ehr,Allscripts Professional EHR,0.4664117123640644,9
+2.C.5.b,Therapy and Counseling,e_mds,e-MDs software,0.4664117123640644,9
+2.C.5.b,Therapy and Counseling,soapware_emr,SOAPware EMR,0.46625461901541787,8
+2.C.5.b,Therapy and Counseling,texas_medical_springcharts_emr,Texas Medical Software SpringCharts EMR,0.45840889443757327,6
+2.C.5.b,Therapy and Counseling,bizmatics_prognocis_emr,Bizmatics PrognoCIS EMR,0.457885678920663,8
+2.C.6,Education and Training,kahoot,Kahoot!,0.45927280568155976,7
+2.C.6,Education and Training,edpuzzle,Edpuzzle,0.4488580825436697,6
+2.C.6,Education and Training,desmos,Desmos,0.4307333232999336,5
+2.C.6,Education and Training,pear_deck,Pear Deck,0.4261206148095695,5
+2.C.6,Education and Training,common_curriculum,Common Curriculum,0.4143882327753256,13
+2.C.6,Education and Training,desire2learn_lms,Desire2Learn LMS software,0.4080116740332697,39
+2.C.6,Education and Training,adobe_captivate,Adobe Captivate,0.39911458383891335,6
+2.C.6,Education and Training,course_management_system,Course management system software,0.39754726282749514,38
+2.C.7.a,English Language,edpuzzle,Edpuzzle,0.23502756698699878,6
+2.C.7.a,English Language,pear_deck,Pear Deck,0.22662165599394157,5
+2.C.7.a,English Language,thomson_reuters_westlaw,Thomson Reuters Westlaw,0.21752270265841833,8
+2.C.7.a,English Language,adobe_acrobat_reader,Adobe Acrobat Reader,0.21737282208330522,7
+2.C.7.a,English Language,microfocus_groupwise,MicroFocus GroupWise,0.2170081533955307,6
+2.C.7.a,English Language,avid_technology_media_composer,Avid Technology Media Composer,0.21318250272168082,5
+2.C.7.a,English Language,text_to_speech,Text to speech software,0.21208352731859925,6
+2.C.7.a,English Language,kahoot,Kahoot!,0.2117819357877968,7
+2.C.7.b,Foreign Language,audacity,Audacity,0.233844000503621,5
+2.C.7.b,Foreign Language,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.20053571306943066,5
+2.C.7.b,Foreign Language,law_enforcement_information_databases,Law enforcement information databases,0.19466122237087038,5
+2.C.7.b,Foreign Language,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.18259550556596674,8
+2.C.7.b,Foreign Language,computer_aided_dispatch,Computer aided dispatch software,0.1633646443005861,8
+2.C.7.b,Foreign Language,easycbm,EasyCBM,0.11007053937400399,5
+2.C.7.b,Foreign Language,ibm_lotus_1_2_3,IBM Lotus 1-2-3,0.10753606699049797,23
+2.C.7.b,Foreign Language,text_to_speech,Text to speech software,0.1037617995193191,6
+2.C.7.c,Fine Arts,maxon_cinema_4d,Maxon Cinema 4D,0.6474847250383562,6
+2.C.7.c,Fine Arts,autodesk_maya,Autodesk Maya,0.46850540285347453,12
+2.C.7.c,Fine Arts,autodessys_form_z,AutoDesSys form Z,0.4018488890584536,5
+2.C.7.c,Fine Arts,avid_technology_pro_tools,Avid Technology Pro Tools,0.3766023377710489,6
+2.C.7.c,Fine Arts,autodesk_3ds_max_design,Autodesk 3ds Max Design,0.36917174075293,5
+2.C.7.c,Fine Arts,autodesk_3ds_max,Autodesk 3ds Max,0.36545610577601517,7
+2.C.7.c,Fine Arts,social_media,Social media software,0.3619566636005166,8
+2.C.7.c,Fine Arts,adobe_premiere_pro,Adobe Premiere Pro,0.3511523697081639,15
+2.C.7.d,History and Archeology,desmos,Desmos,0.38069273874443205,5
+2.C.7.d,History and Archeology,audacity,Audacity,0.35819575353302424,5
+2.C.7.d,History and Archeology,pear_deck,Pear Deck,0.33396722837084525,5
+2.C.7.d,History and Archeology,kahoot,Kahoot!,0.33243956590186774,7
+2.C.7.d,History and Archeology,edpuzzle,Edpuzzle,0.3089016993551968,6
+2.C.7.d,History and Archeology,video_editing,Video editing software,0.30427280628126296,13
+2.C.7.d,History and Archeology,common_curriculum,Common Curriculum,0.28797282894341597,13
+2.C.7.d,History and Archeology,easycbm,EasyCBM,0.2801365245155075,5
+2.C.7.e,Philosophy and Theology,audacity,Audacity,0.3533717063394409,5
+2.C.7.e,Philosophy and Theology,desmos,Desmos,0.3337135678642269,5
+2.C.7.e,Philosophy and Theology,pear_deck,Pear Deck,0.3254602523305805,5
+2.C.7.e,Philosophy and Theology,kahoot,Kahoot!,0.32506498977578724,7
+2.C.7.e,Philosophy and Theology,edmodo,Edmodo,0.30291335535790265,9
+2.C.7.e,Philosophy and Theology,edpuzzle,Edpuzzle,0.26731035225544864,6
+2.C.7.e,Philosophy and Theology,common_curriculum,Common Curriculum,0.2631777272219248,13
+2.C.7.e,Philosophy and Theology,tadpoles,Tadpoles,0.2627282431055472,6
+2.C.8.a,Public Safety and Security,law_enforcement_information_databases,Law enforcement information databases,0.45010982397135946,5
+2.C.8.a,Public Safety and Security,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.4470986984476186,8
+2.C.8.a,Public Safety and Security,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.4378362734420058,5
+2.C.8.a,Public Safety and Security,computer_aided_dispatch,Computer aided dispatch software,0.42721365232243236,8
+2.C.8.a,Public Safety and Security,operational_data_store_ods,Operational Data Store ODS software,0.2638529868019637,5
+2.C.8.a,Public Safety and Security,data_logging,Data logging software,0.23529093666476142,7
+2.C.8.a,Public Safety and Security,distributed_control_system_dcs,Distributed control system DCS,0.18957785920960002,5
+2.C.8.a,Public Safety and Security,material_safety_data_sheet_msds,Material safety data sheet MSDS software,0.16618594300047684,6
+2.C.8.b,Law and Government,thomson_reuters_westlaw,Thomson Reuters Westlaw,0.597886433649835,8
+2.C.8.b,Law and Government,law_enforcement_information_databases,Law enforcement information databases,0.5545058304046245,5
+2.C.8.b,Law and Government,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.5544032116668455,5
+2.C.8.b,Law and Government,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.5518985036499938,8
+2.C.8.b,Law and Government,computer_aided_dispatch,Computer aided dispatch software,0.42911911986219375,8
+2.C.8.b,Law and Government,relational_database,Relational database software,0.38108689920251326,9
+2.C.8.b,Law and Government,microfocus_groupwise,MicroFocus GroupWise,0.33514886439315805,6
+2.C.8.b,Law and Government,erp,ERP software,0.28946849446088074,6
+2.C.9.a,Telecommunications,encryption,Encryption software,0.3841096126192211,6
+2.C.9.a,Telecommunications,microsoft_active_directory,Microsoft Active Directory,0.36704428391652816,8
+2.C.9.a,Telecommunications,automated_installation,Automated installation software,0.36499896301134,6
+2.C.9.a,Telecommunications,root_cause_analysis,Root cause analysis software,0.35474346901762993,6
+2.C.9.a,Telecommunications,avid_technology_audio_visual_editing,Avid Technology audio visual editing software,0.35367941370732076,5
+2.C.9.a,Telecommunications,tcpdump,Tcpdump,0.35336954545117044,5
+2.C.9.a,Telecommunications,border_gateway_protocol_bgp,Border Gateway Protocol BGP,0.3354557914757959,6
+2.C.9.a,Telecommunications,solarwinds,SolarWinds,0.3328242006988687,5
+2.C.9.b,Communications and Media,avid_technology_media_composer,Avid Technology Media Composer,0.5655556793785879,5
+2.C.9.b,Communications and Media,avid_technology_audio_visual_editing,Avid Technology audio visual editing software,0.5299479946029897,5
+2.C.9.b,Communications and Media,avid_technology_pro_tools,Avid Technology Pro Tools,0.4964237407226998,6
+2.C.9.b,Communications and Media,blogging,Blogging software,0.4683924007246286,6
+2.C.9.b,Communications and Media,social_media,Social media software,0.4547610963846276,8
+2.C.9.b,Communications and Media,figma,Figma,0.4456347905848269,6
+2.C.9.b,Communications and Media,adobe_acrobat_reader,Adobe Acrobat Reader,0.41165456332454753,7
+2.C.9.b,Communications and Media,adobe_premiere_pro,Adobe Premiere Pro,0.4051383514940754,15
+4.A.1.a.1,Getting Information,business_applications,Business software applications,0.14142347790885534,6
+4.A.1.a.1,Getting Information,insightful_s_plus,Insightful S-PLUS,0.13258417280028667,14
+4.A.1.a.1,Getting Information,avid_technology_media_composer,Avid Technology Media Composer,0.12922838140982051,5
+4.A.1.a.1,Getting Information,golden_surfer,Golden Software Surfer,0.12688464749821748,6
+4.A.1.a.1,Getting Information,law_enforcement_information_databases,Law enforcement information databases,0.12684893861784685,5
+4.A.1.a.1,Getting Information,blogging,Blogging software,0.12682546292986374,6
+4.A.1.a.1,Getting Information,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.1261883264881981,5
+4.A.1.a.1,Getting Information,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.12202634453881045,8
+4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",maintenance_record,Maintenance record software,0.2123714643711726,7
+4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",aveva_intouch_hmi,AVEVA InTouch HMI,0.16781852052507307,8
+4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",operational_data_store_ods,Operational Data Store ODS software,0.16631059660036185,5
+4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",data_logging,Data logging software,0.16194277214638986,7
+4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",mastercam_computer_aided_design_and_manufacturing,Mastercam computer-aided design and manufacturing software,0.1614774898506366,9
+4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",programmable_logic_controller_plc,Programmable logic controller PLC software,0.1598228989864251,17
+4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",insight_direct_serviceceo,Insight Direct ServiceCEO,0.157709529975397,5
+4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",distributed_control_system_dcs,Distributed control system DCS,0.15752708670016946,5
+4.A.1.b.1,"Identifying Objects, Actions, and Events",integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.17924745651585539,5
+4.A.1.b.1,"Identifying Objects, Actions, and Events",law_enforcement_information_databases,Law enforcement information databases,0.1733265649789183,5
+4.A.1.b.1,"Identifying Objects, Actions, and Events",computer_aided_dispatch,Computer aided dispatch software,0.17030996529554565,8
+4.A.1.b.1,"Identifying Objects, Actions, and Events",national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.16888543326045935,8
+4.A.1.b.1,"Identifying Objects, Actions, and Events",patient_management,Patient management software,0.14851567671642762,10
+4.A.1.b.1,"Identifying Objects, Actions, and Events",prognosis_innovation_healthcare_chartaccess,Prognosis Innovation Healthcare ChartAccess,0.13211459265758663,5
+4.A.1.b.1,"Identifying Objects, Actions, and Events",business_applications,Business software applications,0.13210069045959139,6
+4.A.1.b.1,"Identifying Objects, Actions, and Events",litchi,Litchi,0.1313264901871214,5
+4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",maintenance_record,Maintenance record software,0.3485163829727337,7
+4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",operational_data_store_ods,Operational Data Store ODS software,0.3101247705933299,5
+4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",mastercam_computer_aided_design_and_manufacturing,Mastercam computer-aided design and manufacturing software,0.30007074229254493,9
+4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",data_logging,Data logging software,0.2814076990457587,7
+4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",insight_direct_serviceceo,Insight Direct ServiceCEO,0.264422389628055,5
+4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",on_center_quick_bid,On Center Quick Bid,0.26180865165794454,6
+4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",g_code,G-code,0.24330852072404252,7
+4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",computerized_maintenance_management_system_cmms,Computerized maintenance management system CMMS,0.2429326025822025,28
+4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",cpr_visual_estimator,CPR Visual Estimator,0.3390934731320775,5
+4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",interface_definition_language_idl,Interface definition language IDL,0.21430029989892008,6
+4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",dassault_systemes_abaqus,Dassault Systemes Abaqus,0.21283605879988066,6
+4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",finite_element_analysis_fea,Finite element analysis FEA software,0.2077632953844213,5
+4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",maplesoft_maple,Maplesoft Maple,0.2042668827450561,14
+4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",object_oriented_development_environment,Object oriented development environment software,0.2020851250958633,6
+4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",computational_fluid_dynamics_cfd,Computational fluid dynamics CFD software,0.20099107260461968,5
+4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",maya_nastran,MAYA Nastran,0.20048531732324038,5
+4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",siemens_nx,Siemens NX,0.17860953675667945,10
+4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",cnc_mastercam,CNC Mastercam,0.1772907404916435,10
+4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",microsoft_frontpage,Microsoft FrontPage,0.17482091400878608,7
+4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",heat_goldmine,HEAT Software GoldMine,0.15491773423174304,5
+4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",graphics_creation,Graphics creation software,0.15137107715188647,6
+4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",microsoft_dynamics_ax,Microsoft Dynamics AX,0.14472205337575283,5
+4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",data_logging,Data logging software,0.13819635401375208,7
+4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.13707528012407888,5
+4.A.2.a.2,Processing Information,aptech_systems_gauss,Aptech Systems GAUSS,0.2447326775978944,5
+4.A.2.a.2,Processing Information,insightful_s_plus,Insightful S-PLUS,0.22992024973527447,14
+4.A.2.a.2,Processing Information,interface_definition_language_idl,Interface definition language IDL,0.20860102514389545,6
+4.A.2.a.2,Processing Information,law_enforcement_information_databases,Law enforcement information databases,0.207482690158599,5
+4.A.2.a.2,Processing Information,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.2008741970237019,5
+4.A.2.a.2,Processing Information,ibm_rational_clearcase,IBM Rational ClearCase,0.1996679372499267,6
+4.A.2.a.2,Processing Information,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.19928921811619738,8
+4.A.2.a.2,Processing Information,microsoft_visual_c#_.net,Microsoft Visual C# .NET,0.19792420914886688,9
+4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,operational_data_store_ods,Operational Data Store ODS software,0.22037850263760106,5
+4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.19401544370867596,5
+4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,ultimate_ultipro_workplace,Ultimate Software UltiPro Workplace,0.18607124719078694,5
+4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,law_enforcement_information_databases,Law enforcement information databases,0.18022418695960318,5
+4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,oracle_hris,Oracle HRIS,0.17964224271768703,8
+4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,sage_hrms,Sage HRMS,0.178824550183304,5
+4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,pyxis_medstation,Pyxis MedStation software,0.17537454327948254,5
+4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,patient_management,Patient management software,0.17510621248549973,10
+4.A.2.a.4,Analyzing Data or Information,aptech_systems_gauss,Aptech Systems GAUSS,0.38008335586629005,5
+4.A.2.a.4,Analyzing Data or Information,insightful_s_plus,Insightful S-PLUS,0.3461704008652874,14
+4.A.2.a.4,Analyzing Data or Information,golden_surfer,Golden Software Surfer,0.31028383659521297,6
+4.A.2.a.4,Analyzing Data or Information,interface_definition_language_idl,Interface definition language IDL,0.2937693435268265,6
+4.A.2.a.4,Analyzing Data or Information,statistica,STATISTICA,0.2835987634506374,10
+4.A.2.a.4,Analyzing Data or Information,ada,Ada,0.27470130784672264,9
+4.A.2.a.4,Analyzing Data or Information,microsoft_power_bi,Microsoft Power BI,0.2731030348946121,13
+4.A.2.a.4,Analyzing Data or Information,electronic_design_automation_eda,Electronic design automation EDA software,0.2720289509483852,5
+4.A.2.b.1,Making Decisions and Solving Problems,electronic_design_automation_eda,Electronic design automation EDA software,0.20473984257856015,5
+4.A.2.b.1,Making Decisions and Solving Problems,ada,Ada,0.1974174474016015,9
+4.A.2.b.1,Making Decisions and Solving Problems,orcad_capture,OrCAD Capture,0.19276178366685603,5
+4.A.2.b.1,Making Decisions and Solving Problems,circuit_simulation,Circuit simulation software,0.18725125998757186,5
+4.A.2.b.1,Making Decisions and Solving Problems,bizmatics_prognocis_emr,Bizmatics PrognoCIS EMR,0.18708181119185274,8
+4.A.2.b.1,Making Decisions and Solving Problems,texas_medical_springcharts_emr,Texas Medical Software SpringCharts EMR,0.18692771889881488,6
+4.A.2.b.1,Making Decisions and Solving Problems,amkai_amkaicharts,Amkai AmkaiCharts,0.18683961808935012,5
+4.A.2.b.1,Making Decisions and Solving Problems,cerner_millennium,Cerner Millennium,0.18683961808935012,5
+4.A.2.b.2,Thinking Creatively,maxon_cinema_4d,Maxon Cinema 4D,0.39997374749961423,6
+4.A.2.b.2,Thinking Creatively,social_media,Social media software,0.3476347656495924,8
+4.A.2.b.2,Thinking Creatively,figma,Figma,0.33374636722189155,6
+4.A.2.b.2,Thinking Creatively,autodesk_3ds_max_design,Autodesk 3ds Max Design,0.33152362247150124,5
+4.A.2.b.2,Thinking Creatively,autodessys_form_z,AutoDesSys form Z,0.31977369887403284,5
+4.A.2.b.2,Thinking Creatively,acd_systems_canvas,ACD Systems Canvas,0.3114376174809992,5
+4.A.2.b.2,Thinking Creatively,avid_technology_media_composer,Avid Technology Media Composer,0.30744693709868565,5
+4.A.2.b.2,Thinking Creatively,avid_technology_audio_visual_editing,Avid Technology audio visual editing software,0.2993957691225122,5
+4.A.2.b.3,Updating and Using Relevant Knowledge,chartware_emr,ChartWare EMR,0.24105483606809297,9
+4.A.2.b.3,Updating and Using Relevant Knowledge,patient_management,Patient management software,0.23998457685719632,10
+4.A.2.b.3,Updating and Using Relevant Knowledge,allscripts_ehr,Allscripts Professional EHR,0.23889182508250573,9
+4.A.2.b.3,Updating and Using Relevant Knowledge,e_mds,e-MDs software,0.23889182508250573,9
+4.A.2.b.3,Updating and Using Relevant Knowledge,soapware_emr,SOAPware EMR,0.23872942141214581,8
+4.A.2.b.3,Updating and Using Relevant Knowledge,amkai_amkaicharts,Amkai AmkaiCharts,0.2353859837992759,5
+4.A.2.b.3,Updating and Using Relevant Knowledge,cerner_millennium,Cerner Millennium,0.2353859837992759,5
+4.A.2.b.3,Updating and Using Relevant Knowledge,medscribbler,Medscribbler Enterprise,0.2353859837992759,5
+4.A.2.b.4,Developing Objectives and Strategies,mentimeter,Mentimeter,0.3186649228704272,10
+4.A.2.b.4,Developing Objectives and Strategies,desmos,Desmos,0.29661375566367837,5
+4.A.2.b.4,Developing Objectives and Strategies,adobe_acrobat_reader,Adobe Acrobat Reader,0.2776061578323606,7
+4.A.2.b.4,Developing Objectives and Strategies,instagram,Instagram,0.2690349897719096,10
+4.A.2.b.4,Developing Objectives and Strategies,screencast_o_matic,Screencast-O-Matic,0.2611847876541487,5
+4.A.2.b.4,Developing Objectives and Strategies,tiktok,TikTok,0.25311956937759944,7
+4.A.2.b.4,Developing Objectives and Strategies,kahoot,Kahoot!,0.2500739805637055,7
+4.A.2.b.4,Developing Objectives and Strategies,wevideo,WeVideo,0.24815988498764324,8
+4.A.2.b.5,Scheduling Work and Activities,data_logging,Data logging software,0.20202755917446613,7
+4.A.2.b.5,Scheduling Work and Activities,edpuzzle,Edpuzzle,0.18471418429389985,6
+4.A.2.b.5,Scheduling Work and Activities,patterson_dental_supply_patterson_eaglesoft,Patterson Dental Supply Patterson EagleSoft,0.18079340146668066,5
+4.A.2.b.5,Scheduling Work and Activities,cpr_visual_estimator,CPR Visual Estimator,0.16938841905949875,5
+4.A.2.b.5,Scheduling Work and Activities,epicor_vantage_erp,Epicor Vantage ERP,0.16911614854162604,5
+4.A.2.b.5,Scheduling Work and Activities,esri,ESRI software,0.1673348976614949,6
+4.A.2.b.5,Scheduling Work and Activities,pear_deck,Pear Deck,0.16436296423162622,5
+4.A.2.b.5,Scheduling Work and Activities,kahoot,Kahoot!,0.16421900778475151,7
+4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",audacity,Audacity,0.1589495620207828,5
+4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",apple_iwork_keynote,Apple iWork Keynote,0.158179054739798,6
+4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",avid_technology_media_composer,Avid Technology Media Composer,0.15801118161328453,5
+4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",diagnostic_and_procedural_coding,Diagnostic and procedural coding software,0.15685443723812642,5
+4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",mentimeter,Mentimeter,0.15651314158568386,10
+4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",patient_management,Patient management software,0.15650902682554946,10
+4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",prognosis_innovation_healthcare_chartaccess,Prognosis Innovation Healthcare ChartAccess,0.156264898258619,5
+4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",text_to_speech,Text to speech software,0.15539200105537976,6
+4.A.3.a.1,Performing General Physical Activities,insight_direct_serviceceo,Insight Direct ServiceCEO,0.3607122335005893,5
+4.A.3.a.1,Performing General Physical Activities,on_center_quick_bid,On Center Quick Bid,0.3278802745967157,6
+4.A.3.a.1,Performing General Physical Activities,estimating,Estimating software,0.2659057465178026,5
+4.A.3.a.1,Performing General Physical Activities,turtle_creek_goldenseal,Turtle Creek Software Goldenseal,0.26485942531289036,14
+4.A.3.a.1,Performing General Physical Activities,maintenance_record,Maintenance record software,0.24525913444365316,7
+4.A.3.a.1,Performing General Physical Activities,route_mapping,Route mapping software,0.23990718273023898,7
+4.A.3.a.1,Performing General Physical Activities,construction_center_easyest,Construction Software Center EasyEst,0.20277608552711063,5
+4.A.3.a.1,Performing General Physical Activities,recordkeeping,Recordkeeping software,0.19375962113295436,13
+4.A.3.a.2,Handling and Moving Objects,construction_center_easyest,Construction Software Center EasyEst,0.2884519483164261,5
+4.A.3.a.2,Handling and Moving Objects,insight_direct_serviceceo,Insight Direct ServiceCEO,0.2864551138234179,5
+4.A.3.a.2,Handling and Moving Objects,maintenance_record,Maintenance record software,0.27091253711238433,7
+4.A.3.a.2,Handling and Moving Objects,on_center_quick_bid,On Center Quick Bid,0.2685407173174383,6
+4.A.3.a.2,Handling and Moving Objects,estimating,Estimating software,0.2568529497633985,5
+4.A.3.a.2,Handling and Moving Objects,route_mapping,Route mapping software,0.23105068514224064,7
+4.A.3.a.2,Handling and Moving Objects,turtle_creek_goldenseal,Turtle Creek Software Goldenseal,0.22524208729372147,14
+4.A.3.a.2,Handling and Moving Objects,recordkeeping,Recordkeeping software,0.22322428682127032,13
+4.A.3.a.3,Controlling Machines and Processes,maintenance_record,Maintenance record software,0.40683371813074737,7
+4.A.3.a.3,Controlling Machines and Processes,data_logging,Data logging software,0.3545816541447215,7
+4.A.3.a.3,Controlling Machines and Processes,g_code,G-code,0.3278197136447633,7
+4.A.3.a.3,Controlling Machines and Processes,mastercam_computer_aided_design_and_manufacturing,Mastercam computer-aided design and manufacturing software,0.3253300980258019,9
+4.A.3.a.3,Controlling Machines and Processes,operational_databases,Operational databases,0.3153932823034728,11
+4.A.3.a.3,Controlling Machines and Processes,litchi,Litchi,0.31064875420749644,5
+4.A.3.a.3,Controlling Machines and Processes,computerized_numerical_control_cnc,Computerized numerical control CNC software,0.2932372820169547,6
+4.A.3.a.3,Controlling Machines and Processes,operational_data_store_ods,Operational Data Store ODS software,0.2764116048103434,5
+4.A.3.a.4,"Operating Vehicles, Mechanized Devices, or Equipment",maintenance_record,Maintenance record software,0.5007103503783695,7
+4.A.3.a.4,"Operating Vehicles, Mechanized Devices, or Equipment",route_mapping,Route mapping software,0.4628327486432625,7
+4.A.3.a.4,"Operating Vehicles, Mechanized Devices, or Equipment",integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.3866987637676639,5
+4.A.3.a.4,"Operating Vehicles, Mechanized Devices, or Equipment",estimating,Estimating software,0.3692558032369475,5
+4.A.3.a.4,"Operating Vehicles, Mechanized Devices, or Equipment",operational_data_store_ods,Operational Data Store ODS software,0.3571847187039454,5
+4.A.3.a.4,"Operating Vehicles, Mechanized Devices, or Equipment",insight_direct_serviceceo,Insight Direct ServiceCEO,0.3475813917126175,5
+4.A.3.a.4,"Operating Vehicles, Mechanized Devices, or Equipment",law_enforcement_information_databases,Law enforcement information databases,0.34585769542257905,5
+4.A.3.a.4,"Operating Vehicles, Mechanized Devices, or Equipment",maintenance_management,Maintenance management software,0.3429738728838575,9
+4.A.3.b.1,Working with Computers,ada,Ada,0.3327582971624381,9
+4.A.3.b.1,Working with Computers,adobe_flex,Adobe Flex,0.32808632596796994,5
+4.A.3.b.1,Working with Computers,electronic_design_automation_eda,Electronic design automation EDA software,0.3271824010706147,5
+4.A.3.b.1,Working with Computers,ibm_rational_clearcase,IBM Rational ClearCase,0.32039335297469784,6
+4.A.3.b.1,Working with Computers,solarwinds,SolarWinds,0.32009645905142503,5
+4.A.3.b.1,Working with Computers,apple_imovie,Apple iMovie,0.3196903813789117,7
+4.A.3.b.1,Working with Computers,requirements_management,Requirements management software,0.31888723532877905,5
+4.A.3.b.1,Working with Computers,adobe_coldfusion,Adobe ColdFusion,0.31754997291798304,5
+4.A.3.b.2,"Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",autodessys_form_z,AutoDesSys form Z,0.5859739534225904,5
+4.A.3.b.2,"Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",autodesk_3ds_max,Autodesk 3ds Max,0.5724913546752965,7
+4.A.3.b.2,"Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",mcneel_rhinoceros_3d,McNeel Rhinoceros 3D,0.5459591240780816,11
+4.A.3.b.2,"Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",finite_element_analysis_fea,Finite element analysis FEA software,0.5182556755212865,5
+4.A.3.b.2,"Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",navisworks_jetstream,NavisWorks Jetstream,0.5181011193316405,5
+4.A.3.b.2,"Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",maya_nastran,MAYA Nastran,0.5173276572181876,5
+4.A.3.b.2,"Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",computational_fluid_dynamics_cfd,Computational fluid dynamics CFD software,0.5047841661624685,5
+4.A.3.b.2,"Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",rapid_prototyping,Rapid prototyping software,0.49765715092952667,7
+4.A.3.b.4,Repairing and Maintaining Mechanical Equipment,maintenance_record,Maintenance record software,0.48500087157345506,7
+4.A.3.b.4,Repairing and Maintaining Mechanical Equipment,data_logging,Data logging software,0.45484976009919154,7
+4.A.3.b.4,Repairing and Maintaining Mechanical Equipment,operational_data_store_ods,Operational Data Store ODS software,0.453493163428048,5
+4.A.3.b.4,Repairing and Maintaining Mechanical Equipment,computerized_maintenance_management_system_cmms,Computerized maintenance management system CMMS,0.4123961269252966,28
+4.A.3.b.4,Repairing and Maintaining Mechanical Equipment,maintenance_management,Maintenance management software,0.40853356032872246,9
+4.A.3.b.4,Repairing and Maintaining Mechanical Equipment,estimating,Estimating software,0.34536192733624593,5
+4.A.3.b.4,Repairing and Maintaining Mechanical Equipment,distributed_control_system_dcs,Distributed control system DCS,0.34249919874586,5
+4.A.3.b.4,Repairing and Maintaining Mechanical Equipment,insight_direct_serviceceo,Insight Direct ServiceCEO,0.31913094477798853,5
+4.A.3.b.5,Repairing and Maintaining Electronic Equipment,data_logging,Data logging software,0.3686572007920287,7
+4.A.3.b.5,Repairing and Maintaining Electronic Equipment,operational_data_store_ods,Operational Data Store ODS software,0.3521519319547054,5
+4.A.3.b.5,Repairing and Maintaining Electronic Equipment,litchi,Litchi,0.32911860672564763,5
+4.A.3.b.5,Repairing and Maintaining Electronic Equipment,computerized_maintenance_management_system_cmms,Computerized maintenance management system CMMS,0.3242301813909443,28
+4.A.3.b.5,Repairing and Maintaining Electronic Equipment,aveva_intouch_hmi,AVEVA InTouch HMI,0.30839318514508296,8
+4.A.3.b.5,Repairing and Maintaining Electronic Equipment,cadence_pspice,Cadence PSpice,0.2949004687266361,6
+4.A.3.b.5,Repairing and Maintaining Electronic Equipment,maintenance_management,Maintenance management software,0.2933238341617094,9
+4.A.3.b.5,Repairing and Maintaining Electronic Equipment,programmable_logic_controller_plc,Programmable logic controller PLC software,0.2907855322953349,17
+4.A.3.b.6,Documenting/Recording Information,patient_management,Patient management software,0.2839023256192975,10
+4.A.3.b.6,Documenting/Recording Information,prognosis_innovation_healthcare_chartaccess,Prognosis Innovation Healthcare ChartAccess,0.2783892024660318,5
+4.A.3.b.6,Documenting/Recording Information,law_enforcement_information_databases,Law enforcement information databases,0.27768978795900356,5
+4.A.3.b.6,Documenting/Recording Information,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.27305631217902016,8
+4.A.3.b.6,Documenting/Recording Information,diagnostic_and_procedural_coding,Diagnostic and procedural coding software,0.2717456118039919,5
+4.A.3.b.6,Documenting/Recording Information,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.2705085866321918,5
+4.A.3.b.6,Documenting/Recording Information,allscripts_ehr,Allscripts Professional EHR,0.2633478768761205,9
+4.A.3.b.6,Documenting/Recording Information,e_mds,e-MDs software,0.2633478768761205,9
+4.A.4.a.1,Interpreting the Meaning of Information for Others,insightful_s_plus,Insightful S-PLUS,0.31567075614917417,14
+4.A.4.a.1,Interpreting the Meaning of Information for Others,microfocus_groupwise,MicroFocus GroupWise,0.2624405298908955,6
+4.A.4.a.1,Interpreting the Meaning of Information for Others,aptech_systems_gauss,Aptech Systems GAUSS,0.2604573539981585,5
+4.A.4.a.1,Interpreting the Meaning of Information for Others,golden_surfer,Golden Software Surfer,0.25323357302607663,6
+4.A.4.a.1,Interpreting the Meaning of Information for Others,allscripts_ehr,Allscripts Professional EHR,0.24525944261670718,9
+4.A.4.a.1,Interpreting the Meaning of Information for Others,e_mds,e-MDs software,0.24525944261670718,9
+4.A.4.a.1,Interpreting the Meaning of Information for Others,soapware_emr,SOAPware EMR,0.24515548501236795,8
+4.A.4.a.1,Interpreting the Meaning of Information for Others,chartware_emr,ChartWare EMR,0.24267675302592695,9
+4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",applicant_tracking,Applicant tracking software,0.1466567022668751,5
+4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",patient_electronic_medical_record_emr,Patient electronic medical record EMR software,0.1425743635977148,7
+4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",mentimeter,Mentimeter,0.14249830049843404,10
+4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",poll_everywhere,Poll Everywhere,0.1388496297003149,6
+4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.13822235301010277,5
+4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",adobe_captivate,Adobe Captivate,0.1376850505661047,6
+4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",student_information_systems_sis,Student information systems SIS software,0.1368198773840662,6
+4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",law_enforcement_information_databases,Law enforcement information databases,0.13595039294129896,5
+4.A.4.a.3,Communicating with People Outside the Organization,adobe_acrobat_reader,Adobe Acrobat Reader,0.2743269127066136,7
+4.A.4.a.3,Communicating with People Outside the Organization,law_enforcement_information_databases,Law enforcement information databases,0.26681101547061703,5
+4.A.4.a.3,Communicating with People Outside the Organization,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.26188536355778747,8
+4.A.4.a.3,Communicating with People Outside the Organization,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.2525473376841335,5
+4.A.4.a.3,Communicating with People Outside the Organization,autodessys_form_z,AutoDesSys form Z,0.25102234337808826,5
+4.A.4.a.3,Communicating with People Outside the Organization,student_information_systems_sis,Student information systems SIS software,0.25063232686037173,6
+4.A.4.a.3,Communicating with People Outside the Organization,mentimeter,Mentimeter,0.24886993210738972,10
+4.A.4.a.3,Communicating with People Outside the Organization,poll_everywhere,Poll Everywhere,0.2469522341404119,6
+4.A.4.a.4,Establishing and Maintaining Interpersonal Relationships,student_information_systems_sis,Student information systems SIS software,0.2405734118673012,6
+4.A.4.a.4,Establishing and Maintaining Interpersonal Relationships,mentimeter,Mentimeter,0.22811044758816235,10
+4.A.4.a.4,Establishing and Maintaining Interpersonal Relationships,patient_electronic_medical_record_emr,Patient electronic medical record EMR software,0.21459951460859916,7
+4.A.4.a.4,Establishing and Maintaining Interpersonal Relationships,audacity,Audacity,0.20090520573825255,5
+4.A.4.a.4,Establishing and Maintaining Interpersonal Relationships,adobe_acrobat_reader,Adobe Acrobat Reader,0.19862862729486797,7
+4.A.4.a.4,Establishing and Maintaining Interpersonal Relationships,desmos,Desmos,0.19797821938900173,5
+4.A.4.a.4,Establishing and Maintaining Interpersonal Relationships,bloomz,Bloomz,0.19707028726754194,6
+4.A.4.a.4,Establishing and Maintaining Interpersonal Relationships,adobe_captivate,Adobe Captivate,0.19284160464291633,6
+4.A.4.a.5,Assisting and Caring for Others,prognosis_innovation_healthcare_chartaccess,Prognosis Innovation Healthcare ChartAccess,0.44171308663501585,5
+4.A.4.a.5,Assisting and Caring for Others,patient_management,Patient management software,0.430023005569941,10
+4.A.4.a.5,Assisting and Caring for Others,diagnostic_and_procedural_coding,Diagnostic and procedural coding software,0.40966705980827633,5
+4.A.4.a.5,Assisting and Caring for Others,pointclickcare_healthcare,PointClickCare healthcare software,0.40201096047588536,5
+4.A.4.a.5,Assisting and Caring for Others,chartware_emr,ChartWare EMR,0.3948472305233375,9
+4.A.4.a.5,Assisting and Caring for Others,allscripts_ehr,Allscripts Professional EHR,0.3910283658780376,9
+4.A.4.a.5,Assisting and Caring for Others,e_mds,e-MDs software,0.3910283658780376,9
+4.A.4.a.5,Assisting and Caring for Others,soapware_emr,SOAPware EMR,0.39072676020429564,8
+4.A.4.a.6,Selling or Influencing Others,heat_goldmine,HEAT Software GoldMine,0.35683207332904027,5
+4.A.4.a.6,Selling or Influencing Others,hubspot,HubSpot software,0.333514851102185,11
+4.A.4.a.6,Selling or Influencing Others,figma,Figma,0.3060445183922213,6
+4.A.4.a.6,Selling or Influencing Others,mentimeter,Mentimeter,0.2996961479802595,10
+4.A.4.a.6,Selling or Influencing Others,eclipse_ide,Eclipse IDE,0.2897694445090537,20
+4.A.4.a.6,Selling or Influencing Others,google_ads,Google Ads,0.2525054668274122,18
+4.A.4.a.6,Selling or Influencing Others,google_analytics,Google Analytics,0.23225874019826837,24
+4.A.4.a.6,Selling or Influencing Others,blink,Blink,0.22772166954300171,14
+4.A.4.a.7,Resolving Conflicts and Negotiating with Others,applicant_tracking,Applicant tracking software,0.2114538959832628,5
+4.A.4.a.7,Resolving Conflicts and Negotiating with Others,law_enforcement_information_databases,Law enforcement information databases,0.19680758002816223,5
+4.A.4.a.7,Resolving Conflicts and Negotiating with Others,oracle_hris,Oracle HRIS,0.19300879402665272,8
+4.A.4.a.7,Resolving Conflicts and Negotiating with Others,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.19185420143452603,5
+4.A.4.a.7,Resolving Conflicts and Negotiating with Others,patient_electronic_medical_record_emr,Patient electronic medical record EMR software,0.19028736159562698,7
+4.A.4.a.7,Resolving Conflicts and Negotiating with Others,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.1882636261638182,8
+4.A.4.a.7,Resolving Conflicts and Negotiating with Others,computer_aided_dispatch,Computer aided dispatch software,0.18664801832303246,8
+4.A.4.a.7,Resolving Conflicts and Negotiating with Others,microfocus_groupwise,MicroFocus GroupWise,0.17779609052267653,6
+4.A.4.a.8,Performing for or Working Directly with the Public,law_enforcement_information_databases,Law enforcement information databases,0.3085607584081048,5
+4.A.4.a.8,Performing for or Working Directly with the Public,integrated_automated_fingerprint_identification_system_iafis,Integrated Automated Fingerprint Identification System IAFIS,0.3068980807251689,5
+4.A.4.a.8,Performing for or Working Directly with the Public,national_crime_information_center_ncic_database,National Crime Information Center (NCIC) database,0.30218079911458096,8
+4.A.4.a.8,Performing for or Working Directly with the Public,computer_aided_dispatch,Computer aided dispatch software,0.29645922180905904,8
+4.A.4.a.8,Performing for or Working Directly with the Public,patterson_dental_supply_patterson_eaglesoft,Patterson Dental Supply Patterson EagleSoft,0.27692211835899605,5
+4.A.4.a.8,Performing for or Working Directly with the Public,electronic_health_record_ehr,Electronic health record EHR software,0.2509406623405457,7
+4.A.4.a.8,Performing for or Working Directly with the Public,blogging,Blogging software,0.2259792300049729,6
+4.A.4.a.8,Performing for or Working Directly with the Public,the_general_store,The General Store,0.21471263369122984,6
+4.A.4.b.1,Coordinating the Work and Activities of Others,desmos,Desmos,0.20289407542424287,5
+4.A.4.b.1,Coordinating the Work and Activities of Others,turtle_creek_goldenseal,Turtle Creek Software Goldenseal,0.18557534983879542,14
+4.A.4.b.1,Coordinating the Work and Activities of Others,google_gmail,Google Gmail,0.18007594848222364,5
+4.A.4.b.1,Coordinating the Work and Activities of Others,microsoft_dynamics_ax,Microsoft Dynamics AX,0.1788675528325172,5
+4.A.4.b.1,Coordinating the Work and Activities of Others,autodessys_form_z,AutoDesSys form Z,0.17517878110628038,5
+4.A.4.b.1,Coordinating the Work and Activities of Others,microsoft_frontpage,Microsoft FrontPage,0.17481611955665477,7
+4.A.4.b.1,Coordinating the Work and Activities of Others,pear_deck,Pear Deck,0.17134405218541748,5
+4.A.4.b.1,Coordinating the Work and Activities of Others,aveva_intouch_hmi,AVEVA InTouch HMI,0.16177681478047234,8
+4.A.4.b.2,Developing and Building Teams,microsoft_dynamics_ax,Microsoft Dynamics AX,0.24804103958105872,5
+4.A.4.b.2,Developing and Building Teams,sap_businessobjects_crystal_reports,SAP BusinessObjects Crystal Reports,0.19813855133063696,14
+4.A.4.b.2,Developing and Building Teams,mentimeter,Mentimeter,0.19720312884255342,10
+4.A.4.b.2,Developing and Building Teams,google_gmail,Google Gmail,0.19712630114214946,5
+4.A.4.b.2,Developing and Building Teams,bloomz,Bloomz,0.19154042937451354,6
+4.A.4.b.2,Developing and Building Teams,student_information_systems_sis,Student information systems SIS software,0.18618556881269344,6
+4.A.4.b.2,Developing and Building Teams,audacity,Audacity,0.18288283885971823,5
+4.A.4.b.2,Developing and Building Teams,apple_iwork_keynote,Apple iWork Keynote,0.18142632789971924,6
+4.A.4.b.3,Training and Teaching Others,desmos,Desmos,0.3390896503052456,5
+4.A.4.b.3,Training and Teaching Others,course_management_system,Course management system software,0.32905021968600123,38
+4.A.4.b.3,Training and Teaching Others,doc_cop,DOC Cop,0.32905021968600123,38
+4.A.4.b.3,Training and Teaching Others,iparadigms_turnitin,iParadigms Turnitin,0.32905021968600123,38
+4.A.4.b.3,Training and Teaching Others,sakai_cle,Sakai CLE,0.32905021968600123,38
+4.A.4.b.3,Training and Teaching Others,image_scanning,Image scanning software,0.32820296315806774,37
+4.A.4.b.3,Training and Teaching Others,desire2learn_lms,Desire2Learn LMS software,0.3263938113527344,39
+4.A.4.b.3,Training and Teaching Others,kahoot,Kahoot!,0.3089383155068852,7
+4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",microsoft_frontpage,Microsoft FrontPage,0.2751732774148294,7
+4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",microsoft_dynamics_ax,Microsoft Dynamics AX,0.2655109359776103,5
+4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",siemens_nx,Siemens NX,0.24656889756298966,10
+4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",cnc_mastercam,CNC Mastercam,0.23421778762585382,10
+4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",heat_goldmine,HEAT Software GoldMine,0.21659570627892216,5
+4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",graphics_creation,Graphics creation software,0.2136153596152625,6
+4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",sap_businessobjects_crystal_reports,SAP BusinessObjects Crystal Reports,0.1955340523320524,14
+4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",apple_iwork_keynote,Apple iWork Keynote,0.19113829522886477,6
+4.A.4.b.5,Coaching and Developing Others,desmos,Desmos,0.3308272262690385,5
+4.A.4.b.5,Coaching and Developing Others,video_editing,Video editing software,0.28800655939636255,13
+4.A.4.b.5,Coaching and Developing Others,kahoot,Kahoot!,0.2806403687501663,7
+4.A.4.b.5,Coaching and Developing Others,pear_deck,Pear Deck,0.2664398023966231,5
+4.A.4.b.5,Coaching and Developing Others,edpuzzle,Edpuzzle,0.25848304988623405,6
+4.A.4.b.5,Coaching and Developing Others,common_curriculum,Common Curriculum,0.2546614506741136,13
+4.A.4.b.5,Coaching and Developing Others,adobe_captivate,Adobe Captivate,0.2477372730059263,6
+4.A.4.b.5,Coaching and Developing Others,graphics_creation,Graphics creation software,0.23396524405475505,6
+4.A.4.b.6,Providing Consultation and Advice to Others,mentimeter,Mentimeter,0.32236113787813847,10
+4.A.4.b.6,Providing Consultation and Advice to Others,adobe_captivate,Adobe Captivate,0.27161318764523956,6
+4.A.4.b.6,Providing Consultation and Advice to Others,microfocus_groupwise,MicroFocus GroupWise,0.26600432944648134,6
+4.A.4.b.6,Providing Consultation and Advice to Others,screencast_o_matic,Screencast-O-Matic,0.2505885180919911,5
+4.A.4.b.6,Providing Consultation and Advice to Others,wevideo,WeVideo,0.23722289079283632,8
+4.A.4.b.6,Providing Consultation and Advice to Others,ext_js,Ext JS,0.23455282736875904,7
+4.A.4.b.6,Providing Consultation and Advice to Others,backbone.js,Backbone.js,0.23426966187901654,8
+4.A.4.b.6,Providing Consultation and Advice to Others,adobe_actionscript,Adobe ActionScript,0.22673373135064556,24
+4.A.4.c.1,Performing Administrative Activities,oracle_hris,Oracle HRIS,0.31532472917352544,8
+4.A.4.c.1,Performing Administrative Activities,web_conferencing,Web conferencing software,0.30461640813873375,5
+4.A.4.c.1,Performing Administrative Activities,applicant_tracking,Applicant tracking software,0.2954850611725108,5
+4.A.4.c.1,Performing Administrative Activities,sap_concur,SAP Concur,0.23709876951632408,5
+4.A.4.c.1,Performing Administrative Activities,google_sheets,Google Sheets,0.22786303335519392,5
+4.A.4.c.1,Performing Administrative Activities,ultimate_ultipro_workplace,Ultimate Software UltiPro Workplace,0.22509850814017335,5
+4.A.4.c.1,Performing Administrative Activities,google_workspace,Google Workspace software,0.21701257830126414,18
+4.A.4.c.1,Performing Administrative Activities,appointment_scheduling,Appointment scheduling software,0.21307185056703543,18
+4.A.4.c.2,Staffing Organizational Units,microsoft_frontpage,Microsoft FrontPage,0.2973188136905487,7
+4.A.4.c.2,Staffing Organizational Units,microsoft_dynamics_ax,Microsoft Dynamics AX,0.2881288518888365,5
+4.A.4.c.2,Staffing Organizational Units,siemens_nx,Siemens NX,0.2506977805353472,10
+4.A.4.c.2,Staffing Organizational Units,applicant_tracking,Applicant tracking software,0.248602736862494,5
+4.A.4.c.2,Staffing Organizational Units,cnc_mastercam,CNC Mastercam,0.2342926618426434,10
+4.A.4.c.2,Staffing Organizational Units,oracle_hris,Oracle HRIS,0.22464585486709343,8
+4.A.4.c.2,Staffing Organizational Units,apple_imovie,Apple iMovie,0.21967001344310166,7
+4.A.4.c.2,Staffing Organizational Units,google_gmail,Google Gmail,0.21780384295638944,5
+4.A.4.c.3,Monitoring and Controlling Resources,microsoft_frontpage,Microsoft FrontPage,0.2578421705617737,7
+4.A.4.c.3,Monitoring and Controlling Resources,microsoft_dynamics_ax,Microsoft Dynamics AX,0.2417898335810128,5
+4.A.4.c.3,Monitoring and Controlling Resources,siemens_nx,Siemens NX,0.2364565468538552,10
+4.A.4.c.3,Monitoring and Controlling Resources,cnc_mastercam,CNC Mastercam,0.22126769385571898,10
+4.A.4.c.3,Monitoring and Controlling Resources,heat_goldmine,HEAT Software GoldMine,0.20378613686490288,5
+4.A.4.c.3,Monitoring and Controlling Resources,hubspot,HubSpot software,0.18698969537187926,11
+4.A.4.c.3,Monitoring and Controlling Resources,postgresql,PostgreSQL,0.17635608096966893,17
+4.A.4.c.3,Monitoring and Controlling Resources,act,Act!,0.17568414632101959,7
