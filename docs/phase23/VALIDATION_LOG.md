@@ -5,8 +5,8 @@
 | Traceability: every number re-read from its saved file | 154 facts, 0 mismatches | passed |
 | No typed numbers in templates (years allowed) | enforced at render | passed |
 | Nine questions answered per insight | 10 insights, 88 statements | passed |
-| Change-point detector, synthetic AR(1) length 22, no break | false-positive rate 0.17 at nominal 0.05 (0.06 iid, 0.07 for phi 0.5 in calibration) | near nominal after calibration |
-| Change-point detector, 1.5 sd shift | power 0.52 (0.39 at 1.5 sd, 0.75 at 2.5 sd) | modest |
+| Change-point detector, synthetic AR(1) length 22, no break | false-positive rate 0.17 at nominal 0.05 (calibration runs of 150 to 200 replicates gave 0.06 to 0.13 depending on seed and noise level; still somewhat liberal at phi 0.5) | approximately nominal, noisy |
+| Change-point detector, 1.5 sd shift | power 0.52 (about 0.4 at 1.5 sd, 0.75 at 2.5 sd) | modest |
 | Change points on real series | 10 of 31 at BH 10 percent | exploratory only |
 | Evidence retrieval | TF-IDF smoke test | not validation of insight quality |
 

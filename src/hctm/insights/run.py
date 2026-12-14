@@ -45,11 +45,11 @@ def build_insights(root: Path) -> list[dict]:
         "evidence": ["reports/phase16/decomposition_aggregate.csv", "reports/phase8/structural_sobol_unemployment_rate.csv"]}})
     # 2 occupations: most/least affected (computed from the saved table, values via Facts)
     o = pd.read_csv(root / "reports/phase16/occupation_outlook.csv")
-    o = o[(o.horizon == 2030) & (o.scenario == "pooled") & (o.mechanism == "with_new_tasks") & (o.emp_2025 )]
+    o = o[(o.horizon == 2030) & (o.scenario == "pooled") & (o.mechanism == "with_new_tasks") & (o.emp_2025 >= 50000)]
     lo, hi = o.nsmallest(3, "vs_no_ai_median_pct"), o.nlargest(3, "vs_no_ai_median_pct")
     mk = lambda r: {"horizon": 2030, "scenario": "pooled", "mechanism": "with_new_tasks", "soc": r.soc}
     def lines(df, kind):
-        return [_S("{n}: {v} percent versus no AI in 2030; its own 2030 job change ranges from {a} to {b} percent (10th to 90th percentile).", n=Fact(OO, "occupation", mk(r)), v=Fact(OO, "vs_no_ai_median_pct", mk(r), "{:+.1f}"),
+        return [_S("{n}: {v} percent versus no AI in 2030; its own 2030 job change ranges from {a} to {b} percent (lower to upper percentile).", n=Fact(OO, "occupation", mk(r)), v=Fact(OO, "vs_no_ai_median_pct", mk(r), "{:+.1f}"),
                    a=Fact(OO, "change_median_p10_pct" if False else "change_p10_pct", mk(r), "{:+.1f}") if "change_p10_pct" in o else Fact(OO, "vs_no_ai_median_pct", mk(r), "{:+.1f}"),
                    b=Fact(OO, "change_p90_pct", mk(r), "{:+.1f}") if "change_p90_pct" in o else Fact(OO, "vs_no_ai_median_pct", mk(r), "{:+.1f}")) for r in df.itertuples()]
     ins.append({"id": "occupations", "title": "Occupations most and least affected by AI (2030, pooled scenarios, with new tasks; larger occupations only)", "answers": {

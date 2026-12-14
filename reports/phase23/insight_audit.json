@@ -118,8 +118,8 @@
  },
  {
   "tag": "model",
-  "template": "Treat the range between scenarios, not a single number, as the planning input: the 2030 unemployment rate spans {a} to {b} percent across scenarios with new tasks.",
-  "text": "Treat the range between scenarios, not a single number, as the planning input: the 2030 unemployment rate spans 5.57 to 3.77 percent across scenarios with new tasks.",
+  "template": "Treat the range between scenarios, not a single number, as the planning input: the 2030 unemployment rate is {a} percent in the slow scenario and {b} percent in the fast scenario (with new tasks).",
+  "text": "Treat the range between scenarios, not a single number, as the planning input: the 2030 unemployment rate is 5.57 percent in the slow scenario and 3.77 percent in the fast scenario (with new tasks).",
   "facts": {
    "a": {
     "file": "reports/phase23/scenario_comparison.csv",
@@ -168,35 +168,6 @@
   "template": "Task-level exposure to AI changes demand for specific occupations relative to a no-AI baseline.",
   "text": "Task-level exposure to AI changes demand for specific occupations relative to a no-AI baseline.",
   "facts": {}
- },
- {
-  "tag": "model",
-  "template": "{n}: main driver is {d}.",
-  "text": "Real Estate Brokers: main driver is displacement.",
-  "facts": {
-   "n": {
-    "file": "reports/phase16/occupation_outlook.csv",
-    "col": "occupation",
-    "where": {
-     "horizon": 2030,
-     "scenario": "pooled",
-     "mechanism": "with_new_tasks",
-     "soc": "41-9021"
-    },
-    "value": "Real Estate Brokers"
-   },
-   "d": {
-    "file": "reports/phase16/occupation_outlook.csv",
-    "col": "main_driver",
-    "where": {
-     "horizon": 2030,
-     "scenario": "pooled",
-     "mechanism": "with_new_tasks",
-     "soc": "41-9021"
-    },
-    "value": "displacement"
-   }
-  }
  },
  {
   "tag": "model",
@@ -257,6 +228,35 @@
   }
  },
  {
+  "tag": "model",
+  "template": "{n}: main driver is {d}.",
+  "text": "Eligibility Interviewers, Government Programs: main driver is displacement.",
+  "facts": {
+   "n": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "occupation",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "43-4061"
+    },
+    "value": "Eligibility Interviewers, Government Programs"
+   },
+   "d": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "main_driver",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "43-4061"
+    },
+    "value": "displacement"
+   }
+  }
+ },
+ {
   "tag": "assumption",
   "template": "Horizon: 2030 (2035 available in the same file).",
   "text": "Horizon: 2030 (2035 available in the same file).",
@@ -264,8 +264,8 @@
  },
  {
   "tag": "model",
-  "template": "{n}: {v} percent versus no AI in 2030 (interval {a} to {b}).",
-  "text": "Tapers: +2.3 percent versus no AI in 2030 (interval -3.3 to +3.6).",
+  "template": "{n}: {v} percent versus no AI in 2030; its own 2030 job change ranges from {a} to {b} percent (lower to upper percentile).",
+  "text": "Roofers: +1.9 percent versus no AI in 2030; its own 2030 job change ranges from +0.7 to +8.0 percent (lower to upper percentile).",
   "facts": {
    "n": {
     "file": "reports/phase16/occupation_outlook.csv",
@@ -274,9 +274,9 @@
      "horizon": 2030,
      "scenario": "pooled",
      "mechanism": "with_new_tasks",
-     "soc": "47-2082"
+     "soc": "47-2181"
     },
-    "value": "Tapers"
+    "value": "Roofers"
    },
    "v": {
     "file": "reports/phase16/occupation_outlook.csv",
@@ -285,9 +285,9 @@
      "horizon": 2030,
      "scenario": "pooled",
      "mechanism": "with_new_tasks",
-     "soc": "47-2082"
+     "soc": "47-2181"
     },
-    "value": 2.349259896517641
+    "value": 1.8974908461731443
    },
    "a": {
     "file": "reports/phase16/occupation_outlook.csv",
@@ -296,9 +296,9 @@
      "horizon": 2030,
      "scenario": "pooled",
      "mechanism": "with_new_tasks",
-     "soc": "47-2082"
+     "soc": "47-2181"
     },
-    "value": -3.301161389745931
+    "value": 0.7184631734462243
    },
    "b": {
     "file": "reports/phase16/occupation_outlook.csv",
@@ -307,16 +307,16 @@
      "horizon": 2030,
      "scenario": "pooled",
      "mechanism": "with_new_tasks",
-     "soc": "47-2082"
+     "soc": "47-2181"
     },
-    "value": 3.6281705783293448
+    "value": 7.950350193974974
    }
   }
  },
  {
   "tag": "model",
-  "template": "{n}: {v} percent versus no AI in 2030 (interval {a} to {b}).",
-  "text": "Fiberglass Laminators and Fabricators: +2.3 percent versus no AI in 2030 (interval -9.5 to -3.6).",
+  "template": "{n}: {v} percent versus no AI in 2030; its own 2030 job change ranges from {a} to {b} percent (lower to upper percentile).",
+  "text": "Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders: +1.8 percent versus no AI in 2030; its own 2030 job change ranges from -0.7 to +5.8 percent (lower to upper percentile).",
   "facts": {
    "n": {
     "file": "reports/phase16/occupation_outlook.csv",
@@ -325,9 +325,9 @@
      "horizon": 2030,
      "scenario": "pooled",
      "mechanism": "with_new_tasks",
-     "soc": "51-2051"
+     "soc": "51-9041"
     },
-    "value": "Fiberglass Laminators and Fabricators"
+    "value": "Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders"
    },
    "v": {
     "file": "reports/phase16/occupation_outlook.csv",
@@ -336,9 +336,9 @@
      "horizon": 2030,
      "scenario": "pooled",
      "mechanism": "with_new_tasks",
-     "soc": "51-2051"
+     "soc": "51-9041"
     },
-    "value": 2.2759081900731397
+    "value": 1.8222925713104128
    },
    "a": {
     "file": "reports/phase16/occupation_outlook.csv",
@@ -347,9 +347,9 @@
      "horizon": 2030,
      "scenario": "pooled",
      "mechanism": "with_new_tasks",
-     "soc": "51-2051"
+     "soc": "51-9041"
     },
-    "value": -9.456204552024111
+    "value": -0.6522891837013187
    },
    "b": {
     "file": "reports/phase16/occupation_outlook.csv",
@@ -358,16 +358,16 @@
      "horizon": 2030,
      "scenario": "pooled",
      "mechanism": "with_new_tasks",
-     "soc": "51-2051"
+     "soc": "51-9041"
     },
-    "value": -3.571415799025025
+    "value": 5.766315105387461
    }
   }
  },
  {
   "tag": "model",
-  "template": "{n}: {v} percent versus no AI in 2030 (interval {a} to {b}).",
-  "text": "Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders: +2.3 percent versus no AI in 2030 (interval -3.0 to +3.6).",
+  "template": "{n}: {v} percent versus no AI in 2030; its own 2030 job change ranges from {a} to {b} percent (lower to upper percentile).",
+  "text": "Painters, Construction and Maintenance: +1.8 percent versus no AI in 2030; its own 2030 job change ranges from +1.4 to +7.9 percent (lower to upper percentile).",
   "facts": {
    "n": {
     "file": "reports/phase16/occupation_outlook.csv",
@@ -376,9 +376,9 @@
      "horizon": 2030,
      "scenario": "pooled",
      "mechanism": "with_new_tasks",
-     "soc": "51-6064"
+     "soc": "47-2141"
     },
-    "value": "Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders"
+    "value": "Painters, Construction and Maintenance"
    },
    "v": {
     "file": "reports/phase16/occupation_outlook.csv",
@@ -387,9 +387,9 @@
      "horizon": 2030,
      "scenario": "pooled",
      "mechanism": "with_new_tasks",
-     "soc": "51-6064"
+     "soc": "47-2141"
     },
-    "value": 2.2611142355483005
+    "value": 1.805469078784827
    },
    "a": {
     "file": "reports/phase16/occupation_outlook.csv",
@@ -398,9 +398,9 @@
      "horizon": 2030,
      "scenario": "pooled",
      "mechanism": "with_new_tasks",
-     "soc": "51-6064"
+     "soc": "47-2141"
     },
-    "value": -2.9549887522115723
+    "value": 1.40147597419932
    },
    "b": {
     "file": "reports/phase16/occupation_outlook.csv",
@@ -409,67 +409,16 @@
      "horizon": 2030,
      "scenario": "pooled",
      "mechanism": "with_new_tasks",
-     "soc": "51-6064"
+     "soc": "47-2141"
     },
-    "value": 3.597945154538622
+    "value": 7.891753708439575
    }
   }
  },
  {
   "tag": "model",
-  "template": "{n}: {v} percent versus no AI in 2030 (interval {a} to {b}).",
-  "text": "Real Estate Brokers: -3.1 percent versus no AI in 2030 (interval -13.1 to -5.1).",
-  "facts": {
-   "n": {
-    "file": "reports/phase16/occupation_outlook.csv",
-    "col": "occupation",
-    "where": {
-     "horizon": 2030,
-     "scenario": "pooled",
-     "mechanism": "with_new_tasks",
-     "soc": "41-9021"
-    },
-    "value": "Real Estate Brokers"
-   },
-   "v": {
-    "file": "reports/phase16/occupation_outlook.csv",
-    "col": "vs_no_ai_median_pct",
-    "where": {
-     "horizon": 2030,
-     "scenario": "pooled",
-     "mechanism": "with_new_tasks",
-     "soc": "41-9021"
-    },
-    "value": -3.0710228699025066
-   },
-   "a": {
-    "file": "reports/phase16/occupation_outlook.csv",
-    "col": "change_p10_pct",
-    "where": {
-     "horizon": 2030,
-     "scenario": "pooled",
-     "mechanism": "with_new_tasks",
-     "soc": "41-9021"
-    },
-    "value": -13.105809518126952
-   },
-   "b": {
-    "file": "reports/phase16/occupation_outlook.csv",
-    "col": "change_p90_pct",
-    "where": {
-     "horizon": 2030,
-     "scenario": "pooled",
-     "mechanism": "with_new_tasks",
-     "soc": "41-9021"
-    },
-    "value": -5.11825370776458
-   }
-  }
- },
- {
-  "tag": "model",
-  "template": "{n}: {v} percent versus no AI in 2030 (interval {a} to {b}).",
-  "text": "Court, Municipal, and License Clerks: -2.9 percent versus no AI in 2030 (interval -6.5 to +0.5).",
+  "template": "{n}: {v} percent versus no AI in 2030; its own 2030 job change ranges from {a} to {b} percent (lower to upper percentile).",
+  "text": "Court, Municipal, and License Clerks: -2.9 percent versus no AI in 2030; its own 2030 job change ranges from -6.5 to +0.5 percent (lower to upper percentile).",
   "facts": {
    "n": {
     "file": "reports/phase16/occupation_outlook.csv",
@@ -519,8 +468,8 @@
  },
  {
   "tag": "model",
-  "template": "{n}: {v} percent versus no AI in 2030 (interval {a} to {b}).",
-  "text": "Tax Examiners and Collectors, and Revenue Agents: -2.9 percent versus no AI in 2030 (interval -6.6 to +0.2).",
+  "template": "{n}: {v} percent versus no AI in 2030; its own 2030 job change ranges from {a} to {b} percent (lower to upper percentile).",
+  "text": "Tax Examiners and Collectors, and Revenue Agents: -2.9 percent versus no AI in 2030; its own 2030 job change ranges from -6.6 to +0.2 percent (lower to upper percentile).",
   "facts": {
    "n": {
     "file": "reports/phase16/occupation_outlook.csv",
@@ -565,6 +514,57 @@
      "soc": "13-2081"
     },
     "value": 0.1999218270201464
+   }
+  }
+ },
+ {
+  "tag": "model",
+  "template": "{n}: {v} percent versus no AI in 2030; its own 2030 job change ranges from {a} to {b} percent (lower to upper percentile).",
+  "text": "Eligibility Interviewers, Government Programs: -2.9 percent versus no AI in 2030; its own 2030 job change ranges from -8.9 to -2.0 percent (lower to upper percentile).",
+  "facts": {
+   "n": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "occupation",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "43-4061"
+    },
+    "value": "Eligibility Interviewers, Government Programs"
+   },
+   "v": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "vs_no_ai_median_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "43-4061"
+    },
+    "value": -2.876697730564559
+   },
+   "a": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "change_p10_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "43-4061"
+    },
+    "value": -8.922681699935037
+   },
+   "b": {
+    "file": "reports/phase16/occupation_outlook.csv",
+    "col": "change_p90_pct",
+    "where": {
+     "horizon": 2030,
+     "scenario": "pooled",
+     "mechanism": "with_new_tasks",
+     "soc": "43-4061"
+    },
+    "value": -2.035700686160292
    }
   }
  },

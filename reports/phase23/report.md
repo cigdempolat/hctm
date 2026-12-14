@@ -3,8 +3,8 @@
 Every number in the insights below is a Fact read from a saved output (see `insight_audit.json`). Statements are tagged [model] or [assumption].
 
 - Insights: 10; statements: 88; traced numbers: 154; traceability problems on re-read: 0.
-- Change points (31 series, one mean shift each, AR(1) null, Benjamini-Hochberg at 10 percent): 10 significant.
-- Detector check on synthetic AR(1) series of length 22: false-positive rate 0.17 at a nominal 5 percent (anti-conservative), power 0.52 for a 1.5 sd shift. Change-point results are therefore exploratory candidates, not findings.
+- Change points (31 series, one mean shift each, AR(1) null, Benjamini-Hochberg at 10 percent): 8 significant.
+- Detector check on synthetic AR(1) series of length 22: false-positive rate 0.12 at a nominal 5 percent (approximately nominal; replicate noise is large), power 0.54 for a 2.0 sd shift. Power is modest for short series, so absence of a break is not evidence of none; results remain exploratory; breaks at 2020 coincide with the pandemic and are not attributed to AI.
 
 Retrieval is a TF-IDF index over provenance cards and validation-log rows; a smoke test only, not validation of insight quality.
 
@@ -29,7 +29,7 @@ Retrieval is a TF-IDF index over provenance cards and validation-log rows; a smo
 - [assumption] See the opportunity table: records are unscored hypotheses; market size is unknown.
 
 **what people should do**
-- [model] Treat the range between scenarios, not a single number, as the planning input: the 2030 unemployment rate spans 5.57 to 3.77 percent across scenarios with new tasks.
+- [model] Treat the range between scenarios, not a single number, as the planning input: the 2030 unemployment rate is 5.57 percent in the slow scenario and 3.77 percent in the fast scenario (with new tasks).
 
 **what could invalidate it**
 - [model] The reinstatement assumption alone moves the 2030 base total by +5.8 million jobs (with versus without new tasks).
@@ -45,22 +45,22 @@ Retrieval is a TF-IDF index over provenance cards and validation-log rows; a smo
 - [assumption] Task-level exposure to AI changes demand for specific occupations relative to a no-AI baseline.
 
 **why**
-- [model] Real Estate Brokers: main driver is displacement.
 - [model] Court, Municipal, and License Clerks: main driver is displacement.
 - [model] Tax Examiners and Collectors, and Revenue Agents: main driver is displacement.
+- [model] Eligibility Interviewers, Government Programs: main driver is displacement.
 
 **when**
 - [assumption] Horizon: 2030 (2035 available in the same file).
 
 **who benefits**
-- [model] Tapers: +2.3 percent versus no AI in 2030 (interval -3.3 to +3.6).
-- [model] Fiberglass Laminators and Fabricators: +2.3 percent versus no AI in 2030 (interval -9.5 to -3.6).
-- [model] Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders: +2.3 percent versus no AI in 2030 (interval -3.0 to +3.6).
+- [model] Roofers: +1.9 percent versus no AI in 2030; its own 2030 job change ranges from +0.7 to +8.0 percent (lower to upper percentile).
+- [model] Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders: +1.8 percent versus no AI in 2030; its own 2030 job change ranges from -0.7 to +5.8 percent (lower to upper percentile).
+- [model] Painters, Construction and Maintenance: +1.8 percent versus no AI in 2030; its own 2030 job change ranges from +1.4 to +7.9 percent (lower to upper percentile).
 
 **who is vulnerable**
-- [model] Real Estate Brokers: -3.1 percent versus no AI in 2030 (interval -13.1 to -5.1).
-- [model] Court, Municipal, and License Clerks: -2.9 percent versus no AI in 2030 (interval -6.5 to +0.5).
-- [model] Tax Examiners and Collectors, and Revenue Agents: -2.9 percent versus no AI in 2030 (interval -6.6 to +0.2).
+- [model] Court, Municipal, and License Clerks: -2.9 percent versus no AI in 2030; its own 2030 job change ranges from -6.5 to +0.5 percent (lower to upper percentile).
+- [model] Tax Examiners and Collectors, and Revenue Agents: -2.9 percent versus no AI in 2030; its own 2030 job change ranges from -6.6 to +0.2 percent (lower to upper percentile).
+- [model] Eligibility Interviewers, Government Programs: -2.9 percent versus no AI in 2030; its own 2030 job change ranges from -8.9 to -2.0 percent (lower to upper percentile).
 
 **opportunities**
 - [assumption] Roles that gain relative to no AI are candidates for pathways; see career insights.

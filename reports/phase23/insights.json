@@ -41,7 +41,7 @@
    ],
    "what_people_should_do": [
     {
-     "text": "Treat the range between scenarios, not a single number, as the planning input: the 2030 unemployment rate spans 5.57 to 3.77 percent across scenarios with new tasks.",
+     "text": "Treat the range between scenarios, not a single number, as the planning input: the 2030 unemployment rate is 5.57 percent in the slow scenario and 3.77 percent in the fast scenario (with new tasks).",
      "tag": "model"
     }
    ],
@@ -79,15 +79,15 @@
    ],
    "why": [
     {
-     "text": "Real Estate Brokers: main driver is displacement.",
-     "tag": "model"
-    },
-    {
      "text": "Court, Municipal, and License Clerks: main driver is displacement.",
      "tag": "model"
     },
     {
      "text": "Tax Examiners and Collectors, and Revenue Agents: main driver is displacement.",
+     "tag": "model"
+    },
+    {
+     "text": "Eligibility Interviewers, Government Programs: main driver is displacement.",
      "tag": "model"
     }
    ],
@@ -99,29 +99,29 @@
    ],
    "who_benefits": [
     {
-     "text": "Tapers: +2.3 percent versus no AI in 2030 (interval -3.3 to +3.6).",
+     "text": "Roofers: +1.9 percent versus no AI in 2030; its own 2030 job change ranges from +0.7 to +8.0 percent (lower to upper percentile).",
      "tag": "model"
     },
     {
-     "text": "Fiberglass Laminators and Fabricators: +2.3 percent versus no AI in 2030 (interval -9.5 to -3.6).",
+     "text": "Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders: +1.8 percent versus no AI in 2030; its own 2030 job change ranges from -0.7 to +5.8 percent (lower to upper percentile).",
      "tag": "model"
     },
     {
-     "text": "Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders: +2.3 percent versus no AI in 2030 (interval -3.0 to +3.6).",
+     "text": "Painters, Construction and Maintenance: +1.8 percent versus no AI in 2030; its own 2030 job change ranges from +1.4 to +7.9 percent (lower to upper percentile).",
      "tag": "model"
     }
    ],
    "who_is_vulnerable": [
     {
-     "text": "Real Estate Brokers: -3.1 percent versus no AI in 2030 (interval -13.1 to -5.1).",
+     "text": "Court, Municipal, and License Clerks: -2.9 percent versus no AI in 2030; its own 2030 job change ranges from -6.5 to +0.5 percent (lower to upper percentile).",
      "tag": "model"
     },
     {
-     "text": "Court, Municipal, and License Clerks: -2.9 percent versus no AI in 2030 (interval -6.5 to +0.5).",
+     "text": "Tax Examiners and Collectors, and Revenue Agents: -2.9 percent versus no AI in 2030; its own 2030 job change ranges from -6.6 to +0.2 percent (lower to upper percentile).",
      "tag": "model"
     },
     {
-     "text": "Tax Examiners and Collectors, and Revenue Agents: -2.9 percent versus no AI in 2030 (interval -6.6 to +0.2).",
+     "text": "Eligibility Interviewers, Government Programs: -2.9 percent versus no AI in 2030; its own 2030 job change ranges from -8.9 to -2.0 percent (lower to upper percentile).",
      "tag": "model"
     }
    ],
