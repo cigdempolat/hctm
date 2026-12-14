@@ -1,0 +1,59 @@
+{
+ "identity_24h_group_days_max_abs_min": 2.2737367544323206e-13,
+ "identity_24h_scenario_days_max_abs_min": 4.547473508864641e-13,
+ "identity_shares_max_abs": 2.220446049250313e-16,
+ "identity_budget_max_abs_usd": 1.4551915228366852e-11,
+ "atus_hindcast": {
+  "mae_last_value_min": 3.8292122913914266,
+  "mae_composition_min": 4.356556079613665,
+  "gain_min": -0.5273437882222387,
+  "gain_ci": [
+   -1.1806591026383493,
+   0.08195907120956374
+  ]
+ },
+ "cex_hindcast": {
+  "summary": {
+   "Engel (2023-24)": {
+    "mae_share_pp": 0.4016555443005692,
+    "mae_spend_usd": 311.391104639188
+   },
+   "last value (levels)": {
+    "mae_share_pp": 0.38866634611962236,
+    "mae_spend_usd": 410.1272727272727
+   },
+   "proportional": {
+    "mae_share_pp": 0.3886663461196226,
+    "mae_spend_usd": 294.1744476326363
+   }
+  },
+  "elasticities_2023_24": {
+   "Food": 0.7830527889126485,
+   "Housing": 0.7575904068998996,
+   "Apparel and services": 0.9168340530662453,
+   "Transportation": 1.0979278721069532,
+   "Healthcare": 0.6846148683639443,
+   "Entertainment": 1.1555497047099994,
+   "Personal care products and services": 0.9404754116027552,
+   "Education": 1.336406653908111,
+   "Tobacco products and smoking supplies": -0.1812848932651372,
+   "Alcoholic beverages": 1.2531655076982808
+  }
+ },
+ "income_elasticity_of_expenditure": 0.5267010600919582,
+ "unavailable_groups": {
+  "self_employed": "class of worker is not in the ATUS Activity Summary file (needs the ATUS-CPS linkage); not imputed"
+ },
+ "tech_channel_horizons": [
+  2030
+ ],
+ "u0": 0.0411,
+ "not_modelled": [
+  "ageing and participation",
+  "hours reduction for employed workers",
+  "income of displaced households",
+  "healthcare and education outcomes beyond time and spending",
+  "2035 technology time savings (no inputs)",
+  "self-employed people"
+ ]
+}

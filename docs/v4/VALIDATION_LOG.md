@@ -29,3 +29,6 @@ See docs/phase20/VALIDATION_LOG.md. Records audited (no invented market fields);
 
 ## Phase 21
 See docs/phase21/VALIDATION_LOG.md. Feasibility model beats similarity-only and destination-size baselines leave-family-out (AUC 0.80 vs 0.67/0.75); outcomes not evaluable; no rule violations.
+
+## Phase 22
+See docs/phase22/VALIDATION_LOG.md. Identities hold; composition model and Engel curves do not beat last-value/proportional baselines in hindcasts (accounting only); 2035 has no technology inputs; self-employed unavailable.

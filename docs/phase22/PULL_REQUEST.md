@@ -1,0 +1,2 @@
+# V4 Phase 22: scenario-conditioned life simulation (draft PR into v2-dev)
+`src/hctm/life/` (groups, scenario, budget, hindcast, run, report), CLI `python -m hctm phase22`. Time (ATUS) and budget (CEX) accounting by labour-market group on the Phase 16 scenario/horizon/mechanism basis, identities tested, hindcasts negative, unavailable groups and unmodelled channels listed. Do not merge without approval.
